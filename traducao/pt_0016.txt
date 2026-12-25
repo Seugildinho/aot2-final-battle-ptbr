@@ -1,0 +1,363 @@
+7003|Gesto obtido: "Postura de Conny".
+7081|Membro do 104º. Decidido a entrar para a PM.
+7082|Marco quer fazer mais treino prático. Ele disse coisas boas sobre trabalho em equipe.
+7084|Marco e eu trabalhamos bem juntos. Acho que os outros também viram a importância do trabalho em equipe.
+7086|Sinto que Marco e eu estamos bem mais próximos. Nossos objetivos são diferentes, mas um dia vamos alcançá-los.
+7087|Membro do 104º. Não chama a atenção, mas é alegre e cheio de energia.
+7088|Thomas e Mina levaram uma bronca do comandante. Aceitaram bem. Espero ajudá-los mais no futuro.
+7089|Thomas se esforça para conversar com os outros e estudar seus pontos fortes. Tem muita iniciativa. Tenho muito a aprender com ele.
+7091|Sinto que Thomas e eu estamos bem mais próximos. Espero que continuemos aprendendo um com o outro.
+7092|Membro do 104º. Bem comum em tudo, mas simpática e boa de conversa.
+7093|Mina e Thomas levaram uma bronca do comandante. Aceitaram bem. Espero ajudá-los mais no futuro.
+7094|Mina se esforça para conversar com os outros e estudar seus pontos fortes. Tem muita iniciativa. Tenho muito a aprender com ela.
+7096|Sinto que Mina e eu estamos bem mais próximos. Espero que continuemos aprendendo um com o outro.
+7097|Comandante de divisão na Tropa de Exploração. Tem a estranha tradição de cheirar os novos recrutas...
+7098|O comandante Miche me cheirou de novo. Parece que meu cheiro indica algum talento especial...?
+7099|Parece que Miche está tentando descobrir que talento especial é esse. Duvido que ele exista...
+7101|Miche descobriu meu talento especial. Não sei se será muito útil, mas pelo menos o mistério acabou.
+7103|Sinto que Miche e eu estamos bem mais próximos. Vou usar meu olfato e minha audição pela glória da tropa.
+7104|Soldado da Tropa de Exploração e membro do Esquadrão Levi. É falastrão, mas tem habilidade para sustentar o que diz. Um superior digno do meu respeito.
+7105|Preciso pensar em um presente para o capitão. O que será que os outros membros do Esquadrão Levi acham?
+7107|Oruo quer dar ao capitão... um pano de chão? Não sei bem como reagir a isso.
+7108|Todos precisam concordar com o presente. É melhor eu consultar os outros dois membros do esquadrão.
+7110|Decidimos por uma xícara de chá. Que bom que chegamos a um acordo.
+7111|Eles entregaram a xícara ao capitão. Foi uma cena comovente. Que bom que pude ajudar.
+7113|Sinto que Oruo e eu estamos bem mais próximos. Espero um dia matar Titãs tão bem quanto ele.
+7114|Soldada da Tropa de Exploração e membro do Esquadrão Levi. Gentil, cuida dos soldados mais novos.
+7116|Oruo quer dar ao capitão... um pano de chão? Petra e eu não gostamos muito da ideia.
+7119|Sinto que Petra e eu estamos bem mais próximos. Quando eu tiver uma patente alta, quero ser como ela.
+7120|Soldado da Tropa de Exploração e membro do Esquadrão Levi. Sério e confiável.
+7121|Oruo quer dar ao capitão... um pano de chão? Talvez Gunther e os outros tenham ideias mais inspiradas.
+7122|Todos precisam concordar com o presente. É melhor eu perguntar a Gunther e aos outros.
+7124|Sinto que Gunther e eu estamos bem mais próximos. Percebo que ele confia em mim.
+7125|Soldado da Tropa de Exploração e membro do Esquadrão Levi. Comanda a equipe quando o capitão está ausente.
+7126|Oruo quer dar ao capitão... um pano de chão? Talvez Eld e os outros tenham uma ideia melhor.
+7127|Todos precisam concordar com o presente. É melhor eu consultar Eld e os outros.
+7129|Sinto que Eld e eu estamos bem mais próximos. É ótimo ter o respeito de um superior.
+7130|Soldado da Tropa de Exploração e assistente de Hange. Vive ocupado cuidando da superior.
+7131|Moblit está ocupado, como sempre. Acho que uma pausa faria bem a ele.
+7133|Parece que a pesquisa dele com Hange está prestes a dar frutos. Também vou fazer minha parte, em campo.
+7135|A pesquisa terminou em fracasso. Mesmo assim, a humanidade precisa continuar estudando o inimigo.
+7137|Sinto que Moblit e eu estamos bem mais próximos. Ele me ensinou o valor de não desistir.
+7138|Soldado da Tropa Estacionária e membro do Esquadrão de Elite. Parece tão capaz quanto diz seu currículo.
+7139|Sinto que Ian e eu estamos bem mais próximos. Que enfrentemos o inimigo juntos.
+7140|Soldada da Tropa Estacionária e membro do Esquadrão de Elite. Baixinha. Dedicada à causa.
+7141|Rico e os outros parecem preocupados com o... poder de Eren. Espero que passem a acreditar nele.
+7143|Eu estava lá quando Rico e sua equipe ouviram o lado de Eren. Parece que estão começando a acreditar nele. Ufa...
+7144|Base de Suprimentos Nv. 3 liberada.
+7145|Sinto que Rico e eu estamos bem mais próximos. De mãos dadas, traremos a vitória à humanidade.
+7146|Soldado da Tropa Estacionária e membro do Esquadrão de Elite. Grandalhão. Um pouco intimidador.
+7147|Sinto que Mitabi e eu estamos bem mais próximos. Quero ser um soldado que ele respeite.
+7148|Comandante da Polícia Militar. Leal à monarquia e dedicado ao cargo.
+7149|Hoje, o comandante Erwin me apresentou ao comandante Nile, com quem, pelo visto, não vive totalmente em conflito. Conversamos um pouco.
+7151|Vou acompanhar uma missão da PM, fazendo rondas pela cidade.
+7153|Hoje foi a ronda com a PM. Ela tem um papel importante aqui.
+7155|Sinto que o comandante Nile e eu estamos bem mais próximos. Somos de tropas diferentes, mas ambos trabalhamos pela humanidade.
+7156|Recruta da PM. Quer subir na hierarquia.
+7157|Separei uma briga entre Marlo e Hitch. Sinceramente, entendo o que Marlo diz sobre a corrupção militar.
+7159|Hitch está farta do jeito certinho de Marlo. Eles deviam mesmo conversar.
+7161|Marlo entendeu o lado de Hitch. Tomara que briguem menos.
+7163|Sinto que Marlo e eu estamos bem mais próximos. Vamos chegar aonde precisamos. Tenho certeza.
+7164|Recruta da PM. Dizem que entrou para ter vida mansa.
+7165|Separei uma briga entre Hitch e Marlo. Sinceramente, entendo o que Marlo diz sobre a corrupção militar.
+7168|Hitch entendeu o lado de Marlo. Tomara que briguem menos.
+7170|Sinto que Hitch e eu estamos bem mais próximos. É ótimo ter mais uma amizade.
+7171|Soldado da Tropa Estacionária. Comanda uma unidade de engenheiros. Já serviu em Shiganshina.
+7172|Contei a Hannes como estão Eren e os amigos. Ele adora mesmo aqueles três.
+7173|Hannes me falou da ansiedade que sente na linha de frente. Será que posso ajudá-lo?
+7175|A última missão ajudou Hannes a recuperar a confiança. Tenho certeza de que um dia ele vai pegar aquele Titã.
+7176|Base de Suprimentos Nv. 3 liberada.
+7177|Sinto que Hannes e eu estamos bem mais próximos. Um dia, voltaremos a Shiganshina.
+7178|Tem o comando supremo dos territórios do sul. Confiável, embora tenha fama de excêntrico.
+7179|Encontrei o comandante Pyxis hoje, com o cantil na mão. Ele acabou me ensinando o básico do xadrez.
+7180|O comandante Pyxis e eu conversamos durante uma partida de xadrez. Parece que ele está à procura de uma bela Titã.
+7181|Base de Ataque Nv. 3 liberada.
+7182|Ouvi o comandante Pyxis falar de sua ética de guerreiro a um soldado da Estacionária. O homem é um defensor ferrenho da humanidade.
+7184|Sinto que o comandante Pyxis e eu estamos bem mais próximos. Um dia, celebraremos juntos a vitória da humanidade.
+7185|Instrutor do Corpo de Cadetes. Mais assustador que um Titã.
+7186|Vi o instrutor chamar Conny e Sasha hoje. Eles saíram correndo como coelhos assustados. Acho que entendo a preocupação dele com o 104º...
+7188|O instrutor tentou de novo passar um pouco de sabedoria ao 104º. Agradeço os conselhos dele.
+7190|O instrutor-chefe falou do que espera de nós. Agora precisamos tentar corresponder.
+7192|Sinto que o instrutor e eu estamos bem mais próximos. Sou grato por ele cuidar de mim.
+7193|Soldado da Tropa Estacionária. Capitão do Esquadrão de Elite. Bem mais medroso do que parece.
+7194|O capitão Kitz parece preocupado com o... poder de Eren. Espero que ele passe a acreditar nele.
+7195|Base de Mineração Nv. 3 liberada.
+7196|Eu estava lá quando o capitão Kitz ouviu o lado de Eren. Parece que ele está começando a acreditar nele. Ufa...
+7198|Sinto que o capitão Kitz e eu estamos bem mais próximos. De mãos dadas, traremos a vitória à humanidade.
+7199|Encarregado de comandar as três tropas. Calmo e controlado. Não tem afetação.
+7200|Recebi ordens de retratar em desenho uma das nossas expedições. Espero que meu talento dê conta...
+7202|O generalíssimo gostou do meu desenho. Parece que ele ama arte.
+7204|Sinto que o generalíssimo e eu estamos bem mais próximos. Nossos postos são diferentes, mas ambos lutamos pela humanidade.
+7205|Veterano da Exploração. Gentil. Do tipo que deixa qualquer um à vontade na hora.
+7206|Nanaba disse que posso aparecer quando quiser. Parece ter uma boa amizade com Miche e Gelgar.
+7208|Nanaba me ensinou o que é preciso para ser um grande soldado. Espero um dia ter a mesma firmeza em uma crise.
+7210|Vou acompanhar Nanaba e outros superiores em uma missão. Preciso mostrar meu valor.
+7211|Recebi elogios pelo meu trabalho em campo. Pretendo ter uma longa vida de soldado.
+7213|Sinto que Nanaba e eu estamos bem mais próximos. Um dia, também serei um veterano respeitado.
+7214|Veterano da Exploração. Gentil. Do tipo com quem se quer contar para tudo.
+7215|Gelgar disse que posso procurá-lo sempre que precisar. Ele parece ser bom amigo de Miche e Nanaba.
+7217|Gelgar me contou sua filosofia de soldado. Quero ser tão firme quanto ele em uma crise.
+7219|Vou acompanhar Gelgar e outros superiores em uma missão. Preciso mostrar meu valor.
+7221|Sinto que Gelgar e eu estamos bem mais próximos. Quando eu tiver tanta experiência quanto ele, espero ter o mesmo coração.
+7222|Membro do 104º. Covarde. Não serve para nada.
+7223|Daz e eu conseguimos cumprir a missão de algum jeito. Ele precisa que eu cuide dele...
+7224|Daz está começando a ganhar senso de dever como soldado. Acho que agora ele vai ficar bem.
+7226|Sinto que Daz e eu estamos bem mais próximos. Ele será um ótimo soldado.
+7227|Líder religioso da Ordem das Muralhas. Devoto além das palavras.
+7228|Parece que ganhei um pouco da confiança do pastor Nick.
+7230|O pastor Nick parece confiar em mim.
+7232|Sinto que o pastor Nick e eu estamos bem mais próximos. Percebo que ele confia totalmente em mim.
+7233|Gesto obtido: "Oração da Ordem".
+7234|Chefe da Associação de Mercadores. Atua em Trost. Autoritário e manipulador com todos.
+7235|Parece que ganhei um pouco da confiança do chefe da Associação de Mercadores.
+7236|Administração da tropa obtida: "Técnicas de Negociação com Mercadores".
+7237|O chefe da Associação de Mercadores parece confiar em mim.
+7238|Habilidade obtida: "Arte da Negociação".
+7239|Sinto que o chefe da Associação de Mercadores e eu estamos bem mais próximos. Também vou ter orgulho da vida que escolhi.
+7241|[0:GIFT] não causou muita reação.
+7242|[0:GIFT]... agradou mais ou menos, pelo visto.
+7243|[0:GIFT] conseguiu arrancar um sorriso.
+7244|[0:GIFT] foi, sem dúvida, o presente perfeito.
+7245|Ajudou a concluir a missão secundária durante a missão "[0:SCNAME]".
+7246|Participamos juntos da missão "[0:SCNAME]".
+7247|Praticamos juntos: [0:TRAINING]. Mas foi difícil manter o foco.
+7248|Praticamos juntos: [0:TRAINING].
+7249|Praticamos juntos: [0:TRAINING]. Com ótimos resultados.
+7250|Fundos da Tropa Obtidos: 10000
+7251|Pontos de habilidade aumentaram em 1.
+7252|Os Titãs aparecem no mundo.
+7253|A humanidade constrói três Muralhas.
+7254|A Muralha Maria cai.
+7255|O 104º Corpo de Cadetes é formado.
+7256|Prólogo - Episódio 1: O 104º Corpo de Cadetes
+7257|Prólogo - Episódio 2: Treino Noturno
+7258|A cerimônia de formatura do 104º Corpo de Cadetes é realizada.
+7259|O Titã Colossal destrói o portão externo de Trost.
+7260|Capítulo 1 - Episódio 1: Reencontro
+7261|Capítulo 1 - Episódio 2: Primeira Batalha
+7262|Um Titã misterioso aparece e ataca outros Titãs.
+7263|Capítulo 1 - Episódio 3: O Mundo que a Garota Viu
+7264|Eren surge de dentro do Titã misterioso.
+7265|Capítulo 1 - Episódio 4: Rugido
+7266|Uma operação para retomar Trost é travada.
+7267|Capítulo 1 - Episódio 5: Ferida
+7268|Capítulo 1 - Episódio 6: Desejo Primitivo
+7269|A primeira vitória da humanidade contra os Titãs.
+7270|Eren entra para a Tropa de Exploração.
+7271|Capítulo 2 - Episódio 1: A Tropa de Exploração
+7272|Capítulo 2 - Episódio 2: Operação de Captura de Titãs
+7273|Capítulo 2 - Episódio 3: Construção da Base de Suprimentos
+7274|Capítulo 2 - Episódio 4: Experimento
+7275|Os soldados do 104º Corpo de Cadetes escolhem suas tropas.
+7276|A Tropa de Exploração parte na 57ª expedição além das Muralhas.
+7277|Capítulo 3 - Episódio 1: A 57ª Expedição Além das Muralhas
+7278|A Tropa de Exploração encontra a Titã Fêmea.
+7279|Capítulo 3 - Episódio 2: Titã Fêmea
+7280|Capítulo 3 - Episódio 3: Mordida
+7281|Capítulo 3 - Episódio 4: Determinação Abandonada
+7282|Capítulo 3 - Episódio 5: Escolhas e Consequências
+7283|A Tropa de Exploração volta da 57ª expedição além das Muralhas.
+7284|A verdadeira identidade da Titã Fêmea é revelada.
+7285|Capítulo 3 - Episódio 6: Dança do Soldado
+7286|Annie se cristaliza.
+7287|Titãs aparecem dentro da Muralha Rose.
+7288|Capítulo 4 - Episódio 1: Titã Bestial
+7289|Capítulo 4 - Episódio 2: Estou em Casa
+7290|Capítulo 4 - Episódio 3: A Linha Leste
+7291|Capítulo 4 - Episódio 4: Castelo Utgard
+7292|Ymir se transforma em Titã.
+7293|Capítulo 4 - Episódio 5: Nome Verdadeiro
+7294|As identidades do Titã Colossal e do Titã Blindado vêm à tona.
+7295|Capítulo 5 - Episódio 1: Soldado Traiçoeiro
+7296|Capítulo 5 - Episódio 2: Avançar
+7297|Capítulo 5 - Episódio 3: Grito
+7298|Surge a possibilidade de que os Titãs sejam, na verdade, humanos.
+7299|Capítulo Final: Herói Sem Nome
+7300|O Titã Colossal apareceu outra vez e destruiu a Muralha externa de Trost. O objetivo desta Operação de Defesa de Trost é impedir a invasão dos Titãs. O plano põe a Tropa Estacionária na vanguarda, o Corpo de Cadetes no centro e esquadrões de elite da Estacionária na retaguarda. Todos têm a missão de eliminar os Titãs.
+7301|Para retomar Trost dos Titãs, é preciso tapar o buraco aberto na Muralha. Porém, o plano exige algum meio de bloqueá-lo e um jeito de lidar com os Titãs que infestam Trost. Nessas condições desesperadoras, o comandante Pyxis deu as seguintes ordens especiais...
+7302|A "formação de detecção de longa distância" é uma teoria criada pelo comandante Erwin. O uso desta formação aumentou muito a taxa de sobrevivência dos soldados fora das Muralhas. Com ela, Erwin, posicionado no centro, sabe rapidamente dos Titãs avistados e corrige o rumo antes do contato.
+7303|Liderados por Erwin, a Tropa de Exploração e a Polícia Militar seguirão pela Muralha Rose e se unirão a Mikasa e aos outros que enfrentaram os Titãs Colossal e Blindado. O objetivo é uma pequena floresta de árvores gigantes na Muralha Maria. Assim começa a perseguição desesperada para recuperar Eren e Ymir!
+7304|Diante de um enorme grupo de Titãs que avança direto para a Muralha Sina, vamos concentrar nossas forças em uma linha de defesa de emergência. Se os Titãs romperem esta linha, será a destruição certa da Muralha Sina. É preciso deter o avanço a todo custo.
+7305|Operação de Defesa de Trost
+7306|Operação de Retomada de Trost
+7307|Operação de Resgate de Eren
+7308|Instalando A.O.T. 2.
+7309|Instalando Attack on Titan 2.
+7310|Você vai voltar ao dia a dia. Continuar?
+7311|Você não tem os materiais necessários. Obter o que falta na Loja de Aquisição de Materiais e desenvolver "[0:SCATTER]"? Custo total: %d
+7312|Foi detectado um personagem que exige conteúdo para download. O cenário escolhido será apagado.
+7313|Não foi possível entrar na sessão porque convites para apoio no Modo História não estão disponíveis.
+7315|Recebendo Recompensas
+7316|Os ícones do mapa trazem várias informações. [$MAP_ICON_PLAYER] Sua posição [$MAP_ICON_HUMAN] Outros humanos [$MAP_ICON_TITAN] Titãs [$MAP_ICON_MISSION] Sinais de fumaça de missão. Veja o manual para saber mais sobre os outros ícones.
+7317|Quanto maior a [h]concentração[/], mais fácil dar um golpe crítico em um Titã por trás. Seus ataques furtivos também causam mais dano. Já a [h]liderança[/] determina o dano causado ao ordenar ataques aos companheiros. Uma liderança melhor também reduz o tempo de recarga das ações em dupla.
+7318|Correr pela Parede
+7319|Ataques Furtivos (Antigo)
+7320|Soltar-se de um Titã
+7321|Tempo de Eixo
+7322|Investida com Gancho
+7323|Ganhar Aliados
+7324|Granadas de Luz
+7325|Granadas de Som
+7326|Ações em Dupla (2)
+7327|Incline [$PAD_L3] para a frente perto de uma parede
+7328|Percorra a paleta de itens com [$PAD_L2]
+7329|Aproxime-se por trás para não ser detectado
+7330|Segure [$PAD_RR] para um ataque furtivo
+7331|Aperte [$PAD_RU] rapidamente para se soltar
+7332|Esquive-se com [$PAD_L3][$PAD_RD]
+7333|Segure [$PAD_RU] e solte para a investida com gancho
+7334|Pressione [$PAD_RR] perto de um soldado
+7335|[$PAD_L1][$PAD_CURSOR_ALL] usa uma granada de luz
+7336|[$PAD_L1][$PAD_CURSOR_ALL] usa uma granada de som
+7337|Escolha o tipo de base com [$PAD_L3] e construa com [$PAD_RR]
+7338|Derrote [g]%d[/] Titãs
+7339|Derrote [g]%d[/] Titãs em até [g]%d[/] minutos
+7340|Me solta!
+7341|Espera!
+7342|Eu ajudo!
+7343|Estou logo atrás de você!
+7344|Eu vou matar...!
+7345|Tudo pronto.
+7346|Preciso de ajuda!
+7347|Você está bem?
+7348|Usa isto!
+7349|Vou atacar!
+7350|Vou matar essa coisa!
+7351|Lá vou eu.
+7352|Estou indo ajudar!
+7353|Não vou deixar...!
+7354|Deixa comigo.
+7355|...Estou indo.
+7356|Não tem jeito.
+7357|Eu ajudo.
+7358|Não posso permitir isso!
+7359|Não baixem a guarda!
+7360|Que eu chegue a tempo...!
+7361|Pode deixar!
+7362|Essa é minha!
+7363|Vou com tudo!
+7364|Aqui vou eu...!
+7365|AAAH!
+7366|Eu cuido disso!
+7367|Tudo bem com você?
+7368|Não se descuidem!
+7369|Toma essa...!
+7370|Hora da vingança!
+7371|Não tenho escolha!
+7372|Toma ESSA!
+7373|O que você pensa que está fazendo?
+7374|Calma aí.
+7375|Solta...!
+7376|Vamos trabalhar juntos!
+7377|Preparado?
+7378|Vamos!
+7379|Não baixe a guarda.
+7380|Não vou deixar barato.
+7381|Dá para soltar?
+7382|Vou te mostrar.
+7383|Daqui em diante é comigo.
+7384|Deixa isso comigo!
+7385|Eu consigo...!
+7386|Você dá conta disso?
+7387|Vou mostrar do que sou capaz!
+7388|Nem pensar!
+7389|Solta agora mesmo!
+7390|Já estou indo!
+7391|Vou dar apoio.
+7392|Conheço esse cheiro.
+7393|Vamos nessa.
+7394|Não fique para trás!
+7395|Parem de enrolar!
+7396|Preciso de um médico!
+7397|Ainda dá para lutar?
+7398|Primeiros socorros, rápido!
+7399|Peguei você!
+7400|Seu desgraçado...!
+7401|Ora, seu...!
+7402|Gostou dessa?!
+7403|Vou te fatiar!
+7404|Vou para cima!
+7405|Você ainda está bem, né?
+7406|Está doendo o ferimento?
+7407|Não force demais.
+7408|Estou entrando...!
+7409|Tome isso!
+7410|Não enquanto eu estiver aqui!
+7411|Acorda para a vida!
+7412|Calma, eu resolvo!
+7413|Morre!
+7414|Vou acabar com a raça dele!
+7415|Está tudo sob controle!
+7416|Ei, tudo bem?
+7417|Não faça nenhuma besteira.
+7418|Me solta, seu...!
+7419|Boa sorte.
+7420|Está tudo bem?
+7421|Aguenta só um pouco...!
+7422|Chego assim que puder!
+7423|Isso deve nos segurar por ora.
+7424|Ainda não acabei.
+7425|Não vou permitir isso.
+7426|Seus palhaços inexperientes!
+7427|É terminantemente proibido ser burro!
+7428|Toma essa, monstro!
+7429|Por quê...! Por que eu?!
+7430|Eu sigo você.
+7431|Certo, vamos lá!
+7432|É a minha chance!
+7433|Sem corpo mole!
+7434|Nem tão rápido...!
+7435|Vou te cortar!
+7436|Ótimo trabalho!
+7437|Não temos escolha...!
+7438|Aqui vou eu...
+7439|Tenho que fazer isso...!
+7440|Te peguei!
+7441|Toma isso...!
+7442|Vou derrubar essa coisa!
+7443|AAAAARGH!
+7444|Eu dou conta...!
+7445|SEU...!
+7446|Estou indo!
+7447|Que tal ISTO?!
+7448|Vou entrar.
+7449|Morre...!
+7450|Estou indo.
+7451|...Vou atacar.
+7452|Vou avançar.
+7453|Eu vou...!
+7454|Eu consigo!
+7455|Solta agora mesmo...!
+7456|Eu... vou!
+7457|Prepare-se para morrer!
+7458|É o seu fim!
+7459|Não tem outro jeito...
+7460|O que achou dessa?
+7461|Lá vou eu!
+7462|Eu... eu consigo!
+7463|Acaba aqui!
+7464|Es-estou indo!
+7465|Vou matar todos eles, um por um!
+7466|Vou te destruir...!
+7467|Eu vou te matar!
+7468|Isso acaba aqui e agora!
+7469|É o seu fim...!
+7470|Vou cumprir meu dever!
+7471|Vamos acabar com isso de uma vez!
+7472|Não temos escolha...
+7473|É nossa única opção...!
+7474|Não adianta...!
+7475|Vamos acabar logo com isso...
+7476|Estou só começando...!
+7477|Acho que não tenho escolha...!
+7478|Droga, você não me dá escolha!
+7479|=
+7480|=
+7481|=
+7482|o(a)
+7483|um pedaço de
+7484|Lâmina de treino
+7485|alguns
+7486|Fragmentos de Bambu de Ferro
+7487|lâminas de treino
+7488|Permite capturar Titãs das classes 15 m e 7 m sem cortar os pés deles.

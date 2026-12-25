@@ -1,0 +1,686 @@
+5131|Prolonga muito os efeitos dos itens.
+5132|Aumenta o dano do próximo ataque após obter uma medalha de "Abate Completo".
+5133|Aumenta muito o dano do próximo ataque após obter uma medalha de "Abate Completo".
+5134|Reduz pela metade a perda de durabilidade das lâminas em ataques rápidos o bastante.
+5135|Reduz muito a perda de durabilidade das lâminas em ataques rápidos o bastante.
+5136|Permite sobreviver uma única vez à morte.
+5137|Reduz um pouco a velocidade do medidor quando cercado por Titãs.
+5138|Reduz bastante a velocidade do medidor quando cercado por Titãs.
+5139|Reduz muito a velocidade do medidor quando cercado por Titãs.
+5140|Aumenta aos poucos o poder de ataque enquanto você voa sem tocar o chão.
+5141|Aumenta o poder de ataque enquanto você voa sem tocar o chão.
+5142|Aumenta muito o poder de ataque enquanto você voa sem tocar o chão.
+5143|Reduz um pouco o consumo de gás do DMT.
+5144|Reduz bastante o consumo de gás do DMT.
+5145|Reduz muito o consumo de gás do DMT.
+5146|Reduz um pouco a perda de durabilidade das lâminas ao atacar.
+5147|Reduz bastante a perda de durabilidade das lâminas ao atacar.
+5148|Reduz muito a perda de durabilidade das lâminas ao atacar.
+5149|Permite capturar Titãs médios e grandes com uma das partes do corpo destruída.
+5168|Aumenta um pouco o soldo recebido.
+5169|Aumenta bastante o soldo recebido.
+5170|Aumenta muito o soldo recebido.
+5171|Aumenta um pouco a chance de obter materiais ao destruir uma parte do corpo.
+5172|Aumenta bastante a chance de obter materiais ao destruir uma parte do corpo.
+5173|Aumenta muito a chance de obter materiais ao destruir uma parte do corpo.
+5174|Obtém um material ao eliminar Titãs com a Investida com Gancho.
+5175|Obtém vários materiais ao eliminar Titãs com a Investida com Gancho.
+5176|Obtém muitos materiais ao eliminar Titãs com a Investida com Gancho.
+5177|Obtém um material ao eliminar Titãs com ataques furtivos.
+5178|Obtém vários materiais ao eliminar Titãs com ataques furtivos.
+5179|Obtém muitos materiais ao eliminar Titãs com ataques furtivos.
+5180|Aumenta o ganho de amizade.
+5181|Aumenta o ganho de popularidade.
+5182|Dá desconto nas lojas.
+5201|Usa a pesquisa de Titãs para aumentar bem pouco o dano causado a eles.
+5202|Usa a pesquisa de Titãs para aumentar um pouco o dano causado a eles.
+5203|Usa a pesquisa de Titãs para aumentar o dano causado a eles.
+5209|Golpe Mortal
+5210|Força contra Titãs +
+5211|Ignora o Ângulo
+5212|Dano em Chefes +
+5213|Incendeia o Inimigo
+5214|Incendeia Todas as Partes
+5215|Duração do Fogo +
+5216|Força do Fogo +
+5217|Causa Paralisia
+5218|Detecção Reduzida
+5219|Detecção Aumentada
+5220|Eficácia da Dupla +
+5221|Recarga da Dupla Reduzida
+5222|Reduz Velocidade de Queda
+5223|Aumenta Velocidade de Queda
+5224|Efeito na Recarga Perfeita
+5225|Auxílio à Recarga Perfeita
+5226|Recarga Perfeita Prolongada
+5227|Ativa Mecanismo de Captura
+5228|Reforça o Mecanismo
+5229|Prolonga o Reforço do Mecanismo
+5230|Ataques Deixam Titãs Lentos
+5231|Atacar Aumenta a Velocidade
+5232|Efeito de Velocidade Prolongado
+5233|Auxílio ao Tiro de Quebra
+5234|Dano Crítico Aumentado
+5235|Raio Laser
+5236|Força do Pulo Aumentada
+5237|Melhora Recargas Perfeitas
+5238|Às vezes derrota Titãs com um só golpe.
+5239|Aumenta o poder dos ataques furtivos.
+5240|Os ataques são eficazes de qualquer ângulo.
+5241|Aumenta o dano em Titãs poderosos.
+5242|Incendeia a parte do corpo atingida.
+5243|Incendeia os Titãs atingidos.
+5244|Aumenta o tempo que o fogo dura.
+5245|Aumenta a força do fogo.
+5246|Às vezes paralisa os Titãs.
+5247|Aumenta a chance de ser detectado pelos Titãs.
+5248|Aumenta a eficácia das Ações em Dupla.
+5249|Reduz a espera entre as Ações em Dupla.
+5250|Reduz a velocidade de queda.
+5251|Aumenta a velocidade de queda.
+5252|Intimidação
+5253|Confusão
+5254|Despertar
+5255|Rapidez
+5256|Rigidez
+5257|Pisoteio ampliado
+5258|Fúria predatória
+5259|Fúria destrutiva
+5260|Ataca os humanos ao redor com um grito de guerra.
+5261|Reduz por um tempo a velocidade dos outros jogadores.
+5262|Inverte por um tempo os controles dos outros jogadores.
+5263|Impede por um tempo a redução de vigor.
+5264|Aumenta por um tempo a velocidade de movimento.
+5265|Impede por um tempo que você recue ao ser atingido.
+5266|Aumenta por um tempo a área pisoteada ao correr.
+5267|Aumenta por um tempo os pontos ganhos ao devorar presas.
+5268|Aumenta por um tempo os pontos ganhos ao destruir o cenário.
+5302|DMT Leve
+5303|Última Resistência
+5304|Contra a Parede
+5305|Aprendiz
+5306|Nobre
+5307|Pesquisa de Transformação em Titã
+5308|Manutenção
+5309|Apoio às Bases
+5310|Ás do Armamento
+5311|Fortalecer Mulheres Soldados
+5312|Fortalecer Homens Soldados
+5313|Homem da Chuva
+5314|Homem da Noite
+5315|Carisma
+5316|Primeiros Socorros
+5317|Alma da Festa
+5318|Jóquei
+5319|Sorrateiro
+5365|Aumenta em 1 a capacidade inicial e máxima de gás e lâminas.
+5366|Aumenta em 2 a capacidade inicial e máxima de gás e lâminas.
+5367|Aumenta em 3 a capacidade inicial e máxima de gás e lâminas.
+5368|Reduz um pouco a fadiga pós-batalha.
+5369|Reduz bastante a fadiga pós-batalha.
+5370|Reduz muito a fadiga pós-batalha.
+5371|Aumenta um pouco os fundos obtidos.
+5372|Aumenta bastante os fundos obtidos.
+5373|Aumenta muito os fundos obtidos.
+5374|Aumenta um pouco os materiais de base obtidos.
+5375|Aumenta bastante os materiais de base obtidos.
+5376|Aumenta muito os materiais de base obtidos.
+5377|Aumenta um pouco a popularidade obtida.
+5378|Aumenta bastante a popularidade obtida.
+5379|Aumenta muito a popularidade obtida.
+5380|Aumenta um pouco o poder de ataque com lâminas.
+5381|Aumenta bastante o poder de ataque com lâminas.
+5382|Aumenta muito o poder de ataque com lâminas.
+5383|Aumenta um pouco o poder de ataque com armas de fogo.
+5384|Aumenta bastante o poder de ataque com armas de fogo.
+5385|Aumenta muito o poder de ataque com armas de fogo.
+5386|Aumenta os materiais de base obtidos, mas não é possível levar itens para a batalha.
+5387|Aumenta os materiais de base obtidos, mas não é possível construir bases.
+5388|Aumenta os materiais de base obtidos, mas não é possível capturar.
+5389|Aumenta a popularidade obtida, mas não é possível usar ações em dupla.
+5390|Aumenta a popularidade obtida, mas não é possível usar equipamento de duelo.
+5391|Aumenta a popularidade obtida, mas nenhum fundo é recebido.
+5392|Aumenta o tempo que você pode ficar transformado.
+5393|Aumenta a chance de ativar os efeitos especiais do equipamento.
+5394|Reduz os sinais de fumaça necessários para construir certos tipos de base.
+5395|Melhora as capacidades de personagens femininas unidas a você.
+5396|Melhora as capacidades de personagens masculinos unidos a você.
+5397|Melhora as capacidades na chuva.
+5398|Melhora as capacidades à noite.
+5399|Aumenta o impacto das ações em dupla.
+5400|Reduz a chance de os companheiros fugirem da batalha e evita ferimentos.
+5401|Reduz a perda de capacidade causada pela fadiga.
+5402|Aumenta a velocidade e o vigor do cavalo.
+5403|Permite avançar na hora quando a mira do ataque furtivo está alinhada.
+5422|Aumenta um pouco a chance de causar paralisia.
+5423|Aumenta bastante a chance de causar paralisia.
+5424|Aumenta muito a chance de causar paralisia.
+5425|Aumenta um pouco a chance de dar um golpe mortal.
+5426|Aumenta bastante a chance de dar um golpe mortal.
+5427|Aumenta muito a chance de dar um golpe mortal.
+5428|+%d de Bônus de Camaradagem.\n+%d de Bônus de Convite.
+5429|%d de fadiga a menos por turno.\n%d de ferimentos a menos por turno.
+5430|+%d de campo de visão nos eventos de viagem.\n+%d%% de fuga ao enfrentar Titãs.
+5431|+%d%% de coleta ao achar materiais de base.
+5432|+%d%% de coleta ao achar materiais de base.\n-%d sinais para construir bases em batalha.
+5433|+%d%% de chance de achar materiais raros em movimento.\n+%d%% de chance de materiais bônus em expedições.
+5434|+%d de gás/lâminas/sinais de construção no início.
+5435|+%d segundo(s) de duração do equipamento de duelo.
+5436|+%d de equipamento de duelo no início.
+5437|+%d segundo(s) de duração do equipamento de duelo.\n+%d de equipamento de duelo no início.
+5438|+%d turno(s) de duração das políticas.
+5469|Polybolos Flor-da-lua
+5470|Polybolos Eclipse Lunar
+5471|Polybolos Luar
+5472|Polybolos Lua Enevoada
+5473|Polybolos Lua Polar
+5479|Arma padrão. De qualidade mediana, mas fácil de usar.
+5480|Arma padrão. A manutenção melhorou seu desempenho geral.
+5481|Arma padrão. Aprimorada e modificada para a batalha contra os Titãs.
+5482|Arma padrão. Uma melhoria geral da Arma de Primeira Geração.
+5483|Arma padrão. Versão da Arma de Segunda Geração modificada com dados de batalha.
+5484|Arma padrão. Materiais raros melhoraram seu desempenho geral.
+5485|Arma padrão. Série limitada feita para coletar dados.
+5486|Arma padrão. Versão atualizada da série limitada da Arma de Terceira Geração.
+5487|Arma padrão. Arma de última geração, refeita com dados de batalhas reais da série limitada.
+5488|Arma especial, o auge da técnica humana. Seus tiros rasgam qualquer inimigo e garantem a vitória.
+5489|Arma de fogo projetada para pulverizar qualquer inimigo à frente. Excelente poder de fogo.
+5490|Versão atualizada do Canhão Duro, feita para ter mais poder de fogo.
+5491|Arma de fogo sucessora do Canhão Duro. Famosa pelos tiros potentes.
+5492|Reformulação do Canhão Pesado. Com tudo voltado a um único tiro, tem um poder de fogo extraordinário.
+5493|Arma de fogo com o maior poder de fogo fisicamente possível hoje. Sua potência supera com folga qualquer concorrente.
+5494|Arma de fogo projetada para disparos mais velozes. O mecanismo de apoio facilita acertar o momento do tiro.
+5495|Versão melhorada da RF-01, com projéteis mais velozes e uso mais fácil.
+5496|Arma de fogo criada especialmente pela velocidade do projétil. Também conhecida como "Caçadora".
+5497|Reformulação da RF-11 para melhorar ainda mais o desempenho, com projéteis mais velozes.
+5498|A versão suprema da série RF, criada para alcançar velocidades ainda mais impressionantes e rasgar os inimigos.
+5499|Criada com foco no tiro contínuo e preferida por soldados que gostam de tudo rápido e simples.
+5500|Versão melhorada do Cano Valete, com tiro contínuo aprimorado.
+5501|Versão melhorada do Cano Rainha, com desempenho aprimorado segundo a opinião dos soldados.
+5502|Versão melhorada do Cano Rei. A cadência de tiro a torna eficaz em qualquer situação de combate.
+5503|Arma de fogo feita com a melhor engenharia da humanidade. Sua cadência esmagadora não deixa nenhum inimigo chegar perto.
+5504|Grande arma de fogo cerimonial. A velocidade do projétil e a cadência estão à altura do tamanho.
+5505|Grande arma de fogo cerimonial. Apesar da aparência espalhafatosa, é uma força a ser respeitada.
+5506|Grande arma de fogo cerimonial. O desempenho foi todo refeito para aguentar o combate real.
+5507|Grande arma de fogo cerimonial. Não se poupou dinheiro na criação, e o desempenho supremo mostra isso.
+5508|Arma de fogo feita dos melhores materiais. Seu brilho dourado cativa quem põe os olhos nela.
+5509|Arma de fogo especial, em fase de protótipo. Mostra seu valor diante de um inimigo poderoso.
+5510|Protótipo melhorado da Polybolos Flor-da-lua. Alguns soldados gostam do visual chamativo.
+5511|Arma de fogo especial, melhorada a partir da Polybolos Eclipse Lunar. É preciso muita técnica para usá-la ao máximo.
+5512|Versão da Polybolos Luar melhorada com a opinião dos soldados. Está longe de ser comum, mas é bastante popular.
+5513|Arma de fogo especial digna do nome. O verdadeiro auge da engenharia mecânica.
+5514|Arma de fogo especial que dispara feixes de luz. Usa tecnologias ainda em desenvolvimento.
+5515|Arma de fogo especial criada com a pesquisa mais recente. Novas melhorias dão desempenho e equilíbrio quase sem falhas.
+5516|Versão melhorada do Blaster Cosmos. Novas tecnologias aumentaram ainda mais o desempenho.
+5517|Versão melhorada do Blaster Espacial. Projetada para render mais em tiroteios violentos.
+5518|Arma de fogo especial criada com tecnologia de ponta. Dá a quem a empunha um poder de combate de outro mundo.
+5549|Cartucheira Sol Remanescente
+5550|Cartucheira Sol de Primavera
+5551|Cartucheira Bruma de Calor
+5552|Cartucheira Pôr do Sol
+5553|Cartucheira Luz do Sol
+5559|Cartucheira padrão. De qualidade mediana, mas fácil de usar.
+5560|Cartucheira padrão. A manutenção melhorou seu desempenho geral.
+5561|Cartucheira padrão. Aprimorada e modificada para a batalha contra os Titãs.
+5562|Cartucheira padrão. Uma melhoria geral da Cartucheira de Primeira Geração.
+5563|Cartucheira padrão. Versão da Cartucheira de Segunda Geração modificada com dados de batalha.
+5564|Cartucheira padrão. Materiais raros melhoraram seu desempenho geral.
+5565|Cartucheira padrão. Série limitada feita para coletar dados.
+5566|Cartucheira padrão. Versão atualizada da série limitada da Cartucheira de Terceira Geração.
+5567|Cartucheira padrão. De última geração, refeita com dados de batalhas reais da série limitada.
+5568|Cartucheira criada com tecnologia e materiais de ponta. Mostra seu valor em tiroteios de alta velocidade.
+5569|Cartucheira criada para batalhas curtas e rápidas. Excelente pressão de gás.
+5570|Versão aprimorada do Suporte Duro. Oferece mais pressão de gás.
+5571|Cartucheira sucessora do Suporte Duro. Famosa pela alta potência.
+5572|Reformulação do Suporte Pesado. Oferece pressão de gás bem maior.
+5573|Cartucheira feita para ter a maior pressão de gás possível. Tem o desempenho exato para táticas de atacar e fugir.
+5574|Cartucheira projetada para forças especiais. Modificada para permitir tiros mais precisos.
+5575|Cartucheira melhorada com dados de batalha das forças especiais. Sacrifica capacidade de gás para aumentar a precisão.
+5576|Cartucheira criada com novos materiais. Projetada para não atrapalhar os movimentos de quem a usa.
+5577|Cartucheira melhorada para uso de capitães. Aumenta bastante a precisão dos tiros.
+5578|Novo tipo de cartucheira para forças especiais de elite. Oferece tiros devastadores de precisão sem igual.
+5579|Apelidada de "Valete", esta cartucheira foi projetada para ter mais capacidade de gás sem ficar mais volumosa.
+5580|Apelidada de "Rainha", esta cartucheira é muito estimada por vários esquadrões pela aparência simples.
+5581|Apelidada de "Rei", esta cartucheira tem ótima capacidade de gás e é a favorita dos esquadrões de comandos.
+5582|Cartucheira que recebeu a honra de se chamar "Ás". Personalizada para esquadrões de comandos de elite.
+5583|Com o nome da carta curinga, esta cartucheira é a "Curinga". Feita pela grande capacidade de gás, tem ótima longevidade em batalha.
+5584|Cartucheira cerimonial. O visual decorado eleva o moral de quem a usa.
+5585|Cartucheira cerimonial. Apesar da aparência espalhafatosa, é um equipamento bem prático.
+5586|Cartucheira cerimonial. O desempenho foi todo refeito para aguentar o combate real.
+5587|Cartucheira encomendada pelos esquadrões de escolta mais estimados. Feita com ênfase na aparência durante o uso do DMT.
+5588|Cartucheira especial, dourada e cintilante. Os belos ornamentos e a aura marcante animam os aliados.
+5589|Protótipo de cartucheira projetado fora dos padrões. Oferece tiros precisos e alta capacidade de gás.
+5590|Protótipo melhorado da Sol Remanescente. Esta versão ficou maior para abrigar o mecanismo especial.
+5591|Cartucheira especial, uma melhoria da Sol de Primavera. Mais leve do que parece, é fácil de manejar.
+5592|Nova cartucheira, fruto de inúmeras melhorias. Provará seu valor em batalha a longo prazo.
+5593|Cartucheira especial que superou todos os recordes. Dá conta de qualquer situação no campo de batalha.
+5594|Cartucheira especial que emite um brilho tênue. Tem um dispositivo que auxilia os movimentos do soldado.
+5595|Cartucheira especial criada com novas tecnologias. Tem um dispositivo que auxilia os movimentos do soldado.
+5596|Versão melhorada do Carregador Cosmos. Novas tecnologias aumentaram a pressão de gás.
+5597|Versão melhorada do Carregador Espacial. Projetada para render mais em tiroteios violentos.
+5598|Cartucheira especial com tecnologia de ponta. Uma nova geração de equipamento, bela e de alto desempenho.
+5629|Cota de Malha Estrela Comandante
+5630|Cota de Malha Estrela da Manhã
+5631|Cota de Malha Estrela Fantasma
+5632|Cota de Malha Cometa
+5633|Cota de Malha Estrela Cadente
+5639|DMT para atiradores. Projetado para ser fácil de usar, tem capacidades medianas.
+5640|DMT para atiradores. A manutenção melhorou seu desempenho geral.
+5641|DMT para atiradores. Aprimorado e modificado para a batalha contra os Titãs.
+5642|DMT para atiradores. Uma melhoria geral do Mecanismo de Primeira Geração.
+5643|DMT para atiradores. Versão do Mecanismo de Segunda Geração modificada com dados de batalha.
+5644|DMT para atiradores. Materiais raros melhoraram seu desempenho geral.
+5645|DMT para atiradores. Série limitada feita para coletar dados.
+5646|DMT para atiradores. Versão atualizada da série limitada de Terceira Geração.
+5647|DMT para atiradores. De última geração, criado com dados de batalhas reais da série limitada.
+5648|DMT para atiradores com a tecnologia e os materiais mais recentes. Dá uma mobilidade além da compreensão humana.
+5649|DMT especializado em tiroteios. Tem boa velocidade de recolhimento e bom alcance de âncora.
+5650|Versão aprimorada do Motor Duro. Projetado para esquadrões de assalto.
+5651|DMT sucessor do Motor Duro. Feito para aguentar o combate móvel.
+5652|Reformulação do Motor Pesado. O mecanismo modificado aumenta o desempenho.
+5653|Nova forma de DMT, criada para ser melhor que qualquer outra. Sua mobilidade faz os inimigos tremerem de medo.
+5654|DMT projetado para forças especiais. É extremamente silencioso, perfeito para operações secretas.
+5655|DMT melhorado com dados de batalha das forças especiais. Sacrifica o recolhimento para durar mais em batalha.
+5656|DMT criado com novos materiais. Melhorias na fabricação aumentaram o desempenho.
+5657|DMT melhorado para uso de capitães. Exige muita técnica.
+5658|Novo tipo de DMT para forças especiais de elite. Com mobilidade sem igual, permite massacrar o inimigo.
+5659|Apelidado de "Valete", este DMT foi projetado com ênfase na velocidade de recolhimento.
+5660|Apelidado de "Rainha", este DMT tem ótimo recolhimento e permite voar livremente pelo campo de batalha.
+5661|Apelidado de "Rei", este DMT tem o mais alto nível de recolhimento e é o favorito dos esquadrões de comandos.
+5662|DMT que recebeu a honra de se chamar "Ás". Personalizado para esquadrões de comandos de elite.
+5663|Com o nome da carta curinga, este DMT é o "Curinga". A velocidade incrível faz dele o equipamento que se guarda para a hora certa.
+5664|DMT cerimonial. A capa esvoaçante eleva o moral de quem o usa.
+5665|DMT cerimonial. Apesar da aparência espalhafatosa, é um equipamento bem prático.
+5666|DMT cerimonial. O desempenho foi todo refeito para aguentar o combate real.
+5667|DMT encomendado pelos esquadrões de escolta mais estimados. Feito com ênfase na aparência durante a manobra.
+5668|DMT especial, dourado e cintilante. Os belos ornamentos e a aura marcante animam os aliados.
+5669|Protótipo de DMT projetado fora dos padrões. Tem um mecanismo que aumenta o poder de ataque contra o alvo na mira.
+5670|Protótipo melhorado da Estrela Comandante. Auxilia o movimento para aumentar o poder de ataque contra o alvo na mira.
+5671|Versão melhorada da Estrela da Manhã. Usa o mesmo mecanismo especial, com maior alcance de âncora.
+5672|Novo tipo de DMT, fruto de inúmeras melhorias, com alcance de âncora ainda maior.
+5673|DMT especial que superou todos os recordes. Permite cruzar o campo de batalha como uma estrela cadente.
+5674|DMT especial, nascido de pesquisas recentes. O mecanismo interno aumenta a força do pulo.
+5675|DMT especial criado com dados de batalha. O mecanismo interno aumenta a força do pulo.
+5676|Versão melhorada da Bobina Cosmos. Novas tecnologias aumentaram ainda mais o desempenho.
+5677|Versão melhorada da Bobina Espacial. Projetada para render mais em tiroteios violentos.
+5678|DMT especial criado com tecnologia de ponta. Além do ótimo desempenho, tem uma beleza sem igual.
+5679|Lento
+5680|Vagaroso
+5681|Ágil
+5682|Aquele Dia
+5683|O Titã Colossal Aparece
+5684|A Tragédia Acontece
+5685|Ouve-se o Bater de um Coração
+5686|Cadê o Braço Esquerdo?
+5687|Resposta
+5688|Lute!
+5689|Campo de Treinamento
+5690|57ª Expedição Além das Muralhas
+5691|Determinação Abandonada
+5692|Sorriso
+5693|Muralha
+5694|A Derrota da Humanidade
+5695|Desculpe...
+5696|A Calamidade Daquele Dia
+5697|Abertura
+5700|Logo da Omega
+5701|Kenny, o Estripador
+5702|Capacidade de Endurecimento
+5703|Ataque ao Distrito de Orvud
+5704|O Fim de Kenny
+5705|Duelo
+5706|Juramento
+5707|Uma Aposta
+5708|Oportunidade
+5709|Ponto Cego
+5710|Do Outro Lado do Oceano
+5711|Separação
+5712|Que Deplorável
+5713|A Verdadeira Rainha
+5714|Créditos 6
+5715|Despertar
+5716|Desde Então
+5717|Iniciação
+5718|Amigos de Confiança
+5719|Cerimônia de Formatura
+5720|O Arqui-inimigo Outra Vez
+5721|O Colosso Desaparecido
+5722|=
+5723|Táticas Desesperadas
+5724|União
+5725|Plano de Retomada de Trost
+5726|Desejo Primitivo
+5727|Defenda a Todo Custo!
+5728|O Experimento de Transformação de Eren
+5729|As Escolhas das Pessoas
+5730|Formação de Detecção de Longa Distância
+5731|A Titã Fêmea
+5732|A Vingança da Maníaca Suicida
+5733|A Estratégia Continua
+5734|A Captura da Titã Fêmea
+5735|A Titã Fêmea Outra Vez
+5736|Golpe Esmagador
+5737|O Titã Bestial
+5738|Corra!
+5739|Ataque ao Luar
+5740|Beco sem Saída
+5741|O Verdadeiro Nome Dela
+5742|O Titã Colossal Cai
+5743|Inferno
+5744|Filhos de Satã
+5745|O Inimigo Tão Esperado
+5746|A Coordenada
+5747|Incapacitado
+5748|Avançar!
+5749|Linha de Defesa de Emergência
+5750|Bem Roubado
+5751|Duelo com a Titã Fêmea
+5752|O Titã Colossal rompe a Muralha em Trost
+5753|As forças armadas em Trost são aniquiladas
+5754|A transformação de Eren em Titã
+5755|A Titã Fêmea devora todos
+5756|A Titã Fêmea foge
+5757|A Titã Fêmea escala a Muralha em Stohess para fugir
+5758|O Titã Bestial recua (Sul da Muralha Rose)
+5759|Menina encurralada por um Titã
+5760|A queda do Castelo Utgard
+5761|O Titã Bestial recua (Castelo Utgard)
+5762|No alto da Muralha, o Titã Colossal leva Ymir inconsciente
+5763|O Titã Colossal no alto da Muralha solta vapor
+5764|O Titã Blindado foge
+5765|Hordas de Titãs avançam contra o Titã Blindado
+5766|O Titã Blindado foge com Eren
+5767|O Titã Bestial arremessa rochas e danifica o portão externo de Sina
+5768|O Titã Colossal aparece em Sina e derruba o portão interno com um chute
+5769|O Titã Blindado foge com Annie presa no cristal
+5770|O Titã Colossal derruba o portão externo de Sina com um chute
+5771|O Titã Colossal aparece dentro da Muralha Sina / Clarão da subclasse
+5772|O Titã Colossal derruba o portão interno com um chute / Subclasse
+5773|Aproximação
+5774|A Queda das Muralhas do Distrito de Orvud
+5775|Destino
+5776|Situação Desesperadora
+5777|Construção de Base
+5778|O treinamento começa
+5779|Sonhos
+5780|União
+5781|Verdadeiro caráter
+5782|Objetivo digno
+5783|Quatro esquadrões de canhões
+5784|Começa a ação defensiva
+5785|Este mundo é um inferno
+5786|Segredo obrigatório
+5787|Amigos
+5788|Escolha incomum
+5789|Esquadrão de Operações Especiais
+5790|Operação de captura de Titãs
+5791|O caderno de Ilse
+5792|Novo "cheiro"
+5793|Incidente
+5794|Suspeita
+5795|Falta de informação
+5796|Reencontro
+5797|Em perseguição à Titã Fêmea
+5798|Para conseguir algo...
+5799|Ordens de recuar
+5800|Medo
+5801|Verdade amarga
+5802|Segredos e missões especiais
+5803|Situação terrível
+5804|Fazendo todo o possível
+5805|Linha de defesa
+5806|Incompreensível
+5807|Uma folga
+5808|Reencontro com os companheiros
+5809|A promessa final
+5810|Reiner e Bertholdt
+5811|Atrás de alguém
+5812|Crianças
+5813|Conselho de guerra
+5814|A experimentação começa
+5815|De Shiganshina
+5816|Experimento preliminar
+5817|Pare de me tratar como criança!
+5818|Os sonhos de todos
+5819|Orientação do oficial
+5820|Fim da missão
+5821|Frustração e impaciência
+5822|Feras dentro das Muralhas
+5823|Nova determinação
+5824|Fera selvagem
+5825|Lembranças compartilhadas
+5826|Sem palavras
+5827|Passado doloroso
+5828|Alívio e carma ruim
+5829|Um lugar a revisitar
+5830|Visão do mundo
+5831|Sem atrapalhar
+5832|Grande estrategista
+5833|A provação de Armin
+5834|Foco no treino
+5835|Perfeitamente preparado
+5836|A noite anterior
+5837|Xeque-mate
+5838|O irmão mais velho de todos
+5839|Reiner preocupado
+5840|Pedindo conselhos a Hange
+5841|Ombro a ombro
+5842|Reiner Braun, soldado
+5843|Um cara pouco confiável
+5844|Falando com confiança
+5845|Mais segurança em si
+5846|De volta para casa, um dia
+5847|Progresso e autoconfiança
+5848|Um golpe nunca visto
+5849|Treino especial às escondidas
+5850|Só quero ajudar
+5851|Um momento de paz
+5852|Como cão e gato
+5853|A família de Jean
+5854|"Jeanzinho"
+5855|Cartas e sentimentos
+5856|Crescimento pessoal
+5857|Continuar vivo
+5858|O que fazer agora?
+5859|Autoproclamado gênio
+5860|Soldado entre soldados
+5861|Trabalho duro 1
+5862|Trabalho duro 2
+5863|Grande sucesso!
+5864|Chega de mentiras
+5865|Gênio de verdade
+5866|Parceiros de caça
+5867|Deixando escapar o sotaque...
+5868|Garota de família de caçadores
+5869|Aprendendo a falar
+5870|Parceiros de caça outra vez
+5871|Menina perdida
+5872|O meu eu verdadeiro
+5873|Para ser útil a todos
+5874|A menininha e Christa
+5875|Bancando a boa samaritana de novo, é?
+5876|Mudança repentina
+5877|Eu devia ter ajudado
+5878|O alívio da deusa
+5879|O que eu quero fazer
+5880|Briga de companheiros
+5881|Uma dívida triste
+5882|Sendo usado
+5883|Uma fatia do bolo
+5884|Talvez...
+5885|Um plano
+5886|Interferência
+5887|Treino individual de arrepiar
+5888|Treino dos pesadelos
+5889|Capitão atônito
+5890|Expectativas para o futuro
+5891|Um papel importante
+5892|Responsabilidade e devoção
+5893|A pergunta do capitão
+5894|Uma anormal da humanidade
+5895|A insatisfação de Hange
+5896|Serei seu assistente, Comandante de Divisão!
+5897|Serei fiel, Comandante de Divisão!
+5898|Pelo futuro da humanidade
+5899|Missão cumprida, Comandante de Divisão!
+5900|Assistente de primeira
+5901|A razão de ser da Tropa de Exploração
+5902|Situação inquietante
+5903|Algo a considerar
+5904|Pelo futuro da Tropa de Exploração
+5905|Tarefa do Comandante 1
+5906|Tarefa do Comandante 2
+5907|A avaliação do Comandante
+5908|Treino e combate real
+5909|Minha vida pelo rei
+5910|Para ser um soldado de elite
+5911|Ajuda mútua todos os dias
+5912|Sentindo um cheiro
+5913|Treino especial sem fim
+5914|A aprovação de Miche
+5915|Talento oculto
+5916|Para ser útil
+5917|Um pano de limpeza de classe
+5918|Folhas de luxo
+5919|Uma xícara de primeira
+5920|Expectativas do Esquadrão Levi
+5921|Devoção a Levi
+5922|Preocupação
+5923|Anos de pesquisa
+5924|A gratidão de Moblit
+5925|Para apoiar a Comandante de Divisão
+5926|Perda insuperável
+5927|Uma visita
+5928|Isso exige determinação
+5929|Comandante da Polícia Militar
+5930|Diferença de percepção
+5931|Fé
+5932|Dois em desacordo
+5933|Verdade injusta
+5934|Entre o ideal e a realidade
+5935|Um bom aliado
+5936|Vencendo o medo
+5937|Coragem recuperada
+5938|Determinação de vingança
+5939|O instrutor durão está de volta
+5940|O que significa ser soldado
+5941|Avaliado tudo de novo
+5942|Observador passivo
+5943|Partida de xadrez
+5944|O sonho de Pyxis
+5945|Até o dia em que o sonho se realizar
+5946|Pedido do Generalíssimo
+5947|O preferido do Generalíssimo
+5948|Pronto para fugir
+5949|Saudade da família
+5950|Sentindo-se um soldado de verdade
+5951|Treinando Exploradores habilidosos
+5952|A melhor tática em batalha
+5953|Admissão especial
+5954|Um recruta que vale observar
+5955|O que faz um grande Explorador
+5956|Recrutamento
+5957|Breve Descanso
+5958|Preto
+5959|Desgostos
+5960|O Passado
+5961|Irritação
+5962|Experimento de Transformação em Titã
+5963|Entusiasta de Titãs?
+5964|Naquela Idade
+5965|Pagando uma Dívida
+5966|O Ferimento de Mikasa
+5967|Elite
+5968|De Confiança
+5969|Sermões
+5970|Controle do Estresse
+5971|Ladrão na Noite
+5972|Rito de Passagem
+5973|Cadê o Eren?
+5974|Somos uma Família
+5975|Um Corte de Cabelo Significativo
+5976|Um Momento de Descuido
+5977|Brincadeirinha
+5978|Vestido de Mulher
+5979|Treino de Controle Postural
+5980|Mau Hábito
+5981|Cuidado
+5982|Análise Cuidadosa
+5983|Poder Verdadeiro
+5984|Incentivo
+5985|Arrumação
+5986|O que os Olhos Veem
+5987|Reformando a Polícia Militar
+5988|Espiadinha
+5989|Olhar Observador
+5990|Vida Livre
+5991|Sentimentos Despercebidos
+5992|Memórias da Nevasca
+5993|O Objetivo à Frente
+5994|Carta
+5995|Farejando Problemas
+5996|Reunião de Grandes Nomes
+5997|Segredos da Caça
+5998|Guerra de Comida
+5999|A Gentileza de Hange
+6000|Comandantes de Divisão
+6001|Quanto Vale
+6002|Convite
+6003|Como Sobreviver
+6004|Daquela Época
+6005|Consciência de Guerreiro
+6006|Determinação
+6007|Excelente Equilíbrio
+6008|O Ponto Forte de Cada Um
+6009|Uma História de Irmãos
+6010|Estou com Você!
+6011|Como Veterano
+6012|A Melhor das Bebidas
+6013|Obra de Arte
+6014|Ambições Ocultas
+6015|Agora e Sempre
+6016|Flores para Você
+6017|Pelo Maior Tempo Possível
+6018|Razão de Viver
+6019|Adequado à Idade
+6020|Digno de Ser Defendido
+6021|Visita à Família
+6022|Óculos e Óculos de Proteção
+6023|Tamanho Não Importa
+6024|Espírito Indomável
+6025|Segredos da Manhã
+6026|Sempre Sereno
+6027|Sempre Atencioso
+6028|Alta Estima
+6029|Determinação Secreta
+6030|Conversa sobre Barba
+6031|Nunca Mais
+6032|A Razão de Estar Aqui
+6033|Como Elite
+6034|Todos Como Um
+6035|Hora e Lugar
+6036|Grandes Ambições
+6037|O que Vem com a Experiência
+6038|Segredos Constrangedores
+6039|Um Presente
+6040|Alguém Especial
+6041|Para a Linha de Frente
+6042|Mestre do Xadrez
+6043|Os que Estão no Topo
+6044|Farinha do Mesmo Saco
+6045|Paixão Excessiva
+6046|Alguém Importante
+6047|Sem Arrependimentos
+6048|Praticando o que Prega
+6049|Certas Coisas Não Mudam
+6050|Uma Pessoa Especial
+6051|=
+6052|=
+6053|=
+6054|=
+6055|=
+6056|=
+6057|=
+6058|=
+6059|=
+6060|=

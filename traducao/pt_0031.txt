@@ -1,0 +1,280 @@
+14509|(Treino encerrado, volte ao alojamento)
+14510|Treino puxado de novo hoje, hein? Mas, nesse ritmo, logo vamos dominar o DMT por completo.
+14511|Se isso me ajudar a ser um soldado melhor e matar mais Titãs, faço treino assim vinte e quatro horas por dia.
+14512|...Ah, isso me lembra. O Sadies estava te procurando. Se for agora, ainda deve encontrá-lo no campo de treino.
+14513|Então você achou o Sadies, hein?
+14514|Mais tarde tem treino noturno, né? Cara, a cabeça quer, mas meu corpo já não aguenta mais!
+14515|É, eu também.
+14516|Não desista!
+14517|Quer faltar?
+14518|É difícil, né? Mas temos que aguentar. Talvez seja melhor descansar agora, enquanto dá.
+14519|É, tem razão. Eu não devia ficar choramingando. A gente consegue, né, [0:HERO_FRND]?
+14520|Ei, que atitude é essa, [0:HERO_FRND]? Se te pegassem, você ia se encrencar feio com o Sadies.
+14521|Ah, é, o Reiner não te ajudou no treino da tarde? Não esqueça de agradecer.
+14522|O treino fica mais difícil a cada dia. Espero que o Eren fique bem.
+14523|Quando ele se empolga com alguma coisa, não vê mais nada. Se eu não estiver por perto para ficar de olho...
+14524|Aquele treino da tarde foi difícil. Sofri muito para acompanhar.
+14525|Mas fiquei impressionado com como foi bem pensado. Deu vida mesmo ao que temos estudado em aula.
+14526|Foi por pouco no treino da tarde, hein? Mas tudo está bem quando acaba bem, né? Só tome mais cuidado da próxima vez.
+14527|Ei, você me deixou preocupado no treino da tarde. Que bom que não se feriu.
+14528|Foi graças ao Reiner.
+14529|Foi graças a você, Bertholdt.
+14530|Na verdade, eu não precisava de ajuda.
+14531|É, ele chegou num piscar de olhos para te salvar, né? Foi espetacular!
+14532|Ah, você acha? Haha, agora fiquei com vergonha!
+14533|Ah. Hã... desculpa. Ninguém fez por mal. É que você estava caindo, então...
+14534|Bom, você tem coisas a fazer, né? Só tome cuidado para não se machucar no treino, tá?
+14535|Eu estava te observando no treino, e você precisa mesmo prestar atenção em como desloca o peso do corpo.
+14536|Não quero levar uma pancada desses seus braços se debatendo, tá? Então, é, boa sorte com isso.
+14537|Isso é que é treino PESADO! Mas não vou reclamar. Afinal, se quero uma vaga na Polícia Militar, tenho que melhorar minhas notas.
+14538|Você vai conseguir, Jean.
+14539|Temos que melhorar, e rápido!
+14540|É preciso treinar até virar algo natural.
+14541|Valeu. Mal posso esperar para morar no interior e me sentir seguro, para variar.
+14542|Eu sei! Mas só se melhora com muito esforço, né? Se houver algum atalho para o topo, quero saber!
+14543|Hmph, você fala igualzinho àquele maníaco suicida. Preciso de boas notas para garantir meu lugar na PM.
+14544|Ah, é, o Reiner não te ajudou no treino da tarde? Talvez devesse ir agradecer, hein?
+14545|Oi! Que cara de cansaço! Haha! Claro que é preciso mais que isso para cansar um gênio como eu.
+14546|Aliás, acho que o treino de hoje à noite também vai ser moleza.
+14547|Nossa, sempre fico com tanta fome depois do treino. Não tem carne nem nada por aqui?
+14548|Na despensa dos oficiais?
+14549|Na cozinha?
+14550|Quando recuperarmos terras dos Titãs, talvez.
+14551|Interessante... Acho que eu podia entrar lá escondida qualquer hora... Ah! Hã, você não ouviu isso, tá?
+14552|Acha que tem carne na cozinha da Exploração? Eu não contaria com isso. Mas pode ter batata. Talvez eu devesse ir conferir.
+14553|É, é isso que a gente precisa fazer, com certeza. Aí teríamos pasto de sobra e carne até dizer chega!
+14554|Ah, a propósito... o Reiner não te ajudou no treino da tarde? É melhor não esquecer de agradecer.
+14555|Todo mundo parece bem cansado, né? Você está bem? Soube que quase sofreu um acidente no treino da tarde.
+14556|Escapei por pouco.
+14557|Estava tudo sob controle!
+14558|Obrigado pela preocupação.
+14559|Bom, só fico feliz que não tenha se machucado feio. Não exagere, tá?
+14560|Se fosse uma luta de verdade contra Titãs, você podia ter morrido. Tome cuidado, tá?
+14561|Fiquei muito preocupada! Não faça nada imprudente da próxima vez, tá?
+14562|Ah, a propósito, você já agradeceu ao Reiner? Devia dizer alguma coisa depois do que ele fez por você.
+14563|Haah, este treino não dá trégua. Todo santo dia! Queria poder faltar e ficar com a Christa.
+14564|E ainda tem treino noturno mais tarde, né? Nossa, já estou de saco cheio disso.
+14565|O treino é difícil, mas quero muito entrar para a Polícia Militar. Com certeza todo esse esforço vai ser notado. No fim, vai valer a pena.
+14566|O Sadies é um carrasco, mas não vou desistir! Temos que insistir.
+14567|Não sei se levo jeito para este trabalho... Não! Não é hora de duvidar de mim!
+14568|Você precisa se esforçar para melhorar. E aprender com os colegas. Alguns têm muito talento.
+14569|Novatos como você precisam passar bastante tempo com outros soldados, identificar os pontos fortes deles e tentar copiá-los.
+14570|Certo, terminamos aqui. Volte ao alojamento.
+14571|Ugh... Eu, eu queria entrar para os cadetes, mas... os Titãs dão tanto medo! N-não sei se levo jeito para lutar contra eles...
+14572|Somos da mesma cidade. Pense em mim como um pai. Pode me procurar para qualquer coisa. Qualquer coisa mesmo.
+14573|Quer me perguntar algo agora?
+14574|Como é o dia a dia normalmente?
+14575|Me fale do Diário de Exploração.
+14576|Me fale da Amizade.
+14577|Bem, esteja sempre pronto para a missão, comprando suprimentos e fazendo os preparativos necessários. E procure fortalecer os laços com seus companheiros.
+14578|Mas, basicamente, o intervalo entre as missões é para relaxar e aproveitar o tempo livre. Se eu fosse você, conversaria com o máximo de gente possível.
+14579|Quando se formar e virar um soldado de verdade, provavelmente vai ter mais formas de passar o tempo.
+14580|Seu diário é um registro do que você faz a cada dia.
+14581|Pessoalmente, sou a favor de que os soldados anotem suas experiências de batalha e detalhes das amizades com os colegas.
+14582|Talvez valha a pena anotar também os termos novos que aprender em aula, para não esquecer o que significam.
+14583|A Amizade mostra a força do seu laço com outro soldado.
+14584|Quando você responde a alguém de um jeito que o agrada ou se entrosa com alguém em uma missão, por exemplo, a amizade com essa pessoa se fortalece.
+14585|Também pode dar presentes, se quiser mesmo fazer amigos e influenciar pessoas. Só cuide para que seja algo que a pessoa queira.
+14586|Hoje tem treino noturno, lembra? A gente devia descansar enquanto pode.
+14587|Tá, vou tirar um cochilo.
+14588|Tenho coisas a fazer.
+14589|É, boa ideia. Vou fazer o mesmo, para estar em forma no treino mais tarde.
+14590|Ah, é? Bom, só não exija demais do corpo, tá?
+14591|Ei, você aí!
+14592|Um bom soldado valoriza as relações com amigos e companheiros, entendeu? São eles que vão te ajudar na hora do aperto, lembre-se!
+14593|Shiganshina, é? Nossa, que lembranças.
+14594|(É o instrutor Sadies. E quem está com ele? Thomas e Mina, não é?)
+14595|(Prometi aos dois que contaríamos os frutos da nossa amizade.)
+14596|(Talvez eu converse com meus companheiros até a hora do treino noturno.)
+14597|Ah, é, o Reiner não te ajudou no treino da tarde? Devia ir agradecer, não acha?
+14598|O treino é difícil, isso é certo, mas temos que aprender a lutar, e rápido!
+14599|...Nossa, deixa disso, [0:HERO_FRND]! Não precisa me agradecer. É dever de um soldado ajudar os companheiros, né?
+14600|Hoje à noite tem mais treino, né? Bom, seja o que for, com certeza vou dar conta.
+14601|O treino de hoje ainda não acabou, né? Cara, é melhor eu forrar a barriga enquanto posso...
+14602|Seria uma ótima ideia descansar para se preparar para o próximo treino, mais tarde.
+14621|(De volta ao alojamento depois da formatura...)
+14622|Foram três longos anos, hein? Mas finalmente sou um soldado de verdade!
+14623|Agora só falta entrar para a Exploração e matar cada Titã que aparecer na minha frente!
+14624|E eu posso esperar uma vida garantida de paz e sossego no interior.
+14625|Gente comum como nós não tem muita chance de morar no interior, né? Mas não vou mais ter que me assustar toda vez que ouvir passos gigantes!
+14626|Droga, Jean! Vida de paz e sossego no interior? Até cinco anos atrás, AQUI era o interior!
+14627|Seja qual for a tropa que o Eren escolher, eu vou junto. ...E você? Também não queria entrar para a Exploração?
+14628|Ainda não decidi.
+14629|Sim, e não mudo de ideia.
+14630|O discurso do Eren me convenceu.
+14631|...Bem, não me surpreende.
+14632|É mesmo? Bem, acho ótimo.
+14633|...Se foi isso que decidiu, com certeza nada que eu diga vai te fazer mudar de ideia.
+14634|Nossa, consegui mesmo me formar! É um milagre ter passado na prova de combate simulado. Talvez eu possa ajudar a humanidade a vencer os Titãs, afinal.
+14635|Também estou pensando em entrar para a Exploração. Mas estou um pouco nervoso. Não sei se levo jeito.
+14636|Sua inteligência daria conta.
+14637|Eu vou estar lá. Vai dar tudo certo!
+14638|É, não sei...
+14639|Bom, é, sou melhor na parte teórica. Mas será que isso vai mesmo servir para algo?
+14640|É verdade. E o Eren e a Mikasa também, eu acho. Deve parecer loucura, mas sinto que consigo.
+14641|Né? Mas nunca vou deixar que ninguém se atrase por minha causa. Prefiro morrer!
+14642|Formados, enfim... Agora é hora de cumprir nosso dever como soldados, né?
+14643|Cara, olhando para trás, que treinamento duro, hein? Como foram esses três anos para você, [0:HERO_FRND]?
+14644|Difíceis.
+14645|Divertidos!
+14646|Nem consigo lembrar.
+14647|Né? Mas de algum jeito a gente conseguiu, hein? Acho que todos nós nos ajudamos.
+14648|É, foram, né? Difíceis, mas muito enriquecedores.
+14649|O quê? Bom, acho que passou MESMO num piscar de olhos. Custo a acreditar que estamos nos formando hoje.
+14650|Que alívio ter me formado entre os dez primeiros. Vou me inscrever na Polícia Militar. Você vai para a Exploração, né?
+14651|A-acho você incrível. Acho mesmo que eu não conseguiria fazer uma escolha tão corajosa.
+14652|Que tropa? ...Vou para a Polícia Militar.
+14653|Como o Jean, hein?
+14654|Como o Marco, hein?
+14655|Por quê?
+14656|É. Mas não tenho os mesmos ideais nobres do Marco.
+14657|Estou... cuidando de mim. Como todo mundo, com certeza.
+14658|Tsc! O Eren se acha demais! Sério, aquele cara quer morrer.
+14659|Quando lá em casa souberem que fiquei entre os dez primeiros, vão ficar tão surpresos. ...Quer dizer, nem deviam. Porque eu sou um gênio, claro.
+14660|Então, consegui me formar entre os dez primeiros, mas... Bom, estou pensando se não devia entrar para a Exploração mesmo assim...
+14661|Formados, enfim, hein? Nossa, que jornada, né?
+14662|Ainda lembro da nossa iniciação!
+14663|Foram três anos difíceis.
+14664|Parabéns por ficar entre os dez primeiros.
+14665|Hã? Quer dizer...? Ah, cara, achei que todo mundo já tivesse esquecido isso.
+14666|É, nem me diga! Levando bronca do Sadies de novo e de novo. ...Ah, quer dizer...
+14667|Obrigada! Acho que toda aquela encrenca com o Sadies acabou valendo a pena!
+14668|Nossa, já estamos formados... Passou tudo tão rápido, né?
+14669|E eu entre os dez primeiros! EU! ...Para ser sincera, a ficha ainda não caiu. Quer dizer, a Ymir é muito melhor que eu...
+14670|É um peso a menos saber que a Christa se formou entre os dez primeiros.
+14671|...Hã? E eu? Ah, eu me viro como sempre. Sem problema.
+14672|Que alívio ter ficado entre os dez primeiros. Vai ser uma verdadeira honra servir tão perto do rei.
+14673|Parabéns!
+14674|É, em segurança no interior!
+14675|(Você olha para Marco com respeito.)
+14676|Obrigado! É aqui que o trabalho de verdade começa, né? Quando assumirmos nossos postos... Mas a gente consegue!
+14677|Hã? Você parece o Jean. Não estou atrás de segurança. Só quero servir ao rei da melhor forma que puder.
+14678|Ei, para com isso! Não me olha assim! Só fiquei entre os dez primeiros por causa de toda a ajuda que vocês me deram.
+14679|Finalmente te achei! Certo, vamos retomar a conversa de onde paramos...
+14680|Então, não fiquei entre os dez primeiros. Mas, enfim, nada de desistir, né?
+14681|Aí está você! Eu estava esperando você aparecer. A gente estava no meio de uma conversa, né?
+14682|Haah... Me esforcei tanto... Acho que é preciso ser muito especial para se formar entre os dez primeiros.
+14683|Oi! Meus parabéns. Você se esforçou muito nestes três anos. E agora é um soldado de verdade!
+14684|Os colegas da época de cadete serão sempre amigos preciosos. Então procure saber deles de vez em quando. E não gostaria de conhecer melhor alguns deles?
+14685|Achei mesmo que você se formaria entre os dez primeiros. Se nem você conseguiu, os outros devem ser de outro mundo!
+14686|É, nem me fale.
+14687|Eu devia ter me esforçado mais.
+14688|Você vai para a Estacionária?
+14689|Acho que você teve que competir com gente como a Mikasa. Dizem que ela é uma das melhores cadetes da história do exército.
+14690|Ah, não sei... O nível é muito alto. A gente pode dar tudo de si e mesmo assim não conseguir.
+14691|É, claro! Acha que sou louco o bastante para entrar para a Exploração?! Ugh, só de pensar em sair das Muralhas me dá vontade de vomitar!
+14692|Então, seus moleques, finalmente são soldados de verdade! Fiquem atentos e concentrados no que têm a fazer.
+14693|A partir de amanhã, vocês terão deveres de verdade. Está pronto?
+14694|Sim, senhor!
+14695|Hmph. Este pode ser o último dia de paz e sossego da sua vida. Tem certeza de que está pronto?
+14696|SIM, SENHOR!
+14697|Ótimo. Então tire o resto do dia para descansar.
+14698|Chegou até aqui e ainda não está pronto? ...Bem, então aproveite a paz e o sossego enquanto duram. Porque não vão durar muito.
+14699|Passou voando, hein? ...Ah, a propósito, você ainda escreve naquele seu diário?
+14700|Às vezes...
+14701|Escrevo todo dia!
+14702|É esse tipo de atitude que gosto de ver! Continue depois de assumir seu posto também, certo?
+14703|Haha, é, imagino que em alguns dias dê vontade de pular. Mas não deixe isso de lado. É uma ótima coisa.
+14704|É mesmo? Que fantástico. Eu gostaria de ler um dia, se você não se importar.
+14705|Então, quer me perguntar alguma coisa agora?
+14706|Me fale do nível de amizade.
+14707|Me fale das habilidades.
+14708|Quando a amizade com um companheiro atinge certos níveis, seu laço com ele se fortalece.
+14709|O nível de amizade é a medida da força desse laço. Aumentá-lo traz vários benefícios.
+14710|As habilidades são o exemplo óbvio. Companheiros com quem você tiver um nível de amizade mais alto vão lhe ensinar novas habilidades.
+14711|E algumas pessoas também ensinam outras coisas úteis. Pelo menos é o que dizem.
+14712|Se quer ser um soldado melhor, aumentar o nível de amizade com seus companheiros é um ótimo caminho.
+14713|Habilidades são capacidades especiais úteis em batalha. E também no dia a dia.
+14714|Há vários tipos, desde as que permitem usar novas técnicas até as que aumentam seus atributos.
+14715|Basicamente, você ganha habilidades com os companheiros. São eles que ensinam. Por isso é preciso cuidar dessas relações.
+14716|E lembre-se também: habilidades precisam estar equipadas para fazer efeito.
+14717|Podemos conversar um pouco, [0:HERO_FRND]?
+14718|Já falou com todos os seus companheiros? A amizade com os outros cadetes é muito importante.
+14719|Então, a partir de amanhã você é um soldado de verdade, hein?
+14720|Você devia preparar todo o equipamento antes de receber sua primeira missão, não acha? Deve encontrar tudo de que precisa na Loja da Tropa.
+14721|Seja qual for a tropa que escolher, o mais importante é ser fiel a si. ...Se quer saber a minha opinião.
+14722|Cheguei até aqui. Agora finalmente vou entrar para a Exploração e dar tudo de mim!
+14723|Você também vai entrar para a Exploração, né? Parece que nós dois vamos arriscar a vida.
+14724|É verdade que você vai entrar para a Exploração? ...Bem, a decisão é sua.
+14725|Como será a comida na Polícia Militar...? Aposto que é boa!
+14726|Para mim, é um sonho realizado! Agora nós dois temos nossos objetivos, hein? Vamos fazer a diferença!
+14727|Sempre te achei incrível. Quer dizer, você quis entrar para a Exploração desde o primeiro dia!
+14728|Aposto que esse diário vai ser útil um dia. Continue assim, [0:HERO_FRND]!
+14733|(Não acredito que os Titãs romperam a Muralha! Logo hoje!)
+14734|Daquela vez não consegui acabar com o desgraçado, mas, quando mostrar aquela cara feia de novo, vou fazer picadinho dele!
+14735|N-não entendo... Fazia cinco anos que não havia Titãs dentro das Muralhas. Por que agora?
+14736|Só nos resta lutar!
+14737|Vamos destruir todos eles!
+14738|Estamos perdidos? Não dá para vencê-los?
+14739|...É, tem razão. Temos que lutar se quisermos sobreviver!
+14740|Haha, até parece! Ontem mesmo éramos só cadetes, lembra? Não teríamos a menor chance.
+14741|Ei, vamos lá! Sei como se sente, mas não podemos desanimar.
+14742|Aquele era o Titã Colossal, né? N-não acredito que ele simplesmente arrebentou a Muralha assim...
+14743|Não entendo por que apareceu de repente. ...Ugh, estou enjoado.
+14744|Titãs dentro das Muralhas...! Mas, se vou ser da Exploração, não posso me abalar com o inimigo!
+14745|Vai ficar tudo bem. Vai, sim... Suamos sangue por três anos treinando para isto, né? Não podemos morrer agora! Não hoje!
+14746|Preparem tudo de que precisam antes de a operação começar! E não esqueçam de verificar o equipamento!
+14747|Pronto para partir?
+14748|Não!
+14749|Certo, então vá entrar em formação no ponto de encontro.
+14750|Não há muito tempo. Mexa-se, soldado!
+14751|A operação de defesa de Trost está prestes a começar. Prepare-se, rápido!
+14752|Agora só nos resta fazer o melhor possível, né?
+14770|(Você combina de caçar com Sasha de novo.)
+14771|(Será que todos os meus companheiros estão bem...?)
+14772|Ei, isso foi... Foi o Armin gritando, não foi? O que diabos está acontecendo...?
+14773|Não... D-devo estar ouvindo coisas. A gente vai passar por essa, né?
+14774|Ei, você não está achando que todos os seus amigos vão sair vivos desta, está? Desça das nuvens.
+14775|Tenho certeza de que vão conseguir.
+14776|Tenho medo de que o Armin já esteja...
+14777|Quero acreditar, mas sei que é impossível.
+14778|Só pode ser brincadeira! Esse otimismo cego vai te matar, acredite.
+14779|É, eu diria que é uma suposição razoável. Você está encarando isso muito bem, hein?
+14780|É, exatamente. Todos nós somos comida de Titã em potencial, cada um de nós.
+14781|Temos que ajudar as outras unidades! Pronto para a ação?
+14782|Então vamos! Só espero que não seja tarde demais...
+14783|Certo, ainda há tempo. Precisamos garantir que estamos bem preparados.
+14784|...Então, quanto tempo você acha que a gente vai durar nisto, hein?
+14785|Ah, oi, [0:HERO_FRND]! Desculpa, mas, se quiser conversar, pode ser depois?
+14786|[0:HERO_FRND]... Desculpa. Não estou no clima para conversar agora.
+14787|Ah, [0:HERO_FRND]. Na verdade, estou tentando resolver uma coisa agora. Desculpa.
+14788|Ah, é você, [0:HERO_FRND]. Desculpa. Estou tentando me concentrar no treino agora. Seja o que for, vai ter que esperar.
+14789|Ei, [0:HERO_FRND]! Se importa se a gente se falar depois? Preciso pensar no que vem pela frente. Quero ficar um pouco sozinho.
+14790|...O que foi, [0:HERO_FRND]? Não consigo pensar em nada que eu queira falar com você.
+14791|Ah, [0:HERO_FRND]. Foi mal. Agora não, tá? Não estou a fim de conversar.
+14792|Ah, é você, [0:HERO_FRND]. Hã, se for demorar, pode ser mais tarde?
+14793|E aí, [0:HERO_FRND]? Preciso avisar: estou com fome demais agora para me concentrar em qualquer coisa.
+14794|Oi, [0:HERO_FRND]. Precisa de mim? É que estou com um pouco de pressa. Mas a gente se fala depois. Prometo.
+14795|Ah, é você, [0:HERO_FRND]. Se quer conversar, vai ter que esperar. Estou cansada.
+14796|[0:HERO_FRND]? Não vê que estou ocupado? Falamos depois, certo?
+14797|Ahá! [0:HERO_FRND]! Estou preparando um experimento agora. Podemos conversar mais tarde?
+14798|Ah, [0:HERO_FRND]. Vou ter que lhe pedir que volte mais tarde.
+14799|Ei, [0:HERO_FRND]! Desculpa. Estou meio ocupado agora...
+14800|Oi, [0:HERO_FRND]! Estou indo treinar agora. A gente conversa quando eu voltar, tá?
+14801|Ah, [0:HERO_FRND], oi. Acabei de levar bronca do instrutor de novo. Não posso ser pega conversando agora. Pode ser depois?
+14802|Ei, [0:HERO_FRND]. Se tem tempo para conversar, tem tempo para treinar mais, não é? Mãos à obra!
+14803|(Ao chegarem à posição da tropa, ela já está cercada de Titãs...)
+14804|Nossa... Tem Titã por toda parte. O que a gente faz?
+14805|Bem, finalmente alcançamos a unidade principal. Mas a situação aqui não parece boa...
+14806|Nem todos que estavam aqui antes de os Titãs romperem a Muralha estão agora... Acho que foram... devorados...
+14807|Mesmo que voltemos ao topo da Muralha, está cheio de Titãs lá fora. Não temos mais opções aqui...
+14808|Pelo menos chegamos ao resto da tropa. Mas muita gente já morreu...
+14809|É só isso que valem as nossas vidas...?
+14810|Ei, o que diabos vocês estão fazendo aqui dentro? Deviam ser nosso apoio!
+14811|Quem deu a ordem de abandonar a missão e se esconder na base, hein? Nossa, seus covardes desgraçados!
+14812|M-Mas tem Titã por toda parte! Não dá para preparar suprimento nenhum assim!
+14813|Será... Será que já era, [0:HERO_FRND]? É o fim da linha?
+14814|Já foi muito ter sobrevivido até aqui... Talvez o treino esteja dando resultado, afinal. Ou isso, ou só tivemos sorte.
+14815|Parece que pode ser.
+14816|A gente nunca chegou a fazer aquele jantar de carne que prometemos, né?
+14817|...Talvez seja melhor deixar para pensar no que o futuro reserva, ou não, quando isto acabar, hein?
+14818|Hum? Quer falar comigo, [0:HERO_FRND]? Estou ocupado agora. Deixe para depois.
+14819|Oi, [0:HERO_FRND]! Podemos conversar depois? Tenho uma coisa muito importante agora.
+14820|É você, [0:HERO_FRND]? Claro, criar laços com os companheiros é importante, mas, se tem tempo livre, sugiro que vá treinar.
+14821|Ora, se não é [0:HERO_FRND]! Desculpe. Não tenho tempo para conversar agora.
+14822|Oi, [0:HERO_FRND]. A comandante me mandou resolver mais uma coisa agora, então podemos conversar mais tarde?
+14823|Ah, [0:HERO_FRND]. Se não for urgente, pode ser mais tarde? Acabei de voltar de uma missão e estou só o pó!
+14824|Ah, [0:HERO_FRND]. Tenho um monte de coisas acumuladas agora. Podemos conversar mais tarde?
+14825|Ah, [0:HERO_FRND]. Desculpe. Não tenho tempo para conversar agora.
+14826|Ah, é você, [0:HERO_FRND]. Desculpe. Tenho uma reunião importante agora. Podemos conversar quando eu voltar, se quiser.
+14827|Ah, [0:HERO_FRND]. Podemos conversar depois? Preciso ensinar a uma pessoa como as coisas funcionam na Polícia Militar.

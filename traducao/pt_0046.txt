@@ -1,0 +1,381 @@
+19801|(Hum, devo ter ficado perdido em pensamentos por um bom tempo.)
+19802|Uau! Você conseguiu capturar um Titã. Vamos cuidar dele na Sala de Pesquisa.
+19803|Ei, este é...! É bem o tipo de Titã que pedimos! Muitíssimo obrigado!
+19804|É este o tipo de Titã que procuramos agora...
+19805|Para a próxima área! Pronto?
+19806|Vamos para a próxima área. Está tudo pronto?
+19807|Vou para a próxima área.
+19808|Vou voltar à base principal.
+19809|Certo! Deixa comigo!
+19810|Certo! Vou recuar por enquanto!
+19811|Entendido. Vou recuar por enquanto!
+19812|Volte quando estiver pronto! E seja rápido!
+19813|Vou esperar. Prepare-se com calma.
+19814|Aqui você pode lutar contra gente forte do mundo todo. Quer ir ao lobby online?
+19815|Aqui você pode lutar contra pessoas fortes do mundo todo. Deseja ir ao lobby online?
+19816|Volte quando estiver pronto.
+19817|Por favor, volte quando estiver pronto.
+19818|Aqui você pode lutar contra gente forte do mundo todo. Quer começar uma luta?
+19819|Aqui você pode lutar contra pessoas fortes do mundo todo. Deseja começar uma luta?
+19820|Volte sempre que quiser um desafio.
+19821|Por favor, volte sempre que quiser um desafio.
+19822|Aqui você pode participar do desenvolvimento conjunto de equipamento com companheiros do mundo todo. E aí, quer tentar?
+19823|Aqui você pode participar do desenvolvimento conjunto de equipamento com companheiros do mundo todo. Gostaria de tentar?
+19824|Volte quando quiser fazer desenvolvimento conjunto.
+19825|Volte sempre que quiser participar do desenvolvimento conjunto.
+19826|Fizemos um pedido de desenvolvimento conjunto. Agora é só esperar alguém responder.
+19827|Fizemos um pedido de desenvolvimento conjunto. Por favor, aguarde até alguém responder.
+19828|Desculpe, mas só dá para participar do desenvolvimento conjunto até três vezes por dia. Volte amanhã.
+19829|Sinto muito, mas só é possível participar do desenvolvimento conjunto até três vezes por dia. Por favor, volte amanhã.
+19830|Ei, este é...! Nunca capturamos um Titã assim!
+19831|Então, será que pode me contar um pouco sobre esses Titãs que viu no habitat natural deles?
+19832|Entendo... Bem, obrigado. Com certeza vai ajudar na nossa pesquisa.
+19833|Daqui você pode entrar em missões cooperando com aliados do mundo todo. Quer encarar uma?
+19834|Daqui você pode entrar em missões cooperando com aliados do mundo todo. Deseja encarar uma?
+19835|Seus aliados do mundo todo estarão prontos quando você estiver. Volte logo.
+19836|Seus aliados do mundo todo estarão prontos quando você estiver. Espero vê-lo em breve.
+19837|É aqui que chegam os pedidos de socorro de aliados do mundo todo. Pronto para uma missão de resgate?
+19838|É aqui que chegam os pedidos de socorro de aliados do mundo todo. Está pronto para partir em uma missão de resgate?
+19839|Sempre há alguém precisando da sua ajuda. Volte logo.
+19840|Sempre há alguém precisando da sua ajuda. Espero vê-lo em breve.
+19841|Aqui você vê o ranking dos melhores soldados do mundo todo. Todo bom soldado precisa saber sua posição.
+19842|Aqui você vê o ranking dos melhores soldados do mundo todo. Talvez seja bom ver em que posição está.
+19843|Você... parece não estar na lista. Mas não desista. Continue treinando. Esse é o segredo.
+19844|Seu nome... não parece estar na lista. Mas não desista. Continue se dedicando ao treino. Esse é o segredo.
+19845|Você está na lista! Incrível! Continue assim!
+19846|Seu nome está na lista! Que incrível! Continue assim!
+19847|Você... Você é um dos melhores que existem! Continue com esse trabalho fantástico, soldado!
+19848|Você... Você é da elite! Fantástico! Admiro sua habilidade incrível!
+19849|Já ouvi falarem de você. Um soldado assim merece um equipamento mais forte, né?
+19850|De agora em diante, é só me trazer os materiais que eu faço algo mais forte!
+19851|De vez em quando falam de você, sabia? Acho que um soldado assim merece um equipamento mais forte.
+19852|Tenho ouvido ótimas coisas sobre seus feitos! Acho que precisa de um equipamento melhor, não acha?
+19853|Se trouxer os materiais, eu entro com o conhecimento e faço um equipamento mais forte.
+19854|Você é o assunto da cidade! Aposto que um equipamento mais forte lhe cairia bem, né?
+19855|Se trouxer os materiais, faço com prazer um equipamento mais forte.
+19856|Não passa um dia sem que eu ouça histórias dos seus feitos em batalha! Você com certeza merece um equipamento mais forte.
+19857|Se me trouxer os materiais de que preciso, faço um equipamento de última geração.
+19858|É aqui que recrutamos gente para missões de exploração especialmente perigosas. A chance de sobreviver é pequena. Vai arriscar a vida por nós?
+19859|Se tem dúvida, sugiro deixar para outra hora. Não adianta morrer por nada.
+19860|Sábia escolha. Perder você seria um golpe para toda a tropa.
+19861|Aqui cuidamos de missões de exploração especialmente perigosas em cooperação com aliados do mundo todo. Não há garantia de voltar com vida. Vai arriscar?
+19862|Aqui cuidamos de missões de exploração especialmente perigosas em cooperação com aliados do mundo todo. A chance de sobreviver é pequena. Vai arriscar?
+19863|Seus bravos aliados estão sempre prontos para lutar ao seu lado no mundo impiedoso além da Muralha. Volte quando se sentir pronto.
+19864|Seus bravos aliados estão sempre prontos para lutar com você no mundo impiedoso além da Muralha. Volte quando se sentir pronto.
+19865|Aqui você confere o ranking dos resultados de batalha do período. Os melhores ganham ótimos itens como recompensa!
+19866|Lembre-se de que as recompensas só podem ser retiradas por certo tempo! Não esqueça!
+19867|Há um prazo para retirar as recompensas. Não se esqueça de buscá-las se ganhar alguma!
+19868|Aqui você troca Asas da Liberdade por itens. Tem coisas bem úteis, então dê uma olhada!
+19869|Aqui você pode trocar suas Asas da Liberdade por itens. Não deixe de ver o que há. Algumas coisas são bem legais!
+19870|O estoque muda de tempos em tempos, então volte de vez em quando!
+19871|Os itens oferecidos mudam com frequência, então volte logo para olhar de novo!
+19872|Quer trocar de lugar?
+19873|Quer trocar comigo?
+19874|Aqui é a linha de frente da batalha entre a humanidade e os Titãs. Então vamos acabar com eles! Um por um!
+19875|Ainda não acabou. Não enquanto houver Titãs de pé. Precisamos ficar mais fortes, eu inclusive!
+19876|Estamos perto! Agora sei que conseguimos! Podemos matar cada um daqueles monstros!
+19877|Se você quer sobreviver mesmo quando toda esperança parece perdida, vencer é a única opção. Porque este mundo... é cruel.
+19878|Ninguém sabe o que vem por aí. Só sabemos que vence quem exterminar o outro primeiro. Somos nós ou eles. A humanidade ou os Titãs.
+19879|Cada soldado que resta provou sua força. Então sei que agora podemos vencer!
+19880|Um dia os humanos vão viajar além das Muralhas. É nosso direito! E somos nós que vamos abrir o caminho!
+19881|Tivemos que lutar mais do que qualquer um imaginava. Não quero cantar vitória antes da hora, mas sinto mesmo que podemos vencer!
+19882|Quando eliminarmos os Titãs, poderemos explorar o mundo lá fora! Rios de fogo, planícies congeladas, mares de areia... Vou ver tudo!
+19883|Dizem que ele é o trunfo da humanidade, mas é imprevisível. Acho que vou ter que me virar com o que temos...
+19884|Não vejo fim para este conflito. Em quantas batalhas mais vou ter que lutar?
+19885|Já não sei o que é certo e o que é errado... Mas tenho que levar até o fim o que começamos, de um jeito ou de outro...
+19886|Um dia vou voltar para nossa terra natal. Tenho que fazer o que for preciso para isso acontecer.
+19887|Quando é que tudo isso vai chegar ao fim...?
+19888|Sinto que até agora só fui levado. Preciso começar a tomar minhas próprias decisões...
+19889|Sinceramente, eu não esperava muito de brincar de soldado neste mundo horrível...
+19890|A PM era corrupta, sem dúvida. Mas pelo menos não estava cheia de idiotas que acham que dá para vencer os Titãs.
+19891|Parece que o fim desta guerra está mesmo à vista. E onde é que eu fico nisso...?
+19892|Achei que precisava entrar para a Exploração. Que era a coisa certa. Mas... será que me enganei?
+19893|De algum jeito, conseguimos montar uma tropa bem decente. Talvez retomar nosso território não seja só um sonho, afinal...
+19894|Nunca sonhei que chegaríamos até aqui. Acho que nós, humanos, somos bem teimosos, hein?
+19895|Bom, eu sou um gênio, então... encaro um Titã sem problema.
+19896|Podemos mesmo vencer os Titãs! É, tudo porque eu sou um gênio!
+19897|Enquanto a humanidade tiver um gênio como eu, os Titãs não têm como ganhar!
+19898|Não sabia que ia ter tão pouca gente. Bom, se tiver carne para comer, para mim está ótimo!
+19899|Se continuarmos assim, vamos retomar hectares e mais hectares de terra! Imagina quanto gado dá para criar! Quanta carne!
+19900|Acho que a gente devia começar a pensar na festa. Tipo, vai precisar de muita comida, né?
+19901|Estou decidida a dar tudo de mim. Afinal, foi o caminho que escolhi...
+19902|Ainda não estamos a salvo, mas agora há esperança. Há uma luz no fim do túnel.
+19903|Se vencermos esta batalha, finalmente vou poder ter orgulho de mim!
+19904|Eu esperava algo mais impressionante da tropa que escolhi, mas é isto, é? Paciência...
+19905|A base já está começando a parecer respeitável. Acho que juntar todo aquele material não foi perda de tempo, afinal.
+19906|Se eliminarmos todos os Titãs, nosso trabalho acaba, né? Vão mandar todos os soldados embora ou o quê?
+19907|A tropa tem uma séria falta de materiais. Não há muito o que fazer. Mas a limpeza tem que continuar sendo prioridade.
+19908|Não podemos baixar a guarda. Não fazemos ideia do que vem pela frente.
+19909|Parece que fizemos boas escolhas. A vitória está perto. É só estender a mão.
+19910|Acho que vou poder continuar bem minha pesquisa de Titãs nesta tropa. Então... qual vai ser o primeiro experimento?
+19911|Temos nos esforçado muito em batalha, não é? E também estou avançando muito na pesquisa!
+19912|Já conseguimos mais do que qualquer um poderia imaginar. Mas é daqui em diante que vamos mudar a história!
+19913|O que mais precisamos é de gente talentosa. Aumentar nosso número é o caminho mais rápido para a vitória da humanidade.
+19914|Até agora, a humanidade nunca esteve em vantagem. Mas isso pode mudar. Com determinação, acredito que podemos virar o jogo contra os Titãs.
+19915|Enfim temos a chance não só de ganhar uma batalha, mas de ganhar a guerra! Vamos oferecer nossos corações como nunca!
+19916|Eu sabia no que estava me metendo quando entrei para esta tropa, então vim para ficar.
+19917|Agora somos mais do que nunca. Espero que todos se deem bem.
+19918|Se atingirmos nosso objetivo aqui, vai ser uma explosão de alegria dentro das Muralhas!
+19919|Retomar todo o território que perdemos para os Titãs...? É quase um sonho grande demais para imaginar.
+19920|Estamos chegando mais perto do objetivo, uma pequena vitória de cada vez. Um dia vamos retomar nosso território. Eu juro.
+19921|Chegamos até aqui sem morrer. Vamos levar isto até o fim e depois fazer uma festa!
+19922|Esta base é meio sem graça... mas acho que é melhor que um chiqueiro.
+19923|Toda vez que saem em expedição, vejo as pessoas voltarem mais fortes. E não pretendo ser diferente!
+19924|Podemos mesmo ganhar... Uau, acho que somos mais fortes do que eu pensava!
+19925|Enquanto continuarmos lutando, não perdemos.
+19926|*snif, snif* Com certeza há mais gente por aqui agora...
+19927|Ainda não podemos relaxar, mas já não estamos tão longe de vencer.
+19928|Vai haver muitos novatos querendo conselhos. Vou ensinar tudo o que precisam saber.
+19929|Com tanta gente nova, era de se esperar que eu tivesse mais fãs. Cadê todo mundo?
+19930|Vou ser um herói quando retomarmos o território dos Titãs. Essa é uma festa que não pretendo perder!
+19931|Se esta tropa vai ser a única esperança de sobrevivência da humanidade, pretendo dar tudo de mim!
+19932|Cada vez que confiamos na equipe, ficamos mais fortes. É isso que nos permite ir muito além do que seria razoável esperar.
+19933|Ainda não consigo acreditar, mas a humanidade está em vantagem, para variar! Se não aproveitarmos agora, talvez nunca mais aconteça!
+19934|Até se acostumar com o jeito como lutamos aqui, é melhor se concentrar só em voltar vivo.
+19935|Agora você luta como um veterano, mas não se acomode. Entre em toda batalha esperando uma surpresa.
+19936|Só venceremos quando o último Titã for exterminado. Temos que continuar lutando até o fim!
+19937|Temos que abrir caminho tudo de novo, hein? Quando penso no que tentamos conseguir, fico até tonto.
+19938|Temos todo tipo de gente na tropa. Tomara que cada um leve suas habilidades únicas para a batalha.
+19939|Há alguém na minha vida que esperou com paciência a minha volta de cada missão. Então temos que vencer! Eu tenho que voltar!
+19940|Nas próximas batalhas, vou usar tudo o que aprendi na minha vida de soldado.
+19941|Agora estamos avançando de verdade. Se continuarmos assim, talvez vençamos mesmo os Titãs!
+19942|Temos que levar isto até o fim! Viemos longe demais para perder agora!
+19943|Vou trazer resultados! O Esquadrão de Elite da Estacionária tem uma reputação a zelar, né?
+19944|Até pouco tempo, eu achava que não havia esperança, que não tínhamos chance contra os Titãs. Mas, com perseverança, talvez a gente ache um jeito...
+19945|Já arrisquei a vida mais vezes do que consigo lembrar, mas ainda estou aqui. Quem sabe eu veja a humanidade vencer os Titãs!
+19946|Todo soldado tem que estar preparado para morrer. Faz parte do trabalho. Mas não aceito morrer por nada.
+19947|Todas as nossas tentativas desesperadas de sobreviver estão dando resultado! Não se pode subestimar os humanos, hein?
+19948|Vou ser sincera. Nunca esperei que chegássemos tão longe. Talvez possamos dar um motivo para sorrir aos companheiros mortos que olham por nós!
+19949|De algum jeito, escapamos por pouco, mas olhe o nosso estado. Talvez seja mesmo o fim...
+19950|Parece que esta tropa tinha mais força do que eu achava possível. Se continuarmos assim, talvez a gente acabe mesmo com os Titãs.
+19951|Mais algumas vitórias e tudo vai acabar. Cara, às vezes nem acredito que ainda estou vivo!
+19952|Se eu der o exemplo e lutar, talvez isso convença algumas das tropas sob meu comando. ...Só espero não estar sendo ingênuo.
+19953|Fora das Muralhas, pelo menos é óbvio quem é o inimigo. Não é como lutar contra outros seres humanos.
+19954|Trata-se, acima de tudo, de proteger quem amamos. Então nada vai me impedir de vencer!
+19955|Se eu me sair bem aqui, isso pode me abrir portas para subir na Polícia Militar.
+19956|Não faz diferença que a instituição inteira seja corrupta. Todo dia é tão exaustivo que não sobra tempo para falcatruas.
+19957|Para mim, retomar o território não é o fim da batalha. Não vou parar de lutar até acabar com toda injustiça!
+19958|Ai, nossa. Por que eu aceitei isto? Parece que vão nos fazer trabalhar muito, e esta base é horrível!
+19959|Não posso negar que a base está bem mais confortável do que era. Mas ainda esperam que eu faça bem mais missões do que eu gostaria!
+19960|Sabe, esta base está bem chique agora! Mas mesmo assim queria voltar para o interior e curtir um luxo de verdade!
+19961|Então esta é a nova linha de frente entre nós e os Titãs...? O mesmo lugar mortal de sempre!
+19962|Acho que muitos de nós amadureceram desde o começo. Não sou mais o mesmo. Nunca mais vou deixar um Titã me apavorar como aquele.
+19963|Só quero voltar para a vida mansa. Eu era muito feliz sendo um bêbado inútil.
+19964|Nunca pensei que voltaria a entrar em combate... Talvez eu nunca tenha nascido para ser espectador disto tudo...
+19965|Estamos avançando muito aqui, ao contrário de todos os fracassos sob meu comando naquela época...
+19966|Nunca fui um dos escolhidos. Aceitei isso há muito tempo. Mas ainda tenho orgulho de ter feito parte desta tropa.
+19967|Não sou homem de apostas. Mas me parece que, se a humanidade quer ter chance, precisamos apostar nesta tropa agora.
+19968|Concentrar todos os esforços nesta tropa sempre foi nossa melhor chance de sobreviver. Fico feliz por ter tido o bom senso de perceber.
+19969|Claro que eliminar os Titãs e recuperar nossas terras é o maior objetivo da humanidade. Mas precisamos começar a pensar também na vida depois dos Titãs.
+19970|Meu trabalho é o mesmo onde quer que eu esteja: garantir que as regras sejam cumpridas e eliminar o perigo cedo!
+19971|Quanto mais gente recebemos, mais as instalações crescem. E isso dá mais espaço para vadiagem! Então preciso ficar de olho no mau comportamento...
+19972|Estamos prestes a afastar a maior ameaça de todos os tempos! Finalmente podemos parar de sentir que decepcionamos os companheiros mortos.
+19973|É melhor eu entrar em forma se vou lutar na linha de frente. Não quero atrasar os mais jovens.
+19974|O que conseguimos até agora é mais do que qualquer um poderia sonhar. Agora queria ter tentado essas táticas antes.
+19975|Finalmente estamos perto de realizar nosso sonho. Bem, também tenho outro sonho, mas isso pode ficar para depois...
+19976|Um soldado sabe que tem que arriscar a vida. É preciso fazer tudo pela missão, por mais suicida que pareça.
+19977|Parece que tem gente ficando bem cansada. Queria aliviar um pouco para os novatos, mas precisamos de todo mundo.
+19978|Só precisamos forçar um pouco mais para acabar com eles. Ainda não acredito que empurramos os Titãs tão para trás!
+19979|Esta missão não vai ser fácil para os novatos sem experiência em batalha. Temos que cuidar deles.
+19980|A base está tomando forma, hein? Só falta um lugar para tomar uma cerveja barata, e tudo fica perfeito.
+19981|A cerveja nunca é tão gostosa quanto no fim de uma missão difícil. Então que gosto vai ter depois da vitória da humanidade sobre os Titãs?
+19982|O que estou fazendo aqui? Sair das Muralhas e lutar contra Titãs...? Não tenho preparo para isso!
+19983|Por mais que eu faça isso, nunca me acostumo a lutar contra aquelas feras gigantes. Não sei como todo mundo consegue ficar tão calmo...
+19984|Finalmente parece que esta guerra pode acabar. Todo aquele medo e preocupação... Valeu a pena para proteger minha família...
+19985|A humanidade pôs todas as esperanças nesta tropa. E farei tudo o que puder para apoiar o comandante.
+19986|Os civis estão mesmo apoiando a tropa agora. Precisamos continuar trazendo resultados e dar às pessoas a esperança de que tanto precisam.
+19987|Finalmente estamos na etapa final... Vamos conseguir! É só manter o foco!
+19988|Ainda estamos longe de ter material e pessoal suficientes. A vitória está muito distante.
+19989|Ganhamos muita gente ultimamente. E cada um parece ser uma figura interessante.
+19990|Então, o que será que espera vocês, povo das Muralhas, depois desta batalha...? Logo vão descobrir!
+19991|Para tanto papo de retomar território dos Titãs, esta base não tem lá muito estilo.
+19992|Esses malditos Titãs não param de voltar. Não estou convencido de que haja menos do que quando começamos esta triste campanha.
+19993|Tenho planos para quando tudo isto acabar. Fique de olhos abertos, garoto. A diversão de verdade ainda está por vir!
+19994|Não sei bem por que me inscrevi nisto. Enfim, no fim nada disso tem sentido.
+19995|Acho que estamos avançando. Mas não sei que tipo de mundo nos espera.
+19996|Qualquer dia desses, o mundo vai mudar a ponto de ficar irreconhecível. É uma chance que não podemos deixar escapar.
+19997|Caras como eu podem ainda não ser soldados de primeira, mas o que pensamos também importa.
+19998|Temos bem mais gente do que no começo, e a base também está tomando forma. Talvez seja otimismo, mas eu diria que as coisas estão melhorando.
+19999|Se retomarmos nosso antigo território, vamos poder parar de viver com medo o tempo todo!
+20000|Achei que nesta tropa eu teria a chance de provar meu valor. Mas olha este lugar! É um buraco!
+20001|A base finalmente começa a parecer respeitável. E isso é resultado direto das nossas conquistas em campo!
+20002|Nunca senti que tivesse um lugar dentro destas Muralhas. Quando esta batalha acabar, vou achar o lugar onde sempre devia ter estado.
+20003|Não temos tempo para ficar parados. Temos que avançar o tempo todo!
+20004|Esta é a batalha pela nossa liberdade. Podemos vencê-la. Sei que podemos!
+20005|Se matarmos todos, vai acabar? Vamos finalmente ser livres?
+20006|Bom dia, comandante!
+20007|Nifa se apresentando! Estou aqui para ajudar na administração da tropa.
+20008|Não quero tomar seu tempo, então vou direto ao ponto...
+20009|Há várias instalações na base, mas a maioria ainda não está pronta para uso. Faltam muitos materiais vitais.
+20010|Mas são materiais que encontramos nas expedições. Então, se juntarmos o que acharmos e trouxermos de volta, logo este lugar estará de pé.
+20011|Parabéns pela expedição bem-sucedida! Parece que ganhamos gente nova. A tropa está crescendo bem!
+20012|Parece que acharam materiais nessa expedição. Podemos usá-los para ampliar a base!
+20013|Nosso objetivo geral é retomar território dos Titãs, mas para isso precisamos ampliar a base e recrutar mais gente.
+20014|Soldados com quem fizer amizade virão para a base, então, se encontrar algum que pareça útil, não deixe de convidar!
+20015|Certo, se os preparativos estiverem completos, é hora de partir na próxima expedição!
+20016|Parabéns pela expedição bem-sucedida! Agora temos bem mais gente, não é?
+20017|As instalações da base estão indo muito bem. Se as usarmos com sabedoria, podemos fortalecer muito a tropa!
+20018|Agora, se me dá licença, vou me retirar. Claro que continuarei servindo à tropa da melhor forma possível no campo de batalha!
+20019|Aqui é o lugar para mudar o pessoal e a composição da tropa. Deseja mudar alguma coisa?
+20020|Se pensar em algo que queira mudar, é só dizer.
+20021|É aqui que acontece o treinamento especial. Deseja convocar um treino?
+20022|Ficarei aguardando suas ordens para o próximo treino, comandante.
+20023|Ei, bom trabalho.
+20024|Já falou com o instrutor?
+20025|Tenho que ficar de olho no Eren...
+20026|Hoje foi bem puxado.
+20027|Não me agradeça.
+20028|Que bom que ninguém se feriu.
+20029|Eu estava pensando...
+20030|Vou entrar para a Polícia Militar.
+20031|Afinal, eu sou um gênio.
+20032|Estou ficando com fome...
+20033|Tudo bem? Está cansado?
+20034|Treinar é um saco...
+20035|Entrar para a Polícia Militar é o meu sonho.
+20036|Tudo isso é para nos deixar mais fortes.
+20037|Levei bronca de novo.
+20038|Fiquei sabendo de tudo.
+20039|Pode me perguntar qualquer coisa!
+20040|Que tal uma pausa?
+20041|Ninguém tem mais coragem que você, hein?
+20042|...Quer alguma coisa?
+20043|Está se dedicando mesmo, hein?
+20044|Cumpra seu dever de soldado!
+20045|Por falar nisso...
+20046|Quer dizer alguma coisa?
+20047|Bom, hã...
+20048|É que eu estava pensando!
+20049|Finalmente sou um soldado oficial!
+20050|Iuhuu...!
+20051|Jean...
+20052|Tenho que ficar na mesma tropa que o Eren...
+20053|Que bom que conseguimos nos formar.
+20054|Foi tudo tão rápido.
+20055|Que alívio.
+20056|...Vou entrar para a Polícia Militar.
+20057|Droga, seu...!
+20058|Tenho que dar orgulho à minha mãe...
+20059|Não acredito que já estamos nos formando!
+20060|Passou voando.
+20061|Que bom que acabou.
+20062|Agora posso entrar para a Polícia Militar...!
+20063|Eu esperava por isto!
+20064|Ah, [0:HERO_FRND]!
+20065|Você fez um ótimo trabalho!
+20066|É-É...
+20067|Continue assim.
+20068|A partir de amanhã, você é um soldado de verdade.
+20069|Passou rápido mesmo...
+20070|Quer me perguntar algo?
+20071|Tsc... Cara, que tédio...
+20072|Precisa de mim?
+20073|Minha pesquisa vai de vento em popa!
+20074|Está indo muito bem, soldado!
+20075|Pronto para dar tudo de si hoje de novo?
+20076|Estamos juntos nessa, né? Vamos com tudo!
+20077|Ah, é você...
+20078|Se é o que o capitão quer, né?
+20079|Nossa, garoto...
+20080|Ei, [0:HERO_FRND]!
+20081|Não esqueça de checar bem o equipamento!
+20082|Prepare-se para encrenca, tá?
+20083|Droga... Na próxima!
+20084|O-O que aconteceu...?
+20085|Aquele é o Titã Colossal...
+20086|Temos que conseguir!
+20087|Vai ficar tudo bem, tudo bem...
+20088|Não descuide dos preparativos.
+20089|Está pronto agora?
+20090|Ande logo, cadete.
+20091|O orgulho vem antes da queda, lembra?
+20092|Vamos sair por cima, né? Pode apostar!
+20093|A justiça deve ser feita!
+20094|*suspiro* Que saco...
+20095|O que eu não daria por uma bebida agora...
+20096|Estão dando duro, seus vermes? É bom que estejam!
+20097|Continuem assim, pessoal!
+20098|Primeiro os alvos de alto risco, né?
+20099|Essa voz... Será que...?
+20100|Vamos...
+20101|Temos que ir ajudar todo mundo!
+20102|Argh, odeio esperar!
+20103|Parece que você está indo bem.
+20104|Tem gente que conta com você. Não decepcione.
+20105|Como foi que me meteram nisto de novo?
+20106|Eu vou orar.
+20107|Não há tempo para jogar conversa fora...
+20108|Estamos cercados...
+20109|Todos que estavam conosco agora há pouco...
+20110|Isso não é bom...
+20111|De algum jeito conseguimos, mas os outros...
+20112|Malditos soldados do esquadrão de suprimentos!
+20113|Era inevitável!
+20114|[0:HERO_FRND], nós...
+20115|O que está acontecendo...?
+20116|É melhor estarmos preparados.
+20117|Como ele vai tapar o buraco?
+20118|O que o comandante está pensando...?
+20119|Ugh... Não...
+20120|Não aguento muito mais...
+20121|Será que vai dar certo...?
+20122|Parece que algo vai começar...
+20123|O que tinham na cabeça?!
+20124|Acabou para Trost...
+20125|Temos que proteger o Eren!
+20126|Ele está bem...?!
+20127|Não temos outra escolha!
+20128|Aquele idiota...
+20129|Acho que assim está bom...
+20130|Não acredito no que aconteceu...
+20131|Deu tudo certo.
+20132|...Que sorte.
+20133|O Marco... e todos...
+20134|Como isso pôde acontecer...?
+20135|Todo mundo está...
+20136|Por que eu...?
+20137|Desculpa pela última luta.
+20138|Muito bem.
+20139|Soube o que aconteceu.
+20140|Você fez um ótimo trabalho.
+20141|Que luta difícil.
+20142|Ainda há trabalho a fazer.
+20143|A Exploração é mesmo incrível...
+20144|Não sinto o cheiro deles.
+20145|Então você é [0:HERO_FRND]...
+20146|Você sobreviveu, hein?
+20147|Bom trabalho.
+20148|A missão de retomada deu certo, mas...
+20149|Você foi bem lá.
+20150|De fato...
+20151|Uma oração às gloriosas Muralhas!
+20152|De algum jeito, conseguimos.
+20153|Agora acabou tudo...
+20154|Bem-vindo!
+20155|Que tal comprar alguma coisa?
+20156|Não dá para ficar sem uma bebida!
+20157|Ei, soldado, olhe só isto!
+20158|Temos todo tipo de coisa boa.
+20159|Aquele era o Esquadrão de Operações Especiais...?
+20160|Será que o Eren está bem?
+20161|Parece que você está bem.
+20162|Eren... Por quê...?
+20163|Quanto tempo isto vai aguentar...?
+20164|...Droga!
+20165|Não sei se consigo fazer isto...
+20166|Estou com fome.
+20167|Até que você está indo bem.
+20168|Nada mau...
+20169|Não exagere.
+20170|Tenho um pedido a fazer...
+20171|Hehe...
+20172|Obrigado pela cooperação.
+20173|Ótimo trabalho!
+20174|Mal posso esperar por isto!
+20175|Ei, garoto...
+20176|Foi demais.
+20177|Certo, soldado?
+20178|Esse cheiro...
+20179|Não podemos exigir demais dos cadetes.
+20180|Nós seguramos a linha de frente.
+20181|Hum...

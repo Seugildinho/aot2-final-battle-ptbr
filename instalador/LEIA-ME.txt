@@ -1,0 +1,38 @@
+TRADUÇÃO PARA O PORTUGUÊS DO BRASIL
+Attack on Titan 2: Final Battle (PC / Steam)
+
+O QUE FAZ
+Troca os textos em inglês por português: menus, tutoriais, história, dia a dia,
+falas de batalha, letreiros e avisos desenhados na tela e o manual ilustrado.
+As vozes continuam em japonês. Os créditos finais, os logotipos e as fotos de tela
+dos tutoriais ficaram como no original.
+
+VERSÃO 1.1
+Menu principal, abas, títulos de tela, opções e carimbos de resultado agora em
+português. Quem tem a 1.0 só precisa instalar esta por cima.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Abra "AoT2-Traducao-PTBR.exe". Ele procura a pasta do jogo sozinho; se não
+   achar, clique em "Procurar..." e escolha a pasta AoT2.
+3. Clique em "Instalar tradução".
+4. Na Steam, deixe o idioma do jogo em INGLÊS (a tradução ocupa o lugar dele).
+
+COMO DESINSTALAR
+Abra o mesmo programa e clique em "Voltar ao original".
+
+SE ALGO DER ERRADO
+- "Arquivos de outra versão ou já modificados": na Steam, clique com o botão
+  direito no jogo > Propriedades > Arquivos instalados > Verificar integridade.
+  Depois instale de novo.
+- Se a Steam atualizar ou verificar o jogo, a tradução some. Basta reinstalar.
+- O Windows pode avisar que o programa é de "fornecedor desconhecido", porque ele
+  não tem assinatura digital paga. O código-fonte acompanha o pacote.
+
+REQUISITOS
+O jogo original com a expansão Final Battle, na Steam. Este pacote NÃO contém
+arquivos do jogo, só as diferenças da tradução.
+
+AVISO
+Projeto de fã, gratuito e não oficial, sem ligação com a KOEI TECMO GAMES, a
+Kodansha ou os demais donos dos direitos de Attack on Titan. Não venda.

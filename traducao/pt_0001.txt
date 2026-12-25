@@ -1,0 +1,420 @@
+1|Dificuldade
+2|Legendas
+3|Reprodução de Vídeo
+4|Vibração
+5|Tamanho da Área de Exibição
+6|Exibir Minimapa
+7|Rotação do Minimapa
+8|Troca Automática do Minimapa
+9|Exibir Janela de Itens
+10|Exibir Gás/Lâminas Restantes
+11|Exibir Informações dos Titãs
+12|=
+13|=
+14|=
+15|=
+16|=
+17|=
+18|=
+19|=
+20|Trocar Item
+21|Ação em Dupla
+22|Preparar Ataque Furtivo
+23|Travar Mira no Titã
+24|Disparar Gancho/Atacar
+25|Interagir
+26|Pular/Impulso
+27|Movimento Pendular
+28|Velocidade da Câmera
+29|Câmera Vertical (Normal)
+30|Câmera Vertical (Artilharia)
+31|Câmera Horizontal (Normal)
+32|Câmera Horizontal (Artilharia)
+33|Volume da Música
+34|Volume dos Efeitos Sonoros
+35|Volume das Vozes
+36|Volume dos Vídeos
+37|Nível de Violência
+38|Tela Cheia
+39|Resolução
+40|Filtro de Textura
+41|Qualidade Gráfica
+42|Raios de Luz
+43|Desfoque de Movimento
+44|Profundidade de Campo
+45|Antisserrilhamento
+46|AO (Oclusão de Ambiente)
+47|Qualidade dos Efeitos
+48|Reflexos
+49|Desfoque Radial
+50|SIM
+51|NÃO
+52|Fácil
+53|Normal
+54|Difícil
+55|Pesadelo
+56|Só Todos
+57|Padrão
+58|Invertido
+59|ALTO
+60|MÉDIO
+61|BAIXO
+62|Personalizado
+63|Soldado
+64|Titã
+65|Base
+66|Status
+67|Dicas e Truques
+68|Carregar
+69|Salvar
+70|Opções
+71|Compartilhamento de Dados
+72|Recuar
+73|Área
+74|Pessoas
+75|Equipamento
+76|Habilidade
+77|Materiais
+78|Itens
+79|Não Equipado
+80|Gesto
+81|Menu Principal
+82|Tempo de Jogo: %03d hora(s) %02d minuto(s)\nModo História Concluído: %d%%\nGaleria Concluída: %d%%
+83|Nº %d
+84|Jogar Offline
+85|Jogar Online
+86|Abates
+87|Missões Concluídas
+88|Tempo de Batalha
+89|Alvo de Abate Crítico
+90|Pontuação Geral
+91|EXP Padrão
+92|EXP por Abates
+93|EXP Especial
+94|EXP Total
+95|Pontos de Habilidade
+96|Aumento
+97|Recompensa Básica
+98|Recompensa por Abates
+99|Recompensa Especial
+100|Recompensa por Medalhas
+101|Total de Recompensas
+102|Fundos da Tropa
+103|Espólios de Guerra Obtidos
+104|Recompensa por Conclusão
+105|Recompensa por Repetição
+106|Recompensa por Destruir Partes
+107|Recompensa por Captura
+108|Recompensa por Mineração
+109|Recompensa por Patente
+110|Titã Capturado
+111|Amizade
+112|[r]Morte[/]
+113|[r]Derrota[/]
+114|[b]Titã Abatido[/]
+115|[b]Aparição[/]
+116|[r]Aparição de Titã[/]
+117|[r]Sinal de Fumaça Avistado[/]
+118|[g]Sinal de Fumaça Avistado[/]
+119|[y]Sinal de Fumaça Avistado[/]
+120|[v]Pedido Urgente[/]
+121|[v]Sinal de Fumaça Resolvido[/]
+122|Abate Crítico
+123|[r]Pedido de Socorro[/]
+124|[b]Base Construída[/]
+125|[r]Base em Perigo[/]
+126|[r]Base Destruída[/]
+127|[b]Captura Bem-sucedida[/]
+128|[r]Captura Fracassada[/]
+129|OK
+130|SIM
+131|NÃO
+132|Forças Obtidas
+133|x Velocidade insuficiente
+134|x Lâminas danificadas
+135|x Restam partes de defesa
+136|x Atingiu a pele
+137|x Atingiu uma parte reforçada
+138|x Não focou em uma parte
+139|x Ângulo ruim
+140|x %d ataque(s) sem sucesso
+141|x Agarrado %d vez(es)
+142|Público
+143|Privado
+144|[$PAD_RR]Construir Base
+145|[$PAD_RU]Usar a artilharia
+146|[$PAD_RU]Reabastecer
+147|[$PAD_RR]Reconstruir
+148|Sem Base
+149|Itens Obtidos
+150|Preparativos da Base Concluídos
+151|Rota de Sobrevivência Liberada
+152|Iniciar Fogo de Apoio
+153|Entrou na Equipe
+154|[$PAD_RR]Recrutar
+155|[$PAD_RR]Montar
+156|Impossível Reabastecer
+157|[$PAD_DECIDE]Construir
+158|Sala de Pesquisa de Titãs
+159|Pesquisa
+160|Pedido de Captura
+161|Administração da Tropa
+162|Política
+163|Campo de Treinamento
+164|Treino Individual
+165|Treino Conjunto
+166|Comprar
+167|Vender
+168|Nível de Treinamento
+169|Taxa de Êxito do Treino %3d%%
+170|Bom
+171|Ruim
+172|Exibir Janela de Missão
+173|Preço Total
+174|Força
+175|Destreza
+176|Concentração
+177|Vigor
+178|Saúde
+179|Liderança
+180|Fio
+181|Comprimento da Lâmina
+182|Durabilidade
+183|Capacidade de Gás
+184|Pressão do Gás
+185|Máx. de Lâminas
+186|Velocidade de Recolhimento
+187|Alcance da Âncora
+188|Força da Âncora
+189|Velocidade
+190|Cabelo
+191|Sobrancelhas
+192|Olhos
+193|Nariz
+194|Boca
+195|Contorno
+196|Pele
+197|Roupa de Baixo
+198|Jaqueta
+199|Cor do Saiote
+200|Cinto
+201|Cor da Calça
+202|Cor das Botas
+203|Outras Roupas 2
+204|Capa
+205|Alcance de Busca
+206|ATQ
+207|Frequência de Ataque
+208|Capacidade de Combate Simultâneo
+209|Tempo de Mineração
+210|Capacidade de Suprimento
+211|Limite de Mineração
+212|Nova Construção
+213|Aprimorar
+214|Reforçar
+215|Custo
+216|Resultado da Fortificação
+217|Custo em Asas da Liberdade
+218|Pegar item
+219|Pegar todos os itens
+220|Repor itens
+221|Repor Todos os Itens
+222|Não há ninguém na área.
+223|Seleção de Área
+224|Alojamento
+225|Área de Treinamento
+226|Antigo Quartel-General da Exploração
+227|Distrito de Trost
+228|Distrito de Stohess
+229|Vila Rural
+230|Castelo Utgard
+231|PH
+232|Nenhum
+233|Habilidade Equipada
+234|Habilidade Já Obtida
+235|Tempo de Jogo: %03d hora(s) %02d minuto(s)
+236|Modo História Concluído
+237|Galeria Concluída
+238|Penteado
+239|Penteado %d
+240|Cor
+241|Espessura
+242|Posição
+243|Forma
+244|Olhos %d
+245|Tamanho
+246|Ângulo
+247|Nariz %d
+248|Cor dos Lábios
+249|Ângulo da Boca
+250|Contorno %d
+251|Cor das Bochechas
+252|Corpo
+253|Masculino
+254|Feminino
+255|Altura
+256|Cabeça
+257|Tronco
+258|Cintura
+259|Braços
+260|Pernas
+261|Voz
+262|Voz %d
+263|Tipo
+264|Roupa de Baixo %d
+265|Cor 1
+266|Cor 2
+267|Uso
+268|Cor do Cinto
+269|Acessório
+270|Acessório %d
+271|Nome (Ex.: Eren)
+272|Sobrenome (Ex.: Jaeger)
+273|Pequeno
+274|Grande
+275|Baixo
+276|Cima
+277|Perto
+278|Longe
+279|Leve
+280|Pesado
+281|VAZIO
+282|Condições de Vitória
+283|Condições de Derrota
+284|Condições de Missão Especial
+285|Desenvolvimento Conjunto
+286|Recrutar para Aprimorar
+287|Material Fornecido
+288|Trocar
+289|Ponto de Controle Alcançado
+290|=
+291|=
+292|Possível Local de Construção
+293|Dicas de Controle
+294|Outro Modo
+295|Bônus de Login
+296|Bônus de Logins Seguidos
+297|Bônus de Total de Logins
+298|Total de Logins
+299|Começa em:
+300|Estação de Equipamento
+301|Mercado de Materiais
+302|Loja de Presentes
+303|Estábulo
+304|Preço
+305|Galeria
+306|História da Tropa
+307|Coleção de Músicas
+308|Lista de Membros
+309|Guia de Equipamentos
+310|Guia de Titãs
+311|Conclusão
+312|Registro Oficial
+313|Registro de Eventos
+314|Coleção de Efeitos Sonoros
+315|Missão de Exploração
+316|Criar
+317|Entrar
+318|Chat de Voz
+319|Resultado da Batalha
+320|Pontos por Abate de Titãs
+321|Pontos por Defesa de Base
+322|Pontos por Missão Cumprida
+323|Bônus de Sequência
+324|Bônus de Tempo
+325|Pontos por Devorar Cidadãos
+326|Pontos por Devorar Nobres
+327|Pontos por Destruição
+328|Avaliação da Batalha
+329|Assistências em Abates
+330|Ataque Furtivo
+331|Conclusão de Missões de Exploração
+332|Local
+333|Dados Corrompidos
+334|Atualizado (AAAA/MM/DD)
+335|Tempo de Jogo
+336|Hora(s)
+337|Minuto(s)
+338|Atualização Automática
+339|Enviar
+340|Baixar
+341|Restaurar configurações padrão
+342|Configurações Salvas
+343|Registro de Exploração
+344|Registro de Pessoas
+345|Registro de Atividades
+346|Histórico
+347|Informações Públicas
+348|x Impossível prosseguir
+349|x Gás insuficiente
+350|x Fora de alcance
+351|x Impossível atacar furtivamente
+352|x Comando cedo demais
+353|x Comando tarde demais
+354|x Colidiu com um obstáculo
+355|Nível
+356|Conclusão de Missões de Exploração
+357|Equipamento Atual
+358|Capturas
+359|Missões de Exploração Concluídas
+360|Missões Secundárias Concluídas
+361|Bases Construídas
+362|Ataques Furtivos Bem-sucedidos
+363|Vezes em Estado Crítico
+364|Distância Percorrida (Solo)
+365|Distância Percorrida (Ar)
+366|Vezes
+367|Titãs
+368|km
+369|Usos da Administração da Tropa
+370|Política Mais Usada
+371|Treinos Realizados
+372|Treinos Conjuntos Realizados
+373|Missões de Exploração em Grupo
+374|Quem Recebeu Mais Presentes
+375|Habilidades Adquiridas
+376|Equipamentos Desenvolvidos
+377|Registro de Batalha
+378|Registro Diário
+379|Registro Online
+380|Informações Básicas
+381|Criar Missão de Exploração
+382|Modo
+383|Mapa
+384|Modo Aniquilação
+385|Modo Predador
+386|Modo Expulsão
+387|Jogadores: 4 x 4
+388|Jogadores: 4
+389|Jogadores: 6
+390|Modo em que equipes disputam pontos abatendo Titãs. Vence a equipe que somar mais pontos dentro do limite de tempo.
+391|Modo em que você disputa pontos controlando um Titã. Marque pontos atacando humanos e destruindo construções. Vence quem somar mais pontos dentro do limite de tempo.
+392|Modo em que você disputa pontos de abate em um todos contra todos. Vence quem somar mais pontos dentro do limite de tempo.
+393|Solicitando Desenvolvimento Conjunto
+394|Desenvolvimento Conjunto Concluído
+395|Tempo esgotado. Iniciando o jogo com o personagem selecionado.
+396|Tempo esgotado. Encerrando o combate. Agradecemos por jogar.
+397|Presente
+398|Ícone
+399|Edição de personagem concluída. A versão final permitirá personalizar rosto, corpo, trajes etc.
+400|Pedido de Socorro
+401|Enviando Pedido de Socorro
+402|=
+403|Relatório de Pesquisa Biológica dos Titãs
+404|Nível da Sala de Pesquisa
+405|Resultado das Capturas
+406|Fundos Recebidos
+407|Novos Tipos Capturados
+408|Capturas Adicionais
+409|EXP da Sala de Pesquisa
+410|EXP
+411|Anormal
+412|Bizarro
+413|Classe 3 m
+414|Classe 7 m
+415|Classe 15 m - Padrão 1
+416|Classe 15 m - Padrão 2
+417|Classe 15 m - Corpulento
+418|Classe 15 m - Esguio
+419|Classe 15 m - Musculoso
+420|Classe 15 m - Padrão

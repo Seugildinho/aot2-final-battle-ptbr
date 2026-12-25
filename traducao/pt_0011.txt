@@ -1,0 +1,388 @@
+4165|Cristal de cores lindas. Entra em combustão sem aviso, então é preciso extremo cuidado ao processá-lo.
+4166|Cristal grande de cores lindas. Serve para produzir equipamentos poderosos, mas suas propriedades perigosas trazem riscos.
+4167|Pequeno fragmento de um projeto encontrado na casa de um pesquisador desaparecido.
+4168|Fragmento de um projeto encontrado na casa de um pesquisador desaparecido.
+4169|Grande fragmento de um projeto encontrado na casa de um pesquisador desaparecido.
+4170|Pequeno cristal com água dentro, moldado pelo clima. Dizem que é encontrado em dias de chuva.
+4171|Cristal com água dentro, moldado pelo clima. Muitos gostam de colecioná-lo pela aparência curiosa.
+4172|Cristal grande com água dentro, moldado pelo clima. Extremamente raro.
+4173|Líquido misterioso de tom multicolorido. Permite reforçar equipamentos além do limite normal.
+4174|Misteriosa substância escarlate.\nLibera o potencial oculto do equipamento.
+4175|Cristal de um Titã musculoso.
+4176|Cristal de um Titã \nextremamente musculoso.
+4177|Representam o aumento da sua popularidade durante a vida de soldado.
+4178|Misteriosa substância dourada.\nAumenta os pontos de habilidade de um soldado.
+4193|=
+4194|=
+4195|=
+4196|=
+4197|=
+4198|=
+4199|=
+4200|Tigre Zero
+4201|Tigre Rei Zero
+4202|Tigre Imperial Zero
+4203|Dragão Azul Zero
+4204|Nuvem Zero
+4205|Rapieira
+4206|Rapieira II
+4207|Rapieira III
+4208|Chifre de Unicórnio
+4209|Chifre de Unicórnio II
+4210|Chifre de Unicórnio III
+4211|Rapieira Rozen
+4212|Espanador
+4213|Espanador Mk II
+4214|Espanador Supremo
+4215|Espanador Lendário
+4220|Lâmina Pesada de Ferro Perfeita
+4221|Lâmina Espiritual
+4222|Lâmina Espiritual II
+4223|Lâmina Ancestral
+4224|Lâmina Ancestral II
+4225|Lâmina Crescente
+4226|Corvo Sombrio
+4227|Garça Sombria
+4228|Andorinha Sombria
+4229|Águia Sombria
+4230|Falcão Sombrio
+4231|=
+4232|=
+4233|=
+4234|=
+4235|=
+4236|Lâmina Diabrete
+4237|Lâmina Diabrete Mk II
+4238|Lâmina Demônio
+4239|Lâmina Demônio Mk II
+4240|Lâmina do Deus Demônio
+4241|=
+4242|=
+4243|=
+4244|=
+4245|=
+4246|=
+4247|=
+4248|=
+4249|=
+4250|=
+4251|Protótipo de Lâmina-pistola I
+4252|Protótipo de Lâmina-pistola II
+4253|Protótipo de Lâmina-pistola III
+4254|Protótipo de Lâmina-pistola IV
+4255|Lâmina-pistola Explosiva
+4256|Espada de Calor
+4257|Espada de Fogo
+4258|Espada Ardente
+4259|Espada Infernal
+4260|Espada Solar
+4261|Retalhadora Alfa
+4262|Retalhadora Beta
+4263|Retalhadora Gama
+4264|Retalhadora Sigma
+4265|Retalhadora Ômega
+4266|Lâmina Perfeita - Suprema
+4267|Gume Mágico
+4268|Gume do Caos
+4269|Gume das Trevas
+4270|Gume de Éter
+4271|Gume Maligno
+4272|Cortador Crono I
+4273|Cortador Crono II
+4274|Cortador Crono III
+4275|Cortador Crono IV
+4276|Cortador Crono Phos
+4277|Lâmina da Fúria
+4278|Lâmina da Fúria Mk II
+4279|Lâmina da Fúria Mk III
+4280|Lâmina da Fúria Mk IV
+4281|Lâmina da Fúria - Suprema
+4282|Lâmina Reforçada Divina
+4283|=
+4284|=
+4285|Rapieira de Sangue
+4286|Lâmina Pesada Ver.6 - Flor Carmesim
+4287|Lâmina Crescente II
+4288|Peneireiro Sombrio
+4289|=
+4290|Lâmina do Deus Demônio Mk II
+4291|=
+4292|=
+4293|Lâmina-pistola Explosiva Corta-céus
+4294|Lâmina Flamejante
+4295|Retalhadora Ômega Sol
+4296|Lâminas padrão de qualidade mediana, mas fáceis de usar.
+4297|Lâminas padrão. A manutenção melhorou seu desempenho geral.
+4298|Lâminas padrão. Modificadas com dados de batalhas reais para um desempenho maior.
+4299|Lâminas padrão. Uma melhoria geral das Lâminas de Primeira Geração.
+4300|Lâminas padrão. Uma melhoria das Lâminas de Segunda Geração com base na opinião de soldados em campo.
+4301|Lâminas padrão. Materiais de alta qualidade melhoraram seu desempenho geral.
+4302|Lâminas padrão. Uma série limitada foi feita só para soldados de elite.
+4303|Lâminas padrão. Versão atualizada da série limitada de Lâminas de Terceira Geração.
+4304|Lâminas padrão. Equipamento de última geração, criado com dados de batalhas reais da série limitada.
+4305|Lâmina criada no auge da tecnologia e da experiência humanas. Corta qualquer Titã e garante a vitória da humanidade.
+4306|Lâminas projetadas para durar. Destacam-se em situações como expedições, quando os suprimentos podem faltar.
+4307|Lâminas ainda melhores, graças aos dados de batalha.
+4308|Lâmina turbinada, na vanguarda da categoria. Criada para a Exploração, em série limitada para soldados de elite.
+4309|Lâminas reforçadas para a máxima durabilidade. Resistem perfeitamente até às condições mais duras.
+4310|Lâmina projetada para ser fácil de usar. O comprimento curto a torna durável e afiada.
+4311|Sturmmesser melhorada. O tamanho diminuto exige bastante técnica, mas é muito eficaz.
+4312|Versão superior da Sturmmesser. Novos materiais aumentaram sua durabilidade.
+4313|Versão melhorada da Blitzmesser. Os materiais de alta qualidade dificultam a produção em massa, então só certos soldados de elite a usam.
+4314|Versão superior da Blitzmesser. Equipamento de última geração, projetado para durar mais em ambientes hostis.
+4315|Versão melhorada da Jagtmesser, criada com tecnologia de ponta. Mais afiada e mais durável.
+4316|Lâmina de ponta que leva o nome de um rei. Forjada para ter o máximo de fio e durabilidade.
+4317|Lâminas projetadas para combate móvel. Têm problemas em lutas longas, mas compensam com o fio.
+4318|Protótipo melhorado da Tigre Zero, muito fortalecido com materiais de alta qualidade.
+4319|Protótipo melhorado da Tigre Rei Zero. Nenhuma outra lâmina é mais afiada ou mais adequada ao combate móvel.
+4320|Lâmina criada por um processo especial. Além de extremamente durável, tem um acabamento azul marcante.
+4321|Lâmina reprojetada para os soldados da linha de frente, com foco total e absoluto no fio.
+4322|Lâmina cerimonial da Polícia Militar. Os materiais raros lhe dão um visual chamativo sem sacrificar o fio.
+4323|Versão modificada da Rapieira, com fio melhorado e tão bela quanto a original.
+4324|Rapieira feita dos melhores materiais. Extremamente afiada, é a joia da coroa do campo de batalha.
+4325|Rapieira que leva o nome de uma fera sagrada. Só alguns soldados de elite podem usar esta arma de ponta.
+4326|Versão superior da Chifre de Unicórnio. Cativa quem a usa pelo desempenho e pela aparência singular.
+4327|Versão suprema da Chifre de Unicórnio. Com belos ornamentos, tem a mais alta qualidade em desempenho e aparência.
+4328|Lâmina com o nome da rosa que simboliza a Tropa Estacionária. É bem equilibrada, ideal para várias situações.
+4329|Lâminas especiais distribuídas à Tropa de Exploração. Cada golpe livra a humanidade de mais uma mancha de sujeira.
+4330|Versão ainda melhor das lâminas especiais. Um só golpe destas ferramentas devastadoras remove qualquer sujeira.
+4331|Versão aperfeiçoada de uma lâmina especial da Exploração. Criada para livrar o mundo da sujeira.
+4332|Lâmina especial criada no auge da tecnologia e da experiência humanas. Nenhuma sujeira tem o privilégio de existir diante de quem a empunha.
+4333|Lâmina grossa que lembra uma placa de ferro. O peso maior dá ainda mais corte ao fio.
+4334|Melhoria da primeira versão da Lâmina Pesada. É preciso treino para lidar com a espessura e o peso.
+4335|Melhoria da segunda versão da Lâmina Pesada. Os cortes com seu enorme peso têm uma força destrutiva incrível.
+4336|Forma superior da Lâmina Pesada. Feita para encerrar batalhas depressa, ainda que lhe falte alguma durabilidade.
+4337|Esta lâmina grossa é a cristalização da engenharia humana. Seu fio esmagador basta para derrubar até um Titã.
+4338|A curvatura da lâmina é sua marca. Mostra seu poder em ataques furtivos.
+4339|Versão melhorada da Lâmina Espiritual. O alto padrão de produção a tornou uma favorita dos soldados.
+4340|Forma superior da Lâmina Espiritual. Materiais de alta qualidade refinaram ainda mais seu desempenho geral.
+4341|Versão melhorada da Lâmina Ancestral. Equipamento de ponta dado a soldados de elite em batalhas duras fora das Muralhas.
+4342|Versão melhorada da Lâmina Ancestral II. Só os melhores materiais foram usados, aumentando sua durabilidade.
+4343|Lâmina criada para novas estratégias de batalha. Pode não ter as qualidades das outras, mas, bem usada, destrói uma parte do corpo de um Titã com um só golpe.
+4344|Corvo Sombrio melhorado. Cada componente foi refinado para aumentar a precisão do ataque.
+4345|Forma superior da Garça Sombria. Materiais de alta qualidade melhoraram seu desempenho geral.
+4346|Melhoria da Andorinha Sombria que reforça o combate móvel. Mata Titãs como uma ave de rapina.
+4347|Lâmina permitida só a soldados de elite. Um único golpe basta para levar a destruição a um Titã.
+4348|Lâmina feita de minerais extremamente duros. A durabilidade impressiona, mas o mesmo não se pode dizer do fio.
+4349|Lâmina feita de minerais extremamente duros. Ajustes finos na forma e nos materiais melhoraram seu desempenho.
+4350|Lâmina feita de minerais extremamente duros. Melhorias na estrutura aumentaram sua durabilidade.
+4351|Lâmina feita de minerais extremamente duros. Graças a um polimento mais eficiente, tem uma durabilidade inédita.
+4352|Lâmina feita só dos materiais mais duros. Artesãos habilidosos se uniram para criar esta obra-prima de durabilidade sem igual.
+4353|Lâmina em forma de porrete, feita para durar. Criada para soldados arruaceiros com queda por ataques frenéticos.
+4354|Lâmina em forma de porrete, feita para durar. A opinião dos soldados arruaceiros foi ouvida, e o desempenho melhorou.
+4355|Lâmina em forma de porrete melhorada. Os soldados podem bater à vontade quase sem precisar reabastecer.
+4356|Lâmina em forma de porrete melhorada. O desempenho geral aumentou, para alegria de quem gosta de extravasar.
+4357|A forma mais avançada da lâmina em forma de porrete. Só soldados muito fortes, escolhidos a dedo, podem empunhar esta arma poderosíssima.
+4358|Lâmina especial com seis ramos. É difícil de manejar, mas sua imponência anima os companheiros.
+4359|Lâmina especial com seis ramos. Melhores técnicas de forja aumentaram seu desempenho geral.
+4360|Versão melhorada da Tsukuyomi Hyaku-Shiki. Lâmina confiável que guarda seu maior poder para quem a domina.
+4361|Versão melhorada da Susanoo Hyaku-Shiki. Continua difícil de manejar, mas, bem usada, seu poder é tremendo.
+4362|A forma mais avançada das lâminas Hyaku-Shiki. O nome resume com perfeição sua beleza divina.
+4363|Lâmina giratória movida por um mecanismo especial. É afiada e durável ao extremo, mas o barulho facilita ser detectado pelos Titãs.
+4364|Versão melhorada da Gebrüllsäge. Ainda faz barulho demais, mas o desempenho geral melhorou.
+4365|Lâmina giratória movida por um mecanismo especial. Novas melhorias na Gebrüllsäge deram origem a esta bela arma.
+4366|Versão melhorada da Hellsäge. Quando começa a rugir, corta a carne de um Titã com facilidade.
+4367|O auge da tecnologia de lâminas giratórias. Sua enorme capacidade de mutilar e matar manda os Titãs direto para o inferno.
+4368|Protótipo de lâmina com um novo mecanismo de explosão. Tem um poder esmagador, mas durabilidade baixíssima.
+4369|Protótipo de lâmina com um novo mecanismo de explosão. O projeto original foi melhorado para aumentar a potência.
+4370|Protótipo de lâmina com um novo mecanismo de explosão. A durabilidade ainda é um ponto fraco, mas a força destrutiva é enorme.
+4371|Protótipo de lâmina com um novo mecanismo de explosão. Ajustes na estrutura interna aumentaram ainda mais a potência.
+4372|A forma perfeita de uma lâmina muito destrutiva. Os dados de batalha de todos os protótipos foram analisados para otimizar o desempenho.
+4373|Espada para batalhas decisivas, feita sem pensar em produção em massa. A lâmina flamejante queima os Titãs enquanto os corta.
+4374|Espada para batalhas decisivas, agora com mais fogo. As chamas queimam os Titãs mais rápido e em uma área maior.
+4375|Espada para batalhas decisivas, projetada para gerar mais calor. Suas chamas de fornalha queimam o couro do mais resistente dos Titãs.
+4376|Espada para batalhas decisivas, projetada para a máxima intensidade de calor. Seu poder de fogo excepcional transforma tudo em volta em um inferno.
+4377|Espada para batalhas decisivas com poder de fogo máximo. Suas chamas, quentes como o sol, não deixam vestígio dos Titãs que a enfrentam.
+4378|Lâmina criada em segredo absoluto para derrotar Titãs. É capaz de paralisá-los.
+4379|Versão melhorada da Retalhadora Alfa. É preciso ter técnica avançada para aproveitar todo o seu poder.
+4380|Sucessora da Retalhadora Beta. Tem a capacidade ofensiva digna de uma arma antititã desse calibre.
+4381|Versão melhorada da Retalhadora Gama. Bem empunhada, alcança resultados antes inimagináveis.
+4382|Lâmina criada em segredo absoluto para os duelos finais contra Titãs. Um só golpe basta para dar a vitória à humanidade.
+4383|Lâmina Perfeita melhorada com materiais recém-descobertos. Projetada para trazer vitória e glória à humanidade.
+4384|Lâmina especial que fica mais forte a cada parte do corpo de Titã destruída. Quando todas são destruídas, o Titã pode ser capturado.
+4385|Lâmina especial criada com tecnologia de ponta. Fica mais forte a cada parte do corpo de Titã destruída e pode ser usada para capturar Titãs.
+4386|Lâmina especial criada com uma mistura de tecnologias atuais e outras ainda não compreendidas. Tem um fio incrível.
+4387|Protótipo modificado da Gume das Trevas. Como a produção em massa é difícil, só alguns foram distribuídos.
+4388|Lâmina especial que parece conceder o poder de um demônio. Para vencer, devora os oponentes.
+4389|Nova lâmina com um mecanismo especial capaz de deixar lento tudo o que corta.
+4390|Versão melhorada do Cortador Crono, capaz de deixar lento tudo o que corta.
+4391|Nova lâmina com mecanismo reformulado. Além do altíssimo desempenho, sua aparência primorosa cativa.
+4392|Lâmina especial feita para aproveitar novas tecnologias. O desempenho é muito superior, e o manejo, mais fácil.
+4393|A forma suprema do Cortador Crono. Esta lâmina controla o próprio tempo e corta os inimigos em um instante.
+4394|Lâmina forjada com novas inovações da engenharia. Tem um dispositivo especial que, trocado corretamente, melhora o desempenho.
+4395|Versão aprimorada da Lâmina da Fúria, com um dispositivo especial que, trocado corretamente, melhora o desempenho.
+4396|Versão da Lâmina da Fúria melhorada com dados de batalha da Exploração. Muito fácil de manejar.
+4397|Lâmina da Fúria feita especialmente para cortar melhor. Difícil de produzir em massa, mas vale o trabalho.
+4398|Lâmina especializada de forma diferente da Lâmina Perfeita, que dará à humanidade um futuro próspero.
+4399|Versão modificada da Lâmina Reforçada com novos materiais. Agora mais durável do que nunca.
+4400|Versão modificada da Koenigmesser com novos materiais. Dizem que é a melhor lâmina pequena já feita.
+4401|Versão modificada da Nuvem Zero com novos materiais, criada pelo seu fio apurado.
+4402|Versão modificada da Rapieira com novos materiais. Uma bela lâmina com enfeites vermelhos.
+4403|Versão modificada do Espanador com novos materiais. Elimina qualquer tipo de sujeira e deixa tudo impecável.
+4404|Versão modificada da Lâmina Pesada com novos materiais. Um só corte dela parte o inimigo em dois.
+4405|Versão modificada da Lâmina Crescente com novos materiais. Sua força não tem igual em ataques furtivos.
+4406|Versão modificada do Falcão Sombrio com novos materiais. A função básica melhorou muito, mantendo o mecanismo especial.
+4407|Versão modificada da Diamant Dolch com novos materiais. Uma lâmina bela e robusta, forjada de minérios especiais.
+4408|Versão modificada da Lâmina do Deus Demônio com novos materiais. Causa dano fatal ao inimigo, seja qual for o golpe.
+4409|Versão modificada da Izanami com novos materiais. Quem empunha esta lâmina ganha a capacidade de liderar exércitos.
+4410|Versão modificada da Hellklinge com novos materiais. Quanto mais forte o oponente, mais ela brilha.
+4411|Versão modificada da Lâmina-pistola Explosiva com novos materiais. Seu poder explosivo instantâneo não tem igual.
+4412|Versão modificada da Espada Solar com novos materiais. Seu poder térmico esmagador comprova a sabedoria humana.
+4413|Versão modificada da Retalhadora Ômega com novos materiais. Sua lâmina cintilante corta todos os inimigos sem piedade.
+4428|=
+4429|=
+4430|=
+4431|=
+4432|=
+4433|=
+4434|=
+4435|Corcel Veloz Zero
+4436|Corcel do Trovão Zero
+4437|Corcel de Guerra Zero
+4438|Céu Azul Zero
+4439|Onda Zero
+4440|Asa
+4441|Asa II
+4442|Asa III
+4443|Crista de Unicórnio
+4444|Crista de Unicórnio II
+4445|Crista de Unicórnio III
+4446|Asa Rozen
+4451|Bainha Pesada de Ferro Perfeita
+4452|Estojo Espiritual
+4453|Estojo Espiritual II
+4454|Estojo Ancestral
+4455|Estojo Ancestral II
+4456|Estojo Crescente
+4457|Brisa Sombria
+4458|Vento Sombrio
+4459|Ventania Sombria
+4460|Tufão Sombrio
+4461|Tempestade Infernal Sombria
+4462|=
+4463|=
+4464|=
+4465|=
+4466|=
+4467|Bainha Diabrete
+4468|Bainha Diabrete Mk II
+4469|Bainha Demônio
+4470|Bainha Demônio Mk II
+4471|Bainha do Deus Demônio
+4472|=
+4473|=
+4474|=
+4475|=
+4476|=
+4477|=
+4478|=
+4479|=
+4480|=
+4481|=
+4482|Protótipo de Estojo I
+4483|Protótipo de Estojo II
+4484|Protótipo de Estojo III
+4485|Protótipo de Estojo IV
+4486|Estojo Supremo
+4487|Eixo de Calor
+4488|Eixo de Fogo
+4489|Eixo Ardente
+4490|Eixo Infernal
+4491|Eixo Solar
+4492|Combustível Alfa
+4493|Combustível Beta
+4494|Combustível Gama
+4495|Combustível Sigma
+4496|Combustível Ômega
+4497|Bainha Perfeita - Suprema
+4498|Caixão Mágico
+4499|Caixão do Caos
+4500|Caixão das Trevas
+4501|Caixão de Éter
+4502|Caixão Maligno
+4503|Propulsor Crono I
+4504|Propulsor Crono II
+4505|Propulsor Crono III
+4506|Propulsor Crono IV
+4507|Propulsor Crono Phos
+4508|Bainha da Fúria
+4509|Bainha da Fúria Mk II
+4510|Bainha da Fúria Mk III
+4511|Bainha da Fúria Mk IV
+4512|Bainha da Fúria - Suprema
+4513|Bainha Reforçada Divina
+4514|=
+4515|=
+4516|Asa de Sangue
+4517|Bainha Pesada Ver.6 - Lebre Vermelha
+4518|Estojo Crescente II
+4519|Furacão Sombrio
+4520|=
+4521|Bainha do Deus Demônio Mk II
+4522|=
+4523|=
+4524|Estojo Supremo dos Sonhos
+4525|Eixo Flamejante
+4526|Combustível Ômega Sol
+4527|Bainha padrão. Projetada para ser fácil de usar, tem capacidades medianas.
+4528|Bainha padrão. A manutenção melhorou seu desempenho geral.
+4529|Bainha padrão. Modificada com dados de batalhas reais para um desempenho maior.
+4530|Bainha padrão. Uma melhoria geral das Bainhas de Primeira Geração.
+4531|Bainha padrão. Resultado de melhorias na Bainha de Segunda Geração segundo a opinião dos soldados.
+4532|Bainha padrão. Materiais de alta qualidade aumentaram ainda mais o desempenho.
+4533|Bainha padrão. Equipamento de ponta, produzido inicialmente para soldados de elite.
+4534|Bainha padrão. Versão atualizada da série limitada de Bainhas de Terceira Geração.
+4535|Bainha padrão. O mais novo equipamento de elite, criado com dados de batalha da série limitada.
+4536|Bainha criada com tecnologia e materiais de ponta. Forte o bastante para qualquer situação e muito prática.
+4537|Bainha projetada para durar. Destaca-se em situações como expedições, quando os suprimentos podem faltar.
+4538|Bainha ainda melhor, graças aos dados de batalha.
+4539|Bainha melhorada com tecnologia de ponta. Criada para a Exploração, em série limitada para soldados de elite.
+4540|Bainha feita para durar o máximo possível. O cilindro foi melhorado para a máxima longevidade.
+4541|Bainha feita para ser fácil de usar. Comporta mais gás e lâminas, para maior segurança.
+4542|Versão melhorada da Schuzrumscheide. O que falta em potência sobra em longevidade.
+4543|Versão superior da Schuzrumscheide. Novos materiais mantêm o peso e aumentam a capacidade do cilindro.
+4544|Versão melhorada da Blitzscheide. Os materiais de alta qualidade dificultam a produção em massa, então só certos soldados de elite a usam.
+4545|Versão superior da Blitzscheide. Feita para ambientes hostis, com capacidade do cilindro ainda maior.
+4546|Versão da Jagtscheide melhorada a fundo com dados de batalha de esquadrões de elite.
+4547|Bainha de ponta que leva o nome de um rei. A incrível capacidade do cilindro não tem igual.
+4548|Bainha especializada em combate móvel. Sacrifica lâminas reservas em favor da capacidade do cilindro.
+4549|Versão melhorada da Corcel Veloz Zero. A capacidade de gás e o desempenho geral aumentaram.
+4550|Bainha de ponta para combate móvel. Capacidade e pressão do gás no máximo, para se mover livremente no campo de batalha.
+4551|Bainha criada por um processo especial. O nome vem de sua cor azul marcante. Tem capacidade de gás superior.
+4552|Bainha reprojetada para os soldados da linha de frente. Criada para não ter igual em pressão do gás.
+4553|Bainha cerimonial da Polícia Militar. O formato de asa é a marca deste equipamento de ponta.
+4554|Versão modificada da Asa. Tem mais pressão de gás sem perder nada da beleza da antecessora.
+4555|Asa feita dos melhores materiais. Fornece altíssima pressão de gás sem deixar de ser linda.
+4556|Versão da Asa com o nome de uma criatura sagrada. Só alguns soldados de elite podem usar este equipamento de ponta.
+4557|Versão superior da Crista de Unicórnio. Não só o desempenho, mas também a aparência impressiona.
+4558|Versão suprema da Crista de Unicórnio. A mobilidade da pressão de gás maior impede contra-ataques inimigos.
+4559|Bainha com o nome da rosa que simboliza a Tropa Estacionária. Sua aparência é digna de qualquer soldado de elite.
+4560|Bainha especial distribuída à Tropa de Exploração.
+4561|Bainha grande, pesada e rústica. A capacidade do cilindro é esmagadora, mas não favorece o movimento.
+4562|Melhoria da primeira versão da Bainha Pesada. A estrutura mudou para comportar mais gás.
+4563|Bainha Pesada melhorada com dados de batalhas reais. É superior à segunda versão em tudo.
+4564|Bainha Pesada com materiais de alta qualidade. Sacrifica o movimento em favor da capacidade do cilindro.
+4565|Bainha Pesada com materiais da mais alta qualidade. Uma massa de ferro desajeitada, especializada na capacidade máxima do cilindro.
+4566|Bainha criada para ser fácil de usar em batalha. É bem equilibrada em tudo.
+4567|Versão melhorada do Estojo Espiritual. Mantém o equilíbrio entre capacidade e pressão do gás e é superior em tudo.
+4568|Estojo Espiritual superior. Materiais melhores aumentaram seu desempenho geral.
+4569|O Estojo Ancestral tem maior capacidade no cilindro e longevidade em batalha.
+4570|Estojo Ancestral superior. A capacidade e a pressão do gás foram ajustadas para durar o máximo.
+4571|Bainha cuja criação exige novas estratégias de batalha. Pode não ter as qualidades das outras, mas é muito silenciosa na manobra tridimensional.
+4572|Melhoria da Brisa Sombria. Permite a soldados competentes chegar perto dos Titãs sem serem detectados.
+4573|Versão melhorada do Vento Sombrio, com estrutura interna e materiais alterados. Permite se esconder nas sombras ao cruzar o campo de batalha.
+4574|Bainha especializada em movimento furtivo. Muitos soldados de elite a preferem por permitir chegar perto dos Titãs.
+4575|A bainha superior da série Sombria. Sacrifica volume de gás para incluir um silenciador da mais alta qualidade.
+4576|Bainha feita de minerais muito duros, projetada com foco na capacidade do cilindro.
+4577|Bainha feita de minerais muito duros. Os materiais e o projeto foram modificados para melhorar o desempenho geral.
+4578|Bainha feita de minerais muito duros. A estrutura mudou para melhorar a função básica.
+4579|Bainha feita de minerais muito duros. Tem ótimo desempenho nas mãos de qualquer soldado e ainda é linda por fora.
+4580|Bainha feita de minerais muito duros. Criada por artesãos habilidosos, parece uma obra de arte.
+4581|Bainha especializada em pressão do gás. Criada para soldados arruaceiros com vontade de sair quebrando tudo.
+4582|Bainha especializada em pressão do gás. Melhorada com a opinião dos soldados arruaceiros que a usaram.
+4583|Bainha melhorada, especializada em pressão do gás. A aceleração rápida permite fazer o que quiser com os Titãs.
+4584|Bainha melhorada, especializada em pressão do gás. O desempenho geral aumentou, para alegria de quem gosta de sair quebrando tudo.
+4585|Bainha superior, especializada em pressão do gás. Só soldados fortes, escolhidos a dedo, podem usar esta arma violentíssima.
+4586|Bainha especial de visual deslumbrante. A função básica é fraca, mas sua aparência chamativa anima os companheiros.
+4587|Bainha especial de visual deslumbrante. O projeto foi alterado para melhorar o desempenho geral.
+4588|Melhoria da Yakumo. Uma obra-prima que une beleza e funcionalidade no campo de batalha.

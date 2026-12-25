@@ -1,0 +1,370 @@
+8951|Devastada. Os Titãs pisotearam tudo.
+8952|Ah... Sinto muito.
+8953|É, mas parece que, por sorte, todo mundo conseguiu fugir. Só que tinha um Titã deitado em cima das ruínas da minha casa...
+8954|Ele não se mexia e, por algum motivo, parecia ter escolhido aquele lugar para descansar. Ele... lembrava um pouco a minha mãe...
+8955|Conny, você não vai falar disso de novo, vai?
+8956|Hahahaha! Sua mãe é um Titã, Conny? Uau, dessa eu não sabia!
+8957|Então por que você é tão nanico, hein?
+8958|Cala a boca, Ymir. Isso não é piada.
+8959|Espera, se a sua mãe era um Titã, então seu pai também era? Senão eles não teriam como... sabe... Teriam?
+8960|Já falei para calar a boca! Argh!
+8961|Alto demais!
+8962|Com certeza é só o jeito da Ymir de tentar animar o Conny. Afinal, brincar ajuda a manter o moral alto.
+8963|Talvez a gente devesse dormir um pouco agora.
+8964|Boa ideia. Como o Gelgar disse, esta pode ser nossa única chance de descansar.
+8965|Mas Titãs não se reproduzem assim, né?
+8966|Isto não é para ser uma aula de biologia de Titãs, tá?
+8967|É, então cala essa boca, Ymir! Sério!
+8968|Certo, acho que já chega de conversa por hoje. Agora descansem, vocês.
+8969|Argh! Estamos presos! A torre vai desabar, e todos nós vamos ser devorados! É só questão de tempo!
+8970|Droga! Não tem nada que a gente possa fazer? Droga, droga, droga!
+8971|Ainda não terminamos nossa missão, mas... Vamos ser dizimados!
+8972|Eu sei! Eu também queria revidar! Se ao menos tivéssemos armas! Pelo menos morreríamos lutando!
+8973|Christa... Isso de novo, não!
+8974|Não use a morte deles como desculpa! Eles não morreram para você ter um pretexto para se matar!
+8975|Você vive procurando um jeito de se "redimir" com um último momento heroico, não é?
+8976|Não! Eu só...
+8977|Christa... talvez você tenha esquecido, mas... Pode ser a última vez, então quero que se lembre.
+8978|Da promessa que você me fez daquela vez, depois da nevasca.
+8979|Quando a Christa e o Daz quase ficaram presos e precisaram de ajuda?
+8980|É, daquela vez. Todo mundo foi procurar vocês. Mas no fim todos voltaram bem, né?
+8981|Foi um exercício bem duro.
+8982|É... dá até saudade, né? Nossa, nunca mais quero passar por aquilo!
+8983|É mesmo hora de falar disso?
+8984|O que você sabe? Aprenda com o Reiner a perceber o clima!
+8985|Espera, o que isso quer dizer?
+8986|A gente estava na montanha, na neve, e o Daz tinha desmaiado. Eu o levei em segurança até o acampamento, lembra?
+8987|Aí você me perguntou como eu fiz. Como desci com ele daquele penhasco.
+8988|E eu disse que contaria com uma condição: que, quando eu contasse, você voltaria a usar seu nome verdadeiro.
+8989|Ymir... O que você está pensando em fazer?
+8990|(Exploradores no alto da Muralha gritam durante a retirada: "Todo o equipamento para cá!", "Sim, senhor!", "Mais algum ferido?", "Vamos depressa!" etc.)
+8991|Não há brecha? Em lugar nenhum?
+8992|Não. A Estacionária de Krolva procurou, mas não achou nada. E também não topamos com nenhum Titã.
+8993|Hum... estranho. Bom, nesse caso, é melhor ficarmos em Trost por um tempo.
+8994|Eren, precisamos conversar.
+8995|Será possível? Titãs que aprenderam a cavar túneis? Isso é ruim...
+8996|Seria quase impossível localizá-los.
+8997|Eu sou o Titã Blindado. E ele é o Titã Colossal.
+8998|Há cinco anos, rompemos a Muralha e atacamos.
+8999|Nossa missão era exterminar todo mundo. Cada pessoa dentro das Muralhas.
+9000|Eren, se você vier conosco agora para a nossa terra natal, não vamos precisar destruir as Muralhas de novo.
+9001|E então, o que me diz? Podemos evitar outra tragédia aqui.
+9002|Hã, é...
+9003|Acho que você deve estar... um pouco cansado, Reiner.
+9004|Né, Bertholdt? Os últimos dias foram duros. Está deixando todo mundo meio maluco.
+9005|Ah... Hã, é... O Reiner está exausto...
+9006|Enfim, se você fosse mesmo o Titã Blindado, decidido a destruir a humanidade, a gente nem estaria tendo esta conversa, né?
+9007|É... Acho que não... O que... deu em mim? Talvez... eu tenha mesmo perdido o juízo...
+9008|Fiquei aqui tempo demais... Cercado de idiotas por tempo demais... Três anos...
+9009|Por que eu tive que conhecer vocês? Por quê...? Por que eu tive que virar esta casca de homem que sou agora...?
+9010|Não sei mais o que é certo e o que é errado... Mas... preciso encarar as consequências dos meus atos agora...
+9011|Como guerreiro... Preciso cumprir meu dever!
+9012|...!? Armin! O que aconteceu com o Eren?
+9013|Levaram ele! E a Ymir também. O Bertholdt e o Reiner...
+9014|Armin... Por que o Eren sempre vai embora e nos deixa tão para trás assim?
+9015|Você tem razão! Ele sempre fez isso. Sempre sai correndo na frente.
+9016|Eu só quero estar com ele, só isso... Só isso...
+9017|É igualzinho a sempre, não é?
+9018|Aquele encrenqueiro faz uma loucura, e sobra para vocês tirá-lo do aperto. Certo?
+9019|...Eu vou com vocês. Isto aqui não seria a mesma coisa sem vocês três mesmo.
+9020|Mas você devia ficar aqui, Christa.
+9021|De jeito nenhum! Também levaram a Ymir! Não vou ficar aqui sentada sem fazer nada!
+9022|É... Temos que ir atrás deles. Por tantos motivos. Simplesmente temos.
+9023|Ainda não consigo acreditar.
+9024|Nem eu. O Reiner e o Bertholdt... O inimigo...?
+9025|(Eu vou matá-los!)
+9026|Eu sei. Sei exatamente o que você está sentindo agora.
+9027|Estou preocupado com o Eren e a Ymir.
+9028|Exatamente. Temos que recuperar o Eren imediatamente!
+9029|Ei, o comandante Erwin chegou!
+9030|Hange, relatório!
+9031|Eles estão indo para o outro lado da Muralha Maria. Mas é seguro supor que não têm forças para chegar tão longe.
+9032|Então imagino que... estejam indo para a pequena Floresta das Árvores Gigantes, logo adiante.
+9033|Deve ser isso mesmo. Depois daquela batalha, devem estar exaustos.
+9034|Exatamente. Então vão procurar um lugar para se esconder dos Titãs enquanto se recuperam. Até o anoitecer, quando os Titãs ficam inativos.
+9035|Ou seja, temos até o pôr do sol! Se não os alcançarmos na floresta antes disso, pode ser tarde demais!
+9036|Vocês vão dizer algum dia o que pretendem fazer com a gente?
+9037|Vocês vêm para a nossa terra natal. Sei que não vão por vontade própria, claro.
+9038|Mas esta Floresta das Árvores Gigantes, dentro da Muralha Maria, está infestada de Titãs. Se lutarmos agora, fracos como estamos, vamos todos ser devorados.
+9039|Então não temos escolha a não ser esperar aqui até o anoitecer. Quando os Titãs sossegam.
+9040|Enquanto eles estiverem ativos, estamos presos.
+9041|Então vamos só descansar, tá? Antes de começar a falar de coisas maiores.
+9042|Está de brincadeira? Se vocês querem morrer, é só dizer!
+9043|Hã? Qual é o problema, Eren? Eu disse algo que te chateou?
+9044|Vamos, Bertholdt, você deve saber de alguma coisa! Não fique aí calado! Faça alguma coisa!
+9045|...Você não é um soldado, lembra, Reiner? Nós somos guerreiros.
+9046|Tá, acho que estou começando a entender. Eu achava mesmo estranho. Por que os mesmos caras que romperam a Muralha arriscariam a vida para salvar os companheiros?
+9047|Talvez vocês tenham sido guerreiros com a missão de destruir a humanidade, mas, enquanto fingiam ser Exploradores, foram se confundindo. Não sabiam mais quem eram de verdade.
+9048|Ou talvez não tenha aguentado a culpa. No fundo, quis entrar para o exército para pagar pelos crimes. Para proteger a Muralha.
+9049|Pela cara do Bertholdt agora, eu diria que vocês nem sempre concordaram, né?
+9050|Você... Vocês são uns mentirosos! Não são nem soldados nem guerreiros.
+9051|São só assassinos. São monstros que mataram inúmeros inocentes que não fizeram absolutamente nada de errado!
+9052|É, e o que você quer desses assassinos agora, hein? Quer um pedido de desculpas? Quer que a gente reflita sobre o que fez?
+9053|Isso te deixaria satisfeito, é? Vai em frente, Eren! Grita, se isso te faz bem! Grita e berra o quanto quiser!
+9054|Não, eu sei o que tenho que fazer. Tenho que achar um jeito de dar a vocês a morte mais dolorosa e horrível possível...
+9055|Ymir... Você estava pensando em usar o Eren para fugir, né? Acha que não vai acabar bem para você se deixar que a gente te leve.
+9056|Para ser sincero, deve ser verdade. Mas, em troca da Christa, talvez a gente possa fazer algo por você.
+9057|Reiner, o que está fazendo?
+9058|A Christa é uma pessoa importante para a Ordem das Muralhas. Ela pode ser útil para nós.
+9059|Então a escolha é sua. A sua vida miserável... ou o futuro da Christa...
+9060|É um sinal de fumaça! Os Exploradores devem estar vindo!
+9061|Christa! Então ela está aqui! É a nossa chance de pegá-la!
+9062|Não seja idiota! Não dá para pegá-la agora! Sua chance de sucesso é quase nula. Espere a hora certa!
+9063|É agora ou nunca! Eu quero vê-la de novo! E, se não aproveitar agora, posso nunca mais ter a chance!
+9064|Se não me deixarem ir buscá-la agora mesmo, vão ter que lutar comigo. E isso só vai atrasar vocês.
+9065|Hmph.
+9066|(Soldados correm de um lado para o outro: "Isso é mesmo verdade?", "Espalhem a notícia, rápido!", "Verifiquem os suprimentos!")
+9067|Então, o que vai acontecer com a gente agora?
+9068|A prioridade deve ser investigar os poderes do Eren, eu acho. Mas não sei. Tudo mudou agora. Eu simplesmente não sei.
+9069|Hã... gente... Vocês também acham que tem algo acontecendo?
+9070|Acho que sim. É melhor eu ir ver o que é mais tarde.
+9071|Estou com um mau pressentimento.
+9072|É, tem uma tensão no ar. Aconteceu alguma coisa, tenho certeza.
+9073|Você! Prepare-se para o combate! JÁ!
+9074|Combate? O que aconteceu?
+9075|Há Titãs dentro da Muralha Rose de novo! Mas muitos mais desta vez!
+9076|Segundo o esquadrão de reconhecimento, uma horda de Titãs vem direto para a Muralha Sina.
+9077|E há relatos de que o mesmo Titã que vocês encontraram antes está entre eles. O Titã Bestial.
+9078|Hum, acho que isto exige a força conjunta das três tropas. Precisamos agir na defesa imediatamente.
+9079|Com certeza. Se a Muralha Sina cair, será a aniquilação total do nosso povo. Temos que evitar isso a todo custo.
+9080|Então, vamos todos ficar juntos na hora mais sombria da humanidade... Bem, as coisas estão ficando interessantes.
+9081|Muito bem, se não houver objeções... A Polícia Militar vai começar a orientar os refugiados...
+9082|A Estacionária, sob a liderança do comandante Pyxis, vai montar uma linha de defesa de emergência. A Exploração vai se juntar ao reconhecimento e vigiar de perto os movimentos dos Titãs.
+9083|Hã?!
+9084|O que foi, comandante? Parece que está há uma semana precisando ir ao banheiro.
+9085|Algo está me incomodando... O que vocês acham daquele Titã Bestial?
+9086|Li o relatório de Utgard. Parece impossível negar que ele luta com inteligência.
+9087|E, a julgar pela situação atual, é bem provável que tenha capacidades que nunca vimos em outros Titãs.
+9088|Exatamente. É um adversário extremamente perigoso. Não acredito que venha contra nós sem um plano de ataque.
+9089|Aonde quer chegar, comandante?
+9090|Levi... Preciso de um favor.
+9091|(Depois de um treino exaustivo...)
+9092|Ufa, que treino puxado hoje. Uma falha de concentração, e a gente podia mesmo ter morrido lá!
+9093|É, foi um exercício bem perigoso.
+9094|Deu tudo certo com você, [0:HERO_FRND]?
+9095|Moleza!
+9096|É, assim que se fala. Finalmente estamos um passo mais perto do nosso objetivo. Não é hora de desanimar, né?
+9097|Já estou por aqui com isso!
+9098|Ei! Vamos, não é hora de desanimar! Você não vai desistir do seu sonho por causa de um treino difícil, vai?
+9099|Aposto que os treinos vão ficar cada vez mais perigosos. Mas eu digo: que venham! Quanto antes eu virar um soldado de verdade, melhor!
+9100|Calma, Eren. É ótimo ter uma atitude positiva no treino. Mas você precisa conhecer seus limites e contar com os amigos quando for preciso.
+9101|Desiste, Mikasa! Eu não sou mais criança. Para de me tratar como se fosse!
+9102|Desculpe, Eren. Mas o fato é que, quando você se exalta, não enxerga o todo. Você sempre foi assim. Isso... me preocupa.
+9103|Já falei que não sou criança, tá? Não sou um irmãozinho que você tem que proteger.
+9104|Tá, gente, calma! Ei, Mikasa, vamos voltar juntas para o dormitório?
+9105|Vocês são muito amigos.
+9106|Hã? Bom, a gente se conhece há muito tempo, eu acho. Mas como você tirou "muito amigos" dessa conversa?
+9107|Que inveja.
+9108|Hã? Como assim?
+9109|Enfim, deixa para lá. Acho que a gente devia voltar também, né? Amanhã acordamos cedo, [0:HERO_FRND].
+9110|(Os três amigos estão conversando...)
+9111|Ah, oi, [0:HERO_FRND]! E aí? Quer bater um papo antes de comer?
+9112|A conversa parece animada.
+9113|É. A gente estava falando dos nossos sonhos para o futuro e tal. Sabe, o que a gente quer da vida.
+9114|Estou interrompendo?
+9115|Não, imagina. A gente só estava falando dos nossos sonhos para o futuro e tal.
+9116|(O sonho de Eren... Com certeza é...)
+9117|É, eu só quero virar um Explorador de verdade para acabar com os Titãs. E quero poder explorar o mundo lá fora livremente.
+9118|Bom, meu sonho é retomar nossa terra dos Titãs. Aí vamos ter mais espaço para plantar, criar gado e... hummm... gado...
+9119|Você só pensa nisso mesmo, né, Sasha? Enfim, sabem o que eu quero? Quero lutar muito bem para vingar o que aconteceu com a minha vila.
+9120|E você, [0:HERO_FRND]?
+9121|Quero derrotar o Titã Blindado!
+9122|É, achei mesmo que você ia dizer isso. E eu vou estar logo atrás! Um dia a gente consegue!
+9123|O Titã Blindado, é? Eu nunca o vi. Mas dizem que é super-resistente e superforte, né? Boa sorte com isso!
+9124|Quero ser o maior soldado da humanidade!
+9125|O quê? Sério? Haha, vai nessa, então!
+9126|Quero ser comandante da Exploração!
+9127|É, ótima ideia! Se um dia você virar comandante, arruma mais ração de carne para a gente, por favor?
+9128|Haha, comandante? Você é uma figura, sabia?
+9129|(Todos conversam por um tempo sobre seus sonhos e esperanças para o futuro.)
+9130|...Então, tem tantos pratos de carne diferentes... (Snif, snif) Ah, é! Já deve ser quase hora do jantar. Hummm, que cheiro bom!
+9131|É mesmo. Nossa, estou morrendo de fome! Vamos na frente para o refeitório. A gente se vê lá, tá?
+9132|Bom, nós dois temos sonhos nobres. Vamos nos esforçar para realizá-los!
+9133|Certo, vou comer alguma coisa!
+9134|(Você encontra Eren e os outros conversando...)
+9135|Hum, o que é importante para lutar melhor...? Por que a pergunta, Eren?
+9136|Porque eu quero exterminar os Titãs do mundo. Então preciso lutar melhor, como você e os outros superiores.
+9137|É o seu sonho, né?
+9138|Exatamente.
+9139|Você está mesmo decidido, hein?
+9140|Você também devia estar. Se quer derrotar o Titã Blindado, também vai precisar ficar mais forte.
+9141|Bom, é ótimo querer melhorar, desde que não faça nada imprudente.
+9142|É. Não esqueça que, se deixarmos você morrer, será um golpe sério na força da humanidade. Antes de tudo, devíamos nos concentrar em entender sua transformação em Titã.
+9143|Exatamente! Há tantos experimentos que quero fazer! Quantas vezes seguidas você consegue se transformar, como é sua mobilidade, e...
+9144|Hã, comandante... Está babando.
+9145|Tá, chega disso. Ninguém vai conseguir domar essa aí. Quer saber o melhor conselho que eu posso te dar?
+9146|Fortaleça os laços com seus colegas cadetes. E com os outros Exploradores.
+9147|Principalmente vocês dois. A missão que vão começar vai exigir isso. A cooperação será a chave do sucesso.
+9148|Vou fazer o meu melhor!
+9149|É, a gente vai conseguir. Sei que nós dois damos conta!
+9150|Vê se não me atrasa!
+9151|Ei, essa fala é minha!
+9152|Só vou dizer uma coisa, Eren...
+9153|É bom querer ser um soldado como eu e o resto da Exploração. Mas nós não podemos ser como você. Não podemos substituir você. ...Lembre-se disso.
+9154|Não podem me substituir? Não sei o que fazer com isso. Acho que vou só me concentrar em fazer esta missão dar certo...
+9155|Oi, [0:HERO_FRND]! Que missão dura, hein? Bem como o Levi disse.
+9156|Ainda bem que você estava ao meu lado. Muitas vezes teria sido perigoso demais por conta própria.
+9157|Te devo uma! Espero um dia ser um soldado tão bom quanto você. ...Não, melhor ainda!
+9158|(Eren parece mesmo decidido...)
+9159|Parabéns pela missão, vocês dois. Todo mundo está feliz de ver vocês de volta sãos e salvos depois de enfrentar tantos Titãs.
+9160|(Por algum motivo, Eren não parece feliz.)
+9161|Hã, está tudo bem, Eren? Aconteceu algo ruim lá? Ou você se machucou?
+9162|Ah... Não, é que... Bom, eu faço parte da equipe, mas nunca posso fazer nada nas missões.
+9163|Só tenho que ficar quieto e deixar o capitão me proteger. Não posso virar Titã. Eu quero muito lutar contra os Titãs!
+9164|Hmph, é, deve ser um saco mesmo viver protegido o tempo todo.
+9165|Você faz ideia de quantos soldados morrem para te proteger toda vez que você sai?
+9166|...! O que você quer que eu faça, hein? Não é culpa minha! Eu não posso lutar!
+9167|Não adianta discutir isso agora.
+9168|Hum... É, acho que você tem razão. Desculpa, eu não devia ter me exaltado.
+9169|Para, Jean. E você também, Eren.
+9170|Heh. Esse idiota suicida que comece a pensar no próximo passo dele!
+9171|Me ajuda aqui, Christa.
+9172|Hã? O quê? Hã, tá, calma, vocês dois!
+9173|É, tá bom.
+9174|Eren, tenho certeza de que o Jean só está dizendo isso porque se preocupa com você. Do jeito dele.
+9175|No fundo, ele sabe que você está fazendo tudo o que pode. Vou falar com ele, tá?
+9176|Então... O que você acha que eu devia fazer, [0:HERO_FRND]?
+9177|Dominar sua transformação, para começar.
+9178|É, acho que é isso que eu tenho que fazer. Vou pedir ajuda à Hange.
+9179|Não adianta ficar se afundando em dúvidas.
+9180|Acho que é verdade... Só tenho que fazer o que eu puder.
+9181|Isso você precisa descobrir por conta própria.
+9182|É, acho que sim. Desculpa, eu não devia ter perguntado. Foi um momento de fraqueza.
+9183|Preciso de resultados! Senão, todo mundo que morreu por isto terá morrido em vão.
+9184|(Parece que Eren está se cobrando demais.)
+9185|Ei, aquele não é o Eren Jaeger? O cara que vira Titã.
+9186|Então aquele monstro é o nosso trunfo, é? Como deixam ele andar solto na rua, no meio da gente? Não é perigoso?
+9187|Cala a boca! Se você irritar ele, ele pode virar Titã aqui mesmo!
+9188|Ergh...!
+9189|Putz, será que ele ouviu?
+9190|O Eren não é um monstro!
+9191|Calma aí, [0:HERO_FRND].
+9192|Ah, é? Então como você chama um humano que vira Titã?
+9193|(Encara os homens em silêncio.)
+9194|Uau, olha só esses olhos! Pelo jeito, quem anda com monstro também é monstro, é isso?
+9195|Vamos, vamos embora daqui. Esses dois são uma perda de tempo.
+9196|Então... O que eu sou para você, exatamente?
+9197|A gente é colega de turma, né?
+9198|Então você ainda confia em mim? Ainda aceita ficar do meu lado e lutar comigo?
+9199|Você não sabe o alívio que é ouvir isso. Obrigado. Estou um pouco melhor agora.
+9200|Um irmão de armas, eu acho.
+9201|...! Certo... Que, que bom ouvir isso! Obrigado.
+9202|Um amigo valioso!
+9203|...! Obrigado. Droga, por que eu estava duvidando tanto de mim? Sabe, de repente me sinto bem mais leve.
+9204|É, não importa o que os outros dizem. Só tenho que fazer o melhor que eu puder.
+9205|E, um dia desses, vou acabar com os Titãs e explorar o mundo lá fora em paz. Eu vou conseguir!
+9206|(Parece que ele nasceu de novo.)
+9207|(Onde foram parar todas as dúvidas de Eren?)
+9208|Oi, [0:HERO_FRND]! E aí?
+9209|Como você está?
+9210|É, nada mal. Escuta, tem uma coisa que eu queria falar com você...
+9211|Achou uma solução para os seus problemas?
+9212|Na verdade, é sobre isso... Queria conversar com você.
+9213|Pensei muito desde aquele dia, mas ainda não tenho a resposta.
+9214|Talvez eu não consiga mudar as coisas agora, mas, no fim, vou achar um jeito.
+9215|A verdade é que todo caminho tem obstáculos. Mas só posso dar tudo de mim e tentar seguir em frente de algum jeito. Nem que seja um pouquinho.
+9216|Um dia eu chego lá. Vamos acabar com os Titãs e reconquistar nossa liberdade! E vamos retomar nossa terra natal também, claro! 
+9217|É assim que se fala!
+9218|É! Nada vai ficar no meu caminho!
+9219|Será que a gente consegue?
+9220|Não é questão de conseguir ou não. A gente TEM que conseguir. Simples assim.
+9221|Quando você mostrou o quanto acreditava em mim, foi como se abrisse meus olhos.
+9222|Então, na verdade, foi graças a você. Te devo uma.
+9223|Eu nunca vou desistir! Quando a coisa apertar, você sempre pode contar comigo, [0:HERO_FRND].
+9224|A gente vai estar lá um pelo outro, né?
+9225|(Eren parece mesmo acreditar em mim.)
+9226|(O que Mikasa está fazendo ali sozinha?)
+9227|Ei, [0:HERO_FRND], o que está olhando?
+9228|Estava olhando para a Mikasa, né?
+9229|Mikasa...
+9230|É, foi o que pensei.
+9231|Também reparei nela ali. Mas você conhece a Mikasa. Só pensa no Eren. O Eren sempre em primeiro lugar.
+9232|Sei lá, é perigoso, né? Opa, o treino vai começar! É melhor a gente correr.
+9233|Ugh, para que aprender combate corpo a corpo para lutar contra humanos?
+9234|Vamos, Jean, para de reclamar e começa a treinar!
+9235|(Devo ter levado um tombo feio e desmaiado. Meu corpo todo dói.)
+9236|Desculpe, [0:HERO_FRND]. Parece que machuquei você.
+9237|Não se preocupe, não foi nada.
+9238|Mas está sangrando...
+9239|Acho que posso ter quebrado um osso...
+9240|Não acho que seja tão grave!
+9241|Acho que você estava com a cabeça longe do treino.
+9242|Acho que sim.
+9243|O Eren e o Jean estavam discutindo. Isso me distraiu.
+9244|Se houver algo que eu possa fazer para compensar, me diga, tá? Eu sinto muito, muito mesmo.
+9245|Parece que você já se recuperou totalmente. Há algo que eu possa fazer por você?
+9246|Não se preocupe com isso.
+9247|Mas eu quero fazer alguma coisa.
+9248|Quem sabe outra hora.
+9249|Não hesite em pedir, por favor.
+9250|Ah, não é sempre que vejo vocês dois juntos. Do que estão falando?
+9251|(Você explica a Eren e Armin.)
+9252|Ah, tá. Mas no fim não foi nada grave, né? Se [0:HERO_FRND] diz que está tudo bem, deixa para lá, Mikasa.
+9253|Mas a culpa foi minha. Eu não estava prestando atenção.
+9254|Bom, que tal isto? Tenho outra ideia para você compensar. Você pode perguntar o que quiser à Mikasa, e ela promete responder com sinceridade.
+9255|O quê? De onde saiu isso?!
+9256|Bom, se isso deixa os dois quites, por que não? Então, [0:HERO_FRND], o que quer perguntar a ela?
+9257|Talvez... suas lembranças do Distrito de Shiganshina?
+9258|Shiganshina?
+9259|Talvez... como o Eren e o Armin eram quando crianças?
+9260|O Eren e o Armin?
+9261|Não quero deixar a Mikasa sem jeito.
+9262|Eu não me importo.
+9263|Ah, é, eu tinha esquecido que você também é do Distrito de Shiganshina. Então por que não conta a [0:HERO_FRND] algo do nosso passado, Mikasa?
+9264|Talvez seja meio injusto pressioná-la assim. Que tal você contar a [0:HERO_FRND] quando se lembrar de algo relevante, Mikasa?
+9265|Certo, claro. Parece bom.
+9266|Então não suma, tá? Vou pensar em algo para contar.
+9267|Certo, agora vou compensar por ter machucado você. Pensei em umas coisas do meu passado que posso contar.
+9268|Pode me contar agora?
+9269|Claro. Mas não se anime demais. Não é nada de incrível.
+9270|Conta agora! Vai ser divertido!
+9271|Eu... não sei se dá para chamar de divertido...
+9272|Você não vai mesmo deixar isso para lá, vai?
+9273|Não. Então vamos começar...
+9274|Bom, como você sabe, o Eren, o Armin e eu somos amigos de infância. A gente sempre brincava junto.
+9275|Havia muitas outras crianças no bairro também. Crianças más, crianças boas, de todo tipo.
+9276|O Armin sempre se interessou pelo mundo lá fora, e as outras crianças zombavam dele por isso.
+9277|Sempre que isso acontecia, o Eren ia socorrê-lo. Ele vivia brigando com as outras crianças.
+9278|Quando se irritava, ele partia direto para cima. E até hoje é assim. É por isso... que tenho que estar lá para ajudá-lo.
+9279|Às vezes o Hannes... você sabe, o da Estacionária... Às vezes ele já estava bebendo à tarde, e...
+9280|E? O que aconteceu?
+9281|Bom, acho que isso não tem nada a ver com o que eu estava contando.
+9282|A gente pode terminar isto outra hora, se quiser.
+9283|Sério? Tá, se você não se importa.
+9284|Eu... nunca falei muito dessas coisas, então não sou muito boa em pôr em palavras.
+9285|Vou tentar organizar melhor as ideias para a próxima vez.
+9286|Mal posso esperar por um dia de folga. Faz séculos que não passo um tempo com a minha família.
+9287|É, com este trabalho é impossível, né?
+9288|Eles têm casa para onde voltar. Famílias esperando por eles.
+9289|E você, [0:HERO_FRND]? Volta muito para casa?
+9290|Meus pais já morreram, então...
+9291|Claro, desculpe. Pelas mãos do Titã Blindado...
+9292|Bom, eu sou do Distrito de Shiganshina, como você, então...
+9293|Claro, desculpe. Você não pode voltar para casa, né?
+9294|Tanto quanto você.
+9295|Claro, desculpe. Você está na mesma situação que o Eren e eu.
+9296|Meus pais foram mortos por ladrões. O Eren apareceu na hora certa e me salvou.
+9297|Ele quis me consolar e me deu este cachecol. Depois disso, fui morar com ele e a família dele.
+9298|Os pais do Eren me acolheram como uma filha. Senti que tinha morrido com meus pais, mas, com a família do Eren, consegui voltar a viver.
+9299|Mas então... naquele dia, há cinco anos... perdi outra família. Todos, menos o Eren.
+9300|Que horror.
+9301|Nunca mais quero pensar nisso.
+9302|Pelo menos o Eren sobreviveu.
+9303|Sim. Agradeço por isso todos os dias.
+9304|O mundo em que vivemos é cruel. Só os mais fortes sobrevivem.
+9305|Por isso não vou parar de lutar. Não vou parar de proteger o Eren. Não posso perder mais ninguém da minha família.
+9306|Desculpe, [0:HERO_FRND]. Isto foi meio deprimente, né?
+9307|Mas espero poder contar mais histórias outra hora. Vou pensar em algo menos triste, prometo!
+9308|Agora acho bem fácil falar da minha infância com você, [0:HERO_FRND].
+9309|Quer que eu conte mais alguma coisa? Ou talvez prefira me contar da sua infância.
+9310|Queria ouvir mais da sua.
+9311|Então que tal eu contar da vez em que o Eren chorou?
+9312|(Você ouve Mikasa contar uma história do passado.)
+9313|Ops, acabei de perceber que eu não devia ter contado isso. O Eren me fez jurar segredo!
+9314|Desta vez, eu podia contar uma coisa.
+9315|Tá, claro. Sou toda ouvidos.
+9316|(Você conta a Mikasa algo do seu passado.)
+9317|Obrigada por me contar.
+9318|Desde que entrei para o exército, vivo neste alojamento me preocupando com o Eren e o Armin o tempo todo.
+9319|Mas, desde que comecei a ter estas conversas com você, sinto que consigo pensar em outras coisas, para variar.
+9320|Ah, aí estão vocês! Vem aí uma expedição fora das Muralhas. Vocês vão com o esquadrão de reconhecimento.

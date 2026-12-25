@@ -1,0 +1,400 @@
+22101|É, a culpa é sua por deixar alguém roubar seu alvo.
+22102|Uau... aquilo é enorme! É todo meu!
+22103|Aquilo... é gigantesco! Vou derrubar!
+22104|Vou provar a todos que consigo lutar contra um Titã... Vamos lá!
+22105|Nem no treino suporto deixar o Eren sozinho.
+22106|Sei que não sou bom nisto, mas tenho que tentar ao máximo... Não vou desistir.
+22107|Não leve o treino na brincadeira. É um dos seus deveres de soldado.
+22108|Seus movimentos são ótimos... mas os outros vão te ofuscar.
+22109|Não posso me segurar se quiser entrar para a Polícia Militar.
+22110|O que está fazendo com esse DMT? Tente me observar e aprender alguma coisa...
+22111|Se fosse para aprender com alguém, seria com a Mikasa ou o Reiner... Hã? Qual é o seu problema?
+22112|Isto me deixa tão empolgada! É como caçar!
+22113|Sei que estamos competindo, mas ainda temos que trabalhar juntos!
+22114|Ora, seu... Fica longe da Christa e de mim!
+22115|Um pouco de competição nos faz melhorar, mas, se passar dos limites, não vamos estar prontos para uma luta de verdade...
+22116|Você pode ter ganhado antes, mas desta vez não vou perder de jeito nenhum!
+22117|O Keith vivia bravo comigo, então agora tenho que dar a volta por cima!
+22118|Não achei que o treino seria tão difícil. Vamos morrer antes do fim!
+22119|Hora de anunciar as notas parciais!
+22120|Ainda há tempo! Continuem todos!
+22121|O tempo está quase acabando!
+22122|Está quase no fim! Hora de dar tudo!
+22123|Agora vou anunciar o melhor desempenho deste treino!
+22124|A maior pontuação geral deste treino foi de... [0:HERO_FRND]!
+22125|Você é incrível!
+22126|Não deixe subir à cabeça! Quem relaxa se machuca!
+22127|Reiner Braun! Você ficou em primeiro!
+22128|Eu sabia que você conseguiria, Reiner!
+22129|Isto deve me pôr entre os melhores.
+22130|O treino de hoje acabou! Quem quiser pode continuar por conta própria!
+22131|O que é aquilo? ...Fumaça?
+22132|Por que haveria Titãs aqui? O que está acontecendo...?
+22133|Certo, hora de virar o jogo! Mas antes precisamos reabastecer!
+22134|Precisamos montar uma base, né? Minha intuição diz que ali é um bom lugar.
+22135|Parece um bom espaço aberto, então pode servir. Vamos ver!
+22136|A gente ia montar um lugar para reabastecer lâminas e gás, né?
+22137|Exatamente. É importante ter onde reabastecer em uma luta de verdade, não só no treino.
+22138|Isto é para valer... Já estamos praticamente mortos!
+22139|Se quer morrer, vá em frente. Por mim, tudo bem.
+22140|Estamos abastecidos de lâminas e gás! Agora vamos ao ponto de encontro.
+22141|Espera, só por segurança... Vamos montar outra base.
+22142|Quer dizer escolher outro lugar próximo para reabastecer?
+22143|É. Já que isto não é mais só treino... seria sensato ter uma base extra.
+22144|C-Conny, se você correr na frente de novo... eu vou... contar ao Keith...
+22145|Ugh, dá para calar a boca?!
+22146|Pronto, nossa segunda base está montada!
+22147|Agora podemos ir ao ponto de encontro!
+22148|Atrasados! Vocês são os últimos! Por que demoraram tanto?
+22149|Desculpe, senhor!
+22150|Hmph... Enfim, agora vão praticar o ataque a um Titã em grupo!
+22151|[0:HERO_FRND], você já está atrasado! Comece logo!
+22152|Quando eu der o sinal, ataquem o alvo juntos.
+22153|Todos mirem em uma parte do Titã e o derrubem!
+22154|Dê o sinal, [0:HERO_FRND].
+22155|O que estão fazendo?! Tentem de novo!
+22156|Hmph, nada mau.
+22157|Soube que ficaram sem gás e lâminas... Não achei que se recuperariam assim.
+22158|[0:HERO_FRND]... Foi você quem juntou tudo e fez acontecer.
+22159|Agora, o último treino!
+22160|Haverá vários bonecos de treino pela floresta! Encontrem e eliminem todos o mais rápido possível!
+22161|O número de pontos atingidos define a nota! Trabalhem em grupo para destruir o máximo de partes!
+22162|Os alvos são os mesmos de antes, espalhados pela floresta! Encontrem e destruam, rápido!
+22163|Só ganham pontos atacando juntos, em equipe! Outros ataques não contam!
+22164|Ei, Eren! Tente não atrapalhar seu próprio esquadrão, tá?
+22165|Mas que diabos, Jean...! Você é que está me atrapalhando!
+22166|Armin, Mina, é só isso que conseguem? Patético...
+22167|Acho que só estou atrapalhando...
+22168|Cada um tem um papel a cumprir. Afinal, é treino de esquadrão.
+22169|Armin, Mina! Isso mesmo!
+22170|Valeu, Reiner!
+22171|É, não vamos desistir!
+22172|Que fofo.
+22173|Annie, não saia atacando por conta própria!
+22174|Eu podia dizer o mesmo de você.
+22175|Este esquadrão dá medo...
+22176|A Mikasa e a Annie são boas. Se ao menos usassem suas habilidades juntas...
+22177|Pena que a Mikasa não é boa em trabalho em equipe.
+22178|Infelizmente, a Annie tem problemas com trabalho em equipe.
+22179|Er... hã, enfim, vamos continuar.
+22180|O que está fazendo, Eren?!
+22181|Hã? Foi você que acabou de errar!
+22182|Era para ser trabalho em equipe, então dá para agir mais como uma equipe? Ouviu, Bertholdt?
+22183|Hum? Ah, é.
+22184|Se controla, Jean!
+22185|Você é que não para de errar! Parece que quer morrer!
+22186|Vocês não têm jeito! Entende o que digo, Bertholdt?
+22187|Hã? Ah... é.
+22188|Uau... a gente... A gente não está indo nada mal!
+22189|Nós conseguimos!
+22190|É tudo graças a [0:HERO_FRND]... Você está acompanhando muito bem o ritmo de todos.
+22191|É como se nos movêssemos como um só!
+22192|Bom, afinal, vocês têm um gênio como eu.
+22193|Conny, você só saiu correndo e se meteu em encrenca...
+22194|Ah, não, fiquei sem gás... De novo, não!
+22195|Incrível, [0:HERO_FRND]... Você é ótimo em se sincronizar com o esquadrão.
+22196|Agora estamos indo bem mesmo!
+22197|É! A gente consegue!
+22198|Eu devia ter deixado tudo com os outros...
+22199|Agora vou anunciar as notas parciais!
+22200|Ainda há tempo! Não relaxem!
+22201|Isso! É assim que se faz!
+22202|Ainda não vencemos! Não se empolgue!
+22203|É, ouve a Sasha. Ela tem razão.
+22204|Não podemos relaxar até acabar!
+22205|Ainda tenho chance de ficar em primeiro. Vou dar tudo de mim.
+22206|Vejam como evoluí! Com certeza vou ficar no topo!
+22207|Continuem, pessoal!
+22208|Acho que não fomos tão mal, considerando as circunstâncias...
+22209|Do que está falando?! Não desista ainda!
+22210|Não é do seu feitio desistir tão fácil, Conny!
+22211|É-É, você é sempre tão otimista...
+22212|Quase no fim! Continuem se esforçando!
+22213|Hora de anunciar o melhor esquadrão!
+22214|O melhor esquadrão deste treino foi... [0:HERO_FRND], o seu!
+22215|Demais! Não teríamos conseguido sem você, [0:HERO_FRND]!
+22216|Iuhuu! Eu sabia, sou um gênio!
+22217|Conseguimos!
+22218|Deu bastante medo... mas acho que no fim deu certo...
+22219|Vocês são incríveis!
+22220|Eren Jaeger! Seu esquadrão ficou em primeiro!
+22221|Uau, Eren! Bom trabalho!
+22222|Mikasa Ackermann! Seu esquadrão ficou em primeiro!
+22223|Não acredito que perdi para a Mikasa... Que droga, mas da próxima vez não vou perder!
+22224|Reiner Braun! Seu esquadrão ficou em primeiro!
+22225|Eu sabia que o esquadrão do Reiner ia ganhar.
+22226|O treino acabou! Voltem e descansem! ...Dispensados!
+22227|Droga...! Não podemos deixar os Titãs avançarem mais na cidade!
+22228|Foi para isto que treinamos! Hora de mostrar o que aprendemos!
+22229|Temos que matar aquela coisa! Use o equipamento para dar a volta e cortar a nuca!
+22230|Primeiro, as pernas. Aí ele não consegue avançar mais!
+22231|Destrua as pernas primeiro! Aí fica mais fácil matar...!
+22232|Agora! Mire na nuca!
+22233|Cuidado! Depois de prender o gancho, você não tem muito tempo!
+22234|É a sua chance de acertar a nuca! Dê a volta e corte!
+22235|Bom trabalho...! Continue como no treino e vai matar um Titã atrás do outro!
+22236|Você está bem?! Não esqueça de cuidar dos ferimentos!
+22237|Você está em perigo! Cuide logo dos ferimentos!
+22238|São Titãs aqui! Tem que tomar mais cuidado!
+22239|Temos que contê-los!
+22240|Estão vindo um atrás do outro...! Não podemos deixar um único sobreviver!
+22241|Você está bem?! Também vou entrar na luta!
+22242|Eu também vou! Se todos lutarmos juntos, vencemos!
+22243|Nós os distraímos! Aí você aproveita para acertar a nuca, [0:HERO_FRND]!
+22244|Uau! Olhem ali...!
+22245|Olhem só [0:HERO_FRND] em ação!
+22246|Conseguimos...! Dá para fazer... A humanidade pode vencer os Titãs!
+22247|Ainda estão vindo... Isto não tem fim!
+22248|E daí? Vamos matá-los como qualquer outro Titã!
+22249|Desculpa, sei que me atrasei... mas também quero ajudar!
+22250|É, nós também vamos entrar na batalha!
+22251|Os Titãs parecem estar em guarda...! Fique de olho nos movimentos deles!
+22252|Se ficar perigoso, não tenha medo de recuar!
+22253|T-Tem algo de estranho neles...!
+22254|Aqueles Titãs... Estou com uma sensação muito estranha!
+22255|Vejam como estão agindo... Acho que vem problema por aí!
+22256|Recuar! Os Titãs nos notaram!
+22257|Este Titã é mais forte que os de antes...!
+22258|Certo! Se conseguirmos destruir as pernas, temos uma boa chance!
+22259|Cadê o Eren...? Não me diga que os Titãs o devoraram!
+22260|Ele foi atrás do Titã Colossal!
+22261|O quê?! Temos que ver se ele está bem!
+22262|Vamos, pessoal! Juntos, podemos fazer um ataque surpresa àquela coisa!
+22263|Acerte o ponto fraco...!
+22264|Nós o derrubamos...! Somos bons, né?
+22265|Agora vamos ajudar o Eren!
+22266|Espera! Vem um Titã para cá...!
+22267|É aquele forte de antes...!
+22268|Cuidado, pessoal!
+22269|Quero ir ajudar o Eren... Droga! Temos que cuidar deste Titã primeiro!
+22270|Use o DMT para ir para trás dele!
+22271|Fique de olho nele enquanto dá a volta!
+22272|Que movimentos incríveis! Você sabe exatamente o que fazer com um Titã de verdade!
+22273|Conseguimos vencê-lo...!
+22274|Vejam! O Eren... Está enfrentando o Titã Colossal sozinho! 
+22275|...Um sinal de fumaça? Está acontecendo algo ali também?!
+22276|Não acredito que aquele Titã entrou...!
+22277|Uau, [0:HERO_FRND]! Você matou mesmo aquela coisa!
+22278|Ei! Reabasteça o gás antes que acabe!
+22279|Troque as lâminas antes que percam o fio!
+22280|Reabasteça o gás antes que acabe!
+22281|Troque as lâminas antes que fiquem gastas demais!
+22282|Nosso trabalho é apoiar a guarda central... Vamos usar bem o que aprendemos!
+22283|A Ymir foi na frente fazer o reconhecimento! Tenho que ir até ela!
+22284|Viu isto? Parece que nos espera uma festa.
+22285|Os Titãs... São tantos!
+22286|Aonde foi aquela idiota, afinal?
+22287|A Ymir não está segura sozinha. Temos que achá-la...
+22288|Droga, não tenho escolha. Vou matar cada um destes Titãs.
+22289|Tenho que dar o meu melhor... Também quero mostrar que posso ser útil a todos!
+22290|Você vai ser 100 vezes mais útil que aquele idiota ali.
+22291|E de quem diabos você está falando?
+22292|Aquela fumaça... É um pedido de socorro! Vou ajudar!
+22293|Deixa para lá. Não é o nosso trabalho.
+22294|Eu vou. Não há motivo para ignorar um pedido de ajuda!
+22295|Muito obrigado.
+22296|Se acontecer algo, solte um sinal de fumaça. Eu venho ajudar.
+22297|Obrigado! Podemos usar isto para montar uma base e reabastecer.
+22298|Você está bem! Ainda bem!
+22299|Deixem a conversa para depois! Vem um Titã para cá!
+22300|Eu consigo, olhem só!
+22301|Esses eram todos os Titãs daqui. Vamos, Eren... É por ali.
+22302|Até mais! Parece que desta vez eu derrubei mais Titãs!
+22303|Ah, Eren! Por favor... tome cuidado!
+22304|Droga, estou ferrado! Alguém me ajuda!
+22305|Se não se importa, também vou lutar!
+22306|O gás está acabando... Vamos voltar e reabastecer!
+22307|Vamos, pessoal! Não dá para reabastecer com estes Titãs aqui! Me ajudem a derrubá-los!
+22308|Não quero morrer!
+22309|Por que logo hoje...? A partir de amanhã eu ia para dentro da Muralha Sina!
+22310|Vocês nos salvaram... Agora podemos recuar...
+22311|Não seja idiota! Agora temos que lutar na linha de frente!
+22312|Quieto, seu covarde chorão. Vou reabastecer rapidinho.
+22313|Droga, chegou a minha hora...? Alguém, socorro!
+22314|Você me salvou... Obrigado, cadete. Vou operar a artilharia e te dar cobertura.
+22315|Droga, estamos cercados!
+22316|São o Thomas e a Mina! Deviam estar com o Eren...
+22317|Ei, pessoal! Nosso DMT não funcionava, então tentamos recuar e, bom, vocês estão vendo...!
+22318|Obrigado! Agora podemos recuar!
+22319|Se você não tivesse vindo, com certeza estaríamos mortos. Muito obrigado.
+22320|Ugh, não aguento muito mais...!
+22321|É o nosso fim...!
+22322|Parece que estamos abastecidos! Agora vamos sair daqui!
+22323|Espera! Vem um Titã na nossa direção!
+22324|Não dá para ignorar. Temos que derrubá-lo aqui e agora.
+22325|Não se arrisque demais, [0:HERO_FRND]! Este é mais forte que um Titã comum!
+22326|Isso não foi nada. Vamos recuar logo.
+22327|Mas o que...? Isso veio de onde o Eren e os outros foram! Rápido!
+22328|Uau... Este parece forte...!
+22329|Achei que a vanguarda tivesse sido destruída... mas estão na retaguarda. Ainda estão evacuando civis?
+22330|...Parece que sim.
+22331|Temos que ajudar a guarda central e tentar deter estes Titãs!
+22332|Um Titã se aproxima daquele esquadrão da guarda central... Devíamos ajudar.
+22333|Estamos indo!
+22334|Ajudou muito, cadete!
+22335|Conseguimos!
+22336|Aqui está tudo bem! Vá ajudar os outros!
+22337|A maioria dos veteranos foi morta...?!
+22338|...Parece que sim.
+22339|...Estou pronto para dar apoio.
+22340|O-Obrigado! Muito mesmo!
+22341|Você parece pronta para lutar, Annie!
+22342|...De fato.
+22343|Agora e-estamos a salvo, né...? Por favor, vá ajudar os outros.
+22344|Espero que os outros não estejam sofrendo muito...
+22345|Tenha mais fé nos seus companheiros, Bertholdt.
+22346|Certo... Estamos aqui para dar apoio.
+22347|São tantos... Não têm fim.
+22348|De algum jeito vamos conseguir!
+22349|Você ajudou muito, cadete!
+22350|Como vai a evacuação dos civis? Pode ver como está a retaguarda?
+22351|Nós cuidamos de tudo aqui. Contamos com você, [0:HERO_FRND]!
+22352|Um pedido de socorro...?
+22353|Não podemos deixar os Titãs avançarem mais...! Alguém nos dê apoio!
+22354|Obrigado, te devo uma!
+22355|Pode usar isto, se quiser.
+22356|A guarda central não conseguiu contê-los...?!
+22357|Ainda não terminaram de evacuar. Protejam as pessoas daquele Anormal!
+22358|Você é um cadete da guarda central? Nos ajude a proteger os civis!
+22359|Vamos cuidar de tudo aqui e depois ir até o Eren...
+22360|Brilhante, Ackermann. Eu sabia que você daria conta.
+22361|AAAAHHHH!
+22362|Isso é mau! Precisamos de ajuda, rápido!
+22363|O que está acontecendo aí na frente? Andem logo!
+22364|Ainda precisamos de mais tempo para evacuar todos...!
+22365|Droga, esta evacuação está demorando demais!
+22366|Não tem jeito! Vou morrer!
+22367|Calma! Vamos proteger vocês, prometo!
+22368|Terminamos de evacuar os civis... Agora nós também devemos recuar! Subam a Muralha!
+22369|Vou ajudar a vanguarda a escapar!
+22370|Hã? Ackermann! Atrás dela, cadete!
+22371|Eu... tenho um lugar neste mundo que chamo de lar.
+22372|Eren... Consigo fazer qualquer coisa se você estiver comigo.
+22373|Temos que entrar lá antes que destruam o quartel-general!
+22374|Não seria melhor juntar todos e derrubar os Titãs da área primeiro?
+22375|Boa ideia... Vou procurar outros que ainda não fugiram e pedir ajuda!
+22376|Acham que vou morrer aqui?!
+22377|Desde quando você tem tanta vontade de lutar, Jean?
+22378|Quieto! Vou entrar no quartel-general nem que seja a última coisa que eu faça!
+22379|O Jean é mesmo corajoso...
+22380|A vida ou a morte se decide em um piscar de olhos... Não temos escolha a não ser lutar!
+22381|Temos que dar um jeito nesses Titãs em volta do quartel-general!
+22382|É o nosso fim...!
+22383|Hora de pôr em prática o plano para entrar no quartel-general! Por favor, me deem apoio!
+22384|E-Entendido...! Toma, use isto!
+22385|Obrigado! Com isto, talvez dê para derrubar os Titãs da área!
+22386|Temos que derrubar os Titãs em volta do quartel-general...!
+22387|O tempo de vocês acabou, desgraçados!
+22388|Vou entrar no quartel-general! Me deem cobertura!
+22389|...Entendido! Toma, leve isto também!
+22390|Obrigado! Isto deve ajudar com os Titãs em volta do quartel-general!
+22391|Temos que lutar se quisermos vencer...
+22392|É o fim...?
+22393|Temos um plano para entrar no quartel-general e precisamos da sua ajuda.
+22394|O quê...? Tá, vou fazer o que puder. Toma, use isto também.
+22395|Obrigado... Agora talvez dê para derrotar todos os Titãs em volta do quartel-general.
+22396|Acho que vamos conseguir entrar no quartel-general, né...?
+22397|Aquele Titã... Está mirando em nós! Temos que matá-lo!
+22398|Agora! Todos para dentro do quartel-general!
+22399|Droga, estão destruindo o quartel-general!
+22400|O quartel-general não aguenta muito mais! Temos que acabar logo com estes Titãs!
+22401|Destruíram o quartel-general... Como isto pôde acontecer...?
+22402|Civis sob ataque! Precisamos nos concentrar em protegê-los!
+22403|Não podemos deixar que machuquem mais civis! Protejam-nos a todo custo!
+22404|Não acredito... A evacuação fracassou...
+22405|Estou com um mau pressentimento sobre aquele Titã...!
+22406|Aquele Titã destruiria o quartel-general se quisesse!
+22407|Conseguimos! Agora, rápido!
+22408|É... Não parece ter interesse em nós. Só mata os primeiros Titãs que vê.
+22409|Temos que eliminar todos os Titãs em volta do quartel-general para abrir caminho.
+22410|Achei que estávamos condenados, mas começo a ver um fio de esperança...
+22411|Por pior que fique, sempre há um jeito se não desistirmos!
+22412|Foi graças ao Jean que todos se reuniram no quartel-general. Ele é um líder nato.
+22413|Não cheguem perto daquele Titã! Não quero que venha atrás de nós! 
+22414|Aquele Titã ataca outros Titãs! Se o matarmos, só vamos piorar as coisas!
+22415|Assim fica um pouco mais seguro em volta do quartel-general..
+22416|Aquele Titã é incrível... É quase como se estivesse com raiva...
+22417|É a nossa chance, pessoal! Depois de reabastecer, recuem para a Muralha!
+22418|O que será que há com aquele Titã...?
+22419|Deve ser um Anormal, né? Isso explicaria...
+22420|Meu gás e minhas lâminas estão prontos. Nenhum Titã vai me parar tão fácil...!
+22421|Reabasteci! Agora estou pronto para derrubar um Titã ou dois...!
+22422|Eu sabia que não ia dar certo! Alguém, socorrooo!
+22423|Até gênios falham às vezes...! Alguém, por favor, socorrooo!
+22424|Daqui em diante devemos ficar bem...!
+22425|Chegamos à Muralha... Estamos a salvo.
+22426|Vou ajudar a guiar os outros! Vá ver o quartel-general!
+22427|Parece que o Eren não vai conseguir se mexer tão cedo. Temos que derrubar este Titã sem ele!
+22428|Simplesmente não acredito... que aquele Titã era mesmo o Eren!
+22429|O Eren vai sobreviver, né...?
+22430|O que raios está acontecendo aqui...?!
+22431|Bom... acho que ninguém tem uma boa explicação...
+22432|Droga, quando o Eren vai acordar?
+22433|Ele não vai recobrar a consciência por um tempo. Temos que protegê-lo...
+22434|Agora devemos conseguir carregar o Eren até a Muralha. Mas o que aconteceu com ele, afinal...?
+22435|Quero montar uma base para reforçar a defesa do quartel-general! Alguém pode ajudar?
+22436|Deixa com a gente!
+22437|Espera! Eu vou!
+22438|A base está pronta! A evacuação não deve ser problema agora.
+22439|Ótimo! Vou avisar os outros!
+22440|Ugh... M-Mãe...!
+22441|Pobre soldado... Não havia nada que pudéssemos fazer...
+22442|Perdoe-nos...!
+22443|Alguém pode perseguir aquele Titã?! Montamos uma base perto do quartel-general para ajudar a detê-los!
+22444|Entendido! Deixa comigo!
+22445|Acho que vai precisar da minha ajuda...
+22446|Obrigado! A base foi montada sem problemas!
+22447|Isto vai facilitar muito a evacuação.
+22448|Espero que isto facilite a evacuação...
+22449|Mas... n-não quero... morrer...
+22450|Lamento não termos podido te ajudar...
+22451|Perdoe-nos... por não ajudar.
+22452|AAAGHHHH! Alguém venha rápido!
+22453|Ela vai ser devorada...!
+22454|Ugh, foi horrível... Chega, vou recuar! Obrigada, pessoal!
+22455|Ei, não pode sair correndo sozinha! Vou garantir que fique bem!
+22456|Não aguento... mais...
+22457|Que inferno... Quantas pessoas morreram hoje...?
+22458|Ulp... Me pegaram...!
+22459|Ah, não, estão atacando ele!
+22460|Desculpa por isso...
+22461|Sem problema...
+22462|Então... finalmente acabou...
+22463|Eu... não consegui ajudá-lo.
+22464|Um sinal de fumaça...? Estou com um mau pressentimento... É melhor eu ver.
+22465|Eren...?! Meu Deus...
+22466|Mikasa! Mas... como pode ser...?
+22467|Armin... agh!
+22468|É hora de retomar Trost!
+22469|Temos que manter os Titãs longe do Eren! Atraiam todos para a Muralha e destruam!
+22470|Prometi ao Eren... que não morreria aqui.
+22471|Se os atrairmos para a Muralha, podemos explodi-los com a artilharia de lá.
+22472|Caprichem no apoio da artilharia para garantir o sucesso da missão!
+22473|A humanidade nunca venceu os Titãs desde que surgiram.
+22474|Conforme os Titãs avançavam, a humanidade teve que recuar e perder território várias vezes.
+22475|Mas o sucesso desta missão será a primeira vez que os humanos retomam território perdido para os Titãs.
+22476|Talvez seja até a primeira vez que a humanidade sai vitoriosa contra os Titãs em qualquer sentido.
+22477|Até agora, a humanidade só sofreu ataques. Um mero pontinho diante de tudo.
+22478|Mas este primeiro passo será um grande passo para a raça humana!
+22479|AHH...!
+22480|Um Titã... Por favor, me salva!
+22481|Você me s-salvou...!
+22482|Desculpa, Daz, mas temos que voltar ao trabalho! Vamos, de volta à luta!
+22483|Isso deve reduzir um pouco o número de Titãs.
+22484|Ergh... agora não!
+22485|O que o Jean está fazendo...? Não me diga que o DMT dele pifou!
+22486|Fiz uns reparos no meu equipamento. Deve funcionar por enquanto!
+22487|Que bom... mas notou que estamos cercados de Titãs?
+22488|É você, Armin? E um dos seus colegas? Aqui não é seguro... Vão para a Muralha!
+22489|Não sou mais como antes... Agora eu consigo lutar!
+22490|Muito obrigado! Achei que fosse o meu fim...
+22491|Todos estão bem... Ainda bem!
+22492|Vou voltar às minhas tarefas! Não vão morrer, hein!
+22493|Certo, atraímos a maioria dos Titãs para a beira da Muralha!
+22494|O resto é com você, Eren!
+22495|Eren, Mikasa... O que aconteceu?!
+22496|O que ele está fazendo agora?! É melhor irmos ajudar.
+22497|Aguenta firme, Eren! Você quer tapar o buraco com aquela rocha, né?
+22498|O que está fazendo, Eren?!
+22499|Droga, olhem os Titãs se juntando em volta do Eren...! Derrubem todos!
+22500|O Eren... Está nos atacando também...?!

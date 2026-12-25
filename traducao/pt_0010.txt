@@ -1,0 +1,529 @@
+3354|Obtenha os suprimentos de todas as [g]bases[/]!
+3355|Derrote pelo menos [g]%d[/] [r]Titãs[/] com armas de fogo!
+3356|Reduza a saúde do [r]Titã Blindado[/] a [g][1:NUMBER][/]%% ou menos em até [g][0:NUMBER][/] minutos!
+3357|Destrua pelo menos [g]%d[/] partes do corpo do [r]Titã Blindado[/]!
+3358|Reduza a saúde de [r]Eren[/] a [g][1:NUMBER][/] em até [g][0:NUMBER][/] minutos!
+3359|Mantenha a saúde de [b]Zeke[/] e do [b]Titã Quadrúpede[/] acima de [g]%d[/]!
+3360|Derrube pelo menos [g]%d[/] membros do [r]Esquadrão de Controle Antipessoal[/] com lâminas!
+3361|Derrote pelo menos [g]%d[/] [r]PMs[/] com lâminas!
+3633|Reiner é encurralado pelos Exploradores do 104º, liderados sem trégua por Mikasa. Ele acaba capturado, mas consegue escapar de novo graças a Zeke e ao Titã quadrúpede. Longe da zona de combate, Reiner e os outros seguem para o sul, além da Muralha Maria, abrindo caminho entre os Titãs até chegar ao oceano. Lá, encontram um navio enviado para levá-los à terra natal e finalmente conseguem voltar a Marley.
+3634|Uma Chuva Repentina
+3635|A Salvação da Deusa
+3636|Um Rato Encurralado
+3637|Missão de Pesquisa Biológica
+3638|Branco Total
+3639|Prova de Perícia
+3640|Desânimo e a Torre Inclinada
+3641|Alvo Singular
+3642|Campeonato de QI de Ataque
+3643|Um Titã que Vale por Mil
+3644|Demonstração de Habilidade
+3645|Segunda Vitória
+3646|A Tropa de Exploração faz uma expedição além da Muralha para construir bases. Acabe com os Titãs e garanta uma rota de suprimentos!
+3647|Titãs surgiram de repente em uma cidade dentro da Muralha! Salve a nobreza e ganhe sua recompensa!
+3648|Coopere com seus aliados para eliminar 100 Titãs pequenos! O rato encurralado está pronto para atacar!
+3649|Titãs não identificados foram encontrados nas planícies! Capture-os ou elimine-os em nome da pesquisa!
+3650|Líderes das tropas e nobres estão perdidos na neve?! Encontre e resgate todos para ganhar sua recompensa!
+3651|Com uma nova confiança para enfrentar Titãs, os novos cadetes tentam eliminar mais Titãs que seus superiores da Tropa de Exploração.
+3652|O Esquadrão de Recuperação de Materiais teme as hordas de Titãs no velho castelo. Afaste esse medo com a calejada Tropa de Exploração!
+3653|Um mercador promete pagar bem pelo seu trabalho! Elimine os alvos e receba sua recompensa!
+3654|Várias perguntas sobre Attack on Titan! Tente acertar todas!
+3655|Se a base de mineração cair, menos materiais serão obtidos! Trabalhe com os cadetes para protegê-la!
+3656|Um teste de habilidade entre as tropas está em andamento! Impressione e ganhe mais fundos!
+3657|Após a invasão dos Titãs, a humanidade está à beira da derrota. Use a força combinada de todas as tropas para conquistar uma vitória decisiva!
+3658|A Tropa de Exploração está na chuva em busca de locais para bases. Acabe com os Titãs e garanta uma rota de suprimentos! (Episódio Bônus)
+3659|Ao receber relatos de Titãs no interior, o 104º Corpo de Cadetes corre para o local. Coopere para evacuar a nobreza! (Episódio Bônus)
+3660|Incontáveis Titãs caíram sobre Armin e os cadetes restantes! Se recuar agora, você não poderá provar seu valor! (Episódio Bônus)
+3661|Com permissão para uma expedição, Hange começou a juntar materiais para desenvolver equipamento e a fazer pesquisa biológica de Titãs fora das Muralhas! (Episódio Bônus)
+3662|Relatos dizem que líderes das tropas e nobres estão perdidos na neve. Participe da busca e resgate todos! (Episódio Bônus)
+3663|Inúmeros Titãs invadiram os arredores da cidade velha! Derrube-os e consiga o maior número de abates! (Episódio Bônus)
+3664|A Tropa de Exploração chegou a um velho castelo que guardaria projetos de equipamento. Defenda o castelo do ataque dos Titãs e recupere os projetos! (Episódio Bônus)
+3665|Um mercador pede aos velhos amigos de tropa que o ajudem a vingar sua família. Os soldados veteranos aceitam a tarefa e vão acertar as contas! (Episódio Bônus)
+3666|Teste seus conhecimentos sobre Attack on Titan com estas perguntas! Acerte o máximo que puder e veja como anda sua memória! (Episódio Bônus)
+3667|Titãs caíram sobre os cadetes que escoltam uma expedição de mineração além das Muralhas! Ajude os cadetes a enfrentar esses inimigos! (Episódio Bônus)
+3668|Uma demonstração exibirá a habilidade de cada tropa em eliminar Titãs. Represente a sua e busque uma ótima avaliação! (Episódio Bônus)
+3669|Incontáveis Titãs já se infiltraram no interior e, se passarem, será o fim da humanidade. Dê tudo de si para conquistar a segunda vitória da humanidade! (Episódio Bônus)
+3670|Construir [g]%d[/] bases.
+3671|Eliminar todos os [r]Anormais[/] que vão para a floresta.
+3672|Repelir o [r]Titã Bizarro[/] [g]%d[/] vezes.
+3673|Eliminar [g]%d[/] ou mais [r]Titãs[/] em até [g]%d[/] minutos.
+3674|=
+3675|Capturar [g]%d[/] ou mais [r]Titãs[/].
+3676|Resgatar [g]%d[/] ou mais [b]pessoas perdidas[/].
+3677|Obter o dobro da pontuação de abates de quem está em [g]%d[/]º lugar.
+3678|Manter a durabilidade da [b]base do velho castelo[/] acima de [g]%d[/].
+3679|Encontrar sozinho todos os [r]Titãs que parecem ser os alvos[/]
+3680|Concluir [g]%d[/] missões em até [g]%d[/] minutos
+3681|Manter mais de [g]%d[/] [b]bases de mineração[/] no campo de batalha
+3682|Obter [g]%d[/] ou mais pontos.
+3683|Eliminar o [r]Titã Bizarro[/] em até [g]%d[/] minutos.
+3684|Montar uma [g]base[/].
+3685|Encontrar [0:CHARA_G] e os outros.
+3686|Eliminar ou capturar os [r]Titãs[/].
+3687|Destruição da [b]base do velho castelo[/] ou aniquilação de [0:CHARA_G].
+3688|Encontrar e eliminar os [r]Titãs-alvo[/]
+3689|Terminar todas as perguntas.
+3690|Fracassar em [g]2[/] missões.
+3691|Eliminar os [r]Titãs[/] antes que o tempo acabe.
+3692|Levar [0:CHARA_G] ao [g]portão interno[/].
+3693|Traje de Ano-Novo
+3694|Traje de Festival
+3695|Traje de Halloween
+3696|Traje de Natal
+3697|Traje de Attack on Titan: Junior High
+3698|Traje Lawson Edição Limitada
+3699|Traje de Bad Boy
+3700|Traje de Vestido Chinês
+3701|Traje de Jaqueta de Couro
+3702|Traje Infantil
+3703|Traje de Palhaço
+3704|Traje de Kung Fu
+3705|Traje Gótico Fofo
+3706|Traje de Líder de Torcida
+3707|Traje de Futebol Americano
+3708|Traje de Pijama
+3709|Traje de Motociclista
+3710|Traje de Pirata
+3711|Traje de Cientista
+3712|Traje de Cavaleiro
+3713|Traje de Ninja
+3714|Traje de Empregada
+3715|Traje Esportivo
+3716|Traje de Ídolo Pop
+3717|Traje de Sacerdotisa
+3718|Traje de Detetive
+3719|Traje Lawson
+3720|Saudação Militar
+3721|Cumprimentar
+3722|Alegria
+3723|Boa!
+3724|Agradecer
+3725|Gabar-se
+3726|Pedir Desculpas
+3727|Tudo Certo
+3728|Relaxar
+3729|Treino 1
+3730|Treino 2
+3731|Postura de Annie
+3732|Postura de Sasha
+3733|Postura de Conny
+3734|Disciplina
+3735|Bênção Sagrada
+3736|Contorcer-se
+3737|Raiva
+3738|Feliz
+3739|Rir
+3740|Acenar
+3741|Apontar
+3742|Pensar
+3743|Desanimar
+3744|Sentar
+3745|Oração da Ordem
+3746|Linguagem Corporal do Sono
+3747|Sinal de Fumaça
+3748|Virar Titã?
+3749|Provocar
+3750|Fazer Reconhecimento
+3751|Arremessar Escombros
+3752|Intimidar
+3753|Tentar Revidar
+3754|Bancar o Metido
+3755|Discutir
+3756|Cair de Joelhos
+3757|Concordar com a Cabeça
+3758|Negar com a Cabeça
+3759|Fingir Surpresa
+3760|Provisões de Campanha Variadas
+3761|Pão Velho
+3762|Pão Fresco
+3763|Carne Seca
+3764|Carne Marmorizada
+3765|Omelete com Arroz
+3766|Chá Preto
+3767|Chá de Alta Qualidade
+3768|Bebida Barata
+3769|Bebida Cara
+3770|Água do Extremo Norte
+3771|Manual Antititã, Parte 1
+3772|Manual Antititã, Parte 2
+3773|Manual do Soldado
+3774|História das Muralhas
+3775|Aula de Engenharia de Armas
+3776|Mapa Turístico do Interior
+3777|O Titã Faminto
+3778|Onde Mora a Mamãe
+3779|Vaso Estranho
+3780|Quadro Estranho
+3781|Objeto de Arte Estranho
+3782|Pena de Escrever
+3783|Caderno de Desenho
+3784|Pano de Chão
+3785|Pano de Chão Definitivo
+3786|Pomada para Cabelo
+3787|Arsenal do Caçador
+3788|Barra de Ouro
+3789|Escova de Cavalo
+3790|Jogo de Xadrez
+3791|Buquê de Rosas
+3792|Erva Calmante
+3793|Roupa de Cama Elegante
+3794|Anel de Prata
+3795|Colar de Ouro
+3796|Pedra Preciosa
+3797|Prendedor de Cabelo
+3798|Casaco Grosso
+3799|Luvas de Couro
+3800|Equipamento de Treino
+3801|Uniforme Camuflado
+3802|Kit de Emergência
+3803|Kit de Bambu de Ferro
+3804|Réplica Perfeita de Lâmina
+3805|Jornal Especial
+3806|Medalha da Tropa
+3807|Fóssil Estranho
+3808|Boneco de Titã
+3809|Preciosos mantimentos para expedições fora das Muralhas. Não são lá muito saborosos.
+3810|Pão que ficou tanto tempo endurecendo que virou praticamente uma arma. Sabor e textura deixam a desejar.
+3811|Pão fofinho, recém-saído do forno. Tem gosto de felicidade.
+3812|Carne seca para não estragar. Não é tão boa quanto a fresca, mas dentro das Muralhas é só o que se conhece.
+3813|Carne marmorizada da mais alta qualidade. Um luxo que a maioria só pode sonhar em provar.
+3814|Prato de ovos popular entre o povo. Muitos dizem que lembra o gosto de casa.
+3815|Folhas de chá preto. Um tanto chique para a pessoa comum, mas muitos preferem.
+3816|Chá preto perfumado, feito por métodos tradicionais. Muito apreciado pela nobreza.
+3817|Uma bebida muito boa pelo preço. Alivia o cansaço e o medo diários que vêm com a batalha.
+3818|Bebida que até os aristocratas têm dificuldade de achar. Vale um bom dinheiro entre quem bebe com frequência.
+3819|Parece água comum, mas, depois de um gole, você nunca mais vai querer água de poço.
+3820|Livro com os fundamentos da luta contra Titãs. Pode ou não ser preciso.
+3821|Manual que explica a conduta correta de um soldado. Todo recruta é obrigado a decorar.
+3822|Conta a história da humanidade nas Muralhas e sua luta contra os Titãs. Leitura difícil.
+3823|O conhecimento reunido dos criadores de armas que lutaram contra os Titãs ao lado dos soldados.
+3824|Mapa dos pontos turísticos populares dentro das Muralhas, como a Floresta das Árvores Gigantes e o comércio local.
+3825|Livro ilustrado que ensina às crianças o perigo dos Titãs. Notável pela simplicidade.
+3826|Esta história comovente do amor de uma mãe pelo filho se baseia na infância do autor. Tenha lenços à mão.
+3827|Vaso de formato estranho, quase incompreensível. Será que é arte?
+3828|Pintura tão abstrata que nem dá para saber o tema. Talvez a arte seja isso hoje em dia.
+3829|Objeto de arte que representa... alguma coisa? É indecifrável, e talvez essa seja a ideia.
+3830|Caneta feita de pena de pássaro. Essencial para redigir documentos.
+3831|Bloco cheio de folhas de desenho. Essencial para registrar resultados de experimentos.
+3832|Pano de chão feito de um pedaço de tecido velho.
+3833|Pano de chão feito com capricho. Materiais finos e bom acabamento para remover a sujeira em uma só passada.
+3834|Rapazes não podem andar descabelados! Isto aqui doma qualquer mecha.
+3835|Conjunto de caça com arco e flecha, armadilhas e mais. Tudo o que é preciso para ser caçador.
+3836|O dinheiro compra quase tudo de que você precisa: mercadorias, confiança e, em casos raros, amor.
+3837|Escova para cuidar de cavalos. Remove a sujeira e deixa o pelo brilhante.
+3838|Tabuleiro de xadrez completo, com peças ricas em detalhes.
+3839|Buquê de rosas de um vermelho vivo que faria quase qualquer mulher suspirar.
+3840|Erva natural com propriedades relaxantes. Só o cheiro já acalma os mais nervosos.
+3841|Roupa de cama feita dos melhores materiais. Extremamente confortável e aconchegante.
+3842|Anel simples para homens e mulheres. É um presente bem popular.
+3843|Colar de ouro radiante, de acabamento impecável, mas tão extravagante que poucos o usariam.
+3844|Uma gema linda e cintilante. Deve valer um alto preço no mercado.
+3845|Enfeite que também prende cabelos compridos. Muito útil para as soldadas.
+3846|Casaco com capuz de cores discretas. Combina com quase tudo.
+3847|Luvas de couro elegantes, um presente perfeito para homens.
+3848|Equipamento para aumentar a força e o condicionamento. Ideal para soldados.
+3849|Uniforme camuflado criado para missões secretas. Perfeito para não ser notado.
+3850|Conjunto de instrumentos para primeiros socorros e triagem.
+3851|Kit para cultivar Bambu de Ferro com facilidade. Ele é essencial para fabricar o DMT e também um enfeite de classe.
+3852|Réplica da lâmina de última geração. Bem brilhante para uma réplica.
+3853|Raro artigo de jornal sobre a Tropa de Exploração, tantas vezes ignorada.
+3854|Medalha dada aos soldados como símbolo de seus serviços notáveis.
+3855|Fóssil de uma forma de vida não identificada, que merece mais pesquisa.
+3856|Um boneco de Titã perturbadoramente adorável. Não é para criança brincar, mas alguém pode gostar.
+3857|Semana Intensiva de Limpeza
+3858|Semana Intensiva de Treino
+3859|Semana Intensiva de Inspeção de Equipamento
+3860|Arrecadação de Fundos
+3861|Rações de Emergência
+3862|Folga da Tropa
+3863|Promoção na Loja da Tropa
+3864|Treino Secreto
+3865|Promoção da Pesquisa de Titãs
+3866|Preparar Suprimentos de Batalha
+3867|Semana de Convívio com Animais
+3868|Reconhecimento e Disciplina
+3869|Análise de Relatórios de Batalha
+3870|Construção de Bases Melhorada
+3871|Técnicas de Negociação com Mercadores
+3872|Formar Esquadrão de Recuperação de Materiais
+3873|Formar Esquadrão de Mineração
+3874|Formar Esquadrão de Captura de Titãs
+3875|Preparação para a Batalha
+3876|Promova a saúde mental limpando a base. Fica mais fácil aumentar a amizade e a popularidade.
+3877|Faça um treino intensivo para melhorar a capacidade dos soldados. Aumenta a EXP obtida.
+3878|Inspecione o equipamento a fundo para melhorar o desempenho nas missões. Reduz o gás e as lâminas gastos.
+3879|Arrecade fundos para a tropa apelando aos soldados. Aumenta os fundos obtidos nas missões.
+3880|Forneça comida a soldados e cidadãos. Eleva o moral e melhora bastante o desempenho dos soldados aliados.
+3881|Incentive os soldados a descansar para elevar o moral. Melhora um pouco o desempenho dos soldados aliados.
+3882|Faça uma promoção especial na Loja da Tropa. Reduz os preços.
+3883|Aprenda a esconder os rastros para não ser detectado pelos Titãs. Fica mais difícil atrair a atenção deles.
+3884|Divulgue informações científicas sobre os Titãs entre os soldados. Fica mais fácil pesquisar Titãs.
+3885|Forneça materiais com antecedência e leve mais à batalha. Aumenta os itens que podem ser levados nas missões.
+3886|Interaja com os animais para aprender a lidar com eles. Melhora as capacidades do cavalo de guerra.
+3887|Reconheça os feitos dos soldados em batalha e puna quem não tem nenhum. As recompensas variam muito conforme o desempenho.
+3888|Analise a fundo os relatórios das missões e devolva-os aos soldados. Aumenta a experiência obtida nas missões.
+3889|Melhore a técnica de construção dos soldados para erguer bases mais resistentes. Aumenta a durabilidade das bases.
+3890|Aprenda a negociar com o chefe da Associação de Mercadores para melhorar a arrecadação de fundos. Aumenta o valor dos itens que você possui.
+3891|Faça uma oração à Muralha. Quem sabe algo de bom aconteça...?
+3892|Forme uma unidade especializada em recuperar materiais. Aumenta os materiais obtidos nas missões.
+3893|Forme uma unidade especializada em escavação. Permite minerar materiais automaticamente.
+3894|Forme uma unidade especializada em capturar Titãs. Permite capturar Titãs automaticamente.
+3895|Faça todo o possível para se preparar para a próxima batalha. Melhora as capacidades de todos os soldados.
+3896|Base que pode atacar Titãs
+3897|Base para repor suprimentos
+3898|Base que coleta materiais
+3899|Base para fins especiais
+3900|Praça Norte
+3901|Praça Sul
+3902|Escritório dos Soldados
+3903|Quarto
+3904|Refeitório
+3905|Oficina
+3906|Depósito
+3907|Sala de Estratégia
+3908|Sala de Reunião dos Oficiais
+3909|Sala do Comandante
+3910|Escritório
+3911|Interior do Refeitório
+3912|Interior do Antigo Quartel-General
+3913|Praça Central
+3914|Rua Principal
+3915|Beco
+3916|Residência Particular
+3917|Loja Grande
+3918|Salão de Assembleias
+3919|Instalações da Tropa Estacionária
+3920|Escritório da Tropa Estacionária
+3921|Loja do Beco
+3922|Instalações da Ordem da Muralha
+3923|Loja
+3924|Redação do Jornal
+3925|Instalações da Polícia Militar
+3926|Escritório da Polícia Militar
+3927|Saguão Online
+3928|Saída do Saguão Online
+3929|Experimento de Compreensão Mútua
+3930|Experimento de Dor
+3942|Treino de Manobra Tridimensional
+3943|Treino de Combate Corpo a Corpo
+3944|Aula Teórica
+3945|Treino das técnicas indispensáveis para enfrentar Titãs.
+3946|Treino de combate corpo a corpo e imobilização contra um oponente humano.
+3947|Ensino de tecnologia e de ciência relacionada aos Titãs.
+3948|Fragmento de Bambu de Ferro
+3949|Bambu de Ferro Grau B
+3950|Bambu de Ferro Grau A
+3951|Bambu de Ferro Grau S
+3952|Sucata de Ferro
+3953|Aço Grau B
+3954|Aço Grau A
+3955|Aço Grau S
+3956|Aço Ultraduro Grau B
+3957|Aço Ultraduro Grau A
+3958|Aço Ultraduro Grau S
+3959|Fragmento de Pedra Explosiva de Gelo
+3960|Pedra Explosiva de Gelo Grau B
+3961|Pedra Explosiva de Gelo Grau A
+3962|Pedra Explosiva de Gelo Grau S
+3963|Metal Raro de Baixa Qualidade
+3964|Metal Raro
+3965|Metal Raro de Alta Qualidade
+3966|Metal Raro de Altíssima Qualidade
+3967|Aço Superdurável (Protótipo)
+3968|Aço Superdurável
+3969|Novo Aço Superdurável
+3970|Aço Leve (Protótipo)
+3971|Aço Leve
+3972|Novo Aço Leve
+3973|Aço-gema
+3974|Aço-gema Superior
+3975|Ferro Meteórico
+3976|Madeira
+3977|Madeira de Alta Qualidade
+3978|Cerne de Árvore Gigante
+3979|Couro
+3980|Couro de Alta Qualidade
+3981|Couro Personalizado
+3982|Cilindro de Alta Pressão (Protótipo)
+3983|Cilindro de Alta Pressão
+3984|Cilindro de Altíssima Pressão
+3985|Cilindro Grande (Protótipo)
+3986|Cilindro Grande
+3987|Cilindro Extragrande
+3988|Cabo Rígido (Protótipo)
+3989|Cabo Rígido
+3990|Cabo Super-rígido
+3991|Cabo Leve (Protótipo)
+3992|Cabo Leve
+3993|Cabo Extraleve
+3994|Ventoinha de Alta Velocidade (Protótipo)
+3995|Ventoinha de Alta Velocidade
+3996|Ventoinha de Altíssima Velocidade
+3997|Fragmento de Pele de Titã
+3998|Fragmento de Cristal de Titã
+3999|Cristal de Titã
+4000|Cristal de Titã Grande
+4001|Fragmento de Cristal Ultraendurecido
+4002|Cristal Ultraendurecido
+4003|Cristal Ultraendurecido Grande
+4004|Cristal de Titã Cintilante
+4005|Cristal de Titã Brilhante
+4006|Fragmento de Couraça de Titã
+4007|Fragmento Grande de Couraça de Titã
+4008|Cristal de Titã Incomum
+4009|Cristal de Titã Sinistro
+4010|Cristal Gigante
+4011|Cristal Colossal
+4012|Presa de Titã
+4013|Presa de Titã (Grande)
+4014|Declaração Genérica de Mobilização
+4015|Declaração Genérica de Mobilização de Alto Escalão
+4016|Declaração Genérica de Mobilização de Escalão Máximo
+4017|Declaração Especializada de Mobilização
+4018|Declaração Especializada de Mobilização de Alto Escalão
+4019|Declaração Especializada de Mobilização de Escalão Máximo
+4020|Declaração Cerimonial de Mobilização
+4021|Declaração Cerimonial de Mobilização de Alto Escalão
+4022|Declaração Cerimonial de Mobilização de Escalão Máximo
+4023|Declaração Especial de Mobilização
+4024|Declaração Cerimonial Especial de Mobilização
+4025|Declaração Cerimonial Especial de Mobilização de Escalão Superior
+4026|Chapa de Aço
+4027|Chapa de Aço Pesada
+4028|Chapa de Aço Especial
+4029|Protótipo de Aço Forjado
+4030|Aço Forjado
+4031|Aço Forjado de Alta Qualidade
+4032|Protótipo de Silenciador
+4033|Silenciador Melhorado
+4034|Silenciador Avançado
+4035|Augita
+4036|Augita Grande
+4037|Diamante
+4038|Liga Anticorrosiva Experimental
+4039|Liga Anticorrosiva
+4040|Liga Anticorrosiva de Alta Qualidade
+4041|Mecanismo Especial Grau B
+4042|Mecanismo Especial Grau A
+4043|Mecanismo Especial Grau S
+4044|Engrenagem Simples
+4045|Engrenagem Resistente
+4046|Engrenagem Elaborada
+4047|Pólvora Grau B
+4048|Pólvora Grau A
+4049|Pólvora Grau S
+4050|Cristal Incandescente
+4051|Cristal Incandescente Grande
+4052|Cristal Incandescente Gigante
+4053|Fragmento de Projeto Pequeno
+4054|Fragmento de Projeto Médio
+4055|Fragmento de Projeto Grande
+4056|Cristal Desgastado (Pequeno)
+4057|Cristal Desgastado (Médio)
+4058|Cristal Desgastado (Grande)
+4059|Gota Arco-íris
+4060|Gota Escarlate
+4061|Cristal de Tendão
+4062|Ultracristal de Tendão
+4063|Asas da Liberdade
+4064|Gota Dourada
+4065|Pequeno pedaço de Bambu de Ferro, usado na manutenção do DMT.
+4066|Planta mais dura e mais leve que o metal. Usada como material do DMT.
+4067|Bambu de Ferro maduro e de alta qualidade, usado em equipamentos de ponta.
+4068|Bambu de Ferro da mais alta qualidade, um material raro muito mais forte e leve que o metal.
+4069|Pequeno pedaço de ferro de baixa qualidade, mas ainda serve para a manutenção de equipamentos.
+4070|Tipo de aço fundido na Cidade Industrial. Usado como material básico de vários equipamentos.
+4071|Aço de alta qualidade. Não é produzido em grande quantidade, mas serve para equipamentos de ponta muito resistentes.
+4072|Aço da mais alta qualidade. Material extremamente duro, produzido em quantidades mínimas.
+4073|Metal refinado na Cidade Industrial, ao mesmo tempo resistente e flexível.
+4074|Aço ultrafino de alta qualidade. É o melhor da Cidade Industrial, usado em equipamentos de elite.
+4075|Aço ultrafino de qualidade superior. Produto raro da melhor técnica da Cidade Industrial.
+4076|Fragmento de Pedra Explosiva de Gelo de baixa qualidade, mas ainda serve para a manutenção de equipamentos.
+4077|Bloco de gás congelado, usado no DMT por se expandir rapidamente em temperatura ambiente.
+4078|Pedra Explosiva de Gelo de alta qualidade, escolhida a dedo. Sua pureza permite produzir muito gás.
+4079|Pedra Explosiva de Gelo da mais alta qualidade. Material raro, permitido só a esquadrões de elite.
+4080|Aço de baixa qualidade, usado na manutenção de equipamentos.
+4081|Aço de qualidade média, usado para criar equipamentos.
+4082|Aço de alta qualidade, usado para criar equipamentos de ponta.
+4083|Aço de altíssima qualidade. Material raro usado para criar equipamentos de ponta.
+4084|Aço criado para durar. Feito de uma combinação única de metais, tem resistência e vida útil consideráveis.
+4085|Aço criado para ser extremamente durável. Além da qualidade melhorada, é robusto onde mais importa.
+4086|Aço extremamente durável, com uma resistência incrível que não se encontra em nenhum outro.
+4087|Aço criado para ser extremamente leve, à custa da durabilidade.
+4088|Aço criado para ser extremamente leve. Avanços permitiram manter a durabilidade apesar do baixo peso.
+4089|Aço tão leve na mão que nem parece metal. E ainda tem uma durabilidade considerável.
+4090|Metal criado por um processo especial. As técnicas do refino dificultam a produção em massa.
+4091|Aço de qualidade especialmente alta, forjado para ser durável e flexível.
+4092|Metal extremamente raro e precioso, que só artesãos muito experientes conseguem trabalhar.
+4093|Madeira comum, muito usada na tropa como material.
+4094|Madeira de alto nível, dura e durável.
+4095|Madeira do cerne de uma Árvore Gigante, extremamente dura e durável.
+4096|Pele de animal curtida, muito usada nos cintos do DMT e em outros acessórios.
+4097|Couro curtido de alta qualidade. Além de durável, estica sem se danificar.
+4098|Couro curtido e processado. Tratado com produtos especiais, tem durabilidade e elasticidade excepcionais.
+4099|Protótipo de cilindro criado para suportar mais pressão. Comporta gás em pressão maior que os comuns.
+4100|Versão de produção em massa do cilindro de alta pressão. Fornece gás em altíssima pressão.
+4101|Versão melhorada do cilindro de alta pressão. Leva a pressão do gás ao máximo.
+4102|Modelo de cilindro maior. Comporta mais gás que os comuns.
+4103|Versão de produção em massa do Cilindro Grande. Tem ainda mais capacidade que o protótipo.
+4104|Versão melhorada do Cilindro Grande. Leva a capacidade ao máximo.
+4105|Protótipo de cabo de alta durabilidade. Criado para aumentar a força da âncora.
+4106|Versão de produção em massa dos cabos de alta durabilidade. Prioriza a resistência mais que o protótipo.
+4107|Versão melhorada dos cabos de alta durabilidade, com foco na força da âncora.
+4108|Protótipo de cabo leve. A âncora ficou mais leve para ir mais longe.
+4109|Versão de produção em massa dos cabos leves. Ainda mais leve que o protótipo.
+4110|Versão melhorada dos cabos leves. O peso menor não compromete a durabilidade.
+4111|Protótipo de ventoinha de alta velocidade. Feita para recolher o cabo mais rápido.
+4112|Versão de produção em massa da ventoinha de alta velocidade. Supera o protótipo original.
+4113|Versão melhorada da ventoinha de alta velocidade, projetada para recolher o cabo ainda mais rápido.
+4114|Fragmento de pele de um Titã Endurecido, extremamente fino e pequeno.
+4115|Fragmento de cristal de um Titã Endurecido, extremamente fino e pequeno.
+4116|Cristal de um Titã Endurecido, do tamanho de um punho e adequado à produção.
+4117|Cristal grande de um Titã Endurecido. Um bloco fácil de processar.
+4118|Fragmento de cristal de um Titã Endurecido, mais duro que a média.
+4119|Cristal de um Titã Endurecido. Mais duro que a média.
+4120|Cristal grande de um Titã Endurecido. Mais duro que a média.
+4121|Cristal cintilante de um Titã Endurecido.
+4122|Cristal de brilho intenso de um Titã Endurecido.
+4123|Fragmento de pele de Titã, endurecido como uma couraça.
+4124|Fragmento grande de pele de Titã, endurecido como uma couraça.
+4125|Cristal de Titã que emana uma aura incomum.
+4126|Cristal de Titã que emana uma aura sinistra.
+4127|Cristal de Titã incrivelmente grande.
+4128|Cristal de Titã inacreditavelmente grande.
+4129|Lasca de uma presa afiada de Titã. Parece útil como substituta de outros recursos naturais.
+4130|Lasca grande de uma presa afiada de Titã. Em dureza, rivaliza com pedra e metal.
+4131|Autorização de fornecimento de equipamento padrão.
+4132|Autorização de fornecimento de equipamento padrão acima da média.
+4133|Autorização de fornecimento de equipamento padrão de ponta.
+4134|Autorização de fornecimento de equipamento especializado.
+4135|Autorização de fornecimento de equipamento especializado acima da média.
+4136|Autorização de fornecimento de equipamento especializado de ponta.
+4137|Autorização de fornecimento de equipamento cerimonial.
+4138|Autorização de fornecimento de equipamento cerimonial acima da média.
+4139|Autorização de fornecimento de equipamento cerimonial de ponta.
+4140|Aço produzido na Cidade Industrial. Em forma de chapa grossa, é muito pesado.
+4141|Chapa de aço ainda mais grossa. Forte e robusta, é muito usada em armas grandes.
+4142|Chapa de aço ainda mais forte e robusta. Indispensável para criar grandes equipamentos militares.
+4143|Aço produzido por um processo especial. Tem força considerável, mesmo sendo um protótipo.
+4144|Versão de produção em massa do aço forjado. Melhorias técnicas deram mais estabilidade ao fornecimento.
+4145|Versão melhorada do aço forjado. O tempo e o custo dificultam a produção em massa.
+4146|Novo mecanismo em fase de protótipo. Instalado no DMT, abafa o ruído que ele produziria.
+4147|Versão melhorada do silenciador. Avanços na pesquisa permitiram a produção em massa.
+4148|Nova versão do silenciador, otimizada para a batalha com base na opinião dos soldados.
+4149|Pedrinha que brilha como uma gema. É extremamente dura, e quebrá-la exige equipamento especial.
+4150|Bloco grande de Augita. É mais fácil de processar que os pequenos e muito usado.
+4151|Cristal de brilho intenso. Além de bonito, é mais duro que a Augita.
+4152|Protótipo de liga criado na Cidade Industrial. Resiste à corrosão, mas talvez não seja tão forte quanto poderia.
+4153|Liga produzida na Cidade Industrial. A durabilidade é mediana, mas a força é maior.
+4154|Versão melhorada da liga anticorrosiva. Não sofre corrosão nem nas condições mais extremas.
+4155|Mecanismo especial de lançamento de cabos, em fase de protótipo.
+4156|Versão melhorada do mecanismo especial de lançamento de cabos, otimizada para o uso prático.
+4157|Versão ainda mais aprimorada do mecanismo especial de lançamento de cabos.
+4158|Engrenagem simples, em fase de protótipo.
+4159|Engrenagem criada para uso prático no equipamento dos soldados.
+4160|Engrenagem elaborada, projetada para ser mais confiável no uso prático.
+4161|Pólvora explosiva impura. Também usada para lançar bombas de fumaça.
+4162|Pólvora explosiva de alta qualidade. Mais previsível que as outras, também serve como munição.
+4163|Pólvora explosiva extremamente pura. Também usada para lançar projéteis.
+4164|Pequeno cristal de cores lindas. Entra em combustão em baixas temperaturas e exige cuidado.

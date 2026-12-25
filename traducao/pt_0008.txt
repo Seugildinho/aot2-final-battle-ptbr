@@ -1,0 +1,258 @@
+3096|Soldados caídos em batalha ficam em [t]estado ferido[/]. Nesse estado, não podem lutar por um certo número de turnos. Se todos os membros do esquadrão estiverem feridos, você será obrigado a voltar à base da tropa e [t]perderá todos os materiais de base que estava transportando[/].
+3097|No caminho entre pontos estratégicos, podem ocorrer [h]eventos de viagem[/]. Alguns aparecem no mapa quando você se aproxima, mas outros acontecem sem aviso. [$EXPEDITION_07] [h]Ataque de Titãs[/]: você perde alguns turnos.
+3098|[$EXPEDITION_08] [h]Obter Materiais de Base[/]: você consegue materiais de base. [$EXPEDITION_09] [h]Adquirir Materiais[/]: você consegue materiais para desenvolver equipamento. [$EXPEDITION_10] [h]Adquirir Suprimentos[/]: aumenta os turnos restantes.
+3099|Selecione [h]Posicionar Pessoal[/] em Gestão da Tropa para dar funções aos membros. Cada soldado tem [h]aptidões de esquadrão[/] que o tornam mais adequado a certas funções. A aptidão também pode mudar conforme a camaradagem aumenta. -[h]Esquadrão de Limpeza[/]: a camaradagem e os pontos de convite aumentam mais rápido. -[h]Esquadrão Médico[/]: ajuda a recuperar fadiga e ferimentos.
+3100|-[h]Esquadrão de Reconhecimento[/]: aumenta a visibilidade nos eventos de viagem e a chance de escapar de ataques de Titãs neles. -[h]Esquadrão de Construção[/]: aumenta os materiais de base obtidos nos eventos de viagem. -[h]Esquadrão de Aquisição[/]: aumenta a chance de achar materiais raros e de conseguir suprimentos nos eventos de viagem.
+3101|-[h]Esquadrão de Suprimentos[/]: aumenta o gás, as lâminas e os sinais de construção do início da batalha. -[h]Corpo de Engenheiros[/]: aumenta o tempo de uso do equipamento de duelo. -[h]Esquadrão de Operações[/]: aumenta os turnos de duração da política atual.
+3102|Na Administração da Tropa, você pode enviar vários [h]pedidos de socorro[/], que gastam o medidor de Asas da Liberdade. -[h]Fornecer Artigos de Luxo[/]: ajuda os soldados a se recuperar da fadiga.
+3103|Mesmo depois de recuperar o território dos Titãs, você pode continuar liderando a tropa. Falando com quem mostra o ícone [$EXPEDITION_11], é possível zerar a taxa de recuperação e recomeçar com a tropa a postos. Você também pode jogar o [t]Modo Inferno[/], com inimigos mais fortes. Se recuperar o território nele, poderá encarar o desafio em uma área ainda mais impiedosa!
+3104|No campo de treino, você pode aumentar os atributos dos outros soldados. Obtenha os [h]pontos de despertar[/] necessários com o [h]desenvolvimento de habilidade latente[/] no campo de treino ou com recompensas de camaradagem no Modo Recuperação de Território.
+3105|-[h]Desenvolver Habilidade Latente[/]: use o medidor de Asas da Liberdade para obter pontos de despertar. -[h]Treino Especial[/]: use pontos de despertar para fortalecer atributos. -[h]Meditação[/]: desfaz os aumentos e devolve os pontos de despertar usados.
+3106|Os outros soldados podem equipar [h]habilidades grátis[/], obtidas com recompensas de camaradagem no Modo Recuperação de Território. Todos os personagens compartilham as que você conseguir. Os [h]pontos de habilidade[/] necessários para equipá-las também vêm dessas recompensas.
+3107|As recompensas de camaradagem no Modo Recuperação de Território podem ampliar os [h]limites de treinamento[/] do protagonista. Há limites separados para o treino de manobra tridimensional, o treino de combate corpo a corpo e as aulas teóricas. Veja quanto cada um já foi ampliado em [$EXPEDITION_12].
+3108|Use [$PAD_L3] para andar e [$PAD_RD] para pular.\n\nPressione [$PAD_RL] para lançar uma âncora em objetos próximos e voar com o [h]dispositivo de manobra tridimensional (DMT)[/].
+3109|No ar, use [$PAD_RL] para lançar outra âncora e [$PAD_L3] para controlar a direção. Pressione [$PAD_RD] para um [h]pulo aéreo[/] ou segure para avançar a toda velocidade, técnica chamada de [h]arrancada[/].\n\nEm contato com uma parede, mantenha [$PAD_L3] inclinado para [h]correr pela parede[/]. Você pode até parar nela.
+3110|Nem todo lugar aceita âncoras. Nesses pontos, um ícone de [h]âncora desativada[/] aparece no alto. Mova a câmera com [$PAD_R3]. Pressione [$PAD_R3_T] para voltar à posição padrão, atrás do jogador.
+3111|Com Titãs por perto, use [$PAD_R1] para entrar em [h]modo de combate[/]. Usar [$PAD_RU] lança uma âncora em uma parte do corpo do Titã e inicia o [h]combate com DMT[/].\n\nUse [$PAD_L3] para [h]circular o alvo[/] e [$PAD_RD] para dar [h]impulso[/].
+3112|Durante o combate com DMT, deixe [h][$PAD_L3] solto[/] para avançar direto no alvo. Então pressione [$PAD_RU] pouco antes do contato para atacar a parte escolhida. Você também pode pressionar [$PAD_RD] para acelerar antes do ataque e causar dano enorme.
+3113|[h]Use [$PAD_R3] para mudar o foco para outra parte do corpo e aperte [$PAD_RU] em seguida[/] para prender a âncora nela. Se houver vários Titãs, você pode mirar em outro com [$PAD_R3_T]. Mas atenção: circular o alvo e usar impulso desgasta a âncora, que acaba se soltando.
+3114|Um pulo aéreo logo antes do ataque de um Titã resulta em uma [h]esquiva[/]. Se der certo, você surge rapidamente atrás do Titã.
+3115|Depois de se esquivar e ir para trás de um Titã, o ícone [$PAD_RU] aparece. Apertar o botão no instante exato desencadeia a chamada [h]investida com gancho[/], um ataque tão poderoso quanto deslumbrante.
+3116|Ao zerar o vigor de um Titã forte, ele fica indefeso por um instante. Você pode reduzir o vigor assim:\n\n-Atacando um ponto fraco.\n-Acertando uma investida com gancho.\n-Cansando o Titã (fazendo-o correr, por exemplo).
+3117|Você pode [h]travar a mira[/] em soldados inimigos com [$PAD_R1].\nAproxime-se do alvo com a mira travada, e o indicador ficará [h]azul[/].\n\nPressione [$PAD_RU] enquanto ele estiver azul para [h]avançar[/] contra o alvo. Se estiver longe demais, não será possível atacar.
+3118|Quando um soldado inimigo for atacar, você verá a [h]linha de tiro[/] se aproximar antes do disparo. Quando ela ficar vermelha e piscar, ele atirará. Com a linha vermelha, você pode despistá-lo com uma [h]arrancada[/] ou usar construções e outros objetos para bloquear a linha de tiro.
+3119|Quando os soldados inimigos gastam toda a munição e estão [h]recarregando[/], ficam vulneráveis. Trave a mira e aproxime-se de um deles para ver o ícone [$PAD_RR]. Aperte o botão para causar dano enorme com um ataque forte.
+3120|Use as [h]cortinas de fumaça[/] das cavernas para levar vantagem na batalha.\n\nEscondido na fumaça, você pode dar [h]ataques fortes[/] em inimigos com a mira travada que [h]estejam mirando em você[/].
+3121|Pressione [$PAD_L3_T] + [$PAD_R3_T] ao mesmo tempo para ativar o [h]modo equipamento de duelo[/] e ganhar um poder tremendo.\n\nCom o tempo e a cada ataque, o medidor diminui, e o modo termina quando ele se esgota.\n\nAtivar esse modo gasta seu estoque de equipamento de duelo. Reponha-o concluindo missões secundárias.
+3122|Com [h]lâminas equipadas[/], ativar o [h]Modo Equipamento de Duelo[/] as transforma temporariamente em [h]Lanças Relâmpago[/]. Trave a mira em um Titã com [$PAD_R1] e pressione [$PAD_RU] para prender a âncora. Então pressione [$PAD_RU] de novo para disparar uma única [h]Lança Relâmpago[/], arma famosa pelo alcance e pela potência.
+3123|Se você se prender a um Titã e avançar com [h]velocidade suficiente[/], poderá atingi-lo com várias Lanças Relâmpago pressionando [$PAD_RU] [h]de perto[/]. O dano é tremendo, mas o medidor de equipamento de duelo diminui muito mais que com um só disparo.
+3124|Pressione [$PAD_L1] perto de uma [h]base[/] para alternar entre [h]lâminas[/] e [h]armas de fogo[/].\n\nMas essa opção não está disponível em algumas batalhas.
+3125|Com [h]armas de fogo[/] equipadas, você ataca atirando.\n\nDepois de travar a mira em um Titã com [$PAD_R1], pressione [$PAD_RU] para prender a âncora.\n\nCom a mira travada, seu personagem mira automaticamente na parte do corpo mais próxima.\n\nUse [$PAD_R2] para dar um [h]tiro com uma mão[/] no que estiver na mira.
+3126|No ar e sem estar preso a um Titã, pressione [$PAD_R2] para dar um [h]tiro com duas mãos[/].\n\nTiros com duas mãos causam mais dano em pouco tempo, mas têm menos chance de acertar a parte visada.\n\nJá os tiros com uma mão facilitam acertar partes específicas, mas demoram mais para derrotar um Titã.
+3127|[n]Segure[/] [$PAD_R2] para fazer [h]tiro contínuo[/], com uma ou duas mãos.\n\nQuando pegar o jeito, tente usar o tiro contínuo com duas mãos.\n\nUse [$PAD_RL] para se [h]balançar[/] e segure [$PAD_R2] no ar para atirar continuamente com as duas mãos.
+3128|Você pode [h]recarregar[/] armas com carregador durante o combate e também trocar o tipo de munição. A [$MAGAZINE_NORMAL][h]munição comum[/] não tem efeitos especiais, mas use-a bastante, pois você pode levar muitos tiros. Os carregadores podem ser repostos nas bases.
+3129|Usar a munição certa na hora certa dá vantagem na batalha. A [$MAGAZINE_SHOT][h]munição dispersa[/] causa dano enorme de perto ou atinge vários Titãs de uma vez a distância. A [$MAGAZINE_PARALYSIS][h]munição paralisante[/] pode paralisar um Titã por um tempo e abrir brechas para ataques.
+3130|Preso a um Titã, pressione [$PAD_RD] enquanto se move com [$PAD_L3] para fazer um [h]giro rápido[/] ao redor do alvo.\n\nIsso ajuda a chegar atrás de um Titã ou a subir bem alto.\nA distância depende de quanto tempo você segura [$PAD_RD].\n\nSegurando [$PAD_R2] durante o giro, você já emenda um tiro com duas mãos.
+3131|Ao trocar [h]gás, lâminas ou carregadores[/] com [$PAD_CURSOR_ALL], segure o botão para abrir o [h]medidor de recarga perfeita[/]. Solte [$PAD_CURSOR_ALL] assim que o medidor entrar no amarelo para conseguir uma [h]recarga perfeita[/]. Com ela, por um curto período, o item trocado não se gasta ao ser usado.
+3132|Com a mira travada em um inimigo, cada vez que você [h]muda a parte do corpo visada[/] ou faz um [h]giro rápido[/], surge o anel amarelo do [h]tiro de quebra[/]. Pressione [$PAD_R2] quando o anel se alinhar à mira para entrar em [h]estado de quebra[/]. Nesse estado, todos os ataques acertam a parte visada e são [h]golpes críticos[/].
+3133|Com [h]armas de fogo equipadas[/], ativar o [h]Modo Equipamento de Duelo[/] as transforma temporariamente em uma [h]metralhadora Gatling[/]. Ela não fica sem munição e dispara tiros potentes sem parar.
+3134|-[h]Praça[/]: aumenta os turnos ao partir em missões de recuperação de território. -[h]Sala de Guerra[/]: aumenta o pessoal que você pode mobilizar. -[h]Campo de Treino[/]: aumenta o poder de ataque dos aliados em batalha.
+3135|Ampliando a [h]sala de guerra[/], você pode pedir vários tipos de apoio. -[h]Fornecer Materiais de Base[/]: peça materiais de base. -[h]Recrutar Voluntários[/]: consiga novas tropas. Alguns soldados só podem ser encontrados assim.
+3136|Ganhe EXP suficiente no Modo Episódios de Personagem, e seu [h]Nível da Tropa[/] subirá.\nConforme ele sobe, seu equipamento nesse modo ganha [h]efeitos aprimorados[/].
+3137|Os fundos da tropa e materiais obtidos no Modo Episódios de Personagem vão para o seu inventário nos [h]outros modos[/].\n\nNem os fundos nem os suprimentos podem ser usados no Modo Episódios de Personagem.
+3138|No Modo Episódios de Personagem, os personagens disponíveis, seus ranks, equipamentos e habilidades são predefinidos em cada episódio.\n\nIsso não afeta os ranks nem o equipamento dos personagens nos outros modos.
+3139|Os [h]episódios de Batalha Fora das Muralhas[/] são separados da história principal, e você escolhe seus personagens entre vários candidatos.\n\nEles também contam para o seu Nível da Tropa. Se a história principal estiver difícil, treine aqui!
+3140|No Modo Episódios de Personagem, só alguns episódios permitem usar equipamento de duelo e armas de fogo.\n\nAs restrições aparecem acima do botão "Mobilizar", na tela Confirmar Mobilização.
+3141|Escolha [h]Seleção de Equipamento[/] na tela Confirmar Mobilização para lutar com equipamento obtido em outros modos.\n\nVocê pode trocá-lo no menu de pausa da tela Seleção de Episódio.
+3142|Em [h]Ampliar Base[/], você usa materiais de base para ampliar as instalações da base da tropa. Isso traz vários efeitos úteis e muda a aparência da base. -[h]Distrito Residencial[/]: aumenta o pessoal que pode entrar na tropa.
+3143|Neste título, você pode usar [h]armas de fogo[/] e [h]equipamento de duelo[/]. Veja mais detalhes de cada um nas [n]dicas[/]. Há também um tutorial mais completo ao avançar no [h]Modo Episódios de Personagem[/].
+3144|Obtenha um material especial chamado [h]gota dourada[/] para dar 1 ponto de habilidade a todos os personagens.
+3145|A base da tropa tem várias instalações. -[h]Loja de Aquisição de Materiais[/]: fornece materiais para desenvolver e aprimorar equipamentos. -[h]Estação de Equipamento[/]: produz e fortalece equipamentos. -[h]Estábulo[/]: fornece os cavalos usados pelos militares.
+3146|-[h]Administração da Tropa[/]: onde se faz o reforço militar e se propõem políticas. -[h]Campo de Treino[/]: para melhorar os atributos da tropa. -[h]Sala de Pesquisa de Titãs[/]: para onde vão os Titãs capturados e onde se obtêm relatórios de pesquisa biológica.
+3147|Você encontra soldados que pode convidar para a tropa ao iniciar missões secundárias. Eles podem aparecer mais de uma vez, então faça o máximo de missões que puder. Se encontrar alguém, não deixe escapar! Vocês precisam eliminar os Titãs juntos.
+3148|O Jogo Online usa a rede e a internet para você jogar de várias formas com pessoas do mundo todo.\n[$CMN_ICON_ONLINE_BATTLE] Jogue todos os modos disponíveis.\n[$CMN_ICON_ONLINE_RANKING] Veja quem está em cada posição da classificação.\n[$CMN_ICON_ONLINE_WEEKLYRANKING] Veja a classificação da semana.\n[$CMN_ICON_ONLINE_PLAYABLE] Troque seu personagem.\n[$CMN_ICON_ONLINE_WING] Use Asas da Liberdade para obter itens.
+3149|[$CMN_ICON_ONLINE_COOPMAKE] Faça desenvolvimento conjunto com outros jogadores. Quem recruta fornece o equipamento e a outra pessoa, os materiais necessários; ambos ficam com o novo equipamento.\n\nSoldados com o ícone [$CMN_ICON_ONLINE_USERNPC_WANTED] sobre a cabeça são jogadores recrutando no momento. Aproxime-se de um deles e pressione [$TUT_PAD_L1] para fornecer materiais.
+3150|Escolha um pedido de socorro [$CMN_ICON_ONLINE_RESCUE] para responder e ajude outro jogador. Em uma operação de apoio, você participa da missão de quem pediu socorro. Só pode participar quem já concluiu a missão em questão.
+3151|Em missões de exploração ou apoio online, perder para um inimigo deixa você [h]caído[/]. Se ficar assim por certo tempo, você morre de vez. Porém, se outros jogadores chegarem perto e pressionarem [$PAD_RR], você pode ser reanimado e voltar à luta. O jogo acaba se um jogador não for reanimado a tempo ou se todos estiverem caídos.
+3152|Você pode ganhar vários títulos por suas experiências e marcos no jogo online. Veja ou troque os títulos obtidos com [$PAD_START] no ícone de títulos.
+3153|As classificações semanais mostram os melhores jogadores da semana segundo seus registros de batalha. São cinco categorias, cada uma com um critério diferente. Quem fica no topo ganha recompensas valiosas.
+3154|A missão diária é um conjunto de desafios especiais que muda todo dia. O que você faz no jogo online conta automaticamente quando cumpre algum requisito. Quando todos os objetivos são cumpridos, a missão diária termina, e você ganha itens valiosos.
+3155|Você pode trocar suas Asas da Liberdade por itens. A quantidade gasta depende do valor do item. Os itens oferecidos mudam de tempos em tempos.
+3156|Cada parte do corpo de um Titã tem um [h]ângulo em que fica vulnerável[/]. Depois de prender a âncora em um Titã com a mira travada, um marcador indica se você está nesse ângulo. Se avançar por essa direção com velocidade suficiente e apertar [$PAD_RU] na hora exata, você dará um [h]golpe crítico[/] de dano enorme.
+3157|[$MAGAZINE_FLAME][h]Tiros incendiários[/] põem fogo nos Titãs, aumentando o dano. [$MAGAZINE_FATIGUE][h]Tiros de desgaste[/] são úteis para reduzir o [t]medidor de vigor[/] de Titãs poderosos. [$MAGAZINE_EXPLOSION][h]Tiros explosivos[/] causam dano em uma grande área ao explodir.
+3158|Quando os soldados inimigos gastam toda a munição e estão [h]recarregando[/], ficam vulneráveis. Trave a mira e aproxime-se de um deles para ver o ícone [$PAD_RR]. Aperte [$PAD_RR] para causar dano enorme com um ataque forte. Se der certo, você terá a chance de emendar mais ataques fortes.
+3159|O Jogo Online usa a rede e a internet para você jogar de várias formas com pessoas do mundo todo.\n[$CMN_ICON_ONLINE_BATTLE] Jogue todos os modos disponíveis.\n[$CMN_ICON_ONLINE_RANKING] Veja quem está em cada posição da classificação.\n Veja a classificação da semana.\n[$CMN_ICON_ONLINE_PLAYABLE] Troque seu personagem.
+3160|[$CMN_ICON_ONLINE_COOPMAKE] Faça desenvolvimento conjunto com outros jogadores. Quem recruta fornece o equipamento e a outra pessoa, os materiais necessários; ambos ficam com o novo equipamento.
+3161|Pressione [$TUT_KEYBOARD_T] para ativar o [h]modo equipamento de duelo[/] e ganhar um poder tremendo.\n\nCom o tempo e a cada ataque, o medidor diminui, e o modo termina quando ele se esgota.\n\nAtivar esse modo gasta seu estoque de equipamento de duelo. Reponha-o concluindo missões secundárias.
+3162|Andar
+3163|Pular
+3164|DMT
+3165|Pulo Aéreo
+3166|Arrancada
+3167|Trocar a Parte Visada
+3168|DMT com Mira Travada
+3169|Atacar
+3170|Ataque com Impulso
+3171|Recuperação
+3172|Ações em Dupla (1)
+3173|Fazer Amigos
+3174|Recarregar gás
+3175|Recarregar lâminas
+3176|Trocar Munição 2
+3177|Tiro com Giro Rápido
+3178|Trocar Munição 1
+3179|Equipamento de Duelo 1
+3180|Equipamento de Duelo 2
+3181|Balançar
+3182|Combate Básico com Lâminas
+3183|Batalhas Antipessoal 1
+3184|Batalhas Antipessoal 3
+3185|Mova-se com [$PAD_L3]
+3186|Pule com [$PAD_RD]
+3187|Lance âncoras com [$PAD_RL]
+3188|Segure [$PAD_RL] e mova-se com [$PAD_L3]
+3189|[$PAD_RD] no ar para um pulo aéreo
+3190|Segure [$PAD_RD] no ar para a arrancada
+3191|Troque a parte visada com [$FN_PARTS_CHANGE]
+3192|Trave a mira com [$PAD_R1]
+3193|Troque a parte visada com [$PAD_R3]
+3194|Lance âncoras com [$PAD_RU]
+3195|Ataque com [$PAD_RU]
+3196|Dê impulso com [$PAD_RD]
+3197|[$PAD_RR] perto de um local de construção
+3198|Escolha o tipo de base com [$PAD_L3] e construa com [$PAD_DECIDE]
+3199|Recarregue o gás com [$PAD_CURSOR_ALL]
+3200|Recarregue as lâminas com [$PAD_CURSOR_ALL]
+3201|[$PAD_CURSOR_ALL] usa o restaurador
+3202|[$PAD_L1][$PAD_CURSOR_ALL] ativa ações em dupla
+3203|[$PAD_RD] no ar antes de um ataque do Titã acertar
+3204|[$PAD_RU] ao se esquivar para a investida com gancho
+3205|Aproxime-se de Ymir e pressione [$PAD_RR]
+3206|Segure [$PAD_R2] e mire com [$PAD_L3]
+3207|Com a mira em um Titã, pressione [$PAD_RU] para avançar
+3208|Pressione [$PAD_R2] para atirar com uma mão.
+3209|Pressione [$PAD_R2] para atirar com duas mãos.
+3210|Segure [$PAD_R2] no ar para atirar com duas mãos.
+3211|Troque para a munição comum com [$PAD_CURSOR_ALL].
+3212|Pressione [$PAD_CURSOR_ALL] para trocar para a munição dispersa.
+3213|Solte as âncoras com [$PAD_RU].
+3214|Faça um giro rápido com [$PAD_RD].
+3215|Segure [$PAD_R2] durante um giro rápido.
+3216|Pressione [$PAD_L3_T] + [$PAD_R3_T] ao mesmo tempo para usar o equipamento de duelo.
+3217|[$PAD_L1] no local de construção da base.
+3218|Ataque o inimigo durante a recarga com [$PAD_RR].
+3219|Segure [$PAD_CURSOR_ALL] para trocar gás, lâminas ou carregadores.
+3220|Solte [$PAD_CURSOR_ALL] assim que o medidor encher.
+3221|Pressione [$PAD_R2] na hora certa para atacar.
+3222|Chegue bem perto e ataque com [$PAD_RU].
+3223|Pressione [$TUT_KEYBOARD_T] para usar o equipamento de duelo.
+3224|Há vários bonecos de Titã na área. Domine o ataque antes de ir para a próxima etapa.
+3225|Aproxime-se do alvo, e uma seta amarela aparecerá. Use [$PAD_R1] para travar a mira.
+3226|Com a mira travada, [$PAD_RU] ativa o DMT. Aperte [$PAD_RU] na hora certa para atacar.
+3227|Depois de travar a mira com [$PAD_R1], use [$PAD_R3] para trocar a parte do corpo visada.
+3228|Outras áreas além da nuca também rendem pontos, como as pernas. Destrua várias partes para somar mais pontos.
+3229|Depois de travar a mira com [$PAD_R1], pressione [$PAD_CURSOR_ALL] enquanto segura [$PAD_L1] para dar ordens de ataque. Se um ícone de rosto à esquerda da tela estiver aceso, seu aliado está pronto para atacar.
+3230|[$PAD_CURSOR_ALL] usa itens. Recarregue gás e lâminas antes que seja tarde.
+3231|Construa uma base ou aproxime-se de uma já pronta e use [$PAD_RU] para repor gás e lâminas. Se ela já estiver esgotada, pressione [$PAD_RR] para reconstruí-la e reabastecer de novo.
+3232|Para capturar Titãs, é preciso uma arma de contenção. Use [$PAD_L2] para escolhê-la na paleta de itens e [$PAD_CURSOR_ALL] para usá-la.
+3233|Com a mira travada, use [$PAD_R1] para disparar a arma de contenção.
+3234|Em Titãs grandes e médios, é preciso inutilizar as pernas primeiro. Enfraqueça a presa antes de tentar capturá-la!
+3235|Depois de dar uma ordem, há um tempo de recarga em que não é possível dar outra.
+3236|Mova-se com [$PAD_L3]. Use [$PAD_RL] e [$PAD_L3] ao mesmo tempo para usar o DMT.
+3237|[$PAD_SELECT] alterna o minimapa. Vá até o sinal de fumaça vermelho.
+3238|Depois de travar a mira com [$PAD_R1], use [$FN_PARTS_CHANGE] para trocar a parte do corpo visada.
+3239|[$FN_MAP] alterna o minimapa. Vá até o sinal de fumaça vermelho.
+3240|Cavalos Restantes
+3241|Inicie o treino final em até [g]%d[/] minutos
+3242|3: Prólogo - Episódio 1
+3243|Companheiros destroem partes do corpo de [r]Titãs[/] [g]%d[/] vezes
+3244|3: Prólogo - Episódio 2
+3245|Destrua partes do corpo de [r]Titãs[/] [g]%d[/] vezes
+3246|2: Capítulo 1 - Episódio 1
+3247|3: Capítulo 1 - Episódio 1
+3248|Mude o destino de [b]Thomas[/] e [b]Mina[/]
+3249|2: Capítulo 1 - Episódio 2
+3250|3: Capítulo 1 - Episódio 2
+3251|Conclua todas as [g]missões secundárias[/]
+3252|Traga todos os [b]civis[/] de volta com vida
+3253|3: Capítulo 1 - Episódio 3
+3254|Leve [b]Conny[/] e [b]Sasha[/] a um lugar seguro em até [g]%d[/] minutos
+3255|3: Capítulo 1 - Episódio 4
+3256|Mantenha [b]Hannes[/] em condições de lutar
+3257|Mantenha a saúde de [b]Eren[/] acima de [g]%d[/]%%
+3258|3: Capítulo 1 - Episódio 5
+3259|Mude o destino de [b]Ian[/] e [b]Mitabi[/]
+3260|Mude o destino de [b]Marco[/]
+3261|Defenda a [g]base[/] montada por [b]Moblit[/]
+3262|Derrote [g]%d[/] Titãs antes de encontrar [b]Levi[/]
+3263|3: Capítulo 2 - Episódio 1
+3264|Mantenha [b]Moblit[/] em condições de lutar
+3265|Capture o [r]Titã-alvo[/] em até [g]%d[/] minutos
+3266|3: Capítulo 2 - Episódio 2
+3267|Defenda a [g]base[/] de vigilância
+3268|3: Capítulo 2 - Episódio 3
+3269|Mantenha todos os Titãs afastados até [b]Eren[/] poder agir
+3270|3: Capítulo 2 - Episódio 4
+3271|Mantenha o [b]esquadrão de retaguarda[/] na rota, sem desvios
+3272|3: Capítulo 3 - Episódio 1
+3273|Não deixe nenhum [b]membro do esquadrão[/] morrer
+3274|3: Capítulo 3 - Episódio 2
+3275|Obtenha informações sobre o [b]Esquadrão Levi[/] em até [g]%d[/] minutos
+3276|3: Capítulo 3 - Episódio 3
+3277|Mantenha a saúde da [r]Titã Fêmea[/] acima de [g]%d[/] por cento
+3278|3: Capítulo 3 - Episódio 4
+3279|Derrote a [r]Titã Fêmea[/] em até [g]%d[/] minutos
+3280|Mude o destino do [b]Esquadrão Levi[/]
+3281|Mantenha a saúde da [r]Titã Fêmea[/] em [g]%d[/] por cento ou menos durante a fuga dela
+3282|Alcance a [r]Titã Fêmea[/] em até [g]%d[/] minutos
+3283|Tenha êxito em todas as [g]%d[/] missões de pontos de contenção
+3284|Derrote [g]%d[/] [r]Titãs[/] antes de encontrar [b]Miche[/]
+3285|Mude o destino de [b]Miche[/]
+3286|3: Capítulo 4 - Episódio 1
+3287|Derrote [g]%d[/] [r]Titãs[/] antes de encontrar [b]Daz[/]
+3288|3: Capítulo 4 - Episódio 2
+3289|Não deixe nenhum [b]defensor[/] morrer
+3290|Resgate [b]Hannes[/] e construa pelo menos [g]%d[/] [g]bases[/]
+3291|3: Capítulo 4 - Episódio 3
+3292|Mantenha o PV do [b]Castelo Utgard[/] acima de [g]%d[/]
+3293|Derrote [g]%d[/] [r]Titãs[/] nos [b]arredores do Castelo Utgard[/] em até [g]%d[/] minutos
+3294|Mude o destino de [b]Nanaba[/] e [b]Gelgar[/]
+3295|Mantenha a saúde da [b]Titã Ymir[/] acima de [g]%d[/]%%
+3296|Derrote todos os [r]Titãs[/] antes da chegada do reforço dos [b]Exploradores[/]
+3297|Aproxime-se do [r]Titã Colossal[/] sem ser arremessado nenhuma vez
+3298|2: Capítulo 5 - Episódio 1
+3299|3: Capítulo 5 - Episódio 1
+3300|Não deixe nenhum [b]policial militar[/] morrer
+3301|Derrote o Anormal na floresta em até [g]%d[/] minutos
+3302|Mude o destino de [b]Hannes[/]
+3303|Mantenha todos os Titãs longe de [b]Eren[/] e [b]Mikasa[/]
+3304|Alie-se a [b]Hannes[/] e chegue até [b]Eren[/]
+3305|Derrote o [r]Titã Bestial[/] [g]%d[/] vezes
+3306|Defenda todas as [b]linhas finais de defesa[/]
+3307|Derrote o [r]Titã Colossal[/] em até [g]%d[/] minutos
+3308|Junte-se à [b]Titã de Ymir[/] e elimine pelo menos [g]%d[/] [r]Titãs[/]
+3309|Defenda todos os [b]postos da última linha de defesa[/]
+3310|Elimine pelo menos [g]%d[/] [r]Titãs[/]!
+3311|Não deixe nenhum dos [g]%d[/] [b]mensageiros[/] morrer
+3312|Mantenha mais de [g]%d[/] [g]bases[/] no campo de batalha
+3313|Elimine pelo menos [g]%d[/] [r]Titãs[/] em até [g]%d[/] minutos!
+3314|Não deixe [g]%d[/] ou mais [b]civis[/] morrerem
+3315|Não deixe [g]%d[/] ou mais [b]aliados[/] morrerem
+3316|Não deixe nenhum dos [g]%d[/] [b]Exploradores[/] morrer
+3317|Conclua [g]%d[/] [g]missões secundárias[/] em até [g]%d[/] minutos
+3318|Defenda todas as [b]principais bases de suprimentos[/]
+3319|Salve todos os [b]líderes de esquadrão[/]
+3320|Não deixe nenhum [b]cadete[/] morrer
+3321|Não deixe nenhum [b]trabalhador[/] morrer
+3322|Não deixe nenhum [b]engenheiro militar[/] morrer
+3323|Não deixe nenhum [b]soldado ferido[/] morrer!
+3324|Mantenha a durabilidade das [b]principais bases de suprimentos[/] acima de [g]%d[/]!
+3325|Proteja todos os [b]postos de defesa[/]!
+3326|Não deixe nenhum [r]Titã[/] agarrar você durante a batalha!
+3327|Não fique em estado crítico nenhuma vez durante a batalha!
+3328|Não deixe nenhum [b]novo recruta[/] morrer!
+3329|Não deixe nenhum [b]Soldado de Vigilância[/] morrer
+3330|Derrote pelo menos [g]%d[/] [r]Titãs[/] com lâminas!
+3331|Derrote pelo menos [g]%d[/] [r]Titãs[/] com armas de fogo!
+3332|Conclua todas as [g]missões secundárias[/]!
+3333|Chegue à [g]Muralha[/] sem que ninguém fuja!
+3334|Rechace [r]Kenny[/] pelo menos [g]%d[/] vezes!
+3335|Chegue ao [g]ponto de fuga[/] sem ser visto pelos [r]PMs[/]!
+3336|Chegue ao [g]ponto de fuga[/] em até [g]%d[/] minutos!
+3337|Use todas as cortinas de fumaça!
+3338|Derrube pelo menos [g]%d[/] membros do [r]Esquadrão de Controle Antipessoal[/] com armas de fogo!
+3339|Acerte todas as áreas indicadas com a artilharia!
+3340|Aja em sincronia com Sasha e acerte a [r]forma de Titã de Rod Reiss[/] sem errar nenhuma vez!
+3341|Acerte a parte do corpo do Titã [g][1:NUMBER][/] vezes em até [g][0:NUMBER][/] segundos!
+3342|Não deixe nenhum [b]cavalo[/] morrer!
+3343|Elimine o [r]Titã Bestial[/] em até [g]%d[/] minutos!
+3344|Derrote pelo menos [g]%d[/] [r]PMs[/] com armas de fogo!
+3345|Não deixe [b]Armin[/] nem [b]Jean[/] fugirem!
+3346|Reduza a saúde da [r]forma de Titã de Rod Reiss[/] a [g]zero[/] sem deixar de acertar nenhuma área indicada com a artilharia!
+3347|Não deixe [b]Erwin[/] fugir!
+3348|Mantenha a saúde de [b]Eren[/] acima de [g]%d[/]!
+3349|Elimine o [r]Titã Blindado[/] com as [g]Lanças Relâmpago[/]!
+3350|Destrua todas as partes do corpo do [r]Titã Blindado[/]!
+3351|Destrua as pernas do [r]Titã Colossal[/]!
+3352|Defenda todas as [b]principais bases de suprimentos[/]!
+3353|Atraia todos os [r]Titãs[/] com sucesso!

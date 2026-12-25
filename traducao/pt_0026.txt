@@ -1,0 +1,370 @@
+12571|Ei, sabia que lá na vila me chamavam de "Conny Bom de Mira"? Eu era o melhor de todos no jogo da ferradura.
+12572|Jogo da ferradura? O que é isso?
+12573|Não conhece? Você joga uma ferradura e tenta encaixá-la em uma estaca no chão.
+12574|Então precisa de boa mira? Talvez seja como arco e flecha. Aposto que eu ia mandar bem!
+12575|E aposto que você também, Mikasa. Tipo, não tem nada em que você não seja boa. ...Aliás, qual é a sua maior habilidade?
+12576|Descascar batatas, né? Ela era a mais rápida da turma.
+12577|Não, não, não. Isso não. Com certeza é abdominal! Você não viu aquele tanquinho?!
+12578|Não. Minha especialidade é... fatiar carne.
+12579|Fatiar carne? Que tipo de carne?
+12580|Carne de Titã, claro, seu idiota! ...Né, Mikasa?
+12581|Não, aposto que ela está falando da minha carne-seca! Vai tentar cortar um pedaço quando eu não estiver olhando!
+12582|Sério? ...Espera! Quer dizer que você tem carne-seca aí agora?
+12583|Carne-seca? Do que está falando?
+12584|Ah, vá! Agora você só quer que eu baixe a guarda! Pois não vai funcionar! Tenta pegar, se tiver coragem!
+12585|Está me ameaçando, Sasha? Porque combate corpo a corpo pode ser outra das minhas especialidades.
+12586|Agh! Não! Desculpa! N-não foi sério, Mikasa! Nada foi sério!
+12587|Ah, esqueci de comentar, Petra. Vi seu pai outro dia.
+12588|Sério?! Onde?
+12589|É, eu também vi. Quando voltamos da última missão.
+12590|Isso mesmo. Ele estava falando alguma coisa com o capitão.
+12591|Ah, pai! Tomara que não tenha dito nada constrangedor!
+12592|Se era sobre você e eu nos casarmos, Petra, vai com calma, tá? Não me pressione.
+12593|Nem nos seus sonhos, Oruo.
+12594|Ele deve se preocupar com a filha. Sinal de um bom pai, na minha opinião.
+12595|E você, Gunther? E você, Oruo? Têm família esperando quando voltam pelos portões?
+12596|Só a minha avó. Você tem um irmão mais novo, não tem, Oruo?
+12597|Cinco, na verdade. Mas faz tempo que não vou vê-los.
+12598|Mas você escreve para eles, né?
+12599|Não precisa. A casa da minha família já é bem agitada. Aposto que nem percebem que não estou lá.
+12600|Bobagem. Aposto que adorariam te ver.
+12601|É, nós, Exploradores, nunca sabemos quando vai chegar a nossa hora. Então tem que valorizar a família enquanto pode.
+12602|Tá, tá. Vou visitá-los quando tiver folga, tá bom?
+12603|Por que está me seguindo, Oruo?
+12604|Ah! Desculpe, capitão. Não ligue para mim.
+12605|Você não respondeu à pergunta.
+12606|Ah, bem, hã, é que... quero ser mais como o senhor, capitão Levi.
+12607|A Petra e os outros vivem me dizendo para esquecer, mas... acho o senhor o máximo, capitão!
+12608|E daí?
+12609|Ah, então pensei que, se eu o observasse por um tempo, talvez aprendesse a ser mais... tipo Levi.
+12610|Desculpe, capitão! Sei que estou passando dos limites, mas é sério!
+12611|Quero muito ser como o senhor! Quero ser o tipo de homem que o senhor é! Então, por favor...
+12612|Tá, chega! Não fique me seguindo.
+12613|Desculpe, capitão.
+12614|Não sei o que se passa na sua cabeça, mas só vou dizer isto...
+12615|Bonito, esse lenço no pescoço.
+12616|E-Ele gostou do lenço? Quer dizer que não se importa que eu imite a aparência dele?!
+12617|Ha ha. Agora ninguém pode falar nada! Tenho a aprovação do próprio! Vou ser o Levi II!
+12618|Ei, que cara é essa, hein? Deprimido com a própria inutilidade?
+12619|É, basicamente. Se aquilo não fosse uma simulação de combate, eu estaria na barriga de um Titã agora.
+12620|Não se deixe abater. Todo novato se sente assim no começo.
+12621|Não é fácil acertar a parte do corpo que você quer sem sair do ponto cego do inimigo.
+12622|Exatamente. Como novato, seu trabalho é voltar vivo. O resto é lucro.
+12623|Então não fui um fracasso completo?
+12624|Não. Não desanime.
+12625|Ah, comandante!
+12626|Pelo que vi, você tem aptidão. Continue treinando e vai longe.
+12627|Viu? Então aceite que não vai contribuir muito no começo e tente não fazer nenhuma besteira.
+12628|Acredite em si. Cada vez que volta inteiro de uma missão, você aprendeu alguma coisa.
+12629|Sim, senhor! Vou fazer o meu melhor! Obrigado, comandante! E você também, Nanaba!
+12630|Ei, e eu? Fui eu que comecei a conversa!
+12631|Pff! Relaxa, Gelgar. Com certeza valeu para você também.
+12632|Temos que continuar incentivando os novatos até eles ganharem um pouco de confiança, né?
+12633|Hum, essa safra é uma delícia! Eu não me importaria de dividir um golinho com o senhor.
+12634|Ah, não, Hannes. Isto é quase impossível de conseguir. Jurei não tocar nela até o dia em que a humanidade derrotar os Titãs.
+12635|Mas concorda que é deliciosa. Ou seja, o senhor já provou, não é?
+12636|Bem... talvez só um pouquinho.
+12637|Então não vai se opor a que eu prove "só um pouquinho", vai?
+12638|Essa é uma conversa de que eu quero participar.
+12639|Ah, estava ouvindo, soldado?
+12640|Ha ha ha. Eu devia saber que você não estaria longe, Gelgar. Você é dos meus.
+12641|É, mas não preciso de coisa fina. Qualquer birita serve para mim.
+12642|Até a bebida mais barata fica incrível depois de uma missão difícil, hein?
+12643|É isso aí! Ainda bem que alguém entende. Meus companheiros não param de me encher dizendo que bebo demais!
+12644|Ah, não. Depois de arriscar a vida em batalha como nós, soldados, um pouco de álcool é tudo de que se precisa para relaxar.
+12645|Façamos o seguinte! Depois da próxima missão, abro esta garrafa e provamos todos juntos. Que tal?
+12646|Sério? Seria ótimo!
+12647|Se eu morrer na próxima missão, vou ter que voltar como fantasma para não perder essa!
+12648|Eu só disse "provar", lembrem-se!
+12649|Tem um minuto, Dot?
+12650|Ora, ora. Uma visita pessoal do generalíssimo. A que devo a honra, Zachary?
+12651|Eu gostaria de estender o tapete vermelho e cobri-lo de hospitalidade, mas receio não ter nada a oferecer.
+12652|Não precisa de cerimônia, Dot. Eu estava por perto, só isso.
+12653|Ah, entendo. Bem, fique à vontade para descansar. Sem dúvida está sob muita pressão, como sempre.
+12654|Trabalhar para aqueles cães? Odeio!
+12655|Mas não pretendo deixar que mandem em mim para sempre.
+12656|Não gosto do rumo desta conversa. Está tentando me arrastar para alguma trama escusa?
+12657|Não tem interesse? Pois bem. Vamos mudar de assunto. Que tal arte?
+12658|Assim é melhor. Adquiriu alguma peça nova?
+12659|Não, não. Vou criar minha própria obra!
+12660|É algo que venho tramando há décadas. Tem sido uma pequena obsessão minha todos esses anos.
+12661|Planeja há tanto tempo e nunca tentou fazê-la?
+12662|Bem, a construção em si exige que certos acontecimentos ocorram antes. Mas sinto que a hora finalmente se aproxima!
+12663|Não sei por quê, mas tudo o que diz me deixa inquieto no momento.
+12664|Ha ha. Bem, vou exibir minha obra-prima assim que estiver pronta. Não se preocupe. Aí você vai ver!
+12665|Muito bem. Aguardo a grande inauguração. Só espero que não seja... de mau gosto.
+12666|Com licença, generalíssimo. Trouxe a proposta da nossa próxima missão.
+12667|Muito bem. Deixe aí. Vou examiná-la com cuidado assim que terminar o que estou fazendo.
+12668|Obrigado. Bem, vou deixá-lo trabalhar.
+12669|Espere.
+12670|Senhor?
+12671|Erwin, você tem um sonho?
+12672|...Não entendi bem a pergunta, senhor.
+12673|Vejo nos seus olhos, homem. Você guarda um sonho grandioso, não guarda?
+12674|Bem, é verdade que tenho um sonho desde menino.
+12675|Eu sabia! Então me conte qual é.
+12676|Eu... prefiro não contar, senhor.
+12677|É algo difícil de admitir para alguém na sua posição? Não importa. Acho bom ter um sonho.
+12678|Sou igual a você. Também tenho um sonho. Um que ainda não posso contar a ninguém. Mas um dia vou realizá-lo.
+12679|Até o senhor? O generalíssimo?
+12680|Quando for a hora certa, Erwin, eu lhe mostro. Pode esperar por isso!
+12681|Vou esperar, senhor. Vou, sim.
+12682|Ufa, achei mesmo que tinha chegado minha hora! Droga! Depois de termos vindo tão longe!
+12683|Ha! Vai em frente. Resmunga! Enquanto isso, eu vou somando mais abates de Titãs!
+12684|Ei, para com isso, Oruo. Você estaria encrencado se não me tivesse dando cobertura!
+12685|Ah, cala a boca, Petra. Está esperando que eu te agradeça?
+12686|Bom, estou, seu arrogante...
+12687|Ei, parem com isso. A missão ainda não acabou. Só quando voltarmos à base e terminarmos o relatório.
+12688|...Heh!
+12689|Do que está rindo, Eld?
+12690|Eu só estava pensando em como cresceram aqueles novatos que mijaram nas calças na primeira missão.
+12691|Hã? Ei! Não esqueça quem tem mais abates aqui, Eld! Eu!
+12692|É, dá um tempo, Eld! Vamos perder todo o respeito na frente dos novos recrutas!
+12693|Ha ha ha. Foi mal, foi mal. Para quem lutou ao lado de vocês todos esses anos, é muito emocionante de ver, sabe?
+12694|Para com esse papo condescendente, Eld!
+12695|Nossa, vocês são os mesmos desde que nos formamos. Sempre de palhaçada.
+12696|Não tem nada de errado em as coisas continuarem iguais.
+12697|Acho que não. Vocês são um pé no saco às vezes, mas eu não queria estar em nenhuma outra equipe.
+12698|Bom, obrigada, Gunther! Eu também não. Mas talvez não sejamos sempre nós quatro.
+12699|Porque, se for preciso, esta é uma cena que eu daria a vida para proteger.
+12700|Ei, Eld.
+12701|Ah, oi, gente. Saindo juntos até na folga, hein?
+12702|Não exatamente. A gente se encontrou por acaso fora do alojamento. Vou para casa visitar meus pais.
+12703|Eu também pretendia ir para casa, mas antes preciso comprar um presente para meus irmãos. Senão, vou ouvir até o fim da vida.
+12704|Então o que foi aquilo na loja? Você ficou lá parado, com cara de perdido!
+12705|Cala a boca, Petra! E você, Eld? Também vai visitar a família?
+12706|É, o plano é esse.
+12707|Ah, é? E esse buquê de flores é presente para a sua mãe?
+12708|Ha ha. Isso é segredo.
+12709|O que é que há com vocês...?
+12710|Nós, Exploradores, nunca sabemos quando vamos morrer, então temos que tratar bem as pessoas enquanto podemos.
+12711|Ah, para com essa bobagem! Não pretendo morrer tão cedo.
+12712|Pela primeira vez, Oruo, você falou algo que faz sentido. Concordo.
+12713|É, e esta folga deve deixar todo mundo renovado quando voltarmos lá para fora, né? Não há missão que a gente não encare!
+12714|Enfim, é melhor eu ir. Meu pai está me esperando.
+12715|É, eu também. Não se metam em encrenca, pessoal!
+12716|...Ei, seu filho favorito chegou!
+12717|Atuar fora das Muralhas é difícil. Um erro de julgamento pode custar a vida dos seus companheiros.
+12718|É preciso equilibrar as chances de sobrevivência da equipe e o objetivo, e tomar decisões em frações de segundo o tempo todo.
+12719|É verdade, mas você consegue, Ian. Sei que consegue.
+12720|É, eu também! Tipo, se você não tivesse assumido a frente, a Operação de Retomada de Trost teria fracassado, com certeza.
+12721|Isso mesmo. Você tomou as decisões certas, Ian. A gente estava pronto para largar o Eren e dar o fora de lá.
+12722|Pode apostar! Quando o garoto perdeu o controle depois de se transformar naquela primeira vez, achei mesmo que tudo tinha acabado.
+12723|É, mas, por pior que a situação pareça, enquanto houver uma chance, temos que continuar tentando.
+12724|Pelo menos, esse sempre foi meu princípio.
+12725|E é isso que te faz grande, Ian. Conseguir manter a cabeça fria e ver o quadro geral.
+12726|Bom, não posso garantir que sempre vou fazer as escolhas certas. Mas vocês ainda aceitam minhas ordens?
+12727|No fim, todos queremos a mesma coisa. Mesmo que eu não entenda os motivos na hora, confio no seu instinto.
+12728|Eu também. Você é o cara, Ian!
+12729|Obrigado. Vou contar com vocês dois. Sabem disso, né?
+12730|Ian Dietrich!
+12731|...Hã? Aqui, senhor!
+12732|Relaxe, soldado. Você fez um ótimo trabalho em Trost.
+12733|Fui só uma pequena engrenagem em uma máquina enorme, senhor.
+12734|Não seja tão modesto. Sua capacidade de pensar com clareza sob tanta pressão foi impressionante.
+12735|Sempre soube que você tinha a cabeça no lugar, Dietrich. Em um homem que entende de boa bebida como você sempre dá para confiar.
+12736|Obrigado, senhor. Eu daria a vida com prazer para livrar a humanidade do flagelo dos Titãs.
+12737|Muito bem dito. E não tenho dúvida de que vai contribuir muito na batalha, filho.
+12738|Espero que sim, senhor!
+12739|Só há uma coisa que eu gostaria que tivesse em mente...
+12740|O quê, senhor?
+12741|Se um dia topar com uma bela Titã, daquelas de cair o queixo, não deixe de me avisar.
+12742|Uma bela... Titã?
+12743|Você vai saber quando a vir, não tenho dúvida!
+12744|...Ufa! Espero conseguir corresponder às expectativas...
+12745|Ugh, bom, cheguei até aqui... de algum jeito! Merda, preciso sair vivo disto!
+12746|Parece que um pouco de experiência em batalha mexeu bastante com você, soldado.
+12747|Capitão Woermann! Ah, hã, não, senhor. Eu só estava...
+12748|Ainda tem medo de morrer lá fora, hein?
+12749|Bem... sim, senhor. Desculpe, senhor.
+12750|Vi meus companheiros serem devorados bem diante dos meus olhos! N-não consigo tirar as imagens da cabeça!
+12751|Entendo... Bem, você não é o único.
+12752|Até os mais valentes são atormentados por pesadelos assim. Todos temos pavor dos Titãs. Eu, inclusive.
+12753|Aqueles desgraçados querem acabar conosco! E temos que fazer tudo o que pudermos para impedir!
+12754|Então precisamos de todos, soldado! Não importa se você é valente ou não. Só precisamos de gente que cumpra as missões e volte viva.
+12755|Em outras palavras, lembre-se disto: você pode se achar um covarde, mas ainda assim pode fazer diferença.
+12756|...Certo, fim do sermão. Agora pare de vadiar e prepare-se para a batalha!
+12757|Agh! Sim, senhor! Desculpe, senhor! E... obrigado, senhor!
+12758|...Hmph!
+12759|Bom dia, senhor!
+12760|Ah, hã... bom dia!
+12761|Aquela mulher não era sua superiora? Por que ela te cumprimentou assim?
+12762|Não sei. Ela sempre faz isso. Eu pareço velho ou algo assim?
+12763|Hã? Ah, é. Acho que é isso.
+12764|Não, não. Você não parece velho! De jeito nenhum! É mais... distinto.
+12765|Distinto? Sei...
+12766|Qual é o problema, afinal? É sorte ser notado pelos veteranos.
+12767|Não é, não! Q-quero que me tratem como um irmão caçula! Que cuidem de mim!
+12768|Ah... Ei, e o comandante Pyxis? Aposto que ele te trata assim, né?
+12769|Hum. Você pode ter razão. O comandante não acharia que sou mais velho que... Não! Não é essa a questão!
+12770|Não se preocupe com isso, Daz. Seja você mesmo, e todos vão te tratar como tratam o resto de nós.
+12771|Aliás, agora lembrei. Quando entrei no Corpo de Cadetes, por muito tempo achei que você fosse o instrutor, Daz!
+12772|Para, Conny! Você está envelhecendo o cara ainda mais!
+12773|O que está fazendo por estas bandas? Espairecendo?
+12774|Eu tinha uns assuntos aqui. E você? Para mim, parece que está matando o serviço.
+12775|Ei, entre uma missão e outra, faço o que eu bem entender! E aposto que trabalho dez vezes mais que aqueles PMs preguiçosos do interior!
+12776|Ha ha. Direto no ponto fraco. Mexi em alguma ferida?
+12777|Sabe, não te invejo, Dawk, comandando aquele monte de bosta fedorenta que chamam de tropa. Eu não queria estar na sua pele nem morto.
+12778|Você não faz ideia do que tenho que fazer no meu cargo. Então guarde sua pena.
+12779|Não me importa o que digam. Tenho meus motivos para fazer o que faço.
+12780|Ah, é? Quer explicar?
+12781|Há coisas que quero proteger. Como minha família. Como a lei e a ordem. Como a humanidade. Então faço o que precisa ser feito.
+12782|Família, é?
+12783|É. Você não tem família que queira proteger?
+12784|Quem, eu? Está de brincadeira? Um lixo como eu não leva jeito para família.
+12785|Isso quase soou humilde. Interessante. Eu te achava arrogante.
+12786|Ei, sei o que sou e o que não sou, tá?
+12787|Bem, apesar das nossas diferenças, estamos do mesmo lado, então é melhor tentarmos nos dar bem.
+12788|Não é que é verdade?
+12789|Comandante Pyxis, obrigado pelo convite. É uma honra.
+12790|Bem, eu procurava alguém para beber comigo e, quando verifiquei, vi que você estava de folga.
+12791|É, na verdade eu não tinha o que fazer. O tempo não dá para visitar a família, mas também não tinha mais nada.
+12792|Hum. Entendo. Como vai a família? Bem?
+12793|Obrigado. Sim, estão todos bem. Se bem que tenho andado ocupado demais para ir para casa.
+12794|Não se culpe. Os tempos têm sido difíceis. Mas com certeza todos sentem sua falta.
+12795|E eu sinto a deles. Para ser sincero, mal posso esperar para nos reunirmos de novo.
+12796|Mas sei que meu trabalho tem que ser a prioridade. No fim das contas, se quero minha família segura, esse tem que ser meu foco.
+12797|Muito bem dito. Nosso dever é proteger o povo. E isso inclui nossas próprias famílias, claro.
+12798|É exatamente assim que eu vejo.
+12799|Ter isso em mente vai ajudar você a encarar todas as missões exaustivas que lhe derem.
+12800|Algo que soldados sem família não poderiam entender.
+12801|Acho que isso faz com que nós, soldados com família, tenhamos mais medo da morte.
+12802|Talvez se possa dizer que nos deixa mais fortes de coração, mas mais tímidos de cabeça.
+12803|A mim, dá um senso de urgência. A necessidade de eliminar os Titãs o mais rápido possível, para que minha família não se machuque.
+12804|É assim que se fala! Desde que não corra riscos demais, claro.
+12805|O que foi? Tem alguma coisa no meu rosto?
+12806|Ah, não. É que sempre fui fascinada pelos seus óculos de proteção.
+12807|Estes? É, sempre compro do mesmo tipo. São extremamente práticos.
+12808|E também parecem resistentes.
+12809|Exatamente. Óculos como os seus são muito bons, mas eu viveria quebrando.
+12810|Na verdade, estes também são bem resistentes, mas não imagino que aguentem o golpe de um Titã.
+12811|Ha ha. Nem os meus! E também embaçam bem fácil, para ser sincera.
+12812|Assim que pego um pouco de vapor de Titã, embaçam, e não enxergo nada!
+12813|Ah, vapor de Titã também acaba com os meus! E, se tiver sangue no ar, esquece!
+12814|Interessante... Então, mesmo com modelos bem diferentes, os dois têm mais ou menos as mesmas desvantagens.
+12815|É o que parece. Eu estava pensando em trocar por óculos como os seus, mas...
+12816|São parte vital da nossa sobrevivência. É melhor ficar com aquilo a que você está mais acostumada.
+12817|E, de qualquer forma, esses óculos combinam muito com você.
+12818|Mas, comandante!
+12819|Ufa... Finalmente acabei!
+12820|Fazendo um treino extra? Que impressionante.
+12821|Ah, Rico. Oi! E não tem nada de impressionante, acredite.
+12822|Como assim?
+12823|É que fico inquieto quando não estou com a cabeça ocupada. Não sou muito forte, sabe.
+12824|Então você acha que não tem físico para lutar contra Titãs, é isso?
+12825|Basicamente, sim. ...Não concorda?
+12826|Não muito. De onde estou, eu diria que você tem um ótimo físico.
+12827|...! Erm...
+12828|Esqueça. Olhe para mim, e eu comando a tropa de elite. E o capitão Levi? Ele não é nenhum brutamontes, é?
+12829|Mas com certeza é preciso ter músculo, se não tamanho, não...?
+12830|Bem, não sei quanto ao capitão Levi, mas eu, pessoalmente, não sou tão forte.
+12831|Não esqueça que, com o DMT, soldados pequenos e leves levam vantagem. Conseguimos manobrar muito mais rápido.
+12832|E, claro, talvez nossas lâminas não cortem tão fundo, mas conseguimos cortar mais depressa.
+12833|Nunca tinha pensado nisso... Sabe, você tem razão!
+12834|Tudo o que precisa fazer é dominar seu próprio estilo de combate, usando seus pontos fortes. Entendeu?
+12835|Entendi! Obrigado. Aprendi muito!
+12836|...? Aqueles são o Eren e o Armin, né?
+12837|O treino de hoje já acabou. O que estão fazendo?
+12838|Tá, então eu faço assim e depois... assim, né?
+12839|Não exatamente. Quer dizer, está perto, com certeza. Mas ainda não é bem como a Annie faz.
+12840|Droga! Achei que estava fazendo igualzinho a ela. O que está diferente?
+12841|Não sei bem. Talvez a posição do quadril?
+12842|Então... mais assim?
+12843|Desculpa. Ficou ainda pior.
+12844|O quê?! ...Desculpa, não devia descontar em você. Nunca devia ter te metido nisso, Armin.
+12845|Tudo bem. Está acima do meu nível, na verdade, mas acho interessante mesmo assim.
+12846|Então tá. Vamos continuar! Então... assim e depois... assim! ...Que tal?
+12847|Hã, meio parecido com a Annie... e meio que não.
+12848|Então o Eren está fazendo treino extra para melhorar a técnica de combate corpo a corpo?
+12849|E ele não desiste, nem quando não dá certo. É isso que o torna tão forte.
+12850|Preciso seguir o exemplo desse cara!
+12851|Ei! Eren! Posso treinar com vocês?
+12852|Acordei cedo, para variar. Ninguém mais deve estar de pé, tirando o Armin, eu acho.
+12853|Hum. Cadê ele? Que estranho...
+12854|*ofegante*
+12855|Espera. Aquele é...?
+12856|É! É o Armin!
+12857|*ofegante* Ah, cara! Estou exausto... Mas... só mais um pouco...
+12858|Será que ele corre assim toda manhã para melhorar a resistência?
+12859|Parece que todo mundo está encarando seus pontos fracos de frente e se esforçando muito para superá-los.
+12860|É isso aí, Armin!
+12861|*ofegante* Já deu... Não consigo... mais...
+12862|*ofegante* Thomas?
+12863|Ver você e o Eren fazendo todo esse treino extra me fez perceber que preciso me esforçar mais para ser um soldado melhor.
+12864|Então decidi começar meu próprio treino extra, a partir de hoje! Vamos, Armin. Vamos correr!
+12865|Ufa! Thomas... É ótimo que se sinta assim, mas... Acho que hoje vou ter que deixar para outro dia!
+12866|Você é mesmo incrível, Mikasa.
+12867|Você tem talento natural para tudo isso. Eu não tenho nem um pouco.
+12868|Sério?
+12869|Sério! Quer dizer, nem preciso falar da sua habilidade com o DMT, mas o que me impressiona mesmo é seu julgamento. É perfeito!
+12870|Como se aprende a ver tudo com tanta clareza, Mikasa?
+12871|Hum... Acho que é só manter a calma o tempo todo?
+12872|Falar é fácil. Mas não consigo manter a calma quando estou prestes a ser morta!
+12873|Ser morta não é nada. Este é um mundo cruel, com a morte por toda parte.
+12874|Uau. É isso que é preciso? Ter uma visão tão filosófica da vida para manter a calma em situações mortais?
+12875|Hã, com licença, Mikasa. Soube que o Eren acabou de se machucar feio no treino.
+12876|O quê?! Onde ele está?!
+12877|Acho que o levaram para a enfermaria.
+12878|Mas o Eren tem o poder dos Titãs, então vai ficar bom rapidinho, né? ...Ué! Aonde ela foi?
+12879|Ha ha. Já está longe!
+12880|Sempre calma, a não ser que algo aconteça com o Eren. Aí ela vira um furacão!
+12881|Talvez seja esse o segredo da força dela. Não que eu possa copiar isso...
+12882|Seus palpites quase sempre acertam, né, Sasha? Tipo, você sempre parece saber quando os Titãs vão aparecer.
+12883|É, acho que sim. É meu instinto de caçadora.
+12884|Bom, deve ajudar muito como soldado. Como se desenvolve um instinto desses?
+12885|Não é o tipo de coisa que se aprende da noite para o dia. Acho que começa comendo bem, provavelmente.
+12886|Você gosta mesmo de comer, isso é certo...
+12887|Ah, fala sério, Mina! Isso é claramente papo furado.
+12888|Ymir!
+12889|Não pode acreditar em tudo o que a Sasha diz, Mina. Vai acabar como ela: uma maluca que rouba a ração dos outros.
+12890|Ei! Claro que gosto de comida, mas nunca pego a ração dos outros sem pedir!
+12891|Ah, é? Já vi você perder completamente a cabeça só por ver um naco de carne.
+12892|É, mas não esqueça que ela também divide a comida com todo mundo. Como aquela vez que assaltou a despensa do comandante.
+12893|Para mim, isso é roubo!
+12894|Por favor, para! ...Desculpa, Sasha. Vou conversar com a Ymir sobre isso...
+12895|A Christa é incrível, né? Conseguir parar a Ymir desse jeito? Ela está sempre tentando manter a paz.
+12896|Eu adoraria conhecê-la melhor. Com certeza aprenderia muito com ela.
+12897|Achei que você quisesse aprender meu instinto de caçadora primeiro.
+12898|Não sei. Parece bem difícil. Talvez outra hora...
+12899|O que foi, Moblit? Por que essa cara?
+12900|Ah, oi, Gunther. Não é nada. Só muito trabalho todo dia, ajudando em todos os experimentos da comandante.
+12901|Ah, aí está você, Moblit! Ótimo. Acabei de pensar em um novo experimento! Me ajude a preparar...
+12902|Dá um tempo para o cara, quatro-olhos. Com essas lentes, era para você enxergar a cara do seu assistente.
+12903|Hã? Que cara? Ele me parece normal. Você está bem, não está, Moblit?
+12904|Comandante...
+12905|Não basta torturar todos aqueles Titãs que captura? Tem que torturar o Moblit também?
+12906|Ah, vá, Levi! Como se você não fizesse seu pessoal passar pelo inferno! ...Então, até mais, Moblit!
+12907|Ela te faz trabalhar duro, hein?
+12908|Nem me diga. Mas pelo menos meu trabalho é gratificante.
+12909|E você? Aposto que é mais que difícil estar no Esquadrão Levi, né?
+12910|Bom, o capitão nos mete em umas situações bem malucas, mas sigo com prazer, se for para servi-lo.
+12911|Sei como é. É estranho, mas, quando penso que é o que a comandante quer, sempre acho forças para continuar.
+12912|Parece que, por mais que fale dela, Moblit, você respeita muito a Hange.
+12913|Ela é uma mulher incrível. Acho que sinto por ela o que você sente pelo capitão Levi.
+12914|O que eu sinto pelo capitão? Ele é um cara ótimo. Está sempre cuidando de nós. E...
+12915|Ha ha. Isto está virando uma disputa de elogios aos nossos superiores! Acho que devíamos ficar felizes por ter gente tão boa no comando.
+12916|...Hum? Aqueles não são...?
+12917|...Por sorte, o Moblit estava lá. Ele e o seu Gunther são meio parecidos, não acha?
+12918|...Estão falando de nós!
+12919|O que estão dizendo? Vamos ouvir mais um pouco...
+12920|...Enfim, isso só mostra que, sem o Moblit, estes experimentos seriam impossíveis.
+12921|Quer dizer, de vez em quando eu meio que me empolgo demais em um experimento. Mas o Moblit sempre mantém a calma e registra tudo para mim.
+12922|Quem diria que você percebia... Não faria mal mostrar um pouco de gratidão ao cara de vez em quando, sabe.
+12923|Como assim? Ele tem a satisfação de ver os experimentos darem certo! O que mais alguém poderia querer? ...Enfim, e VOCÊ, o que faz para sua equipe funcionar bem, hein?
+12924|Eles não precisam de nada de mim. Se viram muito bem sem intervenção nenhuma.
+12925|Uau. O capitão acredita mesmo em nós.
+12926|É ótimo sentir que nos valorizam, mas não devíamos deixar isso subir à cabeça. Vamos nos esforçar ainda mais, Gunther!
+12927|Leu meu pensamento, Moblit!
+12928|Claro, ouvir conversas particulares NÃO é o tipo de comportamento que se espera de um assistente.
+12929|Concordo plenamente.
+12930|Ha ha...
+12931|...Hum? Aqueles não são...?
+12932|Ora, o que temos aqui? Não é comum ver vocês três juntos.
+12933|Ah, Hannes. Estávamos falando de barbas.
+12934|Barbas?
+12935|Nada supera uma boa barba, Hannes! É a marca de um homem de verdade!
+12936|Isso mesmo. Uma barba cheia transmite dignidade e importância.
+12937|Ha ha. Na verdade, comecei a deixar a barba porque achava que a sua lhe dava um ar distinto, capitão Kitz!
+12938|Ora, que interessante...
+12939|E você, Hannes? Qual é a história do seu bigode?
+12940|Ah, sim! Puxe uma cadeira, homem! Pode entrar na nossa roda também.

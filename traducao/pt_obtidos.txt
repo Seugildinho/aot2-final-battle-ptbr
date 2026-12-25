@@ -1,0 +1,119 @@
+6902|Habilidade obtida: "Não Desista Nunca".
+6904|Habilidade obtida: "Concentração +3".
+6906|Habilidade obtida: "Não Desista Nunca Nv. 2".
+6908|Habilidade obtida: "Força +5".
+6910|Habilidade obtida: "Não Desista Nunca Nv. 3".
+6912|Habilidade obtida: "Força de Vontade".
+6914|Gesto obtido: "Virar Titã?".
+6917|Habilidade obtida: "Força +3".
+6919|Habilidade obtida: "Movimento Aéreo".
+6921|Habilidade obtida: "Agilidade +5".
+6923|Habilidade obtida: "Arrancada Múltipla".
+6925|Habilidade obtida: "Força +10".
+6927|Habilidade obtida: "Arte da Lâmina".
+6929|Gesto obtido: "Treino 2".
+6932|Habilidade obtida: "Liderança +5".
+6934|Habilidade obtida: "Pronto para Tudo".
+6936|Administração da tropa obtida: "Rações de Emergência".
+6938|Habilidade obtida: "Liderança +10".
+6940|Habilidade obtida: "Bem Preparado".
+6942|Habilidade obtida: "Formação de Cerco".
+6944|Gesto obtido: "Contorcer-se".
+6947|Habilidade obtida: "Saúde +3".
+6949|Habilidade obtida: "Saúde +5".
+6951|Habilidade obtida: "Saúde +10".
+6953|Habilidade obtida: "Guarda com Lâmina".
+6955|Gesto obtido: "Treino 1".
+6958|Habilidade obtida: "Agilidade +3".
+6961|Habilidade obtida: "Agilidade +10".
+6963|Habilidade obtida: "De Volta do Abismo".
+6965|Gesto obtido: "Linguagem Corporal do Sono".
+6968|Habilidade obtida: "Perseguição".
+6970|Habilidade obtida: "Perseguição Nv. 2".
+6972|Habilidade obtida: "Concentração +10".
+6974|Habilidade obtida: "Perseguição Nv. 3".
+6976|Gesto obtido: "Postura de Annie".
+6979|Habilidade obtida: "Destreza +3".
+6981|Habilidade obtida: "Ataque em Mergulho".
+6983|Habilidade obtida: "Destreza +5".
+6985|Habilidade obtida: "Primeiros Socorros no Ar".
+6987|Habilidade obtida: "Destreza +10".
+6989|Habilidade obtida: "Laços Fortes".
+6991|Gesto obtido: "Sinal de Fumaça".
+6995|Habilidade obtida: "Economia de Gás Nv. 2".
+6998|Habilidade obtida: "Economia de Gás Nv. 3".
+7001|Habilidade obtida: "Virada Final".
+7007|Habilidade obtida: "Economia de Lâminas Nv. 2".
+7010|Habilidade obtida: "Economia de Lâminas Nv. 3".
+7013|Habilidade obtida: "Apuros".
+7015|Gesto obtido: "Postura de Sasha".
+7018|Habilidade obtida: "Motivador".
+7020|Habilidade obtida: "Liderança +3".
+7022|Habilidade obtida: "Motivador Nv. 2".
+7024|Habilidade obtida: "Amizade".
+7026|Habilidade obtida: "Motivador Nv. 3".
+7028|Habilidade obtida: "Dádiva da Deusa".
+7030|Gesto obtido: "Bênção Sagrada".
+7034|Habilidade obtida: "Ataque Surpresa".
+7037|Habilidade obtida: "Ataque Surpresa Nv. 2".
+7040|Habilidade obtida: "Ataque Surpresa Nv. 3".
+7042|Gesto obtido: "Provocar".
+7046|Habilidade obtida: "Troca de Lâminas no Ar".
+7048|Administração da tropa obtida: "Semana Intensiva de Limpeza".
+7050|Habilidade obtida: "Corte Giratório".
+7053|Habilidade obtida: "Golpe Múltiplo".
+7055|Gesto obtido: "Disciplina".
+7059|Habilidade obtida: "Chamariz".
+7062|Administração da tropa obtida: "Promoção da Pesquisa de Titãs".
+7064|Habilidade obtida: "Caçador de Titãs".
+7066|Habilidade obtida: "Base de Pesquisa".
+7068|Gesto obtido: "Alegria".
+7073|Administração da tropa obtida: "Análise de Relatórios de Batalha".
+7075|Habilidade obtida: "Velocidade do Relâmpago".
+7078|Habilidade obtida: "Batalha Decisiva".
+7080|Gesto obtido: "Apontar".
+7083|Administração da tropa obtida: "Formar Esquadrão de Recuperação de Materiais".
+7085|Administração da tropa obtida: "Formar Esquadrão de Captura de Titãs".
+7090|Habilidade obtida: "Economia de Lâminas".
+7095|Habilidade obtida: "Economia de Gás".
+7100|Habilidade obtida: "Concentração +5".
+7102|Habilidade obtida: "Furtividade".
+7106|Habilidade obtida: "Roubo".
+7109|Habilidade obtida: "Roubo Nv. 2".
+7112|Habilidade obtida: "Roubo Nv. 3".
+7115|Habilidade obtida: "Morte Súbita".
+7117|Habilidade obtida: "Morte Súbita Nv. 2".
+7118|Habilidade obtida: "Morte Súbita Nv. 3".
+7123|Administração da tropa obtida: "Construção de Bases Melhorada".
+7128|Administração da tropa obtida: "Preparar Suprimentos de Batalha".
+7132|Habilidade obtida: "Mestre dos Itens".
+7134|Habilidade obtida: "Mestre dos Itens Nv. 2".
+7136|Habilidade obtida: "Mestre dos Itens Nv. 3".
+7142|Administração da tropa obtida: "Semana de Convívio com Animais".
+7150|Habilidade obtida: "Bom Tratamento".
+7152|Habilidade obtida: "Bom Tratamento Nv. 2".
+7154|Habilidade obtida: "Bom Tratamento Nv. 3".
+7158|Habilidade obtida: "Investida do Tesouro".
+7160|Habilidade obtida: "Investida do Tesouro Nv. 2".
+7162|Habilidade obtida: "Investida do Tesouro Nv. 3".
+7166|Habilidade obtida: "Bravura".
+7167|Habilidade obtida: "Bravura Nv. 2".
+7169|Habilidade obtida: "Bravura Nv. 3".
+7174|Administração da tropa obtida: "Promoção na Loja da Tropa".
+7183|Administração da tropa obtida: "Preparação para a Batalha".
+7187|Habilidade obtida: "Técnica Avançada de DMT".
+7189|Habilidade obtida: "Técnica Avançada de DMT Nv. 2".
+7191|Habilidade obtida: "Técnica Avançada de DMT Nv. 3".
+7197|Administração da tropa obtida: "Formar Esquadrão de Mineração".
+7201|Administração da tropa obtida: "Arrecadação de Fundos".
+7203|Administração da tropa obtida: "Reconhecimento e Disciplina".
+7207|Habilidade obtida: "Manobra Secreta".
+7209|Habilidade obtida: "Manobra Secreta Nv. 2".
+7212|Habilidade obtida: "Manobra Secreta Nv. 3".
+7216|Habilidade obtida: "Duelista".
+7218|Habilidade obtida: "Duelista Nv. 2".
+7220|Habilidade obtida: "Duelista Nv. 3".
+7225|Administração da tropa obtida: "Treino Secreto".
+7229|Administração da tropa obtida: "Oração da Ordem".
+7231|Habilidade obtida: "Soldado Exemplar".
+7240|Gesto obtido: "Gabar-se".

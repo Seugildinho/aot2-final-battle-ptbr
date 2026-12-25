@@ -1,0 +1,534 @@
+6061|=
+6062|=
+6063|=
+6064|=
+6065|=
+6066|=
+6067|=
+6068|=
+6069|=
+6070|=
+6071|=
+6072|=
+6073|=
+6074|=
+6075|=
+6076|=
+6077|=
+6078|=
+6079|=
+6080|=
+6081|=
+6082|=
+6083|=
+6084|=
+6085|=
+6086|=
+6087|=
+6088|=
+6089|=
+6090|=
+6091|=
+6092|=
+6093|=
+6094|=
+6095|=
+6096|=
+6097|=
+6098|=
+6099|=
+6100|=
+6101|=
+6102|=
+6103|=
+6104|=
+6105|=
+6106|=
+6107|=
+6108|=
+6109|=
+6110|=
+6111|=
+6112|=
+6113|=
+6114|=
+6115|=
+6116|=
+6117|=
+6118|=
+6119|=
+6120|=
+6121|=
+6122|=
+6123|=
+6124|=
+6125|=
+6126|=
+6127|=
+6128|=
+6129|=
+6130|=
+6131|=
+6132|=
+6133|=
+6134|=
+6135|=
+6136|=
+6137|=
+6138|=
+6139|=
+6140|=
+6141|=
+6142|=
+6143|=
+6144|=
+6145|=
+6146|=
+6147|=
+6148|=
+6149|=
+6150|=
+6151|=
+6152|=
+6153|=
+6154|=
+6434|=
+6435|=
+6436|=
+6437|=
+6438|=
+6439|=
+6440|=
+6441|=
+6442|=
+6443|=
+6444|=
+6445|=
+6446|=
+6447|=
+6448|=
+6449|=
+6450|=
+6451|=
+6452|=
+6453|=
+6454|=
+6455|=
+6456|=
+6457|=
+6458|=
+6459|=
+6460|=
+6496|=
+6497|=
+6500|=
+6501|=
+6458|=
+6459|=
+6460|=
+6462|=
+6463|=
+6490|=
+6156|Erguido 1
+6157|Erguido 2
+6172|Obtenção de Item 1
+6173|Obtenção de Item 2
+6183|Aprovação 1
+6184|Aprovação 2
+6185|Apoio 1
+6186|Apoio 2
+6187|Apoio 3
+6188|Apoio 4
+6189|Apoio 5
+6190|Agradecimento 1
+6191|Agradecimento 2
+6192|Entrada na Tropa 1
+6193|Entrada na Tropa 2
+6194|Entrada na Tropa 3
+6195|Entrada na Tropa 4
+6196|Entrada na Tropa 5
+6197|Adesão 1
+6198|Adesão 2
+6199|Resgate 1
+6200|Resgate 2
+6202|Especial 1
+6203|Especial 2
+6204|Especial 3
+6205|Especial 4
+6206|Especial 5
+6207|Especial 6
+6208|Especial 7
+6209|Especial 8
+6210|Especial 9
+6211|Especial 10
+6212|Ataque de Contenção 1 (Uso de Titã)
+6213|Ataque de Contenção 2 (Uso de Titã)
+6214|Ataque de Contenção 3 (Uso de Titã)
+6215|Contenção Bem-sucedida 1 (Uso de Titã)
+6216|Contenção Bem-sucedida 2 (Uso de Titã)
+6217|Contenção Bem-sucedida 3 (Uso de Titã)
+6218|Contenção Fracassada 1 (Uso de Titã)
+6219|Contenção Fracassada 2 (Uso de Titã)
+6220|Contenção Fracassada 3 (Uso de Titã)
+6221|Mordida 1 (Uso de Titã)
+6222|Mordida 2 (Uso de Titã)
+6223|Mordida 3 (Uso de Titã)
+6224|Devorar 1 (Uso de Titã)
+6225|Devorar 2 (Uso de Titã)
+6226|Devorar 3 (Uso de Titã)
+6227|Reconhecimento 1 (Uso de Titã)
+6228|Reconhecimento 2 (Uso de Titã)
+6229|Reconhecimento 3 (Uso de Titã)
+6230|Andar 1 (Uso de Titã)
+6231|Andar 2 (Uso de Titã)
+6232|Andar 3 (Uso de Titã)
+6233|Correr 1 (Uso de Titã)
+6234|Correr 2 (Uso de Titã)
+6235|Correr 3 (Uso de Titã)
+6236|Inimigo Avistado 1 (Uso de Titã)
+6237|Inimigo Avistado 2 (Uso de Titã)
+6238|Inimigo Avistado 3 (Uso de Titã)
+6239|Inimigo Perdido de Vista 1 (Uso de Titã)
+6240|Inimigo Perdido de Vista 2 (Uso de Titã)
+6241|Inimigo Perdido de Vista 3 (Uso de Titã)
+6242|Confusão 1 (Uso de Titã)
+6243|Confusão 2 (Uso de Titã)
+6244|Confusão 3 (Uso de Titã)
+6245|Ferimento 1 (Uso de Titã)
+6246|Ferimento 2 (Uso de Titã)
+6247|Ferimento 3 (Uso de Titã)
+6248|Ferimento 4 (Uso de Titã)
+6249|Ferimento 5 (Uso de Titã)
+6250|Ferimento 6 (Uso de Titã)
+6251|Entrada Ofensiva 1
+6252|Entrada Ofensiva 2
+6253|Entrada: Abate de Inimigo Forte 1
+6254|Entrada: Abate de Inimigo Forte 2
+6258|Agradecimento Geral
+6259|Agradecimento Geral (Superior)
+6260|Agradecimento Geral (Jogador) 1
+6261|Agradecimento Geral (Jogador) 2
+6262|Agradecimento Geral (Jogador) 3
+6263|Resposta ao Agradecimento Geral
+6264|Resposta ao Agradecimento Geral (Superior)
+6267|Elogio Geral
+6268|Elogio Geral (Superior)
+6269|Elogio Geral (Jogador) 1
+6270|Elogio Geral (Jogador) 2
+6271|Elogio Geral (Jogador) 3
+6273|Elogio por Abater Inimigo Forte
+6274|Elogio por Abater Inimigo Forte (Superior)
+6275|Elogio por Abater Inimigo Forte (Jogador) 1
+6276|Elogio por Abater Inimigo Forte (Jogador) 2
+6277|Elogio por Abater Inimigo Forte (Jogador) 3
+6278|Lamento em Batalha Difícil
+6279|Lamento em Batalha Difícil (Superior)
+6280|Resposta em Batalha Difícil
+6281|Resposta em Batalha Difícil (Superior)
+6282|Lamento em Estado Crítico
+6283|Lamento em Estado Crítico (Superior)
+6284|Resposta em Estado Crítico
+6285|Resposta em Estado Crítico (Superior)
+6286|Encontro
+6287|Encontro (Superior)
+6288|Resposta ao Encontro
+6289|Resposta ao Encontro (Superior)
+6292|Chegada (Reforços) 1
+6293|Chegada (Reforços) 2
+6295|Início de Batalha Aliado (Fanfarra)
+6296|Início de Batalha Aliado (Apuros)
+6297|Início de Batalha Aliado (Resgate)
+6298|Início de Batalha Aliado (Perseguição)
+6299|Início de Batalha Aliado (Defesa)
+6300|Início de Batalha Aliado (Recuo)
+6301|Início de Batalha Aliado (Duelo)
+6302|Início de Batalha Aliado (Contra o Relógio)
+6303|Resposta dos Aliados
+6304|Resposta dos Aliados (Superior)
+6329|Ideia Única 1
+6330|Ideia Única 2
+6331|Ideia Única 3
+6332|Ideia Única 4
+6333|Ideia Única 5
+6336|Seleção de Personagem 1
+6337|Seleção de Personagem 2
+6346|Murmúrio 1
+6347|Murmúrio 2
+6348|Murmúrio 3
+6349|Murmúrio 4
+6350|Murmúrio 5
+6351|Murmúrio 6
+6352|Murmúrio 7
+6353|Murmúrio 8
+6354|Murmúrio 9
+6362|Titã Carroceiro - Variante 1
+6363|Titã Carroceiro - Variante 2
+6364|Titã Carroceiro - Variante 3
+6365|Titã Carroceiro - Variante 4
+6366|Titã Carroceiro - Variante 5
+6368|Titã Rod Reiss - Variante 1
+6369|Titã Rod Reiss - Variante 2
+6370|Titã Rod Reiss - Variante 3
+6371|Titã Rod Reiss - Variante 4
+6372|Titã Rod Reiss - Variante 5
+6374|Titã Colossal (Armin) - Variante 1
+6375|Titã Colossal (Armin) - Variante 2
+6376|Titã Colossal (Armin) - Variante 3
+6377|Titã Colossal (Armin) - Variante 4
+6378|Titã Colossal (Armin) - Variante 5
+6617|Registro de Exploração 1
+6618|Registro de Exploração 2
+6619|Registro de Exploração 3
+6620|Registro de Exploração 4
+6621|Registro de Exploração 5
+6622|Registro de Exploração 6
+6623|Registro de Exploração 7
+6624|Registro de Exploração 8
+6625|Registro de Exploração 9
+6626|Registro de Exploração 10
+6627|Registro de Exploração 11
+6628|Registro de Exploração 12
+6629|Registro de Exploração 13
+6630|Registro de Exploração 14
+6631|Registro de Exploração 15
+6632|Registro de Exploração 16
+6633|Registro de Exploração 17
+6634|Registro de Exploração 18
+6635|Registro de Exploração 19
+6636|Registro de Exploração 20
+6637|Registro de Exploração 21
+6638|Registro de Exploração 22
+6639|Registro de Exploração 23
+6640|Registro de Exploração 24
+6641|Registro de Exploração 25
+6642|Registro de Exploração 26
+6643|Registro de Exploração 27
+6644|Registro de Exploração 28
+6645|Registro de Exploração 29
+6646|Registro de Exploração 30
+6647|Registro de Exploração 31
+6648|Registro de Exploração 32
+6649|Registro de Exploração 33
+6650|Registro de Exploração 34
+6651|Registro de Exploração 35
+6652|Registro de Exploração 36
+6653|Registro de Exploração 37
+6654|Registro de Exploração 38
+6655|Registro de Exploração 39
+6656|Registro de Exploração 40
+6657|Registro de Exploração 41
+6658|Registro de Exploração 42
+6659|Registro de Exploração 43
+6660|Registro de Exploração 44
+6661|Registro de Exploração 45
+6662|Registro de Exploração 46
+6663|Registro de Exploração 47
+6664|Registro de Exploração 48
+6665|Registro de Exploração 49
+6666|Registro de Exploração 50
+6667|Registro de Exploração 51
+6668|Registro de Exploração 52
+6669|Registro de Exploração 53
+6670|Registro de Exploração 54
+6671|Registro de Exploração 55
+6672|Registro de Exploração 56
+6673|Registro de Exploração 57
+6674|Registro de Exploração 58
+6675|Registro de Exploração 59
+6676|Registro de Exploração 60
+6677|Registro de Exploração 61
+6678|Registro de Exploração 62
+6679|Registro de Exploração 63
+6680|Registro de Exploração 64
+6681|Registro de Exploração 65
+6682|Registro de Exploração 66
+6683|Registro de Exploração 67
+6684|Registro de Exploração 68
+6685|Registro de Exploração 69
+6686|Registro de Exploração 70
+6687|Registro de Exploração 71
+6688|Registro de Exploração 72
+6689|Registro de Exploração 73
+6690|Registro de Exploração 74
+6691|Registro de Exploração 75
+6692|Registro de Exploração 76
+6693|Registro de Exploração 77
+6694|Registro de Exploração 78
+6695|Registro de Exploração 79
+6696|Registro de Exploração 80
+6697|Registro de Exploração 81
+6698|Registro de Exploração 82
+6699|Registro de Exploração 83
+6700|Registro de Exploração 84
+6701|Registro de Exploração 85
+6702|Registro de Exploração 86
+6703|Registro de Exploração 87
+6704|Registro de Exploração 88
+6705|Registro de Exploração 89
+6706|Registro de Exploração 90
+6707|Registro de Exploração 91
+6708|Registro de Exploração 92
+6709|Registro de Exploração 93
+6710|Registro de Exploração 94
+6711|Registro de Exploração 95
+6712|Registro de Exploração 96
+6713|Registro de Exploração 97
+6714|Registro de Exploração 98
+6715|Registro de Exploração 99
+6716|Registro de Exploração 100
+6717|Registro de Exploração 101
+6718|Registro de Exploração 102
+6719|Registro de Exploração 103
+6720|Registro de Exploração 104
+6721|Registro de Exploração 105
+6722|Registro de Exploração 106
+6723|Registro de Exploração 107
+6724|Registro de Exploração 108
+6725|Registro de Exploração 109
+6726|Registro de Exploração 110
+6727|Registro de Exploração 111
+6728|Registro de Exploração 112
+6729|Registro de Exploração 113
+6730|Registro de Exploração 114
+6731|Registro de Exploração 115
+6732|Registro de Exploração 116
+6733|Registro de Exploração 117
+6734|Registro de Exploração 118
+6735|Registro de Exploração 119
+6736|Registro de Exploração 120
+6737|Registro de Exploração 121
+6738|Registro de Exploração 122
+6739|Registro de Exploração 123
+6740|Registro de Exploração 124
+6741|Registro de Exploração 125
+6742|Registro de Exploração 126
+6743|Registro de Exploração 127
+6744|Registro de Exploração 128
+6745|Registro de Exploração 129
+6746|Registro de Exploração 130
+6747|Registro de Exploração 131
+6748|Registro de Exploração 132
+6749|Registro de Exploração 133
+6750|Registro de Exploração 134
+6751|Registro de Exploração 135
+6752|Registro de Exploração 136
+6753|Registro de Exploração 137
+6754|Registro de Exploração 138
+6755|Registro de Exploração 139
+6756|Registro de Exploração 140
+6757|Registro de Exploração 141
+6758|Registro de Exploração 142
+6759|Registro de Exploração 143
+6760|Registro de Exploração 144
+6761|Registro de Exploração 145
+6762|Registro de Exploração 146
+6763|Registro de Exploração 147
+6764|Registro de Exploração 148
+6765|Registro de Exploração 149
+6766|Registro de Exploração 150
+6767|Registro de Exploração 151
+6768|Registro de Exploração 152
+6769|Registro de Exploração 153
+6770|Registro de Exploração 154
+6771|Registro de Exploração 155
+6772|Registro de Exploração 156
+6773|Registro de Exploração 157
+6774|Registro de Exploração 158
+6775|Registro de Exploração 159
+6776|Registro de Exploração 160
+6777|Registro de Exploração 161
+6778|Registro de Exploração 162
+6779|Registro de Exploração 163
+6780|Registro de Exploração 164
+6781|Registro de Exploração 165
+6782|Registro de Exploração 166
+6783|Registro de Exploração 167
+6784|Registro de Exploração 168
+6785|Registro de Exploração 169
+6786|Registro de Exploração 170
+6787|Registro de Exploração 171
+6788|Registro de Exploração 172
+6789|Registro de Exploração 173
+6790|Registro de Exploração 174
+6791|Registro de Exploração 175
+6792|Registro de Exploração 176
+6793|Registro de Exploração 177
+6794|Registro de Exploração 178
+6795|Registro de Exploração 179
+6796|Registro de Exploração 180
+6797|Registro de Exploração 181
+6798|Registro de Exploração 182
+6799|Registro de Exploração 183
+6800|Registro de Exploração 184
+6801|Registro de Exploração 185
+6802|Registro de Exploração 186
+6803|Registro de Exploração 187
+6804|Registro de Exploração 188
+6805|Registro de Exploração 189
+6806|Registro de Exploração 190
+6807|Registro de Exploração 191
+6808|Registro de Exploração 192
+6809|Registro de Exploração 193
+6810|Registro de Exploração 194
+6811|Registro de Exploração 195
+6812|Registro de Exploração 196
+6813|Registro de Exploração 197
+6814|Registro de Exploração 198
+6815|Registro de Exploração 199
+6816|Registro de Exploração 200
+6817|Registro de Exploração 201
+6818|Registro de Exploração 202
+6819|Registro de Exploração 203
+6820|Registro de Exploração 204
+6821|Registro de Exploração 205
+6822|Registro de Exploração 206
+6823|Registro de Exploração 207
+6824|Registro de Exploração 208
+6825|Registro de Exploração 209
+6826|Registro de Exploração 210
+6827|Registro de Exploração 211
+6828|Registro de Exploração 212
+6829|Registro de Exploração 213
+6830|Registro de Exploração 214
+6831|Registro de Exploração 215
+6832|Registro de Exploração 216
+6833|Registro de Exploração 217
+6834|Registro de Exploração 218
+6835|Registro de Exploração 219
+6836|Registro de Exploração 220
+6837|Registro de Exploração 221
+6838|Registro de Exploração 222
+6839|Registro de Exploração 223
+6840|Registro de Exploração 224
+6841|Registro de Exploração 225
+6842|Registro de Exploração 226
+6843|Registro de Exploração 227
+6844|Registro de Exploração 228
+6845|Registro de Exploração 229
+6846|Registro de Exploração 230
+6847|Registro de Exploração 231
+6848|Registro de Exploração 232
+6849|Registro de Exploração 233
+6850|Registro de Exploração 234
+6851|Registro de Exploração 235
+6852|Registro de Exploração 236
+6853|Registro de Exploração 237
+6854|Registro de Exploração 238
+6855|Registro de Exploração 239
+6856|Registro de Exploração 240
+6857|Registro de Exploração 241
+6858|Registro de Exploração 242
+6859|Registro de Exploração 243
+6860|Registro de Exploração 244
+6861|Registro de Exploração 245
+6862|Registro de Exploração 246
+6863|Registro de Exploração 247
+6864|Registro de Exploração 248
+6865|Registro de Exploração 249
+6866|Registro de Exploração 250
+6867|Registro de Exploração 251
+6868|Registro de Exploração 252
+6869|Registro de Exploração 253
+6870|Registro de Exploração 254
+6871|Registro de Exploração 255
+6872|Registro de Exploração 256

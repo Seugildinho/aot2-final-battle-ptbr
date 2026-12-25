@@ -1,0 +1,139 @@
+3362|Tropa de Exploração (com Capa)
+3363|Limpeza
+3364|Sem Jaqueta
+3365|Camisa
+3366|Sem Capuz
+3367|Roupas Comuns
+3368|Um Braço Transformado
+3369|Corpo de Cadetes (Ferido)
+3370|Com Capuz
+3371|Enfaixado
+3372|Braço Ferido
+3373|Tropa de Exploração (Cabelo Solto)
+3374|Tropa de Exploração (Cabelo Solto e Capa)
+3375|Roupas Comuns (Saia Rasgada)
+3376|Roupas Comuns (sem Prendedor de Cabelo)
+3377|Tropa de Exploração (com Óculos)
+3378|Tropa de Exploração (com Óculos e Capa)
+3379|Erwin (sem um Braço)
+3380|Tropa Estacionária (com Capa)
+3381|Polícia Militar (com Capa)
+3382|Nick (Padrão)
+3383|Reeves (Padrão)
+3458|Roupas Comuns (Cidade Subterrânea)
+3459|Casaco (Rapaz)
+3460|Vestido
+3474|Sem Camisa
+3475|Guerreiro
+3476|Rainha Historia
+3477|Camisa (com Capa)
+3478|Tapa-olho
+3479|Tapa-olho (com Capa)
+3480|Sem Jaqueta (Enfaixado)
+3481|Sem Jaqueta (Cabelo Solto)
+3482|Sem Jaqueta (Cabelo Curto)
+3483|Enfaixado (com Capa)
+3484|Sem Jaqueta (com Óculos)
+3485|Sem Jaqueta (com Tapa-olho)
+3486|Prólogo: Recuo para Trás das Muralhas
+3487|Operação Sósias
+3488|Episódio 1: Armadilha
+3489|Golpe de Estado
+3490|Sonho de Infância
+3491|Episódio 2: Comitê de Recepção na Caverna
+3492|A Escolha de Eren
+3493|Episódio 3: Fora das Muralhas do Distrito de Orvud
+3494|Episódio 4: Testes da Lança Relâmpago
+3495|A Cidade Onde Tudo Começou
+3496|Episódio 5: Inimigo da Humanidade
+3497|O Apoio do Comandante de Divisão
+3498|Episódio 6: Ataque Furtivo
+3499|Sol da Meia-noite
+3500|Episódio Final: Além das Muralhas
+3501|Attack on Titan
+3502|Colaboração da Polícia Militar
+3503|As Memórias de Ambos
+3504|Episódio 1: Tiros
+3505|Episódio 2: O Desfecho entre Pai e Filha
+3506|Episódio 4: Missão de Exploração Externa
+3507|Episódio 3: O Carrasco do Inferno
+3508|Episódio 5: A Campanha Final de Retomada
+3509|Episódio 6: Lanças Relâmpago
+3510|Episódio 7: O Plano Secreto de Armin
+3511|Episódio Final: Rumo ao Oceano
+3512|Confissão e Súplica
+3513|Parceiros
+3514|Isca
+3515|Episódio 1: Um Rastro de Cinco Anos
+3516|Episódio 2: Volta ao Lar
+3517|Episódio 3: Fuga do Perigo
+3518|Episódio 4: Um contra Um
+3519|Episódio 5: Luta até a Morte
+3520|Episódio Final: Indo para Casa
+3566|Depois de recuperar Eren de Reiner e Bertholdt, os Exploradores lutam para voltar à segurança das Muralhas, ajudados pela recém-descoberta habilidade "Grito" de Eren, que parece capaz de controlar Titãs.
+3567|Os Titãs são, na verdade, humanos transformados; Christa pertence à família Reiss, ligada à misteriosa Ordem das Muralhas; e Reiner e Bertholdt se revelam o Titã Blindado e o Titã Colossal. Depois de descobrir tanto, os Exploradores voltam a mirar a retomada da Muralha Maria. Porém, grandes mudanças estão a caminho dentro das Muralhas, e eles se veem envolvidos em uma luta contra um novo inimigo.
+3568|Ao saber do plano do governo real para capturar Eren e Historia, Levi reúne os Exploradores do 104º Corpo de Cadetes para formar um novo Esquadrão Levi. Escondidos nas montanhas, eles fazem inúmeros experimentos com Eren, que tenta dominar o endurecimento. Mas o governo não desiste de capturar os dois e mobiliza uma unidade de elite da Polícia do Interior, o Esquadrão de Controle Antipessoal. Em resposta, os Exploradores realizam com sucesso uma missão de distração em Trost, usando sósias de Eren e Historia para expor quem colabora com a Polícia do Interior.
+3569|A Polícia do Interior ataca os Exploradores que vigiam a carroça com Eren e Historia. Quem lidera o Esquadrão de Controle Antipessoal é um lendário assassino em série da capital, conhecido como Kenny, o Estripador, homem que foi uma figura paterna para Levi na juventude. Após uma batalha sangrenta entre o esquadrão de Kenny e os Exploradores, Eren e Historia acabam nas mãos da Polícia do Interior.
+3570|Levi e seu esquadrão são forçados a deixar a cidade, mas fecham um acordo com os membros da Companhia Reeves, de Trost, que flagraram colaborando com a Polícia do Interior. Com a ajuda dos mercadores, os Exploradores capturam membros da Polícia do Interior envolvidos na conspiração. No interrogatório, fica claro que a família Reiss é a verdadeira linhagem real. Suspeitando que o verdadeiro Rei das Muralhas, Rod Reiss, possa tentar devorar Eren para obter seus poderes de Titã, Levi e os outros cavalgam rumo à propriedade dos Reiss.
+3571|Ao descobrir que os mercadores da Reeves se aliaram aos Exploradores, a Polícia do Interior assassina o chefe da Companhia Reeves e culpa os Exploradores. O comandante Erwin Smith é preso e interrogado. Todas as atividades da Tropa de Exploração são oficialmente suspensas.
+3572|Levado perante o rei, Erwin tenta convencer o governo da utilidade dos Exploradores, mas os oficiais presentes rejeitam seus apelos e o condenam à morte. Porém, instantes após a sentença, um mensageiro chega com a notícia da queda da Muralha Rose. Pyxis e Nile Dawk pedem imediatamente a evacuação das pessoas ameaçadas, mas os oficiais do governo revogam a ordem, alegando temer uma guerra civil.
+3573|Na verdade, a notícia da brecha na Muralha Rose era falsa, forjada por Erwin, Pyxis e Zachary em um plano para expor a corrupção do governo, que mantinha um rei de fachada para que os nobres mandassem. Diante de um exemplo gritante da falta de escrúpulos dos nobres, os líderes militares decidem por unanimidade dar um golpe de Estado e tomam o controle da capital. A ilegitimidade do título real da família Fritz, a censura de ideias e a falsa acusação contra os Exploradores são algumas das muitas verdades, há muito escondidas do povo, que vêm à tona.
+3574|Levi e seu esquadrão continuam interrogando os membros capturados da Polícia do Interior para descobrir onde estão Eren e Historia. Então Hange chega com a notícia do sucesso do golpe e um mandado de busca para a propriedade dos Reiss, explicando que as evidências indicam que os dois estão lá.
+3575|Cinco anos antes, toda a família Reiss, com exceção de Rod Reiss, morreu em um incidente em uma capela na propriedade da família. A capela ficou em ruínas, e Hange supõe que tamanha destruição tenha sido resultado de um combate entre Titãs. Depositando as esperanças nessa possível pista, o grupo segue para a capela.
+3576|A capital está em alvoroço após a queda do governo. Os articuladores do golpe, Erwin e Zachary, têm uma conversa franca, em que Zachary admite que sempre odiou o governo e vinha esperando a hora certa, à espera deste dia.
+3577|Erwin, por sua vez, admite que deu o golpe para realizar um sonho antigo. Seu pai levantou a hipótese de que as pessoas refugiadas nas Muralhas tiveram as memórias apagadas pelo rei, para que ele as controlasse com mais facilidade. Desde a infância, Erwin quer provar que o pai estava certo.
+3578|A caminho da capela, Mikasa fala sobre a família Ackermann e conta que a família de seu pai sempre foi perseguida na capital, embora não saiba o motivo. Ao ouvi-la, Levi nota uma semelhança impressionante entre a excelência de Mikasa em combate e a de Kenny. E, aliás, a dele próprio.
+3579|Os Exploradores chegam à capela dos Reiss e descobrem uma porta escondida que leva ao subsolo das ruínas. Eles se veem em uma vasta câmara subterrânea, onde a Polícia do Interior, liderada por Kenny Ackermann, os espera. Após um combate intenso, Kenny e sua equipe escapam por um triz.
+3580|Depois de rejeitar os apelos do pai, Historia tenta resgatar Eren do altar de sacrifício quando os Exploradores chegam. Rod Reiss então se transforma em Titã diante dos olhos deles. É o maior Titã que já encontraram, muito maior até que o Titã Colossal.
+3581|A caverna subterrânea é pequena demais para o imenso Titã de Rod Reiss e, quando ela começa a desabar, os Exploradores correm perigo imediato. Num instante, Eren bebe o conteúdo de um misterioso frasco e desperta na hora a capacidade de endurecimento. A forma endurecida de Eren dá aos Exploradores o tempo exato para escapar antes que tudo desmorone.
+3582|O Esquadrão Levi se reúne com Erwin, e juntos eles perseguem o Titã de Rod Reiss, que parece rumar para o populoso Distrito de Orvud.
+3583|Os Exploradores juntam o máximo de poder de fogo para atacar o Titã de Rod Reiss antes que ele chegue à Muralha. Conseguem enfim explodi-lo quando Eren enfia uma enorme quantidade de explosivos direto em sua boca. Enquanto voam para achar e destruir o ponto vital do Titã entre os pedaços de carne que caem do céu, é Historia, a própria filha de Rod, quem dá o golpe fatal. Então, diante da multidão, ela se levanta e se proclama a verdadeira governante das Muralhas.
+3584|Enquanto isso, à beira da morte por causa das queimaduras que sofreu no desabamento da capela subterrânea, Kenny relembra o passado. Certa vez, ele perdeu uma luta para Uri, irmão de Rod, e depois se tornou guarda-costas do verdadeiro rei. Oficialmente a serviço do rei Fritz como capitão da Polícia do Interior, Kenny sempre desejou obter o poder dos Titãs e entender o mundo como Uri entendia.
+3585|Instantes antes de morrer, Kenny revela que é tio de Levi e lhe entrega uma seringa de soro roubada de Rod Reiss. O soro pode transformar um humano em Titã.
+3586|Tendo enfim dominado o endurecimento, Eren consegue ajudar os Exploradores a tapar o buraco da Muralha. Prevendo a batalha inevitável, Hange desenvolve novas armas. Uma delas são as Lanças Relâmpago, projetadas para penetrar até a pele do Titã Blindado.
+3587|Assim, a humanidade se prepara. Erwin confia a Levi o soro de Titã obtido de Kenny, e a data da operação para retomar a Muralha Maria é marcada. Levi se opõe à ida de Erwin na vanguarda, mas Erwin explica que não pode perder esta missão. O sonho de sua vida é descobrir a verdade, os segredos da humanidade que agora sabem estar escondidos no porão em Shiganshina.
+3588|Preparados da melhor forma possível, os Exploradores partem de Trost sob aplausos calorosos da multidão. Assim que chegam a Shiganshina, usam o endurecimento de Eren para fechar o buraco da Muralha. Esperam usar Eren como isca para atrair Reiner e os outros, mas o plano não funciona, e suspeitam que os Guerreiros tenham previsto seus passos.
+3589|Porém, a perspicácia de Armin revela Reiner escondido dentro da Muralha. Quando Levi está prestes a acabar com ele, o Guerreiro se transforma e escapa por pouco com vida.
+3590|No exato momento em que Reiner se transforma em Shiganshina, o Titã Bestial usa sua habilidade para invocar massas de Titãs irracionais do lado interno do portão. Em seguida, bloqueia o recuo dos Exploradores arremessando rochas, forçando-os a uma batalha até a morte. Em meio ao duro combate, o Titã Blindado solta um grito estridente, e o Titã Bestial arremessa um barril em Shiganshina, com Bertholdt dentro.
+3591|Bertholdt se transforma no Titã Colossal em pleno ar sobre Shiganshina. O esquadrão de Hange é quase todo aniquilado pela explosão.
+3592|Incontáveis soldados perdem a vida sob o bombardeio constante de rochas do Titã Bestial. A única saída que Erwin vê nessa situação desesperadora é usar a si mesmo e os novos recrutas como isca, para que Levi se aproxime do Bestial e acabe com ele.
+3593|Erwin se divide entre o sonho pessoal de descobrir a verdade sobre o mundo e todos os soldados que levou à morte ao longo dos anos. Levi lhe diz que é hora de desistir do sonho e, livre do remorso graças às palavras do capitão, Erwin lidera a investida dos soldados contra as rochas arremessadas pelo Titã Bestial. Enquanto as tropas caem como moscas, Levi flanqueia o alvo em silêncio e mutila o Titã Bestial em um ataque devastador.
+3594|No último instante, um Titã quadrúpede surge do nada, salva de Levi o homem por trás do Titã Bestial e segue para Shiganshina. Levi inicia uma perseguição exaustiva, decidido a não quebrar a promessa que fez a Erwin e a todos os companheiros mortos.
+3595|Ao chegar a Shiganshina, o Bestial encontra Eren, que derrotou o Titã Colossal. Mas, quando Levi também aparece, ele e sua montaria batem em retirada, não sem antes recuperar Reiner. Armin, com queimaduras horríveis por todo o corpo, está à beira da morte. Para salvá-lo, Levi se prepara para aplicar o soro de Titã, justo quando Erwin, mortalmente ferido, chega nas costas do único sobrevivente do ataque do Titã Bestial.
+3596|Com uma só dose do soro de Titã, Eren e Mikasa imploram a Levi que salve Armin, mas os demais acreditam que ele deve salvar Erwin. Forçado a uma decisão quase impossível, Levi diz que injetará Erwin e exige que todos saiam dali. No último momento, movido pelo desejo de libertar Erwin de uma vida de decisões infernais, Levi muda de ideia e injeta Armin, que se transforma em um Titã irracional e devora Bertholdt.
+3597|A longa e sangrenta batalha de Shiganshina finalmente termina. Eren, Mikasa, Levi e Hange enfim encontram o porão do Dr. Jaeger e, nele, as memórias de Grisha, pai de Eren. Descobre-se que Grisha viveu grande parte da vida em uma terra além das Muralhas chamada Marley, e os quatro leem suas anotações detalhadas sobre o mundo e sua história.
+3598|Eren vê uma memória do pai, do dia em que Grisha chegou à Ilha Paradis, o lar das Muralhas. Grisha foi levado para lá com outros como punição por traição ao império marleyano. Os criminosos seriam transformados em Titãs irracionais, condenados a vagar pela ilha por toda a eternidade, devorando seu próprio povo. Depois de ver outros, inclusive a própria esposa, virarem Titãs, Grisha perdeu toda a esperança. Mas, instantes antes de sofrer o mesmo destino, foi salvo por um soldado marleyano chamado Eren Kruger.
+3599|Kruger se transformou em Titã diante dos olhos de Grisha e aniquilou todos os soldados marleyanos presentes. Então passou a Grisha o poder do Titã de Ataque, um dos Nove Titãs, e encarregou seu sucessor de recuperar o chamado Titã Fundador de dentro das Muralhas. Ao ser questionado por que não cumpria ele mesmo a missão, Kruger explicou que quem tem o poder dos Nove Titãs vive apenas treze anos, e que seu tempo havia acabado.
+3600|Usando a nova guilhotina de Titãs, apelidada de "O Carrasco do Inferno", montada em Trost, a humanidade elimina um grande número de Titãs fora da Muralha Rose e além. Pela primeira vez em seis anos, desde que o Titã Colossal rompeu a Muralha, os Exploradores partem em expedição além da Muralha Maria e finalmente chegam à costa da ilha onde vivem.
+3601|Mikasa, Conny e Sasha, do novo Esquadrão Levi, resgatam Armin e Jean, que faziam o papel de sósias de Eren e Historia. Eles amarram os homens que os mantinham presos e voltam para se encontrar com Levi.
+3602|Enquanto isso, dos telhados, Levi vigia a carroça que leva os verdadeiros Eren e Historia, mas é atacado pelo Esquadrão de Controle Antipessoal da Polícia do Interior, liderado por Kenny. Mesmo confusos em sua primeira batalha contra humanos, os soldados do 104º lutam com bravura. No fim, porém, perdem Eren e Historia e são obrigados a recuar. Depois do confronto, eles refletem sobre lutar contra seus semelhantes e, quando Jean se culpa por hesitar no momento crucial, Levi admite que nem ele sabe o que é certo ou errado.
+3603|O novo Esquadrão Levi tenta localizar Eren e Historia sem ser visto pela Polícia Militar. Com informações obtidas de membros capturados da Polícia do Interior, seguem para a propriedade da família Reiss, a verdadeira linhagem real. No caminho, capturam dois PMs, Marlo e Hitch, enviados para procurar os Exploradores. Na conversa que se segue, a dupla percebe a importância da Tropa de Exploração e oferece ajuda. Levi recusa, mas Jean reconhece a dedicação deles, e os dois se tornam aliados.
+3604|Acorrentado a um altar na câmara sob a capela dos Reiss, Eren, ao ser tocado por Historia e Rod Reiss, presencia memórias que não são suas.
+3605|Eren percebe que as memórias que vê, a de um Titã atacando a família Reiss e a de alguém injetando o jovem Eren para transformá-lo em um Titã irracional, são de seu próprio pai, Grisha. Historia se lembra da irmã mais velha, que sempre adorou, e descobre que ela foi morta por Grisha em forma de Titã.
+3606|Rod explica como, através das gerações, membros da família Reiss herdaram o poder do Titã Fundador e as memórias do mundo. Para que Historia continue a linhagem, ela precisa receber uma injeção do soro que a transformará em Titã.
+3607|Ao descobrir que só membros da linhagem real podem herdar os poderes que buscou por anos, Kenny decide que só lhe resta se divertir vendo Eren e Historia lutarem como Titãs. Mas Eren perdeu todo o propósito e não consegue se transformar. Historia, por sua vez, escolhe ser fiel a seus ideais, rejeita o soro e corre para ajudar Eren. Derrubado pela filha, Rod agoniza no chão, mas consegue lamber o que restou do soro da seringa quebrada e se transforma em Titã.
+3608|Com a ajuda do novo endurecimento de Eren, Levi e os outros conseguem escapar da caverna que desaba. Lá fora, reúnem-se com Hange e Armin e encontram Erwin para discutir como deter o Titã de Rod Reiss, que se arrasta pelo chão rumo ao Distrito de Orvud. Com o apoio da Tropa Estacionária, as tropas preparam a defesa.
+3609|Quando o gigantesco Titã de Rod Reiss enfim chega à Muralha, ele se ergue sobre as duas pernas, mas os Exploradores conseguem desequilibrá-lo com uma nova arma, criada às pressas para a situação. Depois disso, Eren, transformado, enfia um saco cheio de explosivos na boca do Titã e o faz em pedaços. É Historia quem encontra o pedaço de carne com o ponto vital do Titã e dá o golpe fatal.
+3610|Historia perde a consciência, mas, ao despertar no fim da batalha, vê-se cercada de soldados e cidadãos preocupados. Ela se levanta e proclama que é Historia Reiss, a verdadeira governante das Muralhas.
+3611|Quando descobre que Eren agora consegue usar o endurecimento, Hange concebe uma nova arma. A ideia é atrair os Titãs para entre duas seções da muralha e deixar cair um enorme aríete sobre a nuca deles para matá-los.
+3612|Após muito esforço dos Exploradores e muitos experimentos e obras, a primeira arma fica pronta. É a primeira vez que a humanidade encontra um jeito de eliminar Titãs sem combatê-los, e o nome dela parece muito apropriado: O Carrasco do Inferno. Levi teme explorar demais os poderes de Titã de Eren, mas Eren garante que quer continuar. A nova arma dá a todos uma nova esperança de retomar um dia a Muralha Maria.
+3613|Eren percebe que uma figura que viu nas memórias do pai, na capela subterrânea dos Reiss, era o antigo instrutor do 104º Corpo de Cadetes, Keith Sadies. Com seus companheiros, ele faz uma visita a Sadies.
+3614|Sadies conta sua história aos Exploradores, embora diga que ela não tem relevância para a causa da humanidade. Ele explica como encontrou Grisha, como se tornou comandante da Exploração, como depois deixou o cargo e o que Carla, mãe de Eren, lhe disse sobre o filho. Isso ajuda Eren a entender o próprio passado e revela muito do que ele não sabia.
+3615|Eren, Mikasa e Armin iniciam a operação final para retomar a Muralha Maria, cada um com seus sentimentos sobre o que está por vir. Armados com novas tecnologias, os Exploradores enfrentam os Titãs que encontram e avançam noite adentro rumo ao objetivo.
+3616|Eren e Armin não conseguem parar de tremer ao pensar que, se esta missão falhar, a humanidade não terá uma segunda chance. Mas encontram força um no outro ao dividir o que sentem e seguem em frente. Shiganshina está quase à vista.
+3617|Quando os Exploradores enfim chegam a Shiganshina, Eren usa imediatamente o endurecimento para tapar o buraco da Muralha. Pouco depois, descobrem Reiner escondido, mas não conseguem matá-lo antes que ele assuma a forma de Titã.
+3618|Os Exploradores usam Eren em forma de Titã para atrair o Titã Blindado ao Distrito de Shiganshina, onde empregam a recém-criada Lança Relâmpago. Após vários ataques, a mandíbula do Titã Blindado cede e, disparando uma última lança por sua boca aberta, os Exploradores destroem a nuca do Titã por dentro. Parece que finalmente derrotaram o formidável inimigo. Porém...
+3619|Para deter Bertholdt, agora como Titã Colossal, Armin cria uma estratégia suicida. Com o Titã de Eren ferido e fora de ação, Armin enfrenta o Colossal sozinho. Forçando o enorme inimigo a soltar vapor sem parar, Armin esgota quase toda a energia dele, e nesse momento Eren surge do nada por trás. O Titã incapacitado de Eren era só uma isca, nada além de uma casca endurecida.
+3620|Tendo caído na armadilha, Bertholdt não consegue se defender de Eren e acaba capturado. Com o Colossal eliminado, Eren vai ajudar Armin, à beira da morte por seu esforço em batalha. Nesse momento, um homem surge do outro lado da Muralha, montado em um Titã quadrúpede. O misterioso homem parece conhecer o pai de Eren, mas, antes que Eren descubra mais, Levi aparece no alto da Muralha, e o homem foge.
+3621|Terminada a devastadora batalha de Shiganshina, o que resta da Tropa de Exploração enfim encontra o porão do Dr. Jaeger, onde estão escondidos os segredos do mundo. Com os documentos que acham lá e as memórias do pai que Eren vê, a humanidade passa a entender muito do que até então desconhecia por completo.
+3622|Com o tempo, os Exploradores partem em uma expedição além da Muralha Maria. Levi, Hange e os sobreviventes do 104º têm seu primeiro vislumbre do mundo fora das Muralhas e finalmente chegam ao limite de seu mundo: o oceano. Enquanto os outros brincam na água, aproveitando a primeira visão do mar, Eren olha para além das ondas e pensa no inevitável inimigo que os espera do outro lado.
+3623|Três cadetes guardam um propósito secreto ao encarar a operação para retomar Trost: Reiner, Bertholdt e Annie. Enquanto cumprem seus deveres, um dos companheiros, Marco, ouve por acaso uma conversa que não era para seus ouvidos.
+3624|Os três tiram o DMT de Marco e o abandonam diante de um Titã. Ao presenciar a cena horrível de Marco sendo devorado, os olhos de Bertholdt e Annie se enchem de lágrimas. Reiner também não consegue aceitar como real o que suas ações causaram, coagido emocionalmente a agir contra a própria vontade.
+3625|Aproveitando a 57ª Expedição Além das Muralhas, Annie se transforma na Titã Fêmea e ataca os Exploradores para levar Eren. Ela chega a capturá-lo por um momento, mas Levi e Mikasa revidam e o recuperam, e Annie fracassa em sua missão. Depois de sair da forma de Titã, resta a ela achar sozinha o caminho de volta à segurança das Muralhas. Evitando os Titãs como pode, acaba voltando para dentro das Muralhas e para seu alojamento em Stohess. Então vai para a cama e dorme como se nada tivesse acontecido.
+3626|Atacados pelo Titã Bestial no Castelo Utgard, os Exploradores são salvos da morte certa por Ymir, que surpreende a todos ao assumir a forma de Titã. Eles conseguem escapar para a segurança do alto da Muralha, mas então Reiner e Bertholdt, percebendo uma chance de ouro de capturar Eren, revelam sua verdadeira identidade.
+3627|Usando seus poderes de Titã, a dupla captura Eren e Ymir e planeja levar os dois para sua terra natal. Porém, Erwin lidera um esquadrão misto na perseguição e, após um combate feroz, consegue recuperar Eren dos Guerreiros. Quando Eren desperta o poder da Coordenada, Reiner e Bertholdt viram alvo de todos os Titãs irracionais. Imobilizados pelas hordas, os dois temem pela vida. Mas, no último momento, Ymir vem em seu socorro.
+3628|O comandante de Reiner e Bertholdt em sua terra natal, um homem chamado Zeke, ordena que os Guerreiros deem prioridade a obter a Coordenada. Mas, sabendo que Annie está presa pelos Exploradores após a derrota em Stohess, Reiner e Bertholdt querem resgatá-la primeiro.
+3629|Reiner e Zeke se transformam para resolver as diferenças como Titãs. O Titã Bestial de Zeke domina brutalmente o Titã Blindado de Reiner. Depois disso, Zeke repreende Reiner e Bertholdt por serem tão inseparáveis e diz que cabe a eles pôr fim a esta história amaldiçoada.
+3630|Ao confirmar que os Exploradores se aproximam de Shiganshina, Zeke e o Titã quadrúpede assumem suas posições. Reiner e Bertholdt também se separam, depois de reafirmar o compromisso um com o outro. O único propósito dos Guerreiros aqui é recuperar a Coordenada e encerrar esta missão de uma vez por todas.
+3631|Transformado no Titã Blindado, Reiner luta contra o Titã de Eren em Shiganshina. Porém, o novo endurecimento de Eren e a arma mais recente dos Exploradores o deixam na defensiva, até que ele não consegue mais lutar. Com suas últimas forças, o Titã Blindado solta um grito, sinal para o Titã Bestial lançar por cima da Muralha, em Shiganshina, o barril que contém Bertholdt.
+3632|Ao ver, de dentro do barril, Reiner à beira da morte, Bertholdt desiste por um momento de se transformar e pousa na cidade. Armin aparece e fala de Annie para tentar convencer Bertholdt, mas ele não lhe dá ouvidos. Então salta no ar e se transforma no Titã Colossal para cumprir sua missão.

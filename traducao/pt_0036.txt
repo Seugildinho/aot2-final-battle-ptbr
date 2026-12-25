@@ -1,0 +1,100 @@
+16151|Ah, que lindo... mas não dá para comprar comida com esperança! Quero ver resultados!
+16152|Ah, é? Então vão lá retomar a Muralha Maria para nós.
+16153|Se retomarem a Muralha Maria, posso abrir mais lojas. Todo mundo sai ganhando.
+16154|O que está acontecendo? Ei, soldado! É bom que protejam nossas vidas e nossos bens!
+16155|Foram tantas batalhas duras ultimamente que a força da Exploração ficou bem abalada.
+16156|Vocês, novatos, agora são muito valiosos para a tropa. Tratem de treinar bastante, hein?
+16157|Nunca se sabe quando os Titãs vão atacar de novo. Pode ser até amanhã.
+16158|Mesmo assim, descansar também é importante para um soldado. Já não é hora de encerrar o serviço?
+16159|Por hoje chega.
+16160|Quero treinar mais.
+16161|Certo, então vá descansar. Assim amanhã poderá treinar pesado de novo.
+16162|É? Bom, não exagere, tá?
+16163|Ei, [0:HERO_FRND]! Quero falar com você sobre uma coisa importante. Posso entrar?
+16164|Oi! [0:HERO_FRND]! Tem um minuto?
+16165|Eu queria conversar com todos sobre o que vamos fazer daqui em diante...
+16166|Quero muito que você também ouça. Os outros estão esperando no meu quarto.
+16167|Os ferimentos do Erwin são um golpe duro para a Exploração.
+16168|Mesmo assim, logo vamos vingá-lo.
+16169|Então fique alerta, [0:HERO_FRND]! Treine bastante para quando a hora chegar!
+16170|...Ou será que já está pronto?
+16171|Estou!
+16172|Haha, bom ouvir isso!
+16173|Bom, encerre por hoje e descanse um pouco. Amanhã você volta ao treino.
+16174|Devagar se vai ao longe. Cumpra seus objetivos imediatos um por um.
+16175|O contra-ataque da humanidade está só começando! Vou exterminar cada um dos Titãs!
+16176|Um dia o Armin e eu vamos explorar o mundo lá fora juntos. Até os lugares infernais.
+16177|A Mikasa é superprotetora demais. Não sou aluno dela, muito menos filho.
+16178|Não faço ideia se vou dar conta de ser soldado, mas estou decidido a tentar.
+16179|Você não parece que vai conseguir.
+16180|Bom, você consegue virar Titã, então...
+16181|Que bom que pensa assim! Vamos continuar nos motivando.
+16182|Você não alivia, hein? Quer dizer, no fundo eu já sabia, mas...
+16183|É, mas isso não tem nada a ver com a minha habilidade como soldado. Ajuda, mas não vou me gabar disso.
+16184|O Corpo de Cadetes está mesmo reforçando minha base. Daqui, só dá para subir!
+16185|O capitão Levi me castigou com a faxina de novo. Não posso deixar uma migalha sequer.
+16186|Bom, ele tem mania de limpeza.
+16187|Ele é mesmo o mais forte?
+16188|Isso não tem nada a ver com o dever de um soldado.
+16189|É. Todo mundo no Esquadrão Levi deve ser ótimo em faxina.
+16190|Está de brincadeira? Você viu do que ele é capaz. Ninguém chega aos pés dele.
+16191|Eu sei, mas o capitão vai me deixar na faxina até eu provar meu valor.
+16192|Mas ele me ensinou muita coisa. Principalmente a limpar.
+16193|Nossa primeira batalha no Distrito de Trost. Vocês não tiveram muito o que fazer depois que virei Titã.
+16194|Sobreviver é sempre bom.
+16195|Não foi lá que te devoraram uma vez?
+16196|Que modéstia a sua.
+16197|Eu teria sido devorado de vez se não fosse a transformação em Titã. Grande consolo.
+16198|É, foi. Eu não ia deixar aquilo acabar assim. Meu ódio pelos Titãs aumentou...
+16199|Está dizendo que não foi minha melhor luta? Quer dizer, eu queria continuar lutando, mas não consegui.
+16200|Também vou aprender a enfrentar os Titãs na forma humana.
+16201|A Exploração é um bando de esquisitos. Eu não fazia ideia de que havia tanta gente de personalidade forte.
+16202|Como a Hange?
+16203|Como o Miche?
+16204|Você não é diferente.
+16205|A Hange é o exemplo perfeito. Ela gosta de pesquisar Titãs num nível assustador.
+16206|É, o Miche é estranho. Ele me assustou na primeira vez que me cheirou.
+16207|Eu? Como assim? Quer dizer, quando eu era criança, me achavam estranho por querer explorar o mundo lá fora.
+16208|E todos os nossos superiores são talentosos. Temos que continuar treinando até chegar ao nível deles!
+16209|Meu pai desapareceu quando a Muralha Maria caiu. Onde será que ele está?
+16210|Dentro da Muralha Rose.
+16211|Espero que ele volte logo.
+16212|Isso é preocupante.
+16213|Óbvio. Não há onde viver fora da Muralha Rose.
+16214|Exatamente. Tenho tantas perguntas.
+16215|Você já conheceu meu pai? Ele é médico, então viaja muito para atender pacientes.
+16216|O que ele tem feito nesses cinco anos desde que deixou a Mikasa e eu? Espero que não esteja morto...
+16217|...Precisa de alguma coisa, [0:HERO_FRND]?
+16218|Eu só luto para proteger o Eren.
+16219|Ainda não treinei o bastante...
+16220|Você tem treinado?
+16221|Às vezes.
+16222|Eu falto.
+16223|Que bom ouvir isso.
+16224|Bem, desde que esteja praticando o suficiente.
+16225|Isso não é nada bom.
+16226|Não dá para faltar ao treino e esperar melhorar por mágica.
+16227|O Armin sempre ajuda o Eren e eu quando precisamos. Se não souber o que fazer, fale com ele.
+16228|Pode deixar.
+16229|Posso falar com você também?
+16230|Eu traço meu próprio caminho.
+16231|Ótimo. Ele é a melhor opção.
+16232|Não sei se vou conseguir responder às suas perguntas.
+16233|Se consegue fazer isso, tudo bem...
+16234|O Armin tem um jeito de levar você a respostas que funcionam para todos.
+16235|Eu sou forte. ...Por que será?
+16236|Você é calma.
+16237|Você é um prodígio.
+16238|Você tem o Eren.
+16239|Talvez. Aprendi a me controlar perfeitamente.
+16240|Não, não sou um prodígio. Eu era bem quieta quando criança.
+16241|Pode ser. A vontade de proteger o Eren me fez ficar mais forte.
+16242|Dá para ver que você também é bem forte. Com certeza vou precisar contar com você um dia.
+16243|Temos que matar nossos inimigos, mesmo que já tenham sido nossos amigos. Certo?
+16244|É um bom argumento.
+16245|Não é tão simples assim.
+16246|Eu não saberia o que fazer.
+16247|E, se o argumento é bom, não é preciso hesitar. Quem hesita está perdido.
+16248|É preciso deixar a emoção de fora. A situação piora se você não for decidido.
+16249|Até um instante de hesitação pode significar o fim da humanidade como a conhecemos.
+16250|Você ainda é um pouco mole. É bom lembrar que vivemos em um mundo cruel.

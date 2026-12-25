@@ -1,0 +1,720 @@
+10041|Parece ótimo!
+10042|Legal! Vou te ensinar tudo o que você precisa saber!
+10043|Se eu puder comer o que a gente pegar...
+10044|Claro! Vai ter muita carne suculenta! Hummm...
+10045|Isso faz parte do treino para ser um soldado melhor?
+10046|Você leva o trabalho mesmo a sério, hein? Bom, é, com certeza um caçador tem muito a ensinar a um soldado.
+10047|Então está combinado. Haha, mal posso esperar!
+10048|A gente podia fazer isso sempre! Aposto que vamos formar uma ótima dupla!
+10049|(Ela parece muito feliz...)
+10050|Você pegou mesmo o jeito de perseguir a presa. É encurralar e abater cada alvo com cuidado, um a um!
+10051|Agora só falta dominar a arte de sentir quando tem presa por perto. É mais uma sensação do que qualquer outra coisa. Não sei se consigo explicar direito.
+10052|Por enquanto, está bom assim.
+10053|Que bom! É, com o tempo você pega.
+10054|Tenta pôr em palavras.
+10055|Hum, acho que não consigo. Nem nos melhores dias eu sou boa em explicar as coisas.
+10056|Por que não demonstra?
+10057|É, seria o ideal. O problema é que não tem nada por perto para caçar agora.
+10058|O povo da minha vila caça há gerações.
+10059|Eu meio que aprendi a sentir a presa quando era criança. Veio naturalmente.
+10060|Que ótimo que a tradição seja passada adiante.
+10061|É mesmo, sô! Caçá era o jeito de vivê dos nosso antepassado. Foi assim que a nossa vila sobreviveu, uai. ...Ah!
+10062|A caça dá comida suficiente para viver?
+10063|Ói, é bão ocê perguntá isso. Hoje em dia tá difícil achá presa. É esse povo de fora que vem e pega o que num é deles! ...Ah!
+10064|(O que foi isso?)
+10065|Hã... A-acho que é melhor a gente voltar antes de escurecer.
+10066|A gente se empolgou tanto com a caçada que nem viu a hora passar, né, [0:HERO_FRND]? Haha.
+10067|É assim que o povo da sua vila fala?
+10068|Como? O quê? Eu só me enrolei com as palavras, só isso.
+10069|Que sotaque diferente.
+10070|Ha-haha. Me dá um desconto. Por favor.
+10071|(Ela está muito estranha.)
+10072|É melhor a gente se apressar. Vai escurecer mesmo.
+10073|Ah! Hã, oi, [0:HERO_FRND]. Q-queria falar comigo?
+10074|Só queria conversar.
+10075|Ah, hã... desculpa! Acabei de lembrar que tenho, hã... uma coisa! Outra hora?
+10076|Quero ir caçar.
+10077|Ah, hã... hoje talvez não. Eu, hã... Isso! Tenho uma, hã... coisa! Uma coisa... importante!
+10078|Sobre aquele dia...
+10079|Como? Aquele dia? Do que você está falando? Já esqueci! Desculpa, acabei de lembrar. Tenho, hã... uma coisa!
+10080|O que foi isso? Você e a Sasha brigaram? Não deixe a coisa piorar. Vocês deviam fazer as pazes.
+10081|(É melhor eu explicar...)
+10082|Ah, tá. Então a caipira ficou com vergonha do sotaque de novo, é? Esse jeito dela de falar toda certinha o tempo todo é ridículo.
+10083|Ymir! Nem todo mundo é cara de pau como você, sabia? A Sasha não tem culpa de se sentir assim.
+10084|(Talvez eu devesse falar com ela...)
+10085|Ah... É você. O que você quer agora?
+10086|Você não devia ligar para o que os outros pensam.
+10087|...! Está falando do meu sotaque, né? Imagino que falou com a Christa e a Ymir.
+10088|Você devia falar do seu jeito natural.
+10089|...! Você falou com a Christa e a Ymir, né? Então sabe por que eu tento esconder.
+10090|Bom, já que você sabe, posso explicar logo.
+10091|A Ymir tem razão. Tenho vergonha do meu sotaque.
+10092|E passei a vida toda na vila, então só entendo de caça. É por isso que costumo manter distância...
+10093|Mas a verdade é que quero muito ser mais amiga de todo mundo. Por favor, [0:HERO_FRND], você me ajuda?
+10094|Deixa comigo.
+10095|Obrigada! Eu sabia que podia contar com você. Eu sabia!
+10096|Não vejo como posso ajudar.
+10097|O quê? Não diz isso. Por favor! Vamos, a gente é parceria de caça, né?
+10098|Tenho certeza de que, com a sua ajuda, eu supero isso. Estou contando com você!
+10099|Então, [0:HERO_FRND], pensou no que a gente conversou? Teve alguma boa ideia?
+10100|É só começar a falar com seu sotaque de verdade.
+10101|O quê, assim, de repente? T-Tá... Vou... tentar...
+10102|Arrisca.
+10103|Q-quer dizer, só falar com meu sotaque de verdade? T-Tá... Vou... tentar...
+10104|Nada ainda.
+10105|Ah, entendi... Acho que não tem jeito... Devia só tentar falar com todo mundo com meu sotaque de verdade.
+10106|Nossa, já estou nervosa.
+10107|Ei, é verdade? A Sasha está te ensinando a caçar?
+10108|Você não me parece lá muito esperto. Tem certeza de que não está atrapalhando a Sasha?
+10109|Hã, não... Não, isso num é verdade, não. Aliás, [0:HERO_FRND] nasceu pra caçá...
+10110|Eu tava pensano, hã... Quem sabe ocês num queria, hã... ir caçá um dia, hein?
+10111|...? O que deu em você, Sasha? Está com dor de dente? Está falando esquisito.
+10112|...! Erm... Não! Quer dizer, nada! Quer dizer, não, não! É só que... vocês gostariam de ir caçar um dia?
+10113|(Não deu certo.)
+10114|Desculpa. Eu não consegui. Ai, ai... Achei mesmo que ia conseguir, mas não deu.
+10115|Acredite mais em você.
+10116|Acreditar em mim, é? Mas como eu ganho mais confiança? Talvez cumprindo uma missão difícil?
+10117|Tente de novo depois.
+10118|É, você tem razão. Eu devia fazer algo para tirar isso da cabeça por um tempo.
+10119|Você se importa se eu pedir aos chefes para ir a uma missão com você? Sinto que isso me ajudaria muito agora.
+10120|Obrigada! Estou com um bom pressentimento!
+10121|A missão foi um sonho, né? Por um tempo eu fiquei em dúvida, mas deu tudo certo.
+10122|É tudo graças a você, sabia? Que sorte a minha ter uma amizade tão confiável!
+10123|E agora me sinto um pouco mais confiante, mas ainda não sei se consigo falar com todo mundo com meu sotaque de verdade.
+10124|Quer ir caçar comigo de novo um dia desses? Afinal, você leva tanto jeito.
+10125|E acho que um belo pedaço de carne é tudo de que preciso para deixar as dúvidas para trás! É, vai ser ótimo!
+10126|Argh, não acredito! A gente saiu só para caçar, e nada de carne! Que droga.
+10127|Nunca vou ficar satisfeita enquanto não encarar meus medos, né? O que você acha que eu devia fazer, [0:HERO_FRND]?
+10128|O mesmo que antes.
+10129|É... Acho que... preciso ser fiel a mim mesma...
+10130|Vamos pedir conselho a outra pessoa.
+10131|Pode ser uma boa ideia. Quem teria algo útil a dizer? Talvez o Armin? Ou a Christa, eu acho.
+10132|Precisamos de um plano, e rápido.
+10133|Mas que plano? Não sei o que fazer. Desculpa.
+10134|...Espera. Onde a gente está? Você sabe que parte da floresta é esta?
+10135|Xi, a gente se perdeu! Isso é ruim...
+10136|Vamos apertar o passo e seguir em frente.
+10137|É perigoso sair andando sem saber a direção. Quem subestima a floresta morre na floresta!
+10138|Vamos andar até ver algo que a gente reconheça.
+10139|Não! Quem subestima a floresta morre na floresta!
+10140|Num vô menti, não. Tem bicho perigoso lá no fundão da mata. A gente tem que tomá cuidado aqui.
+10141|(...? O sotaque dela está aparecendo de novo.)
+10142|O sol tá se pondo pra quelas banda, então nóis tem que ir pra cá. ...Ufa!
+10143|(Bom, de algum jeito, conseguimos sair!)
+10144|Até que enfim! Estávamos preocupados com vocês. Estão bem?
+10145|Uai, tamo bem, sim! Mas eu fiz nóis se perdê na mata. Que burrice a minha. Eu devia sabê mais. ...Ah!
+10146|Quer dizer, a gente se perdeu um pouco na floresta. Desculpa preocupar vocês assim. Haha.
+10147|Lá vem você de novo mudando o jeito de falar. É patético! Fala logo com esse seu sotaque de caipira!
+10148|Na verdade, foi a primeira vez que ouvi. Mas acho um sotaque bonito, Sasha. Não me importa como você fala, desde que seja de coração.
+10149|É, foi meio que um choque no começo, mas o que tem de errado? Com a gente, você não precisa fingir nada, né? Somos seus amigos.
+10150|A... Acho que sim! Tá, obrigada. Vou tentar me acostumar a falar com vocês... Quer dizer, falá cocês assim!
+10151|(Parece que ela finalmente superou.)
+10152|Então vamos arrasar neste treino? E depois vai ser hora do jantar. Hummm... jantar...
+10153|Ah, o que foi, [0:HERO_FRND]?
+10154|Você perdeu o sotaque de novo.
+10155|É, eu sei... É que virou hábito. É difícil parar.
+10156|Decidiu largar o sotaque?
+10157|Não exatamente. É que me acostumei tanto a falar com vocês assim que é difícil mudar agora.
+10158|Nada.
+10159|Sei no que você está pensando. No meu sotaque, né? É que peguei o hábito de falar com vocês assim, sabe.
+10160|Mas, mesmo que tenha sido só daquela vez, eu consegui. Falei com a Christa e os outros com meu sotaque de verdade. E foi graças a você.
+10161|Mas não consegue mudar de vez?
+10162|O importante é que consegui mostrar a todos quem eu sou de verdade, e me aceitaram. Estou tão feliz!
+10163|Que bom que pude ajudar.
+10164|Mostrei a todos quem eu sou de verdade, e me aceitaram. Isso é enorme!
+10165|Não acho que você tenha progredido.
+10166|Progredi, sim. Mostrei a todos quem eu sou de verdade, e me aceitaram. Para mim, já basta.
+10167|Talvez eu ainda não consiga usar meu sotaque o tempo todo, mas agora tenho confiança para ser fiel a mim mesma.
+10168|Não vou mais manter todo mundo a distância.
+10169|E prometo: um dia, vou ter uma conversa inteira com todo mundo no meu mais puro sotaque caipira! Pode esperar!
+10170|Desculpa fazer você cuidar dos nossos ferimentos, Christa. Mas obrigado. Eu agradeço muito.
+10171|Imagina. Só tentem tomar mais cuidado de agora em diante. Vocês dois.
+10172|(Ela é uma deusa!)
+10173|(Nem consigo olhar para ela!)
+10174|Ah, [0:HERO_FRND]... Tudo bem?
+10175|O que aconteceu com esses dois?
+10176|Ah, os dois se machucaram no treino.
+10177|Eles deviam voltar ao treino.
+10178|Ah, não! Chega por hoje. Eles estão feridos.
+10179|Você sempre cuida da gente, né, Christa? Você é uma pessoa muito especial.
+10180|Haha, bem, eu sei que não sou lá muito boa em batalha. Então o mínimo que posso fazer é ajudar assim.
+10181|É bom que todo mundo se ajude.
+10182|Sim, concordo. Cada um ajudando no que pode. É o melhor jeito.
+10183|Você tem um espírito nobre.
+10184|Ah, não sei, não! Com certeza qualquer pessoa ia querer ajudar os amigos, né?
+10185|Mas sinto que não sou muito útil no momento. Adoraria aprender tratamentos mais especializados...
+10186|Que tal perguntar no hospital da Estacionária, então? Soube que falta gente e estão pedindo voluntários.
+10187|Hum, o hospital da Tropa Estacionária? Nunca fui lá, na verdade. Talvez eu pergunte mais aos nossos superiores.
+10188|Eu vou com você.
+10189|Boa sorte!
+10190|Obrigada. Imagino que vou aprender muita coisa. Você vai ver!
+10191|Se você fosse com ela, podia ficar de olho e garantir que ela fique bem.
+10192|Você não se importa? Seria reconfortante ter uma companhia.
+10193|Ah, não! Preciso voltar! Armin, Jean, tomem cuidado, tá? Não se esforcem demais.
+10194|(Christa vai embora com um sorriso de deusa.)
+10195|Aliás, Christa, traga essas coisas aqui, por favor?
+10196|Ah! Sim! Já vou!
+10197|Rápido, Christa, cuide do meu pé!
+10198|Ei, eu pedi primeiro! Pode ver meu braço antes, moça?
+10199|Sim, só um momento, por favor! Já vou atender.
+10200|(Ela também faz o mesmo sucesso de sempre no hospital.)
+10201|Desculpe fazer você correr de um lado para o outro assim.
+10202|Ah, não, vocês nos ensinaram tantos tratamentos diferentes. É natural que a gente trabalhe bastante!
+10203|Obrigado. É uma ajuda enorme. Nesse caso, pode cuidar deste agora?
+10204|Certo, acho que era só nisso que precisávamos de ajuda por enquanto. Muito obrigado. Vocês... Ah!
+10205|Olá de novo. Viemos ver meu marido.
+10206|Claro. Espero que estejam bem. Ele está na enfermaria do fundo.
+10207|Quem eram aquelas pessoas? Este hospital não é só para militares?
+10208|Sim, é a família de um soldado que está aos nossos cuidados. Normalmente só militares podem entrar aqui, mas...
+10209|Bem, infelizmente, ele não deve ter muito tempo de vida. Contraiu uma doença muito grave por causa dos ferimentos na batalha contra os Titãs.
+10210|No momento, não há cura conhecida.
+10211|Quer dizer que... vocês não podem ajudar meu pai?
+10212|Não se preocupem, não vou contar para a mamãe. Eu... não quero que ela fique triste.
+10213|Ah, meu Deus! Espera!
+10214|Preciso ir atrás daquela pobre menina, [0:HERO_FRND]. Ela parecia que ia chorar.
+10215|Concordo.
+10216|Então vamos...
+10217|É triste, mas o que podemos fazer?
+10218|Não sei. Mas temos que fazer alguma coisa.
+10219|O senhor se importa se eu vier aqui com frequência? Queria ver se consigo consolar aquela menininha.
+10220|Por mim, não há problema, mas você não tem outros deveres? Desde que não atrapalhe...
+10221|(Desse dia em diante, Christa passou a visitar o hospital da Estacionária com frequência.)
+10222|(Christa parece exausta.)
+10223|Aaahh... Bom dia, [0:HERO_FRND].
+10224|Hum? Ah, só estou um pouco cansada, só isso. Mas estou bem. Não se preocupe!
+10225|Muito bom dia!
+10226|Nossa, de onde você tira tanta energia? É tão cedo. Ainda estou com sono...
+10227|Bom dia, vocês. ...Hã? O que foi, Christa? Está cansada?
+10228|Só um pouquinho. Fiquei até tarde terminando a lição.
+10229|Você saiu de novo ontem à noite, né? Para o hospital da Estacionária outra vez?
+10230|Hã...
+10231|Não adianta esconder. Eu já sei que foi!
+10232|Sim.
+10233|Se sabia, por que não a impediu? Você sabe como ela é.
+10234|Não culpe a Christa.
+10235|Ah, que inferno, mais um! Não é essa a questão.
+10236|Está bancando a boa samaritana de novo, né, Christa? Mas você precisa ver o que está fazendo consigo mesma!
+10237|Ai, ai... Faz o que quiser. Mas da próxima vez que você dormir na aula, não vou te acordar!
+10238|Boa samaritana? Ah, eu sei que a Ymir tem razão, mas mesmo assim...
+10239|Quando vejo a tristeza no rosto daquela pobre menina, não consigo deixá-la sozinha.
+10240|Mas, ainda assim, não posso continuar desse jeito. É demais para mim ir ao hospital todos os dias.
+10241|Tem algo que eu possa fazer?
+10242|Sério? Você quer ajudar?
+10243|Talvez eu possa ajudar um pouco?
+10244|Ah, desculpa. Eu não queria jogar meus problemas em você.
+10245|Vai mesmo me ajudar, [0:HERO_FRND]?
+10246|Se você não se importa mesmo... Mas, por favor, também não exagere, tá?
+10247|É verdade? O pai daquela menininha piorou?
+10248|Sim, esta noite mesmo. De repente. Desse jeito, receio que não dure mais que alguns dias...
+10249|Ah, que horrível! E ele parecia estar melhorando. Se houvesse algum jeito de ajudá-lo...
+10250|O triste é que existe um tratamento. Só não temos acesso a ele. Como eu disse antes, a situação é irremediável.
+10251|É que a planta usada no remédio só pode ser encontrada fora das Muralhas. Sei que é difícil, mas temos que aceitar o destino.
+10252|Quer dizer que...?
+10253|Só pode ser encontrada fora das Muralhas...? Então, se a gente conseguisse um pouco, poderia ajudá-lo? Então é isso! Tenho que ir buscar!
+10254|Não faça loucura!
+10255|Mas não posso ignorar que eu poderia ajudá-lo. Como posso ir até lá?
+10256|Você teria que sair das Muralhas!
+10257|Sim, eu sei. A questão é: como?
+10258|(Só há um jeito de sair das Muralhas...)
+10259|O quê? Procurar a planta durante uma missão? Mas isso seria perigosíssimo, [0:HERO_FRND]!
+10260|Vamos pedir conselho a alguém.
+10261|Não sei... Ninguém vai aceitar nos ajudar.
+10262|(Você explica que, se não tentarem, não vão saber.)
+10263|Você tem razão. Certo, vou falar com nossos superiores antes da próxima missão.
+10264|Vamos falar com nossos superiores.
+10265|Com certeza não vai adiantar. Eles não vão desviar uma missão só por minha causa.
+10266|Você tem razão. Acho que vou ter que arriscar e pedir.
+10267|(Se vai pedir a eles, eu devia ir junto. Afinal, a ideia foi minha.)
+10268|Você vem? Obrigada, [0:HERO_FRND]. Isso faz muita diferença.
+10269|De um jeito ou de outro, preciso convencer os superiores a me deixar colher um pouco daquela planta!
+10270|(Ela está mesmo decidida...)
+10271|Ah, [0:HERO_FRND]! Levei a planta direto ao hospital quando voltamos da missão.
+10272|Disseram que agora há uma boa chance de o pai da menininha se recuperar! Que alívio!
+10273|Tenho certeza de que, se você não tivesse ido comigo falar com nossos superiores, isso nunca teria acontecido.
+10274|E você ajudou tanto na missão. Nem sei como agradecer, [0:HERO_FRND].
+10275|(Agora é só esperar o pai da menina melhorar...)
+10276|O pai da menininha já consegue sair da cama! Que notícia maravilhosa!
+10277|Bem, é tudo graças a vocês. E aos seus comandantes. Também já agradeci a eles.
+10278|Que ótimo, Christa.
+10279|Sim, por sua causa! Muito obrigada por toda a ajuda!
+10280|A gente devia agradecer aos comandantes também.
+10281|Devia, sim. Se não tivessem deixado a gente colher a planta, nem gosto de imaginar onde estaríamos agora...
+10282|O soldado disse que também quer agradecer pessoalmente. Por favor, vão vê-lo.
+10283|Nem sei como agradecer. Se vocês não tivessem arriscado a vida, eu provavelmente teria perdido a minha.
+10284|Sim, muito obrigada. Vocês salvaram meu marido. E não só isso...
+10285|Todas as vezes que vieram nos ver. Isso deu muita força para mim e para a mamãe.
+10286|Obrigada aos dois!
+10287|Sinto que finalmente posso relaxar, [0:HERO_FRND]. Desculpa ter feito você passar por tudo isso também.
+10288|Você quer dizer "obrigada", né?
+10289|Exatamente. Obrigada, [0:HERO_FRND]!
+10290|Você não me fez passar por nada.
+10291|Pois obrigada, [0:HERO_FRND]. Se você não tivesse me dado um empurrão na hora certa, tudo teria terminado bem diferente.
+10292|Então vamos voltar para o alojamento? Hora de descansar!
+10293|Então, vamos voltar? Amanhã acordamos cedo.
+10294|Ah, aí está você, [0:HERO_FRND]. Um soldado da Estacionária, lá do hospital, esteve aqui. Acabou de sair.
+10295|Parece que o pai daquela menininha está totalmente curado. Acabou de ter alta!
+10296|Então, caso encerrado.
+10297|Sim!
+10298|Tudo graças a nós!
+10299|Bem, é, acho que é verdade. Mas não podemos esquecer que nossos superiores não eram obrigados a nos deixar colher a planta.
+10300|Quando soube que o pai estava melhorando, a menininha voltou a sorrir. Foi um alívio tão grande.
+10301|Ah, é, tive uma ideia enquanto conversava com ela. Deixa eu te contar...
+10302|É que esta guerra contra os Titãs vai continuar, né? E... com certeza vai haver mais vítimas.
+10303|Desta vez, conseguimos salvar o pai daquela menina, mas, infelizmente, nem sempre as coisas têm um final tão feliz.
+10304|Então pensei... Queria fazer algo para ajudar as crianças que perderam os pais e a família na guerra.
+10305|É meio que o meu sonho, por assim dizer. Bem, a minha vocação. Tenho certeza de que é isso que eu devo fazer.
+10306|É um sonho lindo.
+10307|Haha, sim, bem, ainda preciso pensar em todos os detalhes.
+10308|Como você pode ajudá-las?
+10309|Essa é a questão, né? Vou ter que pensar muito nisso. Talvez eu pudesse acolhê-las em uma fazenda ou algo assim...
+10310|Enfim, se um dia eu conseguir, você me ajudaria, [0:HERO_FRND]?
+10311|Obrigada! Com você me incentivando, nada pode ficar no meu caminho! Vou fazer isso acontecer!
+10312|Desce do salto, sua bruxinha! Como ousa dizer ao Armin que ele é um fracassado!
+10313|Eu só disse a verdade. Se um pouco de realidade o deixa para baixo, bom... é o esperado.
+10314|Vamos, Ymir... Já chega.
+10315|Desde quando você se mete nas minhas discussões, Sasha? Você ainda não me deve uma?
+10316|Você passou dos limites, Ymir.
+10317|Ah, é? Desculpa, perdi alguma coisa? O que você tem a ver com isso?
+10318|O Conny passou dos limites.
+10319|Né? Eu só estava dizendo a verdade. O que tem de errado nisso?
+10320|Soldados deviam tentar se dar bem.
+10321|Ora, quanta virtude! Desculpa, mas não sou do tipo que dá beijinho e faz as pazes.
+10322|Argh! Você me tira do sério! Não dá a mínima para o que os outros sentem, né?
+10323|Olha quem fala, Conny! O que um cabeça-oca como você sabe dos sentimentos dos outros, hein?
+10324|Ymir! Conny, espera! Aonde você vai?
+10325|Hmph, um bando de inúteis! Acho que vou ver a minha adorável Christa.
+10326|A adorável Christa?
+10327|É, a adorável Christa. Algum problema? Aposto que ela também está esperando para me ver.
+10328|Posso ir junto?
+10329|Está tentando se meter entre nós, [0:HERO_FRND]? Se tentar vir, eu quebro a sua cara!
+10330|(Perdi totalmente a hora! E o treino era logo cedo!)
+10331|Por que se atrasou para o treino, soldado? GOSTA de castigo?
+10332|Pode dar um desconto, senhor? [0:HERO_FRND] está passando muito mal desde ontem.
+10333|Tontura, dor de cabeça, vômito... Dor no ombro, dor de amor... Foi muito feio. Né?
+10334|Isso mesmo!
+10335|Então, talvez o castigo de sempre fosse um pouco severo demais?
+10336|Hã, Ymir...?
+10337|Só vai na minha. Também está com dor de garganta, senhor. Nem consegue falar.
+10338|Eu só perdi a hora.
+10339|Nem sabe o que está dizendo! Senhor, receio que seja delírio.
+10340|Hmph, tudo bem. Se está doente, vou deixar passar. Está dispensado do treino de hoje.
+10341|Essa foi por pouco, [0:HERO_FRND]. Sua sorte é que o oficial de hoje é um idiota.
+10342|Por que você me ajudou?
+10343|Por quê? Porque uma mão lava a outra, e um dia você vai lavar a minha.
+10344|Preciso te agradecer.
+10345|É essa atitude que eu gosto de ver.
+10346|Obrigado por me dar cobertura.
+10347|Acha que fiz isso por bondade? Como é viver com tanta ingenuidade?
+10348|Que fique bem claro: você me deve uma. Trate de se esforçar para pagar a dívida.
+10349|(Por que tenho a impressão de que o castigo do oficial teria doído menos?)
+10350|Vamos, pega aquela água! Depois limpa aqui também!
+10351|Olha aqueles nojentos em volta da Christa... Vai lá se livrar deles! Inventa alguma coisa para eles irem embora!
+10352|Certo, próxima tarefa... Hum? O que foi? Cansou, é?
+10353|Você só pensa em você.
+10354|O que tem de estranho nisso? Eu faço o que quero. E, agora, você também faz o que eu quero.
+10355|Por que está me fazendo fazer tudo isso?
+10356|Você me deve, lembra? Então não vá desistir!
+10357|Já estou por aqui!
+10358|Do que está falando? Você ainda não fez nem perto do suficiente para me pagar.
+10359|Ymir, já é demais! [0:HERO_FRND] está caindo de cansaço!
+10360|Desculpa, [0:HERO_FRND]. Sei que deve ser difícil. Mas, por favor, não pense mal da Ymir.
+10361|No fundo, ela tem um coração muito bom. Só tem... dificuldade de mostrar.
+10362|Enfim, tenho um compromisso, então preciso deixar vocês dois. Até mais.
+10363|Mais um compromisso inútil, sem dúvida. Hmph! ...Que cara é essa, [0:HERO_FRND]? 
+10364|Por que a Christa diz essas coisas?
+10365|Por que ela não teria coisas ótimas a dizer de mim? A gente tem um laço especial, sabia?
+10366|Não vejo onde está esse coração bom.
+10367|Nem eu. Mas não tenho culpa de como os outros me veem. Não que eu goste.
+10368|A Christa é boa demais.
+10369|É, exatamente. Só espero que ninguém tente se aproveitar dela...
+10370|Certo, próxima tarefa: lavar roupa! E não esquece o tira-manchas!
+10371|Também vou dar um jeito de a gente ir junto na próxima missão. Assim, você faz todo o trabalho pesado!
+10372|(Nossa, ela sabe mesmo usar as pessoas...)
+10373|Você é melhor do que eu pensava, [0:HERO_FRND]. Deixou a missão bem fácil para mim.
+10374|Vou esperar um desempenho desses da próxima vez também.
+10375|Bom, agora que isso acabou, acho que é hora de comer. Ah, olha só... Peguei comida demais.
+10376|Tsc, isso aí na sua boca é baba? Tá, tudo bem, eu te dou um pouco. Então agradeça!
+10377|Aquela missão deu errado por sua causa! Você atrasou todo mundo! A gente levou a maior bronca por sua causa!
+10378|Me desculpa, eu...
+10379|Eu sempre desconfiei que você não levava jeito para soldado.
+10380|Larga isso e vai arranjar um trabalho na zona de cultivo! Combina mais com você.
+10381|Isso foi demais, Ymir.
+10382|Se não falar na lata para gente assim, eles simplesmente não entendem. 
+10383|Todo mundo erra.
+10384|É, mas essa aí erra o tempo todo. E quem leva a culpa? Eu mesma.
+10385|Você devia pedir desculpas, Ymir.
+10386|Cala a boca! Isso não é da sua conta! Não se mete!
+10387|Ei, você... Posso falar com você? Vem cá.
+10388|Aquela moça que levou a bronca... A verdade é que ela deixou a mãe doente sozinha na vila para vir para cá.
+10389|Ela se empolgou e se alistou, mas acho que agora se arrepende. Vive pensando se devia voltar para cuidar da mãe.
+10390|Ah, você ainda está aqui, [0:HERO_FRND]? Nossa, não tem graça ter alguém assim na equipe, né?
+10391|Você está tentando fazer um favor a ela?
+10392|Hã? Do que está falando?
+10393|Estou te vendo com outros olhos.
+10394|Essas palavras duras são para o bem dela?
+10395|Hã? Só estou dizendo a verdade.
+10396|(Deve ser disso que Christa estava falando...)
+10397|Finalmente! Por que demorou? ...Deixa para lá. Certo, vai falar com aquele brutamontes da PM e distrai ele.
+10398|Por que eu?
+10399|O quê? Você ainda me deve, né? Agora vai lá e faz!
+10400|Para quê?
+10401|Só faz! E não estraga tudo!
+10402|O que está planejando?
+10403|Isso é assunto meu. Agora vai!
+10404|O que você quer, novato?
+10405|(Acho que não tem jeito...)
+10406|Hum? Que barulho é esse...?
+10407|Ei! O que está fazendo? Pare! Volte aqui!
+10408|Aaaaaagh! Minha barriga! Está me matando!
+10409|T-tudo bem com você? ...Droga! Agora ela escapou!
+10410|A-aquilo é um Titã?
+10411|O QUÊ!? ...Não, é só um boneco, seu idiota! ...Droga! Agora ela escapou!
+10412|Ufa, essa foi por pouco! Mas ninguém foi pego, né? Bom trabalho.
+10413|Não me arraste para os seus esquemas.
+10414|Não, fiz bem em te envolver. Para ser sincera, não achei que você pensasse tão rápido.
+10415|Eu podia ter me encrencado feio!
+10416|De que adianta se preocupar agora? Você conseguiu!
+10417|Valeu. Sem a sua ajuda, eu não teria escapado.
+10418|(Por que tenho a sensação de que todas estas crianças estão me encarando?)
+10419|É o mesmo uniforme... Será que vamos ganhar mais comida?!
+10420|(O que é isso tudo?)
+10421|Antes a gente vivia com fome porque não tinha comida suficiente. Minha barriga roncava o tempo todo.
+10422|Mas tudo mudou desde que aquela moça começou a trazer comida. Agora está muito melhor!
+10423|Como ela é?
+10424|Ah, ela tem uns olhos bem assustadores! E sardas no rosto.
+10425|E ela usava este uniforme?
+10426|É, igualzinho. Mas tem uns olhos bem assustadores. E sardas no rosto.
+10427|Você não devia ficar por aqui, [0:HERO_FRND]. Mas eu estava mesmo te procurando.
+10428|Ah, são aquelas crianças. Hã...
+10429|Você tem dado comida a elas?
+10430|O que você acha? Eu tenho cara de quem distribui ração?
+10431|A Christa tinha razão sobre você.
+10432|Razão em quê? Não sei o que ela te contou, mas quase tudo que a Christa diz é besteira.
+10433|Foi você, Ymir?
+10434|Hã? Fui eu o quê? Do que está falando?
+10435|Enfim, sobre aquilo de você me dever. Se quiser, a gente pode ficar quites agora.
+10436|Você pensou rápido e me livrou daquele PM. Então finalmente estamos empatados, né?
+10437|Nunca mais vou ficar te devendo.
+10438|Não fala assim. Vou ficar de olho em outra oportunidade. Você ainda vai me dever de novo.
+10439|A gente é companheiro. Estamos quites desde o começo.
+10440|Hah! Então não devia ter se atrasado para aquele treino. É melhor não perder a hora de novo.
+10441|Olhando bem, quem saiu perdendo fui eu.
+10442|Como assim? É melhor fazer umas coisinhas para mim do que ser castigado por um oficial pelo atraso, né?
+10443|Enfim, já que estamos quites, isto é só um favor: vai buscar água para mim?
+10444|(Mas o que é isso?)
+10445|Oi! É difícil te ver por aqui. Veio falar com o capitão?
+10446|Sei. Bom, ele foi ver como está a limpeza lá dentro. Acho que volta logo.
+10447|Aliás, dizem que você tem arrasado no treino! Os superiores só falam de você.
+10448|Ei, do que vocês dois estão tagarelando? Se tem tempo para conversar, tem tempo para trabalhar, Eren!
+10449|Sim, senhor, capitão! Desculpe.
+10450|Tsc. E o que você faz aqui, [0:HERO_FRND]?
+10451|Deixa para lá, veio em boa hora. Na verdade, eu queria falar com você.
+10452|De agora em diante, você e o Eren vão ter treino individual comigo. Ordens do comandante Erwin.
+10453|Treino individual, senhor?
+10454|Quem sabe? Eu não sei.
+10455|Podemos recusar?
+10456|O que você acha? Não seja idiota!
+10457|Antes de mais nada, o alojamento precisa de uma boa faxina. Depois disso, deixe sua agenda livre, certo, [0:HERO_FRND]?
+10458|(Levi vai embora antes que você possa responder.)
+10459|O que será isso, hein? Treino individual?
+10460|Estou ansioso por isso.
+10461|Queria ter esse otimismo. Preciso trabalhar nisso.
+10462|Que saco.
+10463|Cuidado! Ele acabou de sair! Com certeza vai te ouvir!
+10464|Ei, [0:HERO_FRND], como vai a limpeza aí dentro?
+10465|Tudo pronto, senhor!
+10466|O quê, seus dois olhos são de vidro? Estou vendo poeira por toda parte! Este quarto é uma vergonha!
+10467|Não acaba nunca, senhor!
+10468|Tsc, é porque você é devagar demais. Pelo tempo que teve, mal fez diferença.
+10469|Para começar, você não passou pano no chão. Olha isso! Poeira, cabelo, mofo...
+10470|(O capitão parece horrorizado.)
+10471|Parece que isso vai demorar mais um pouco. Certo, faça uma pausa. Vá preparar um chá.
+10472|(Que jeito... peculiar de beber.)
+10473|Hum, nada mal... Alguém te ensinou a fazer um bom chá, foi?
+10474|Meus pais, quando eu era mais novo.
+10475|É mesmo? Deviam ser boas pessoas. Você devia ser grato a eles.
+10476|Só segui as instruções.
+10477|Haha. É uma boa habilidade. Principalmente para um soldado.
+10478|Só segui meu instinto.
+10479|Então talvez você sirva mais para atender a nobreza do que para ser soldado, hein?
+10480|Enfim, nisso você passou. Quando terminarmos, volta para a limpeza. Chega de descanso!
+10481|Ei, como foi? Com o capitão Levi, digo.
+10482|Ele é muito duro.
+10483|É, ele é mesmo, né? Mas tanto consigo mesmo quanto com os outros. É por ser duro que todos o respeitam como líder.
+10484|Eu esperava que ele fosse mais esquisito.
+10485|É, também me surpreendi no começo. E ele segue as regras mais do que eu imaginava.
+10486|Ele é um chato metódico!
+10487|Nossa, fala baixo! Se alguém te ouvisse, você estaria muito encrencado!
+10488|Ei, vocês já estão terminando?
+10489|Como vai o treino individual com o Levi? Aposto que ele te pôs para limpar e fazer chá, né?
+10490|Hahaha! Eu sabia! Aquele ali não muda nunca.
+10491|Você está na Tropa de Exploração há mais tempo que o capitão Levi, né, Hange? Como ele era antes?
+10492|Hum, não muito diferente de agora, na verdade. Mas sabia que, pelo que dizem, ele era um bandido famoso no subterrâneo?
+10493|É, é verdade. A Petra já me contou isso. E aí o comandante o convenceu a entrar para a Exploração ou algo assim.
+10494|É, isso mesmo. Quer dizer, eu também não sei todos os detalhes.
+10495|...Opa, é melhor eu não prender vocês. Bom, às vezes pode ser duro com o Levi, mas não desista!
+10496|(Hoje é o treino conjunto dos novos recrutas.)
+10497|Não acredito que o capitão Levi vai dar o treino conjunto!
+10498|É, é hora de mostrar o meu melhor! Se ele gostar, posso até ser promovido!
+10499|Então aqui estão as tropas de todos os cantos das Muralhas? Quanta gente desconhecida, hein?
+10500|Hmph, como são burros! Só pensam na própria vantagem. Não fazem ideia de como trabalhar em equipe.
+10501|Sai da frente! Esse é meu!
+10502|Cai na real! Eu fiz todo o trabalho!
+10503|Chega! O treino acabou!
+10504|Mas a gente mal começou!
+10505|Estão dispensados! Todos vocês!
+10506|Não acredito que o capitão Levi seja tão egoísta. Se confiaram o treino a ele, devia ter ido até o fim.
+10507|Acho que ele se cansou de ver todo mundo tentando impressioná-lo sem cooperar.
+10508|Todos nós devíamos ter vergonha.
+10509|É, o capitão Levi sabe como é aterrorizante fora das Muralhas. Acho que nosso comportamento deve ter dado nojo nele.
+10510|Ele também não é inocente.
+10511|É, quer dizer, entendo que se irritasse, mas ele devia ver o que está acontecendo de verdade, não?
+10512|Bom, agora não há nada a fazer. Acho que a gente devia voltar ao alojamento.
+10513|(Lá está Levi...)
+10514|Ah, é você, [0:HERO_FRND]. Volte para o alojamento.
+10515|Por que cancelou o treino?
+10516|Aquele treino foi uma vergonha! De que adiantaria continuar?
+10517|É o fim dos treinos conjuntos?
+10518|Veremos... Só decidi que não há nada que eu possa ensinar àquela ralé agora.
+10519|Eu queria muito o seu treino.
+10520|Que pena. Se isso te irrita, converse com seus companheiros sobre o comportamento deles.
+10521|Antes de falar de técnicas de batalha, talvez haja outra coisa que eu deva ensinar a você e ao Eren...
+10522|Bom, não se preocupe. Foi ordem do comandante Erwin, então o treino continua. Da próxima vez, vou te levar a uma missão além das Muralhas. Vou mostrar como se mata Titãs.
+10523|Hmph, achei que você fosse penar naquele treino, mas se saiu bem.
+10524|O fato é que, se eu não exigir pelo menos isso, não adianta nada. Então continue assim, [0:HERO_FRND].
+10525|Espero muito de você. ...Não me decepcione.
+10526|(Nossa, o que será que me espera no próximo treino?)
+10527|Ah, que bom, voltou para mais. Venha comigo, vamos sair.
+10528|E o Eren?
+10529|O que preciso ensinar a você e o que preciso ensinar ao Eren são coisas diferentes. Certo?
+10530|Só nós dois?
+10531|É, só nós dois. Tenho outra coisa em mente para o Eren.
+10532|Vamos à cidade. Mas já aviso... Não vai ser uma experiência agradável.
+10533|Em breve, você vai ter que fazer isto por conta própria. Prepare-se.
+10534|Na verdade, é dever de um oficial superior. Mas o comandante Erwin decidiu assim.
+10535|É, não me surpreende. Mas não há opção de desistir.
+10536|Bom, que bom que está tudo claro.
+10537|Ah, capitão Levi. Se não me engano, esteve visitando as famílias dos nossos mortos.
+10538|E o senhor também. Parece que nós dois tivemos um dia difícil.
+10539|Então, [0:HERO_FRND], você entende por que entregamos os pertences às famílias dos mortos em combate?
+10540|É nosso dever como companheiros.
+10541|Exatamente. Você entende naturalmente o que significa ser militar. Sem dúvida foi por isso que te deram esta tarefa.
+10542|Para dar sentido ao sacrifício deles?
+10543|É nosso dever, em nome dos bravos homens e mulheres sob nossos cuidados. Mas não é o único motivo.
+10544|Esses soldados deram a vida para proteger o próximo. Seja qual for a contribuição de cada um, nós, que ficamos, devemos lembrar seu sacrifício.
+10545|Assim, nós os honramos e damos sentido à morte deles.
+10546|Enfim, acho que é isso que Erwin e os outros oficiais querem que você entenda.
+10547|(Levi some em um beco sem dizer nada.)
+10548|Por quê...? Por que o meu filho...? Não é justo...
+10549|Tragam ele de volta! P-pelo menos me deixem ficar com as coisas dele... Algo para lembrar dele...
+10550|Tire essa cara sombria, [0:HERO_FRND].
+10551|Precisamos acabar com esses malditos Titãs para deter esta onda horrível de luto...
+10552|O pior é saber que haverá mais mortes antes de conseguirmos.
+10553|Se é que isso é possível.
+10554|Tsc. Recomponha-se!
+10555|Levi!
+10556|Comandante Erwin. Já terminou?
+10557|Sim, eu estava voltando. ...Obrigado pela ajuda.
+10558|Diga-me, como vai o treino especial? Nossas duas jovens promessas estão progredindo?
+10559|Nada mal. Falta experiência, mas têm garra e coragem. Planejei mais treinos.
+10560|Entendo. Bem, continue com o bom trabalho.
+10561|Certo.
+10562|(Parece que Levi acredita mesmo em mim...)
+10563|Levi é de poucas palavras, como você sabe, [0:HERO_FRND]. Mas pretende treinar você para ser o melhor.
+10564|Concordo que você tem um talento raro. Há muito potencial entre os novos recrutas, mas você está um nível acima.
+10565|Então mantenha o otimismo e continue se esforçando. Vocês, novatos, são nosso próximo passo rumo à vitória contra os Titãs.
+10566|(No último dia de treino, o capitão chama você de repente.)
+10567|Está atrasado. Problemas no banheiro? ...Deixa para lá.
+10568|Bom, seu treino especial comigo termina hoje. Mas quero fazer uma pergunta antes de encerrarmos.
+10569|Por que você arrisca a vida para lutar contra os Titãs?
+10570|Para recuperar minha terra natal.
+10571|Hum, entendo. Você é do Distrito de Shiganshina, não é? Como o Eren e os outros.
+10572|Para conquistar nossa liberdade.
+10573|Hum, entendo. É, às vezes parece que estamos nos afogando na nossa própria sujeira dentro destas Muralhas, não é?
+10574|Por vingança.
+10575|Certo. Não vou dizer que você está errado em se sentir assim.
+10576|Mas você sabe que tipo de inferno há além das Muralhas, não sabe? E mesmo assim está disposto a lutar pelo que acredita?
+10577|Já jurei isto mais vezes do que consigo lembrar, por todos os soldados que morreram lá fora... Nós vamos acabar com os Titãs.
+10578|Tenho o dever de tornar realidade aquilo por que meus companheiros morreram. E você também.
+10579|Cada vez que voltamos vivos da batalha, carregamos esse peso por quem não voltou. Então temos que honrar a memória deles. Não jogue sua vida fora, entendeu?
+10580|Certo.
+10581|É isso que eu gosto de ouvir.
+10582|Vou fazer o meu melhor.
+10583|É um peso grande para vocês, novos recrutas. Só guarde esse pensamento em algum canto da cabeça, certo?
+10584|Enfim, nosso treino individual termina agora, mas, se precisar de algo, tento ajudar quando puder.
+10585|Continue se esforçando no treino, [0:HERO_FRND]. ...E se cuide.
+10586|(Levi parece mesmo acreditar em mim...)
+10587|(Você visita Hange, responsável pela sua entrada na Tropa de Exploração.)
+10588|Ah, oi! Que gentileza vir dar um oi.
+10589|Eu nunca me apresentei direito, né? Sou Hange Zoë, comandante de divisão da Tropa de Exploração.
+10590|E eu sou Moblit Berner, subcomandante de Hange. É um prazer conhecê-lo formalmente.
+10591|Enfim, não precisamos de tanta formalidade! Então, tem alguma pergunta? Pode perguntar qualquer coisa!
+10592|Por que me chamou para a Exploração?
+10593|Por quê? Porque você promete, é claro! A Tropa de Exploração está sempre de olho em novos talentos.
+10594|Quais são seus passatempos?
+10595|Passatempos? Hum... Bom, não é bem um passatempo, mas adoro pesquisar Titãs. Ainda há muita coisa que não sabemos sobre eles, e...
+10596|Talvez seja melhor parar por aí, não, comandante? Não queremos assustar os novos recrutas.
+10597|Você gosta de Titãs?
+10598|Hahaha! Que pergunta interessante. Para mim, não há nada mais fascinante neste mundo!
+10599|Como soldados, nosso trabalho é lutar contra os Titãs, claro, mas acho muito importante pesquisar como eles funcionam também.
+10600|Você não concorda, [0:HERO_FRND]?
+10601|Concordo.
+10602|Né? Haha, eu tinha razão sobre você! Sabia que entenderia como a pesquisa de Titãs é vital!
+10603|Não muito.
+10604|Hum... Bom, tenho certeza de que, quando tiver um contato mais próximo com os Titãs, você verá a necessidade de pesquisar a ecologia deles.
+10605|Hã, talvez seja hora de maneirar na obsessão por Titãs, comandante...
+10606|Tá, tá. Mesmo assim, tenho certeza de que você logo vai me ajudar muito. Podemos fazer grandes coisas juntos, [0:HERO_FRND]!
+10607|Ah, na hora certa! Então, já se acostumou à vida na Tropa de Exploração?
+10608|Acho que sim.
+10609|Que bom ouvir isso!
+10610|Ah, é? O Levi já te deu bronca, foi? Ou foi o Miche? Ele disse que você cheira mal?
+10611|Hoje em dia, há cada vez mais chances de sair em missão fora das Muralhas. É importante criar bons laços com os companheiros nas horas vagas.
+10612|Ai, ai... Claro que, quanto mais missões, menos tempo sobra para a minha pesquisa. É o único problema.
+10613|Eu estava falando com o Moblit se não haveria alguém disposto a ajudar mais. Hã... que tal você, [0:HERO_FRND]?
+10614|Eu topo!
+10615|Era a resposta que eu esperava! Moblit! Finalmente temos assistência! A partir de hoje, posso...
+10616|Não vamos nos empolgar, comandante.
+10617|O quê!? Você não está falando sério. Você topa, né? Isso! Eu sabia que ia querer ajudar! Eu sabia...
+10618|Já chega, comandante.
+10619|Todos os novos recrutas já terão muito trabalho com treinos e missões. Por favor, não se sinta obrigado a aceitar os desejos da comandante.
+10620|Mas, Moblit, você e eu só vamos ficar cada vez mais ocupados. Agora temos o Eren para pensar. A pesquisa de Titãs precisa ser nossa prioridade.
+10621|Bem... sim, acho que é verdade.
+10622|Então, se não se importar, seria mesmo uma ajuda enorme se você viesse dar assistência.
+10623|Pense nisso e me responda quando nos virmos de novo. Não quero te pressionar, mas... Bom, acho que pode ser divertido!
+10624|(Como vou decidir o que dizer?)
+10625|Ah, aí está você! Eu estava esperando! Então, vamos direto ao ponto. Qual é a sua resposta?
+10626|Sério? Vai mesmo? Uau, nunca pensei que você fosse aceitar!
+10627|Estou com um pé atrás, mas...
+10628|Não se preocupe, vai dar tudo certo! Você está mais do que à altura. Eu sei bem. Fui eu que te escolhi, lembra?
+10629|Está tudo bem com isso? Você já deve estar muito ocupado. Não exagere, hein?
+10630|ISSOOO! Muito obrigada! Então está ótimo! Agora sim o próximo passo da minha pesquisa promete!
+10631|Não se empolgue demais, comandante. O que exatamente tem em mente para a nossa nova assistência?
+10632|Boa pergunta. Mas, antes de responder, tenho uma pergunta para você.
+10633|O que VOCÊ acha que devemos fazer para vencer os Titãs?
+10634|Temos que ficar mais fortes que eles.
+10635|Exatamente. E como fazemos isso? Estudando o adversário e descobrindo suas fraquezas.
+10636|Temos que entender como eles pensam.
+10637|Haha, que inteligência! Exatamente! É justamente por isso que insisto tanto em pesquisar os Titãs.
+10638|Não faço ideia!
+10639|Hahaha, bom, pelo menos é sincero! Eu penso assim: se queremos vencer os Titãs, temos que entender como eles pensam.
+10640|O problema é que, para pesquisar Titãs, precisamos de soldados capazes de capturá-los.
+10641|E não há muita gente com essa habilidade por aí. Então estive pensando... Vou treinar você pessoalmente!
+10642|Isso é loucura, comandante! Não pode esperar que um novo recruta faça uma coisa dessas!
+10643|Eu nunca disse que ia mandar [0:HERO_FRND] direto para um combate mortal com um Titã, disse? Não, vamos começar com missões simples.
+10644|Tipo, juntar materiais de que precisamos e participar dos testes de armas em desenvolvimento. Coisas assim.
+10645|No fim das contas, só queremos elevar seu nível como soldado. E então? Você topa, né? Né?
+10646|Obrigada! Eu sabia que fiz bem em te escolher! Não vá me decepcionar, [0:HERO_FRND]!
+10647|(E foi assim que comecei a dar assistência à pesquisa de Hange...)
+10648|Criação de novas lâminas, testes de eficácia de novas armas... Que ótimo! A pesquisa está mesmo avançando.
+10649|Em muitos sentidos, é por sua causa, [0:HERO_FRND]. Obrigada de novo. Enfim, em breve quero partir para a captura de um Titã.
+10650|Mal posso esperar!
+10651|Eu sei! Eu também! Mas, como você deve saber, a estratégia que vamos usar é extremamente perigosa.
+10652|Estou nervoso.
+10653|É. Para ser sincera, eu também. Como pode imaginar, capturar um Titã é muito complicado e extremamente perigoso.
+10654|Ei! O que está tramando, quatro-olhos?
+10655|Levi! Qual é o problema? Só estamos falando dos meus planos de pesquisa sobre os Titãs, só isso.
+10656|Tenho certeza de que já falei disso com você, Hange. Não ponha nossas tropas em perigo só para satisfazer sua curiosidade.
+10657|Isso não é justo. Eu sempre peso os riscos. E não estou obrigando [0:HERO_FRND] a correr nenhum perigo excessivo.
+10658|Só vou avisar: nem um gato teria vidas suficientes para sobreviver andando com Hange. Mas, se quiser ser devorado por um Titã, não posso impedir.
+10659|Que cruel! Que tipo de pessoa ele acha que eu sou?
+10660|...Mas o Levi tem razão em uma coisa: nossa pesquisa logo vai ficar mais dura e mais perigosa.
+10661|Precisamos de resultados em breve. Está conosco, apesar dos riscos?
+10662|Estou pronto para tudo!
+10663|Então está certo. Que assistência maravilhosa!
+10664|Estou com medo.
+10665|É, eu entendo. Você ainda é novato, sem muita experiência, então Moblit e eu devíamos assumir a parte mais pesada...
+10666|Obrigada, [0:HERO_FRND]. Eu não podia pedir assistência melhor.
+10667|Mas não quero que faça nada que te deixe desconfortável. Teremos apoio, e há planos de reserva, mas...
+10668|Bom, não quero mesmo que você perca a vida só para a minha pesquisa dar certo.
+10669|(Ela parece sinceramente preocupada comigo.)
+10670|Ah, mas mesmo assim! Se vamos fazer isso, temos que fazer direito! Eu quero resultados! Quero muito, muito!
+10671|(Tá, talvez tenha sido imaginação minha.)
+10672|Finalmente chegou a hora. Estou com um frio na barriga.
+10673|Se esta missão sair como planejado, teremos tudo de que precisamos. Finalmente poderemos testar nossas hipóteses.
+10674|Eu sei! É a oportunidade perfeita para provar a todos que nossa pesquisa vale a pena!
+10675|Mas... vai ficar tudo bem com você? Vai ser bem mais difícil que a última captura. Não é missão para novatos.
+10676|Um passo em falso, e você pode ser devorado. Não posso pôr outras pessoas nesta. Se quiser desistir, é a última chance.
+10677|...! Então está bem. Obrigada, [0:HERO_FRND]. Tenho orgulho de você.
+10678|Agora não tem mais volta!
+10679|Você tem razão. Depois de chegar até aqui, tem que ir até o fim, né?
+10680|(Hange parece mesmo decidida.)
+10681|Certo, ainda há tempo antes de partirmos. Deixe-me lembrar a importância desta pesquisa sobre os Titãs.
+10682|Como Exploradores, lutamos para recuperar nossa liberdade dos Titãs, certo? E para libertar a humanidade do terror que domina a todos nós.
+10683|Mas, na luta contra o inimigo, houve tantos sacrifícios. Incontáveis companheiros nossos perderam a vida.
+10684|Só há um jeito de fazer todas essas vidas valerem. Temos que vencer. É só isso.
+10685|E é por isso que fazemos esta pesquisa. Para vencê-los. Para que nossos companheiros caídos descansem em paz. Então...
+10686|Não podemos deixar a missão falhar!
+10687|É, exatamente. Não podemos deixá-la falhar. Certo, vamos acabar logo com esta missão e voltar a tempo da festa!
+10688|Vamos desvendar os segredos dos Titãs!
+10689|É, é isso que temos que fazer. Muito bem! Estou pronta e com tudo!
+10690|Vamos nos preparar para o combate, vocês dois! A gente consegue!
+10691|A missão foi um sucesso enorme! Você e o Moblit foram ótimos!
+10692|Eu queria dizer para vocês descansarem um pouco. Mas sinto informar que não posso!
+10693|Ainda temos que escrever o relatório da missão. Como parte da assistência, [0:HERO_FRND], você pode ajudar.
+10694|Mas, assim que terminarmos, é festa! Então, só mais um pouquinho de trabalho, e depois podemos relaxar.
+10695|Ah, aí está você, [0:HERO_FRND]. Eu estava esperando você aparecer. Queria te agradecer.
+10696|Você ajudou a fazer da missão um grande sucesso. E agora finalmente podemos testar nossas teorias sobre os Titãs.
+10697|Vai ser um salto enorme para a humanidade, tenho certeza. E não teríamos conseguido sem você.
+10698|Qual é o próximo passo da pesquisa?
+10699|Que bom que perguntou... Quero descobrir como funciona a transformação em Titã. Mas também me interessa criar uma arma que derrube um Titã com certeza, sem depender do DMT.
+10700|(Hange continua tagarelando por horas...)
+10701|Mandamos bem, não foi?
+10702|Mandamos mesmo! E em grande parte por causa da sua contribuição.
+10703|Sua perseverança e coragem não param de me surpreender. Sabe, o Levi e os outros viviam dizendo que eu estava te obrigando, mas, na verdade...
+10704|Bom, você se mostrou à altura do desafio. Admiro muito isso.
+10705|Tenho certeza de que você ainda enfrentará muitas batalhas duras na Exploração. Provavelmente até mais duras que as que já viu.
+10706|Mas nunca desista de nós. Precisamos da sua habilidade na tropa. Já não conseguiríamos ficar sem você!
+10707|Que bom ouvir isso. Escolhi mesmo um grande soldado.
+10708|Vou fazer o que puder.
+10709|Ora, sem modéstia.
+10710|Pretendo te dar todo o meu apoio, sempre. Se algo te incomodar, pode me contar.
+10711|(Dá para ver que Hange confia muito em mim...)
+10712|Então, é hora da nossa reunião de estratégia sobre o próximo experimento. Você vem, [0:HERO_FRND]?
+10713|Sim, comandante!
+10714|Haha, é assim que se fala! Ah, é melhor avisar o Moblit também.
+10715|Desde que você pague alguma coisa depois.
+10716|Haha, que assistência mais esperta, hein?
+10717|Então, Titãs! Estamos chegando! Não adianta se esconder, onde quer que estejam!
+10718|Aqui está, comandante. O cadete que pediu.
+10719|Obrigado, Hange. Vocês dois já podem ir.
+10720|Até mais, então.
+10721|Então... Você deve estar se perguntando por que o chamei. É que há algo que eu queria discutir com você...
+10722|(Erwin dá um pequeno sorriso.)
+10723|Hange e Levi comentaram suas excelentes habilidades. Então, o que está achando da Exploração?
+10724|É muito gratificante, senhor.
+10725|Fico feliz em ouvir isso.
+10726|Parece ter muita gente esquisita aqui.
+10727|Provavelmente.
+10728|Já estive perto da morte muitas vezes.
+10729|Sim. Nosso trabalho envolve muitos riscos.
+10730|...Como você já deve saber, a Tropa de Exploração é a última esperança da humanidade.
+10731|Entrar no território dos Titãs, retomar nossa terra... São coisas que só os Exploradores podem fazer.
+10732|(O sorriso já sumiu do rosto dele.)
+10733|Suportamos muitos e muitos sacrifícios pelo caminho. E é claro que você não está livre desses riscos.
+10734|Mas, apesar dos perigos evidentes, você está disposto a continuar na Exploração?
+10735|Estou pronto para dar meu coração!
+10736|Ótimo. Vejo que você tem a coragem que todos dizem.
+10737|Farei o possível para não morrer.
+10738|Eu também não quero que ninguém morra.
+10739|Estamos sempre em busca de soldados capazes. Espero que você se torne um dos melhores.
+10740|Ah, [0:HERO_FRND]. A esta altura, você já deve saber bem como a vida é dura na Tropa de Exploração.
+10741|Então... algum arrependimento?
+10742|Nenhum, senhor.
+10743|É mesmo? Bem, você tem nervos de aço.
+10744|Talvez alguns...
+10745|Seria insano não ter nenhum, eu suponho.
+10746|Ainda não decidi.
+10747|Bem, é justo.
+10748|Enfim, mesmo sendo novato, você já deu os primeiros passos como membro da Exploração.
+10749|Em outras palavras, o destino da tropa e o seu agora estão intimamente ligados.
+10750|Então eu esperava que me contasse suas impressões agora que está na equipe.
+10751|Muitas coisas me deixam inquieto.
+10752|Bem, não posso dizer que me surpreende. Mas temos que continuar nosso trabalho. A humanidade depende dele.
+10753|Acho que os Exploradores valem ouro!
+10754|Não poderia concordar mais. Mas há muita gente fora da tropa que pensa diferente.
+10755|Temos má fama.
+10756|Você também acha, é? Infelizmente, nossa missão é tão difícil que os resultados são escassos.
+10757|Enfim, falei com Hange e Levi, e ambos acham que sua capacidade de observação está acima da dos demais.
+10758|Então gostaria de saber o que um novato na sua posição considera importante para a sobrevivência da Tropa de Exploração.
+10759|Mas, antes de responder, acho que você precisa entender mais a fundo o que envolvem nossas missões.
+10760|Para isso, você vai me acompanhar na próxima saída. Certo?

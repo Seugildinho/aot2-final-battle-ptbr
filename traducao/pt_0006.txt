@@ -1,0 +1,498 @@
+2191|Explorador
+2192|Polícia Militar
+2193|Soldado Estacionário
+2194|Engenheiro Militar
+2195|Mensageiro
+2196|Soldado de Elite
+2197|Defensor
+2198|Soldado do Batalhão
+2199|Membro do Esquadrão
+2200|Soldado Ferido
+2201|Trabalhador
+2202|Cadetes
+2203|Polícia do Interior
+2204|Soldados de Vigilância
+2205|Criança
+2206|Mercador
+2207|Artesão
+2208|Chefe da Associação de Mercadores
+2209|Cavalo
+2210|Nome do Protagonista (não pode conter asteriscos)
+2211|Cachorro
+2212|Gato
+2221|Titã Colossal
+2222|Titã Blindado
+2223|Titã Fêmea
+2224|Titã Bestial
+2225|Titã Misterioso
+2226|Titã Sorridente
+2227|Titã Quadrúpede
+2228|Titã Bizarro
+2229|Titã Grande
+2230|Titã Médio
+2231|Titã Pequeno
+2232|Anormal Grande
+2233|Anormal Médio
+2234|Anormal Pequeno
+2235|Titã Esguio
+2236|Titã Corpulento
+2237|Titã Musculoso
+2238|Titã de Olhos Fechados
+2239|Titã Rastejante
+2240|Titã Fugitivo
+2241|Titã de Rod Reiss
+2242|Instrutor
+2243|Soldado Vulgar
+2244|Soldado Fofoqueiro
+2245|Soldado com Saudade de Casa
+2246|Soldado Melancólico
+2247|Oficial
+2248|Soldado Devotado
+2249|Soldado Rebelde
+2250|Fã de Conny
+2251|Soldado da Enfermaria
+2252|Filha de Soldado Ferido
+2253|Esposa de Soldado Ferido
+2254|Soldado Tímido
+2255|Menino Pobre
+2256|Menina sem Parentes
+2257|Soldado Sedento por Promoção
+2258|Soldado Sedento por Mérito
+2259|Pai que Perdeu o Filho
+2260|Mãe que Perdeu o Filho
+2261|Jean e Conny
+2262|Moblit e Gunther
+2267|O 104º Corpo de Cadetes
+2268|Treino Noturno
+2269|Reencontro
+2270|Primeira Batalha
+2271|O Mundo que a Garota Viu
+2272|Rugido
+2273|Ferida
+2274|Desejo Primitivo
+2275|A Tropa de Exploração
+2276|Operação de Captura de Titãs
+2277|Construção da Base de Suprimentos
+2278|Experimento
+2279|A 57ª Expedição Além das Muralhas
+2280|Mordida
+2281|Sacrifício
+2282|Escolhas e Consequências
+2283|Dança do Soldado
+2284|Estou em Casa
+2285|A Linha Leste
+2286|Nome Verdadeiro
+2287|Soldado Traiçoeiro
+2288|Avançar
+2289|Grito
+2290|Herói Sem Nome
+2291|Outros
+2292|Levantamento de Terreno no Exterior
+2293|Escolta de Mensageiros
+2294|Ajuda na Volta para Casa
+2295|Resgate de Feridos
+2296|Defesa da Cidade na Linha de Frente
+2297|Resgate da Cidade na Linha de Frente
+2298|Proteja a Filial da Tropa
+2299|Salve os Cidadãos
+2300|Resgate do Esquadrão de Reconhecimento
+2301|Derrote Todos os Titãs
+2302|Apoio à Evacuação
+2303|Horda de Titãs se Aproxima
+2304|Salve a Cidade
+2305|Resgate de Emergência
+2306|Defesa do Interior
+2307|Resgate de Emergência (2)
+2308|Garanta a Segurança da Área
+2309|Interceptação no Exterior
+2310|Defesa da Base de Reconhecimento
+2311|Confronto Decisivo no Exterior
+2312|Ajude a Travessia das Tropas
+2313|Salve a Base da Exploração
+2314|Sondando as Planícies
+2315|Sondando as Vastas Planícies
+2316|Titã Perdido
+2317|Defenda o Campo de Treinamento
+2318|Trabalho em Equipe contra Titãs
+2319|Resgate de Cadetes
+2320|Persiga e Destrua
+2321|Evacuação dos Aldeões
+2322|Retome a Cidade
+2323|Defenda a Base de Mineração
+2324|Explore as Ruínas
+2325|Perigo nas Ruínas
+2326|Fuja das Ruínas
+2327|Proteja a Mineração
+2328|Cidade Abandonada
+2329|Aniquile Todos os Inimigos
+2330|Ataque por Todos os Lados
+2331|Defenda a Base de Entroncamento
+2332|Confronto na Face da Muralha
+2333|Proteja a Polícia Militar
+2334|Escolta de Emergência
+2335|Guerra do Outro Lado da Muralha
+2336|Batalha no Velho Castelo
+2337|Marcha dos Titãs
+2338|Operação de Duas Tropas
+2339|Defenda o Castelo
+2340|Guarnição Sitiada
+2341|Inimigos na Muralha
+2342|Os que Servem, os que Protegem
+2343|Tiroteio Massivo
+2344|Novos Recrutas na Luta
+2345|Escaramuça na Floresta
+2346|A Voz que Abalou o Bosque
+2347|Missão Conjunta de Emergência
+2348|Perigo nas Planícies
+2349|Vila em Apuros
+2350|Cerque e Destrua
+2351|Defenda a Base das Planícies
+2352|Uma Vila Sitiada
+2353|Destruidor da Paz
+2354|Pequena Linha de Defesa
+2355|Uma Vila Tomada
+2356|Distrito de Trost (Iniciante)
+2357|Campo de Batalha Externo (Iniciante)
+2358|Distrito de Trost (Avançado)
+2359|Campo de Batalha Externo (Avançado)
+2360|Demo
+2361|Testes da Lança Relâmpago
+2362|Recuo para Trás das Muralhas
+2363|Armadilha
+2364|Comitê de Recepção na Caverna
+2365|Fora das Muralhas do Distrito de Orvud
+2366|Inimigo da Humanidade
+2367|Além das Muralhas
+2368|Tiros
+2369|O Desfecho entre Pai e Filha
+2370|Missão de Exploração Externa
+2371|O Carrasco do Inferno
+2372|A Campanha Final de Retomada
+2373|Lanças Relâmpago
+2374|O Plano Secreto de Armin
+2375|Rumo ao Oceano
+2376|Um Rastro de Cinco Anos
+2377|Volta ao Lar
+2378|Fuga do Perigo
+2379|Um contra Um
+2380|Luta até a Morte
+2381|Indo para Casa
+2382|Batalha fora das Muralhas 1
+2383|Batalha fora das Muralhas 2
+2384|Batalha fora das Muralhas 3
+2385|Batalha fora das Muralhas 4
+2386|Vale dos Titãs
+2387|Missão de Exploração na Floresta
+2388|Titãs entre as Árvores
+2389|Salve os Soldados Feridos!
+2390|Reconstrução da Base da Exploração
+2391|Limpeza da Cidade Velha
+2392|Garanta uma Passagem Segura!
+2393|Retome o Pequeno Povoado!
+2394|Defenda o Povoado!
+2395|Defesa de Emergência
+2396|Paz Destruída
+2397|Sombras sobre a Vila Perdida
+2398|Ameaça na Mina
+2399|Titãs Avistados
+2400|Elimine Todos os Titãs!
+2401|Terror nas Profundezas
+2402|O Mal na Cidade Abandonada
+2403|Táticas de Eliminação de Titãs
+2404|Pedido de Socorro do Castelo
+2405|Resgate no Castelo
+2406|Eliminando a Ameaça
+2407|Aniquilação de Titãs além das Muralhas
+2408|Titãs se Aproximam!
+2409|Apoio à Construção da Base
+2410|Titãs Infestam a Muralha
+2411|Erradicação de Titãs no Caminho
+2412|Abra o Caminho para o Bosque!
+2413|Fugindo da Floresta
+2414|Defesa da Base de Suprimentos
+2415|Cerco dos Titãs
+2416|Abra Caminho para as Mercadorias
+2417|Operação Batedor
+2418|Recuperação da Vila
+2419|Apoio à Construção de Base
+2420|Defenda a Cidade Abandonada!
+2421|Eliminação de Emergência
+2422|Missão de Mineração
+2423|Fuga da Caverna
+2424|Operação Rato Encurralado
+2425|Operação de Recuperação de Território
+2426|Embate com os Titãs Remanescentes
+2427|Eliminando os Primeiros Visitantes
+2428|Defesa da Base Litorânea
+2429|Apoio aos Cadetes
+2430|Encontro com Anormais
+2431|Titãs apareceram em Stohess! Corra e elimine-os!
+2432|Soldado de verdade domina o DMT! Complete o treino do instrutor Sadies!
+2433|Sobreviver à noite não será fácil. Trabalhe com seu esquadrão para dar um jeito.
+2434|O Titã Colossal apareceu! Detenha os Titãs invasores!
+2435|A primeira missão oficial do 104º. Defenda Trost do cerco!
+2436|O inimigo está à solta em Trost! Cidadãos e soldados sobreviverão?
+2437|Um Titã que mata... Titãs?! Como essa criatura surgiu?
+2438|A retomada de Trost depende de Eren. Mate os Titãs e conquiste a vitória!
+2439|A missão em Trost chega ao auge! Proteja Eren! Destrua os Titãs restantes!
+2440|Sua primeira missão externa! Aprenda o combate real com os Exploradores.
+2441|O plano de Hange para capturar Titãs começa! Domine a arte das armadilhas!
+2442|Os Exploradores partem para erguer bases de suprimentos. Ajude-os a cumprir seu dever!
+2443|O experimento de transformação falhou. Os Titãs estão chegando. Proteja Eren!
+2444|A 57ª Expedição começou. Mate todos os Titãs e ganhe tempo para a mobilização!
+2445|Os Exploradores avançam em formação! E o perigo bateu à porta mais cedo...
+2446|Avise o Esquadrão Levi da ameaça iminente! Você consegue correr mais que a Titã Fêmea?
+2447|A Titã Fêmea foi capturada! De repente, um grito abala a floresta...
+2448|A Titã Fêmea alcançou o Esquadrão Levi! Vingue os mortos ao lado de Eren!
+2449|O maior confronto dos Exploradores acontece quando a Titã Fêmea invade o interior!
+2450|Titãs invadiram a Muralha Rose. Junte-se a Miche e ajude o 104º a escapar!
+2451|Alerta de Titãs perto da vila de Sasha. Derrote o inimigo e salve os aldeões!
+2452|Titãs estão pisoteando o interior! Os soldados estacionários vão resistir?
+2453|Titãs marcham rumo ao Castelo Utgard. Proteja-o ao lado da elite da Exploração!
+2454|Ymir segura a linha em forma de Titã. Dê apoio a ela e salve seus aliados!
+2455|Reiner e Bertholdt são... Titãs?! Destrua essas ameaças à humanidade.
+2456|Reiner e Bertholdt não podem escapar. Persiga-os e recupere seus companheiros!
+2457|Perder Eren é o fim da humanidade. Enfrente e derrote o Titã Blindado!
+2458|A Muralha Rose foi violada de novo! Proteja a Muralha Sina a todo custo!
+2459|Elimine os Titãs perto da Muralha para garantir novas rotas de expedição.
+2460|Escolte os mensageiros e proteja-os da ameaça dos Titãs!
+2461|Titãs avistados na volta para casa! Destrua-os para retornar em segurança.
+2462|Exploradores feridos estão cercados! Afaste os Titãs e salve seus aliados.
+2463|Uma cidade da linha de frente está sob ataque! Use as bases e proteja a área.
+2464|Uma cidade da linha de frente está sendo devastada! Elimine a ameaça e salve os cidadãos.
+2465|Perigo em uma cidade com filial da tropa. Proteja-a com seus aliados!
+2466|Brecha na Muralha em uma área comercial. Salve os moradores com a PM!
+2467|Titãs atrapalham o reconhecimento na floresta. Mate-os ali mesmo!
+2468|Varra os Titãs da floresta e acabe com a ameaça em equipe!
+2469|Uma equipe de reconhecimento está cercada por Titãs! Destrua-os e salve nosso pessoal!
+2470|Horda de Titãs detectada no fundo da floresta! Atraia-os para o abate.
+2471|O interior está sob ataque! Junte-se à PM e expulse-os.
+2472|Uma horda de Titãs devasta o interior. Salve os cidadãos em equipe!
+2473|Titãs se aproximam enquanto cidadãos fogem! Unam-se e aniquilem todos.
+2474|Relatos de Titãs no interior. Proteja os civis ao lado da PM.
+2475|A cidade velha logo será invadida! Use a artilharia e esmague os inimigos da humanidade.
+2476|Titãs vêm das planícies. Afaste-os usando os canhões da Muralha!
+2477|As bases da cidade velha estão sitiadas. Proteja-as da ameaça dos Titãs!
+2478|Hordas chegam de várias áreas do exterior! Ataque com tudo o que temos.
+2479|Soldados que cruzam as planícies correm perigo. Proteja-os dos Titãs!
+2480|Uma base de operações está em perigo. Enfrente o inimigo e tire nosso pessoal de lá.
+2481|Nosso pessoal encontrou problemas nas planícies. Vire o jogo e resgate todos.
+2482|Nossa formação foi desfeita. Reúna as tropas dispersas e lute!
+2483|Titãs avistados no campo de treino dos cadetes. Mostre o que você aprendeu!
+2484|Campo de treinamento sitiado! Defenda a área com seus aliados!
+2485|Inimigo atraído para o campo de treinamento! Destrua-o com a Tropa Estacionária.
+2486|O campo de treinamento está cercado. Vá até lá e resgate nossos cadetes.
+2487|Titãs a caminho de uma vila. Trabalhe em equipe para persegui-los e destruí-los.
+2488|Uma vila do interior está sob ataque. Afaste o inimigo e salve vidas.
+2489|Vários Titãs atacam uma vila. Reúna seus aliados para retomá-la.
+2490|Base de mineração sitiada. Defenda-a e leve os civis a um lugar seguro.
+2491|Titãs interromperam a exploração de ruínas no exterior. Ajude nossos aliados!
+2492|Horda de Titãs avistada nas ruínas. Impossível evitar. Ataque já!
+2493|Cercados por Titãs nas ruínas. Rompa o cerco e fuja da área.
+2494|Titãs atacam uma base de mineração. Afaste-os enquanto evacua os civis.
+2495|Livre a cidade abandonada dos Titãs para erguermos bases de suprimentos!
+2496|Horda de Titãs presa na cidade abandonada. Em equipe, cerque e destrua.
+2497|Você foi cercado durante o reconhecimento da cidade abandonada. Resista!
+2498|Titãs avistados durante a construção de uma base de entroncamento no exterior. Defenda-a!
+2499|Titãs criam problemas para um esquadrão lá fora. Crie problemas para eles.
+2500|Uma unidade de várias tropas parte para o exterior! Proteja-a, e também a PM.
+2501|Titãs atacam uma cidade na ausência dos Exploradores! Vá até lá e salve-a.
+2502|Um Anormal arremessa Titãs por cima da Muralha! Transforme a crise em vitória!
+2503|Limpe os Titãs do velho castelo para os Exploradores começarem a investigação.
+2504|Um Anormal lidera o cerco ao castelo! Proteja seus aliados e vença!
+2505|Estacionários e Exploradores unem forças! Livre a área do castelo dos Titãs!
+2506|Titãs que arremessam escombros estão em vantagem. Repila-os e proteja a área!
+2507|A Tropa Estacionária foi atacada durante o treino. Dê apoio agora!
+2508|Ajude o ataque dos Exploradores usando os canhões para arrasar os arredores da Muralha!
+2509|Ajude a PM na tediosa tarefa de recuperar gemas do exterior.
+2510|Um Anormal grande lidera vários Titãs! Use os canhões para repelir o inimigo!
+2511|O 104º encontrou Titãs na floresta! Elimine o inimigo em equipe!
+2512|Exploradores que concluíam uma missão na floresta toparam com Titãs. Elimine as ameaças!
+2513|É uma onda enorme de Titãs! Proteja nossas bases e detenha a origem da ameaça!
+2514|Destrua os Titãs da linha de frente para que todas as tropas se unam na ofensiva!
+2515|Soldados em treino nas planícies estão sob ataque. Ajude-os imediatamente!
+2516|Uma vila das planícies corre perigo. Ajude na evacuação e derrube esses Titãs!
+2517|Os Exploradores planejam um ataque. Atraia os Titãs para um golpe decisivo!
+2518|Um Anormal ataca uma base dos Exploradores. Defenda-a e ajude seus aliados!
+2519|Titãs se aproximam de uma vila tranquila. Elimine-os antes que causem danos.
+2520|Uma vila pacata sofre um ataque de Titãs. Ajude a erguer bases e repila-os!
+2521|Titãs avistados perto de uma vila. Apoie seus aliados e salve os aldeões!
+2522|Uma vila caiu nas mãos dos Titãs. Apoie nossas tropas e aniquile a ameaça!
+2523|Os Exploradores tiraram Eren de Reiner e dos outros! Agora volte à segurança das Muralhas para concluir a missão!
+2524|A Polícia do Interior atacou Levi de surpresa enquanto ele protegia Eren! Escape do Esquadrão de Controle Antipessoal de Kenny!
+2525|Infiltre-se na caverna subterrânea secreta para resgatar Eren e Historia! Elimine o esquadrão que espera por você e siga até o fundo!
+2526|O Titã de Rod Reiss rasteja rumo à Muralha! Reúna todo o seu poder de fogo e ataque-o em Orvud!
+2527|A arma que pode virar o jogo finalmente está pronta! Siga as instruções de Hange e veja do que ela é capaz!
+2528|Os Exploradores finalmente chegaram a Shiganshina! Derrote o inimigo da humanidade e retome o território!
+2529|Erwin lidera a investida para atrair a atenção do inimigo! Aproveite a distração para chegar ao Titã Bestial e atacar!
+2530|Hora de uma missão de exploração além da Muralha Maria! Elimine os Titãs restantes e encontre o fim da terra!
+2531|O 104º hesita em lutar contra outros humanos! Recomponha-se e siga a carroça que leva Eren e Historia!
+2532|Historia pegou em armas contra o próprio pai em forma de Titã! Hora de encerrar essa relação tóxica entre pai e filha!
+2533|A Tropa de Exploração parte em uma operação sob o comando de Sadies! Complete a missão ao lado de um jovem Erwin!
+2534|A construção da nova arma, o Carrasco do Inferno, começou! Elimine os Titãs que atrapalham o progresso de Eren!
+2535|A campanha final para retomar a Muralha Maria começou! Abra um novo caminho até Shiganshina com os novos Exploradores!
+2536|Os Exploradores travam combate com o Titã Blindado! Trabalhe com o Titã de Eren para usar as Lanças Relâmpago!
+2537|Armin enfrenta o Titã Colossal sozinho! Resista ao vapor escaldante e faça essa tática desesperada dar certo!
+2538|Os Exploradores se aventuram além da Muralha Maria! Explore esse mundo desconhecido e chegue enfim ao oceano!
+2539|Eren despertou sua capacidade latente de virar Titã! Faça a operação dar certo para que ele não seja devorado!
+2540|A tentativa de usar a Titã Fêmea para capturar Eren falhou! Corra de volta para trás da Muralha, até Stohess!
+2541|O grito de Eren causou uma situação desesperadora! Fuja das hordas de Titãs com Ymir!
+2542|Reiner e Zeke discordam sobre o plano para resgatar Annie! É um duelo entre o Titã Bestial e o Titã Blindado!
+2543|Eren se transformou em Shiganshina! Capture-o e garanta o caminho de volta para sua terra natal!
+2544|Reiner e os outros, exaustos da batalha, são atacados por Titãs! Reúna as forças que restam e abra caminho lutando!
+2545|Um grupo de Titãs ataca a cidade abandonada! Elimine-os e proteja as bases construídas em vários pontos dela!
+2546|Titãs se aproximam de uma base construída na vila! Elimine-os o mais rápido possível para proteger a instalação!
+2547|A base do velho castelo foi atacada por Titãs! Resgate já os soldados feridos e elimine o inimigo!
+2548|Os Titãs foram atraídos com sucesso para dentro da caverna! Construa logo uma base e acabe com eles!
+2549|Titãs foram avistados em uma ravina perto de um distrito periférico! Elimine essa ameaça à Muralha!
+2550|A operação para eliminar os Titãs da Floresta das Árvores Gigantes começou! Use bases para que tudo corra como um relógio!
+2551|Você encontrou um grupo de Titãs ao cruzar a Floresta das Árvores Gigantes! Elimine-os antes que comprometam a unidade!
+2552|Soldados feridos ficaram para trás no fundo da Floresta das Árvores Gigantes! Encontre-os e leve-os para um lugar seguro!
+2553|As bases da floresta foram destruídas por Titãs! Trabalhe com seus aliados para reconstruí-las!
+2554|Titãs lançaram um ataque à cidade velha! Use a artilharia para eliminar a ameaça!
+2555|Um grupo de Titãs foi avistado na estrada! Elimine-os para garantir uma passagem segura!
+2556|Uma sombra enorme cobriu de repente um povoado à beira da estrada! Elimine os Titãs que bloqueiam o caminho!
+2557|Uma horda de Titãs se aproxima da base de entroncamento na vila! Elimine já a ameaça e proteja a base a todo custo!
+2558|Uma patrulha avistou alguns Titãs perto da vila deserta! Coordene-se com seus aliados para eliminar a ameaça!
+2559|Titãs vagam pelos arredores da vila deserta! Expulse-os e mantenha a área segura!
+2560|Titãs apareceram durante a construção da base de mineração! Coordene-se com seus aliados para proteger a base!
+2561|Uma patrulha avistou Titãs ao redor das ruínas! Elimine a ameaça e apoie a construção da base dos aliados!
+2562|Titãs surgiram do nada durante a construção de uma base! Elimine-os rápido, antes que ponham a missão em risco!
+2563|Uma misteriosa horda de Titãs saiu de um enorme buraco no chão! Use uma rede para impedir que cheguem perto da Muralha!
+2564|Um grupo de Titãs foi avistado em uma cidade abandonada! Apoie seus aliados e ataque a ameaça!
+2565|Uma horda de Titãs atacou de repente o velho castelo! É preciso eliminá-la já para garantir a segurança dos povoados vizinhos!
+2566|Um grupo de Titãs foi visto indo para o velho castelo! Elimine-os ali mesmo, antes que causem danos aos povoados vizinhos!
+2567|Titãs foram avistados perto da Muralha! Elimine-os antes que causem danos aos povoados vizinhos!
+2568|Um grupo de Titãs foi avistado perto da Muralha! Apoie seus aliados e ataque a ameaça!
+2569|Titãs apareceram durante a construção da base! Ataque-os enquanto ajuda seus aliados a erguê-la!
+2570|Há relatos de Titãs se reunindo perto da Muralha! Corra para eliminá-los e garantir a segurança dela!
+2571|Um grupo de Titãs foi avistado no caminho para a Floresta das Árvores Gigantes! Elimine-os para abrir passagem!
+2572|Elimine os Titãs próximos para garantir uma rota segura até a Floresta das Árvores Gigantes!
+2573|Ao recuar da floresta, você topou com um grupo de Titãs! Expulse-os para garantir uma rota de fuga segura!
+2574|Uma base de suprimentos erguida nas planícies foi atacada. Elimine os Titãs depressa para protegê-la!
+2575|Vigias da região relataram muitos Titãs! Construa bases para cercar o inimigo e eliminá-lo!
+2576|Vários Titãs foram relatados em uma importante rota de transporte. Elimine-os para garantir a passagem segura das mercadorias!
+2577|Um grupo de Titãs foi avistado no caminho da unidade. Siga na frente e elimine a ameaça para que as tropas avancem sem obstáculos!
+2578|Um povoado foi tomado por um grupo de Titãs! Elimine o inimigo e devolva a paz à região!
+2579|Vários Titãs atacam durante a construção de uma base em uma vila abandonada! Elimine-os para que a obra continue!
+2580|Titãs foram avistados perto de uma base na vila abandonada! Resgate os soldados feridos e elimine o inimigo!
+2581|Alguns Titãs foram avistados perto da Muralha! Intercepte-os já e elimine qualquer ameaça!
+2582|Titãs atacam durante a mineração na caverna subterrânea! Coordene-se com seus aliados para erradicar a ameaça!
+2583|Uma horda de Titãs surgiu durante a investigação da caverna subterrânea! Elimine o inimigo e fuja da caverna!
+2584|Você recebeu ordens de recuperar uma cidade tomada por Titãs. Entre no povoado e elimine todos os que encontrar!
+2585|Esta é uma chance de ouro para acabar com os últimos Titãs! Elimine a horda que apareceu na costa!
+2586|Há Titãs até aqui, à beira do oceano! Elimine-os e proteja a área!
+2587|Titãs atacam uma base litorânea! Defenda a base e elimine a ameaça!
+2588|Titãs atacaram um cadete perto do\noceano! Derrote-os e resgate seu aliado!
+2589|Entendendo as Missões de Exploração
+2590|Retome a Base
+2591|Trabalhando Juntos
+2592|Ordens de Marcha Além da Muralha
+2593|Proteja a Cidade!
+2594|Primeira Missão de Exploração Além das Muralhas
+2595|Rumo ao Sinal de Socorro
+2596|Atacando os Titãs
+2597|Segunda Missão de Exploração Além das Muralhas
+2598|Instintos Selvagens
+2599|O Paradeiro do Comando
+2600|Terceira Missão de Exploração Além das Muralhas
+2601|O que Precisa Ser Feito
+2602|Tenha Coragem
+2603|Defesa da Base na Linha de Frente
+2604|Ordens de Resgate de Emergência
+2605|Guerreiros da História
+2606|Sobre-humanos
+2607|Sinal de Alerta de Batalha
+2608|Terreno Impenetrável
+2609|Toda saída além das Muralhas traz risco de morte! Cumpra sua árdua missão ao lado dos experientes soldados da Tropa de Exploração!
+2610|Para retomar a Muralha Maria, precisaremos de uma base de reabastecimento. Acabe com os Titãs nas cidades e vilas em ruínas e prepare o terreno para a nossa base!
+2611|Inúmeros Titãs atacaram uma cidade na linha de frente! Una a Tropa de Exploração e a Tropa Estacionária para rechaçar os Titãs!
+2612|Os novos cadetes do 104º já enfrentaram Titãs, mas agora receberam uma missão de reconhecimento além da Muralha.
+2613|Chegou um relato urgente de Titãs surgindo de repente no interior! A Polícia Militar e a Tropa Estacionária partem para salvar a cidade!
+2614|A Tropa de Exploração recebeu ordens para uma expedição em larga escala além das Muralhas! Vença as missões brutais que aguardam lá fora e volte com vida!
+2615|Ao avistar um sinal de socorro, a Tropa de Exploração reuniu um grupo de resgate e partiu. Salve o esquadrão encurralado e ajude-o a recuar!
+2616|Titãs foram avistados no interior de novo! Una a Polícia Militar e a Tropa Estacionária para rechaçar os Titãs!
+2617|A Tropa de Exploração recebeu ordens para mais uma expedição em larga escala além das Muralhas! Vença as missões brutais que aguardam lá fora e volte com vida!
+2618|Um novo esquadrão sob o comando de Hange foi criado para atacar e capturar Titãs. Hange tinha certeza de que recrutou soldados com algum juízo, mas...
+2619|Você recebeu a tarefa de ampliar a base de suprimentos. Os soldados mais afiados do esquadrão ficaram no comando.
+2620|A Tropa de Exploração recebeu ordens para uma terceira expedição em larga escala além das Muralhas! Vença as missões brutais que aguardam lá fora e volte com vida!
+2621|Seus companheiros estão à beira da destruição diante de incontáveis Titãs! Reúna os aliados dispersos e ajude-os a sair dessa enrascada mortal!
+2622|Relatos dizem que Titãs apareceram no distrito residencial onde vivem os aldeões! Você pode sentir medo, mas ainda é um soldado! Supere o medo e lute!
+2623|A Tropa Estacionária tem a missão de defender os civis da ameaça dos Titãs. Enquanto eles ameaçarem a humanidade, a batalha da Tropa Estacionária nunca terá fim.
+2624|O interior está sob ataque! Junte-se à Polícia Militar e expulse-os!
+2625|Incontáveis Titãs apareceram na base da linha de frente! E quem está no local talvez não seja quem você espera...
+2626|Mesmo entre soldados calejados há aqueles que se destacam. Lute ao lado deles e complete estas missões brutais!
+2627|Liderado por Levi, um esquadrão de Exploradores partiu em expedição a umas ruínas. O que os esperava lá era um ataque implacável de Titãs.
+2628|Titãs invadiram os arredores do Distrito de Shiganshina em número jamais visto! Dê tudo de si nesta batalha e lute para salvar a humanidade!
+2629|Derrotar [0:CHARA_G]
+2630|Derrotar [0:CHARA_G] e [1:CHARA_G]
+2631|Aniquilar [r][0:PARTY][/]
+2632|Aniquilar [y][0:PARTY][/]
+2633|Defender [0:CHARA_G]
+2634|[0:CHARA_G] chegar à [g]área-alvo[/]
+2635|[0:CHARA_G] ou [1:CHARA_G] chegar à [g]área-alvo[/]
+2636|[0:CHARA_G] e seu grupo chegarem à [g]área-alvo[/]
+2637|Defender [0:FACILITY_BF]
+2638|Defender [0:FACILITY_BF] e [1:FACILITY_BF]
+2639|Derrotar o suficiente de [r][0:PARTY][/]
+2640|Devorar [r][0:PARTY][/]
+2641|Morte de [0:CHARA_G]
+2642|Morte de [0:CHARA_G] ou [1:CHARA_G]
+2643|Aniquilação de [0:CHARA_G] e seu grupo
+2644|Aniquilação de todos os [b]aliados[/]
+2645|Destruição de [0:FACILITY_BF]
+2646|Destruição de [0:FACILITY_BF] e [1:FACILITY_BF]
+2647|Destruição de todas as [g]bases[/]
+2648|Limite de tempo excedido
+2649|Devorar [r]humanos[/]
+2650|Sobreviver à batalha
+2651|Concluir o treino com o DMT
+2652|Concluir o treino conjunto
+2653|Chegar ao [g]QG[/]
+2654|Salvar [0:CHARA_G]
+2655|Derrotar [0:CHARA_G]
+2656|Destruição do [g]QG[/]
+2657|Fuga dos [b]aliados[/]
+2658|Morte de [0:CHARA_G], [1:CHARA_G] ou [b]Armin[/]
+2659|Derrotar [0:PARTY][/] perto da [g]Muralha[/]
+2660|Derrotar [r][0:PARTY][/] que se aproximam
+2661|Garantir a [g]área de captura[/]
+2662|Capturar [r][0:PARTY][/]
+2663|[b][0:PARTY][/] escaparem da [g]cidade velha[/]
+2664|Fracassar em ajudar a fuga de [b][0:PARTY][/]
+2665|Morte de um membro de [b][0:PARTY][/]
+2666|Encontrar e escoltar [0:CHARA_G] em segurança
+2667|Derrotar os invasores: [0:PARTY]
+2668|Impedir a fuga de [0:CHARA_G]
+2669|Fuga de [0:CHARA_G]
+2670|Destruição das [b]bases[/] atrás da [b]linha de defesa[/]
+2671|Resgatar [0:CHARA_G]
+2672|Limite de tempo excedido ou morte de [0:CHARA_G]
+2673|Encontrar e defender [0:CHARA_G] em segurança
+2674|Perda de todas as [b]linhas finais de defesa[/]
+2675|Morte de qualquer membro do [b]104º Corpo de Cadetes[/]
+2676|[b]104º Corpo de Cadetes[/] chegar à [g]área-alvo[/]
+2677|[0:CHARA_G] sofrer aniquilação ou [1:CHARA_G] ter sua [g]área-alvo[/] alcançada
+2678|[0:CHARA_G] chegar ao [g]portão externo[/] ou destruição de [0:FACILITY_BF]
+2679|Chegar ao [g]sinal de fumaça[/]
+2680|Derrotar [0:CHARA_G].
+2681|Escapar do [g]Distrito de Trost[/].
+2682|Derrotar o [r]Esquadrão de Controle Antipessoal[/]
+2683|Acertar menos de três ataques simultâneos nas duas mãos de [0:CHARA_G] dentro do limite de tempo.
+2684|Atacar a [r]carne[/] explodida dentro do limite de tempo.
+2685|Testar as Lanças Relâmpago.
+2686|Testar o equipamento de longo alcance.
+2687|Aniquilação de todos os [b]cavalos[/]
+2688|Eliminar [r][0:PARTY][/] nas proximidades.
+2689|Chegar à [g]Muralha[/].
+2690|Eliminar [r][0:PARTY][/] nas proximidades e chegar à [g]área-alvo[/].
+2691|Encontrar a [g]carroça[/].
+2692|Construir uma [g]base[/].
+2693|Eliminar [r][0:PARTY][/] perto da construção da [g]guilhotina de Titãs[/].
+2694|Resgatar seus [b]soldados aliados[/].
+2695|Recuar do [g]campo de batalha[/].
+2696|Sobreviver pelo tempo definido ou destruir todas as partes do corpo de [0:CHARA_G].
+2697|Destruir todos: [0:FACILITY_BF].
+2698|Atrair [r][0:PARTY][/] até a [g]Muralha[/].
+2699|Obter os [g]suprimentos[/].
+2700|Esgotar o tempo ou não obter os [g]suprimentos[/].

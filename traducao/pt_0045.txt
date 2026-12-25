@@ -1,0 +1,380 @@
+19421|Aqui devemos estar seguros, mas não relaxe demais.
+19422|Aqui devemos estar seguros, mas não podemos relaxar demais.
+19423|A próxima luta também deve ser difícil, então não descuide da inspeção do equipamento.
+19424|A próxima luta promete ser difícil de novo, então inspecione bem seu equipamento.
+19425|Só me observe na próxima batalha. Não vou deixar que me ofusque.
+19426|Veja o que vou conseguir na próxima batalha. Desta vez, não vai me ofuscar.
+19427|Vi como você lutava. É muito capaz.
+19428|Vi como você estava lutando lá. É muito capaz.
+19429|Você parece tranquilo demais. Não relaxe tanto.
+19430|Soldados habilidosos são mesmo calmos. Sinto que posso contar com você.
+19431|Por que não descansa em vez de ficar vagando? Vai precisar das suas forças.
+19432|Talvez fosse melhor descansar agora. Você vai precisar das suas forças mais tarde.
+19433|Me empolguei tanto na última luta. Meu corpo todo está tremendo...
+19434|Acho que me empolguei um pouco demais na última luta. Meu corpo todo está tremendo...
+19435|Nossa, que bom humor! Vamos continuar assim.
+19436|Você parece mesmo de bom humor! Vamos continuar com o bom trabalho!
+19437|Conto com você na próxima luta. Mas não se preocupe, também vamos dar o nosso melhor.
+19438|Conto com sua ajuda na próxima luta. Mas não se preocupe. Também vamos dar o nosso melhor.
+19439|Não estou acostumado a este tipo de missão... Mas não posso parar agora.
+19440|Não estou acostumado a este tipo de missão, mas é tarde demais para parar.
+19441|Você foi bem na última luta. Digamos que fiquei impressionado.
+19442|Sua habilidade agora há pouco foi ótima. Estou muito impressionado.
+19443|Conte comigo na próxima missão. A Polícia Militar também pode ser útil, sabia?
+19444|Pode esperar grandes coisas de mim na próxima missão. Vou mostrar que a Polícia Militar também é útil.
+19445|Seus movimentos estão meio estranhos... Tudo bem? Você não parece normal.
+19446|Há algo meio estranho nos seus movimentos... O que houve? Você não costuma ser assim.
+19447|Estas missões são duras. Temos que nos preparar.
+19448|É uma missão difícil atrás da outra. Temos que estar preparados.
+19449|Droga... Esta luta não tem fim. Tomara que eu não atrapalhe ninguém...
+19450|A luta não acaba nunca... Vou tomar cuidado para não atrapalhar ninguém...
+19451|Você foi incrível lá. Eu podia aprender uma coisa ou outra.
+19452|Foi incrível. Eu devia observar e aprender...
+19453|Ei, você se machucou? Não devia estar descansando agora?
+19454|Espera, você se feriu? Talvez devesse descansar enquanto pode...
+19455|Que saco. Já quero voltar... Entrei para a Polícia Militar para não ter que lutar contra Titãs...
+19456|Que saco. Quero voltar... Ah, quer dizer, nada!
+19457|Isto é demais. Não é possível que tenha mais luta depois desta...?
+19458|Tem mais luta depois desta? ...Não aguento mais.
+19459|Você é bem forte... É mais capaz do que eu pensava.
+19460|Uau, como você é forte! Acho que posso contar com você.
+19461|Eu bem que queria uma bebida agora... Ah, quer dizer, brincadeira...
+19462|Eu bem que queria uma bebida agora... Brincadeira, claro!
+19463|Preciso me esforçar mais... Não quero ficar para trás de você.
+19464|Preciso me esforçar mais... Não gosto de ser superado por alguém mais jovem.
+19465|Ei, estamos a salvo! Não vá morrer na próxima luta, tá?
+19466|Estamos a salvo, afinal! Vamos sobreviver à próxima luta também.
+19467|A última luta foi de gelar o sangue. Sei que você tem coragem, mas devia tomar mais cuidado.
+19468|Ver a última luta foi aterrorizante. Talvez devesse tentar ter um pouco mais de cuidado...?
+19469|Lutar contra um Titã não é um jogo de xadrez. Não se pode perder a calma nem quando o inesperado acontece.
+19470|Lutar contra um Titã não é um jogo de xadrez. É importante não perder a calma nem quando o inesperado acontece.
+19471|Que batalha tensa. Agora vamos nos preparar para a próxima.
+19472|Foi uma batalha realmente tensa. Vamos nos preparar para a próxima.
+19473|Ora, ora... Se eu não descansar mais um pouco, não vou conseguir me mexer.
+19474|Ora, ora... Se eu não descansar mais um pouco, acho que não conseguirei me mexer.
+19475|Sua habilidade em batalha é impressionante. Espero que a próxima missão vá muito bem.
+19476|Foi um desempenho esplêndido. Espero que sua próxima missão vá muito bem.
+19477|O que você estava tentando fazer lá? Se não quer morrer, tome mais cuidado!
+19478|O que houve lá? Acho que você devia se mover com mais cuidado.
+19479|A missão ainda não acabou. Temos que estar prontos para o próximo passo.
+19480|Esta missão ainda não acabou. Vamos nos preparar para o próximo passo.
+19481|Usar bem o tempo de descanso é parte importante de ser soldado.
+19482|Acredito que usar bem o tempo de descanso é parte importante dos deveres de um soldado.
+19483|A próxima missão com certeza também será difícil, mas não é nada com que você não possa lidar.
+19484|Nossa próxima missão também pode ser difícil, mas acredito que você dará conta.
+19485|Tomara que a gente volte sem que nada dê errado...
+19486|Vamos torcer para voltarmos sem que nada de ruim aconteça...
+19487|É nossa única chance de descansar. Só fale comigo se precisar de algo.
+19488|É nossa única chance de descansar. Eu gostaria de aproveitá-la bem. 
+19489|Com uma missão tão difícil, não devo deixar tudo com os outros...
+19490|Com uma missão tão difícil... Quer dizer, deixa para lá.
+19491|Você é um soldado notável. Espero grandes coisas de você na próxima batalha.
+19492|Seu desempenho é maravilhoso! Vou esperar grandes coisas de você na próxima batalha.
+19493|Bom trabalho. É isso que chamo de confiável.
+19494|Você fez um ótimo trabalho. É isso que chamo de confiável.
+19495|A próxima missão deve ser difícil, mas acho que conseguimos.
+19496|A próxima missão deve ser difícil, mas acredito que podemos cumpri-la bem.
+19497|Não me mexo mais como antes... Se importa se eu descansar?
+19498|Não consigo mais me mexer como antes... Por favor, deixe-me descansar um pouco.
+19499|Você evoluiu muito. Esta missão também deve lhe dar uma experiência valiosa.
+19500|Você tem muito talento. Curvo-me diante de você.
+19501|A experiência é o caminho mais rápido para crescer. Isto é, se você voltar vivo.
+19502|A experiência é importante... mas só se você sobreviver, claro.
+19503|Você está bem? Se tiver qualquer problema, não hesite em me dizer.
+19504|Como se sente? Por favor, me avise assim que tiver qualquer problema.
+19505|É difícil descansar em uma situação dessas, mas tente descansar como puder.
+19506|É difícil descansar em uma situação dessas, mas vamos tentar descansar como pudermos.
+19507|Você parece animado. Continue com o bom trabalho.
+19508|Você parece pronto para agir. Vamos continuar com o bom trabalho.
+19509|Gás e lâminas são sua tábua de salvação em batalha. Não deixe de reabastecer.
+19510|Gás e lâminas são nossa tábua de salvação em batalha. Não podemos deixar de reabastecer.
+19511|Vou sobreviver à próxima luta, espere só!
+19512|Vamos garantir que sobreviveremos à próxima luta!
+19513|Cansou? Se ficar tenso demais, vai se esgotar.
+19514|Não está cansado? Vai perder as forças se ficar tenso demais.
+19515|Preciso dizer: não me saí nada mal lá. Observe e aprenda.
+19516|Não me saí nada mal lá, modéstia à parte. Vou tentar continuar assim!
+19517|E-Ei... Tudo bem? Se cansou, devia descansar...
+19518|Hã... você está bem? Se estiver cansado, devia descansar...
+19519|Você é incrível. Eu mal consigo sobreviver aqui fora... Ufa...
+19520|Você é mesmo incrível... Eu mal consigo sobreviver aqui fora... Ufa...
+19521|Ugh... Já quero voltar... Lutar contra Titãs é demais para mim...
+19522|Ugh... Já quero voltar... Lutar contra Titãs é mais do que consigo aguentar...
+19523|O fim da missão está finalmente à vista. Quero voltar agora...
+19524|O fim da missão está finalmente à vista. Espero que possamos voltar logo...
+19525|Gratidão pela ajuda na missão de exploração
+19526|Isso, foi ótimo! Vamos continuar assim!
+19527|Muito bem. Mas não vá relaxar agora.
+19528|Muito bem... Não é pouca coisa. Respeito o heroísmo dos seus atos.
+19529|Precisa de algo de mim?
+19530|...O que foi?
+19531|Ei, o que foi?
+19532|Ah, precisa de alguma coisa?
+19533|Hã... algum problema?
+19534|...Do que você precisa?
+19535|Ei, e aí?
+19536|Hum? Precisa de alguma coisa?
+19537|Hã, o que foi?
+19538|O que foi agora?
+19539|Ei, por que está me encarando?
+19540|Quer alguma coisa de mim?
+19541|Precisa de alguma coisa de mim?
+19542|Do que você precisa?
+19543|Hã? O que foi?
+19544|Hum? Precisava de algo?
+19545|O quê? Algum problema?
+19546|O que foi? Precisa de algo?
+19547|Então precisa de algo de mim?
+19548|Ah, precisava de alguma coisa?
+19549|O que você quer?
+19550|Ah, precisa de algo?
+19551|Algum problema?
+19552|Tá bom, tá bom, do que precisa?
+19553|Sim? O que foi?
+19554|...Precisa de algo de mim?
+19555|Do que precisaria?
+19556|Precisava de algo?
+19557|Tem algo a me dizer?
+19558|...O que quer comigo?
+19559|O quê? Precisa de alguma coisa?
+19560|Conversar
+19561|Convidar ao refeitório
+19562|Convidar ao quarto
+19563|Isso! Vamos continuar assim!
+19564|Que alívio ter dado tão certo. Fico feliz por lutar ao seu lado.
+19565|Bom trabalho, [0:HERO_FRND]. Conto com você da próxima vez também.
+19566|Deu certo. Mas ainda temos que continuar treinando...
+19567|Boa. Que bom que deu certo.
+19568|Bom trabalho. Eu sabia que você ia bem.
+19569|Foi demais! E é tudo graças a você!
+19570|Fico com tanta fome depois de uma luta. Vamos comer alguma coisa juntos?
+19571|Ótimo trabalho! Espero ter sido útil.
+19572|Bom trabalho, [0:HERO_FRND]. Vou seguir seu exemplo e fazer o possível para proteger a Christa.
+19573|Ótimo trabalho! Nossa missão foi um enorme sucesso graças a você!
+19574|Conseguimos, [0:HERO_FRND]. Que bom que coordenamos tão bem nossos ataques.
+19575|Conseguimos! Só sobrevivemos por sua causa.
+19576|Ótimo trabalho! Vamos continuar dando o melhor!
+19577|...Você fez exatamente o que eu esperava. Excelente trabalho.
+19578|Hmph. Nada mau para um pirralho.
+19579|Muito bem! Foi ótimo, [0:HERO_FRND]!
+19580|Você fez um ótimo trabalho. Continue assim.
+19581|Ótimo trabalho, [0:HERO_FRND]. Lembre-se dessa sensação.
+19582|Conseguimos muito graças a você. Sou grato, [0:HERO_FRND].
+19583|Você foi demais lá. Eu sabia que podia esperar grandes coisas de você.
+19584|Que bom que deu tão certo. Agora é só continuar assim.
+19585|Você não é nada mau! Vou te pagar um jantar um dia desses!
+19586|Você fez um ótimo trabalho. Foi incrível, [0:HERO_FRND].
+19587|Certo... Deu certo. Você é muito bom, [0:HERO_FRND].
+19588|Bom trabalho. De algum jeito, conseguimos, graças a você.
+19589|Bom trabalho na missão! Não sei o que eu teria feito sem você.
+19590|Ótimo trabalho lá. Vi tudo com meus próprios olhos.
+19591|Ótimo trabalho. Você evoluiu muito desde o Corpo de Cadetes.
+19592|Bem... Você é bastante bom. Continue assim e vai dar tudo certo.
+19593|Você se saiu muito bem. Conto com você.
+19594|Excelente, você fez um ótimo trabalho. Vai se tornar um soldado maravilhoso.
+19595|Boa. Você é impressionante demais!
+19596|E-Ei... Você é incrível. Talvez eu possa aprender uma coisa ou outra...
+19597|=
+19598|Droga... Se eu fosse mais forte...
+19599|...Tenho que me esforçar mais no próximo treino.
+19600|Desculpa... Eu só atrapalhei, né?
+19601|Desculpa. Queria ter feito melhor...
+19602|...Não se culpe por isso. Todo mundo erra.
+19603|Acho que às vezes é assim mesmo...
+19604|Que droga, mas que bom que nós dois voltamos bem.
+19605|Droga! Foi por tão pouco!
+19606|Desculpa... Mas da próxima vez vamos conseguir.
+19607|Desculpa por isso. Queria ter sido mais útil...
+19608|Droga, se eu tivesse me esforçado um pouco mais...
+19609|Acho que ainda era cedo para você. Paciência.
+19610|Fracassar é horrível. Mas ainda podemos ganhar muito, mesmo com este fracasso.
+19611|Há coisas a aprender com o fracasso. Conto com você na próxima missão.
+19612|Que pena. Se tivéssemos conseguido trabalhar um pouco melhor juntos...
+19613|Vai haver outra chance. Aí podemos tentar melhor.
+19614|Ah, puxa... Precisamos treinar mais antes de tentar de novo!
+19615|Fracassamos... Desculpa por isso.
+19616|Droga... Isso aconteceu porque você estava afobado demais, sabia?
+19617|Que pena. Mas da próxima vez com certeza vamos conseguir!
+19618|Foi por pouco. Não seja tão descuidado da próxima vez, tá...?
+19619|Estávamos quase lá... Com mais treino, a gente consegue.
+19620|A missão fracassou, mas pelo menos você está bem.
+19621|Fracassamos... e foi por tão pouco...
+19622|Não era para ser assim, droga...
+19623|A missão fracassou... Tanto faz, desde que ainda estejamos vivos.
+19624|Desculpa. Eu não estava no meu melhor...
+19625|Droga... É isso que dá jogar alguém na batalha de repente...!
+19626|Ugh, não acredito...
+19627|Não desanime tanto. Da próxima vez vamos fazer melhor.
+19628|Eu sabia que estava tempo demais longe do campo de batalha...
+19629|Você é inexperiente demais! Treine mais da próxima vez!
+19630|Fracassamos por sua causa. A culpa não é minha!
+19631|Meu instinto de batalha enferrujou de tanto tempo longe do campo...
+19632|Sei que dói, mas não há nada a fazer. Vamos tentar fazer melhor a partir de hoje.
+19633|Droga, a missão fracassou. Vou tomar mais cuidado da próxima vez.
+19634|E-Eu sabia que a missão ia fracassar...
+19635|Ei, que roupa legal! Posso usar isto?
+19636|Quer que eu vista isso? ...Tá.
+19637|Trocar de roupa às vezes é revigorante, né?
+19638|O quê? Quer que eu vista isso? Tá. Por que não?
+19639|Tá, claro. Eu visto, se você quiser.
+19640|Quer que eu troque de roupa? Tá. Se isso te deixa feliz.
+19641|Você tem umas ideias bem engraçadas, hein? Então quer que eu use isto, né?
+19642|Trocar de roupa? É para já!
+19643|Quer que eu use isto? Tá!
+19644|Quer que eu vista essa roupa? Claro. Com o maior prazer.
+19645|Tá, tudo bem. Tanto faz. Mas é bom me agradecer por aceitar.
+19646|Hã? Vestir isso? ...Tá.
+19647|Vestir esta roupa? Considere feito!
+19648|Tá, vou trocar e ver como fica. Na verdade, gosto desse tipo de coisa de vez em quando.
+19649|Claro. Sem problema. Estamos sempre com a mesma roupa, então usar algo diferente é até estranho.
+19650|Hum? Quer que eu troque de roupa? Claro. Por que não?
+19651|Trocar de roupa muda o humor, né?
+19652|...Até que não é ruim.
+19653|Você se diverte com umas coisas bem estranhas, hein, moleque? Ah, quer saber? Vai, então.
+19654|Quer saber? Não é má ideia. Uma mudança me faria bem.
+19655|Sinceramente, me sinto melhor no uniforme de sempre, mas... Bom, é bom experimentar coisas novas às vezes.
+19656|Ei, que roupa bonita. Tá, claro. Vou experimentar.
+19657|Vestir isso? Tá, se é o que você quer.
+19658|Tá, claro. É só vestir, né?
+19659|Tá, claro. Vou ver se serve. Por que não?
+19660|Ha ha. Uma roupa diferente de vez em quando é uma ótima ideia! Adorei!
+19661|Bom, talvez seja divertido usar algo assim.
+19662|Eu? Com essa roupa? Tá...
+19663|Você tem um bom olho para moda, hein? Me dá isso!
+19664|Trocar de roupa? Claro, tá. Por que não?
+19665|Ha ha! Você é bem antenado, hein? Tá. Vamos ver como fica...
+19666|Hmph. Desde que seja só isso que quer que eu faça.
+19667|Hã? Uau, você tem uns passatempos bem estranhos, hein?
+19668|Hum, é. Gostei da ideia. Talvez eu experimente mesmo.
+19669|Trocar de roupa? Tá, se é o que você quer...
+19670|Vestir esta roupa, certo? Para mim, não há problema.
+19671|T-Tá... Hã, é só experimentar, né?
+19672|Espera. O quê? Não posso usar isso!
+19673|Eu? Usar isso? De jeito nenhum!
+19674|Hã? Ah, eu, hã... Acho que não vai combinar muito comigo...
+19675|Está tirando sarro de mim? Nem eu conseguiria usar isso!
+19676|Hã? Hã... Erm... Desculpa. A-acho que não...
+19677|Quer que eu use isso? Está zombando de mim?
+19678|Hã? Isso? Não vou usar isso! ...É brincadeira, né?
+19679|O quê? Sério? Ah, vá. Dá um tempo!
+19680|Hã... Essa roupa não é bem, hã... Ah! Acabei de lembrar o que tem para o jantar hoje!
+19681|Ah, hã... Desculpa. Acho que tenho vergonha demais para usar isso...
+19682|Tá, deixa eu entender. Você quer que eu vista isto? De verdade?
+19683|Ah, vá. Não está mesmo me pedindo para usar isso, está?
+19684|Ha ha. Eu, hã... Não. Nem eu me convenceria a vestir isso!
+19685|...Agradeço a intenção, mas estou satisfeito com o que estou usando.
+19686|O QUÊ?! Nã-não. Isso... Isso não é para mim.
+19687|Espera. Você não vai...? Não vai mesmo me pedir para vestir isso, vai?
+19688|Ah! D... Desculpa. Eu não conseguiria!
+19689|O quê? Está maluco? De jeito nenhum!
+19690|Qual é, moleque! Está procurando briga?
+19691|Ah ha ha! Boa ideia, mas estou bem com o que estou usando.
+19692|Vestir isso? ...É brincadeira, né?
+19693|Quer que eu...? Hã... E-eu tenho opinião sobre o que visto, sabia?
+19694|Não, não, não posso usar isso. Uau, você escolheu mesmo isso? Rivaliza com a comandante em matéria de ideias... singulares.
+19695|Usar isso? Desculpe. A-acho que não.
+19696|Desculpe. Mesmo vindo de você, esse é um pedido que não posso atender.
+19697|Ei... Acha que seria engraçado me ver com isso, é?
+19698|Vou fingir que não ouvi isso, soldado.
+19699|Hã? Isso, não. Não! Não vou usar isso.
+19700|Hã... Você está me deixando em uma saia justa. A-acho que não...
+19701|Hã, uau, isso é, hã... É. Até eu teria vergonha de usar isso... eu acho...
+19702|Você... Ha ha! Essa é digna de uma das minhas piadas!
+19703|O que tem na cabeça, soldado? Espera que eu use isso?
+19704|Está me pedindo para usar isso? Eu?! Sério?!
+19705|Normalmente respeito suas sugestões, mas isto... Desculpe. Não.
+19706|Trocar de roupa? Por essa? Está brincando, né?
+19707|Hã? Ah, vá! Nem eu topo essa!
+19708|É... É sério? Não posso usar isso!
+19709|E aí? Ficou bem em mim?
+19710|Pronto.
+19711|Então, o que acha? Combina comigo?
+19712|Bom, a ideia é essa. O que acha?
+19713|Certo. Experimentei. O que acha?
+19714|Pronto. Vesti. Satisfeito?
+19715|Não é ruim. Não acha?
+19716|Tchã-ram! Estou ótimo ou estou ótimo?
+19717|O que acha? É a minha cara?
+19718|E-estou com um pouco de vergonha... O que acha?
+19719|Tá. Pronto. Era isso que você queria?
+19720|Certo. Troquei.
+19721|Hum, acho que ficou muito bom em mim, não acha?
+19722|Trocar de roupa muda mesmo o humor, né?
+19723|E então? Até que não achei ruim.
+19724|Certo. É assim que fica em mim. E então?
+19725|Combina comigo? Combina, né? Né?
+19726|Satisfeito agora?
+19727|Viu? Quem mais ficaria bem com isto, hein?
+19728|Hum, não sei... Não diria que não combina comigo, diria?
+19729|Certo, vesti. ...O que acha?
+19730|Olha. Já experimentei. É a minha cara?
+19731|Hum, serviu direitinho em mim.
+19732|Está bom assim? Experimentei. Olha.
+19733|Hum, até que é bem confortável.
+19734|Bom, eu gosto, mas será que é a minha cara?
+19735|Hum, é bem confortável.
+19736|Sinto que isto não é a minha cara, sabe?
+19737|Heh heh. Tudo fica bem em mim! É ou não é?
+19738|Acho que me ver vestido assim não faz bem a ninguém.
+19739|Com isto, me sinto dez anos mais jovem!
+19740|...Muito bem. Suponho que não tenha reclamações, hein?
+19741|Ah, até que é bem elegante.
+19742|Troquei de roupa na hora por você. Qual é a primeira impressão?
+19743|Certo. Agora que vesti, estou bem satisfeito.
+19744|Fazer isso às vezes é até revigorante.
+19745|Tá. Pronto. Vesti. Satisfeito?
+19746|Então, precisa de algo?
+19747|Bem-vindo! O que deseja?
+19748|Obrigado. Volte sempre!
+19749|Muito obrigada. Volte sempre.
+19750|Um presente, é? Temos todo tipo de coisa boa.
+19751|Procurando presentes? Fique à vontade para olhar!
+19752|Em um trabalho desses, é bom dar presentes enquanto pode.
+19753|Volte se precisar de um presente.
+19754|Venha procurar presentes quando quiser!
+19755|Hum, um presente? Desculpe. Estou sem nada no momento.
+19756|Procurando um presente? Peço desculpas. Está tudo esgotado.
+19757|Logo vai chegar mais mercadoria. Volte em breve, e eu dou um jeito para você.
+19758|Devo receber mais mercadoria muito em breve. Volte logo, sim?
+19759|Vai desenvolver algum equipamento?
+19760|Deseja desenvolver um novo equipamento?
+19761|Quem está preparado não tem com que se preocupar, né?
+19762|Quem está bem preparado não tem com que se preocupar, não é?
+19763|Já ouvi falar de você. Parece que tem dado duro lá fora. Que tal um equipamento mais forte?
+19764|Se eu tivesse os materiais, faria um equipamento mais forte.
+19765|Ouvi umas coisas sobre você, e parece que todos esperam muito. Um equipamento mais forte não seria bom?
+19766|Se eu tivesse os materiais, faria um equipamento mais forte do que os que você já teve.
+19767|Vivo ouvindo falar de você e de como toma a frente lá fora. Ninguém merece mais um equipamento forte.
+19768|Se eu tivesse os materiais em mãos, faria com prazer um equipamento mais forte do que nunca.
+19769|Você é o assunto da cidade, e dizem que é muito bom no que faz. Aposto que um equipamento mais forte lhe cairia bem.
+19770|Se me trouxer os materiais, desenvolvo com prazer um equipamento mais forte para você.
+19771|Todo dia ouço algo sobre você... Parece que todos estão em boas mãos. Aposto que um equipamento mais forte viria a calhar.
+19772|Se me trouxer os materiais, vou desenvolver um equipamento que reúne a melhor tecnologia da Tropa.
+19773|Procurando um cavalo? Fique à vontade.
+19774|Volte se precisar de outro cavalo.
+19775|Desculpe, mas não temos cavalos disponíveis agora.
+19776|Prepare-se rápido!
+19777|Por favor, prepare-se depressa!
+19778|Boa sorte lá fora!
+19779|Muito boa sorte!
+19780|Precisa reabastecer alguma coisa?
+19781|Deseja reabastecer alguma coisa?
+19782|Volte com vida, tá?
+19783|Só volte com vida, por favor!
+19784|Início da avaliação
+19785|Fim da avaliação
+19786|É aqui que pesquisamos Titãs. Quer ajudar na nossa pesquisa?
+19787|Volte quando tivermos outro Titã capturado.
+19788|Este é o campo de treino. Quer treinar?
+19789|Soldados de verdade não fazem corpo mole no treino.
+19790|É aqui que ouvimos opiniões sobre a administração da Tropa. Gostaria de dar alguma?
+19791|Buscamos opiniões úteis que possam beneficiar a administração da Tropa.
+19792|É aqui que recrutamos gente para as missões de exploração. Eis o que precisa ser resolvido agora.
+19793|Este é o local de recrutamento para missões de exploração. Eis o que precisa ser resolvido agora.
+19794|Ajuda nunca é demais. Volte quando quiser.
+19795|Aqui você pode rever batalhas passadas. Qual gostaria de ver?
+19796|Volte sempre que quiser rever uma batalha.
+19797|(Em horas assim, acho bom lembrar como era o dia a dia antes...)
+19798|Entendo... Bem, se um dia decidir que quer, volte aqui!
+19799|(Não deixei nada por fazer, deixei?)
+19800|Muito bem. Volte quando terminar.

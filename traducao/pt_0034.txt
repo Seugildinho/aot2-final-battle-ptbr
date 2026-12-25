@@ -1,0 +1,326 @@
+15149|Quanto mais tipos de Titã tivermos, melhor para a pesquisa. E isso deve gerar mais invenções para ajudar vocês em campo!
+15150|Parece que a operação de captura foi um sucesso estrondoso. Você foi bem, [0:HERO_FRND].
+15151|Eu me diverti.
+15152|Achei que ia morrer lá fora.
+15153|Só fico feliz que a missão tenha dado certo.
+15154|É mesmo... Você talvez tenha ainda mais em comum com a Hange do que eu pensava.
+15155|Participar da missão foi escolha sua. Não vai me dizer que não pensou nos riscos antes?
+15156|Somos dois. Em termos de resultado, ter Titãs capturados à disposição é uma vitória significativa para a tropa.
+15157|Hange ficará encarregada de toda a pesquisa e dos experimentos daqui em diante. Se tiver interesse, faça uma visita a ela.
+15158|O capitão impõe respeito, mas no fundo é gentil. Até na operação de captura, ele sempre pôs nossas necessidades em primeiro lugar.
+15159|Não é segredo que a Exploração está cheia de gente esquisita, mas a Hange é fora de série... Você concorda, né?
+15160|Prefiro não comentar.
+15161|Ela é excêntrica mesmo. Talvez até um gênio.
+15162|Olha quem fala em esquisito.
+15163|Ah, não se faça de inocente. Se não tomar cuidado, ela vai te usar até o bagaço.
+15164|A linha é tênue e tal, né? Pode ser. Mas, se for, ela com certeza está mais para o lado excêntrico.
+15165|Ei, olha a língua! Não tem nada de esquisito em m... Ai! ... Acho que mordi a língua.
+15166|Não vá contar à Hange o que eu acabei de dizer, entendeu? ... Você não vai falar nada, né? Não se der valor à vida!
+15167|Soube que a operação de captura correu bem. É mesmo uma boa notícia. Para ser sincera, eu não estava muito otimista.
+15168|Ah, é?
+15169|Para falar a verdade, eu também não.
+15170|Sempre soube que ia dar certo.
+15171|Sinceramente, achei tudo meio maluco. Mas às vezes, na vida, é preciso admitir que se estava errado.
+15172|Como se lutar contra Titãs já não fosse difícil, agora capturamos eles vivos? Mesmo assim, se continuar fazendo o que fez, talvez tenha sorte outra vez.
+15173|Que otimismo. Mas, pelo jeito como se saiu, desta vez você tinha todo o direito.
+15174|Se não der certo de primeira, continue lutando... Seria um lema e tanto para a Exploração, se um dia precisássemos de um, não acha?
+15175|Todo o sucesso que tivemos lá fora foi graças ao apoio do Esquadrão de Operações Especiais. Concorda, né?
+15176|Você mandou muito bem lá fora, [0:HERO_FRND]! Aliás, isso me lembra: a comandante Hange estava te procurando.
+15177|A comandante te tem mesmo na palma da mão, hein? Soube que está te fazendo trabalhar na instalação de pesquisa?
+15178|Não consegui dizer não a ela.
+15179|Parecia interessante, então...
+15180|Eu não ia querer de outro jeito.
+15181|Eu já imaginava... Mesmo assim, cuidado para não se afundar demais. Se continuar tentando agradá-la, uma hora você surta.
+15182|Não diga? Talvez seja por isso que a comandante gostou tanto de você.
+15183|Bem, vontade não te falta, isso eu admito. Mas depois não diga que não avisei...
+15184|A pesquisa de Titãs pode muito bem ser o que vai mudar o destino da humanidade. Nunca nos esqueçamos disso.
+15185|Oi. Tem um segundinho?
+15186|Sabe que a 57ª Expedição Além das Muralhas está chegando?
+15187|Então, o comandante Miche queria falar com você sobre uma missão especial preliminar antes disso. Você o escuta?
+15188|Claro.
+15189|Pode esperar?
+15190|Ótimo. Então vá falar com ele agora. A gente conversa de novo mais tarde.
+15191|Tá, fico aqui enquanto isso. Quando terminar o que está fazendo, volte aqui.
+15192|Um passarinho me contou que você participou da operação de captura de Titãs, soldado. É coisa dura até para veteranos. Que façanha.
+15193|Soube que você estava no esquadrão que trouxe aqueles Titãs! É uma missão bem arriscada para um novo recruta, não acha?
+15194|Trazer Titãs para dentro das Muralhas... Nunca ouvi nada tão idiota! Como se a gente já não vivesse em pânico com aquelas coisas lá fora!
+15195|Só a Exploração mesmo para trazer Titãs vivos... Vamos torcer para que os espécimes levem a novas descobertas.
+15196|Se os Titãs capturados forem úteis à pesquisa, isso pode mudar por completo a forma como a Exploração é vista.
+15197|Você aí... Dizem que a Exploração conseguiu capturar Titãs vivos. É verdade mesmo?
+15198|É, sim.
+15199|Não sei nada sobre isso.
+15200|Era o que eu temia... Em troca da sua sinceridade, permita que eu lhe dê um conselho.
+15527|Desculpa, não há tempo para explicar. Prepare-se para recuar imediatamente.
+15528|Sei como se sente, mas podemos conversar depois.
+15529|Com certeza.
+15530|O batalhão já deve ter se reagrupado. Prepare-se para partir o quanto antes.
+15531|(Snif, snif, snif) Nenhum reforço de Titãs, mas tem algo estranho...
+15532|Pronto para recuar?
+15533|Pronto.
+15534|Certo, vamos!
+15535|Seja rápido.
+15536|(Tanto sacrifício, e nada em troca...)
+15537|Droga! Se eu tivesse me movido mais rápido... Podia ter salvado todos!
+15538|Não, não pode ser... A Annie é a Titã Fêmea? Ela matou os próprios companheiros...?
+15539|O Eren saiu vivo, mas nossa tropa está em frangalhos por minha causa...
+15540|O comandante nos chamou? Entendido.
+15541|Annie... Seja lá o que você queira com o Eren, não vou permitir.
+15542|Ela reagiu quando eu disse "maníaco suicida". Só um dos nossos conheceria essa expressão...
+15543|O comandante Erwin nos chamou? Tá, obrigado.
+15544|O Eren vai acabar levando a culpa se não agirmos. Com provas ou sem provas, temos que agir.
+15545|A Titã Fêmea me teve nas mãos... Escapei por muita sorte, mas...
+15546|Isso ainda te persegue, né?
+15547|"Muita sorte" mesmo.
+15548|Mas você teve tempo de sobra, né?
+15549|É, só de pensar já entro em pânico de novo.
+15550|Eu sei. Ela torturou tantos companheiros até a morte.
+15551|Está de brincadeira? Eu estava prestes a morrer!
+15552|Parece que foi ontem que fiz minha primeira expedição além da muralha. É surreal.
+15553|Eu sei... E foi mais perigoso do que tinham nos dito.
+15554|Quando acabou, eu só conseguia pensar em como meus companheiros iam morrer, ou em como eu ia morrer...
+15555|Nós sobrevivemos, mas nunca se sabe quanto tempo essa sorte vai durar.
+15556|Só continue lutando até o fim.
+15557|Você vai manter todos a salvo.
+15558|Sei que você consegue, Conny.
+15559|Bom, é o que é. Era de se pensar que eu soubesse no que estava me metendo.
+15560|Você me impressiona. Eu podia aprender umas coisas com você.
+15561|Não sei como você consegue ser tão otimista depois de ver tanta gente morrer.
+15562|Mas a batalha continua, e talvez a gente não volte com vida...
+15563|Queria poder só ficar feliz por ter sobrevivido. Mas aí olho para os corpos dos nossos amigos caídos...
+15564|Eu não fazia ideia de que perdemos tantos... Quantos será que eu teria salvado se estivesse lá...?
+15565|Só fico feliz que a Christa e eu saímos vivas!
+15566|Mesmo com as perdas que sofremos?
+15567|Acho que você tem razão.
+15568|De que adianta se preocupar com isso? Eu só penso em mim!
+15569|Pode apostar que sim. A gente tem que cuidar de si. Mas a Christa parece arrasada.
+15570|Isso é problema do comandante. Novatos como nós não podem fazer mais do que já fizemos.
+15571|Só fique feliz por não ter morrido lá fora. Senão, vai se remoer inteiro.
+15572|Não vou deixar que nossos companheiros tenham morrido em vão. Vou exterminar os Titãs!
+15573|Eles rompem nossas muralhas para nos matar, mas com que objetivo?
+15574|Eu não fazia ideia de que dava para usar o DMT depois de sair de dentro de um Titã!
+15575|Tenho algo a dizer antes de ir à capital. Venha falar comigo. Traga Armin, Mikasa e Jean.
+15576|Teremos que ir ao Distrito de Stohess para descobrir a verdade. Me avise quando estiver pronto.
+15577|Vou partir em breve para o Distrito de Stohess. Está pronto?
+15578|Só mais um pouquinho, senhor!
+15579|Muito bem!
+15580|Olha, não tenho muito tempo. Seja o mais rápido que puder.
+15581|O Erwin foi convocado à capital, mas eu recebi outra missão.
+15582|Tudo bem. Me viro sozinho.
+15583|Que tipo de missão?
+15584|Me leve com o senhor.
+15585|Isso não inspira muita confiança, vindo de um novato.
+15586|Infelizmente não posso dizer. Mas isso não quer dizer que eu não confie em você.
+15587|Eu entendo, mas você deve seguir as ordens do Erwin. É lá que precisam de você agora.
+15588|Não há tempo a perder. Vamos começar os preparativos.
+15589|Não acredito que a Titã Fêmea escapou daquela armadilha enorme na floresta...
+15590|Será que erramos o momento?
+15591|Aquilo deve ter doído muito.
+15592|Acho que dá para melhorar.
+15593|Não, o momento não podia ter sido melhor. Nosso erro foi subestimá-la.
+15594|É, e foi um fracasso bem caro, ainda por cima. Os chefões da capital não vão gostar disso.
+15595|Você também notou, hein? Ainda bem que a comandante está trabalhando em melhorias.
+15596|Não é tão fácil capturar um Titã com inteligência, pelo visto.
+15597|O comandante foi convocado à capital? Com certeza ele vai dar um jeito, mas não vai ser fácil.
+15598|Nem o capitão Levi foi páreo para a Titã Fêmea.
+15599|Mas você seria?
+15600|É patético...
+15601|Ela é extremamente perigosa.
+15602|Não, não foi isso que eu quis dizer. Mas eu não teria desistido tão fácil.
+15603|Ei! Espero que não tenha falado sério, seu pirralho.
+15604|Nem me fale. Não dá nem para tomar uma bebida até ela sumir.
+15605|Mas como matar um Titã com que nem o capitão nem o Esquadrão de Operações Especiais dão conta?
+15606|Bem, você sobreviveu à primeira expedição. Eu diria que finalmente é um Explorador de verdade.
+15607|Ei! Soube que vão entregar o Eren à Polícia Militar. É-É mentira, né?!
+15608|Não, é verdade.
+15609|Impeça-os de algum jeito.
+15610|Por favor, se acalme.
+15611|Droga! Tem alguma coisa que eu possa fazer? Eu faria qualquer coisa para salvá-lo!
+15612|Quer dizer que você tem um plano? Só me diga como posso ajudar!
+15613|Como posso ficar calmo em uma situação dessas? Podem matá-lo!
+15614|Desculpa por me exaltar, mas não posso deixar que matem o Eren.
+15615|A Exploração não trouxe resultados, e agora talvez matem o Jaeger... Quer dizer, eliminar riscos cedo é bem sensato.
+15616|Parece que surgiu uma Titã Fêmea. Segundo a Exploração, ela é osso duro de roer.
+15617|Então a Exploração voltou de mãos vazias de além das muralhas, e o Eren está sob custódia da Polícia Militar.
+15618|Tenho pena do Erwin, mas não é nada fácil reverter uma decisão de consenso como essa.
+15619|Essas jovens pragas de Titãs ousaram desafiar a sabedoria do Senhor e se infiltrar nas muralhas! Agora podemos exterminá-las!
+15620|Sabedoria do Senhor?
+15621|É o que parece.
+15622|Não sei se as pragas são eles...
+15623|Sim! Contemple a Muralha. Não vê que é obra de Deus, além da compreensão humana?
+15624|Enfim temos um mínimo de paz. Só precisamos dizer à Polícia Militar para agir depressa.
+15625|Como se atreve?! Vocês, soldados, são todos iguais! Insolentes até a medula!
+15626|Devemos continuar elevando nossas vozes em oração para que estas três muralhas, erguidas pela mão de Deus, resistam.
+15627|Então nossos impostos pagaram seu passeio além das muralhas. Imagino que não tenha sido uma perda total?
+15628|Soube que a expedição não foi muito bem. E que vão entregar o Jaeger à Polícia Militar?
+15629|Infelizmente, é isso mesmo.
+15630|Não vou deixar que façam isso.
+15631|Está preocupada com ele?
+15632|Algo nisso não me desce. Quantos de nós morreram para proteger aquele garoto no Distrito de Trost? Agora somos só sacrifícios?
+15633|Então você tem um plano secreto ou algo assim? Dizem que o Erwin é bem esperto.
+15634|Lutei ao lado dele no Distrito de Trost. Claro que me preocupo com um companheiro.
+15635|Precisamos que o Jaeger continue lutando por nós, até para que toda aquela gente não tenha morrido em vão.
+15636|O que raios a Exploração está fazendo? Não é graças ao Eren que todos nós vivemos para ver mais um dia?
+15637|O comandante mandou me chamar? Tá, entendi.
+15638|Você não pode estar falando sério... Quer dizer que ela queria massacrar os próprios companheiros?
+15639|Como já deve saber, os outros líderes da Exploração e eu fomos convocados à capital.
+15640|Em termos de baixas, pode-se dizer que a expedição foi um fracasso. Mas voltamos com algo.
+15641|Certo, parece que todos estão aqui. Ótimo trabalho antes, [0:HERO_FRND].
+15642|Então, vou direto ao ponto...
+15643|(O comandante me deu uma missão...)
+15644|Desculpe, não podemos sair dos nossos postos agora. Venha falar conosco quando as coisas se acalmarem.
+15645|Sabe que é a única pessoa à toa por aqui, não sabe? Arranje o que fazer, rápido.
+15646|Estamos ocupados avaliando os danos no Distrito de Stohess. Não teremos tempo para missões de exploração até terminarmos.
+15647|Ficaremos um tempo no Distrito de Stohess. Não deixe de me avisar quando for partir.
+15648|Lembre-se: você deve avisar Miche e os outros, na instalação afastada ao sul da Muralha Rose, que o plano está em andamento.
+15649|Já fez os preparativos finais?
+15650|Ainda não.
+15651|Parece que a confusão vai durar um tempo. Quando você partir, talvez a gente fique um bom tempo sem se ver. Tem certeza?
+15652|Sim. Estou pronto.
+15653|Nesse caso, ainda tenho coisas a fazer.
+15654|Agora depende só de você.
+15655|Resolva tudo antes de partir.
+15656|Soube que houve uma luta enorme com um Titã no Distrito de Stohess. O alerta ainda está valendo?
+15657|Não, está tudo tranquilo.
+15658|Os Titãs estão invadindo.
+15659|Ainda morrendo de medo, hein?
+15660|A-Ah... Então podemos parar de nos preocupar?
+15661|Ah, não, não, não! Isso é sério! O que vamos fazer?!
+15662|É, mas, pelo visto, você está bem calmo. Acho que posso relaxar...
+15663|Por que os Titãs têm que nos aterrorizar assim? Já faz cinco anos...
+15664|Parece que a aposta do Erwin deu certo. Acho que fomos poupados do pior.
+15665|De fato. Capturamos a Titã Fêmea.
+15666|Sim, e o Eren também está bem.
+15667|Apesar das pesadas baixas, sim.
+15668|Uma Titã Fêmea, hein? Espero que aprendamos algo com ela.
+15669|Isso é certamente um alívio. Eu, pelo menos, não dormiria bem se a Polícia Militar o tivesse matado.
+15670|Se abrissem o precedente de criticar o Erwin pelas perdas em Trost, eu também ficaria exposto a críticas.
+15671|Parece que os humanos capazes de virar Titã serão peça-chave nas batalhas que vêm por aí.
+15672|A capital está deixando claro seu descontentamento com a batalha na Muralha Sina.
+15673|Isso os deixou com medo de novo?
+15674|Foi imperdoável.
+15675|Lamento termos causado preocupação.
+15676|Pode ser. Mas, de qualquer forma, o estrago foi grande.
+15677|O que mais vocês podiam ter feito? Era de se esperar que ficassem felizes por terem capturado o inimigo vivo.
+15678|Tudo bem. Sei que a Exploração luta pelo bem da humanidade.
+15679|Só que cabe a mim convencê-los disso. Vocês, mantenham a cabeça baixa e o foco.
+15680|Ah, é você. Precisa de algo de mim?
+15681|Tenho interesse na Ordem das Muralhas.
+15682|Me conte o segredo das Muralhas.
+15683|Por que o senhor exigiu a morte do Eren?
+15684|Chega dessas mentiras descaradas. Foram seus superiores que o mandaram, não foram? Para descobrir os segredos da muralha?
+15685|Já disse isto a muitos soldados: não cabe a mim revelar livremente os segredos da muralha.
+15686|No tribunal, você diz? Vi uma oportunidade de cumprir minha missão. Nada mais.
+15687|Não passo de um homem que perdeu tudo para a bebida e se agarrou a Deus na hora da necessidade. Me deixe em paz.
+15688|Por que a Exploração faria uma missão dentro das muralhas? O Erwin achou mesmo que isso ajudaria?
+15689|Ele fez isso por toda a humanidade.
+15690|Demos prioridade à captura da Titã Fêmea.
+15691|Falar é fácil. Você sabe tão bem quanto eu quantos morreram.
+15692|Entendo a lógica de sacrificar poucos para salvar muitos, mas...
+15693|É, sei que ela teria causado mais estrago se a deixassem ir, mas...
+15694|Nunca vou conseguir aceitar o jeito como o Erwin parece apostar com vidas.
+15695|O que está havendo? Soube que apareceu um Titã em Stohess. Você sabe o que aconteceu?
+15696|Existe uma pessoa capaz de virar Titã.
+15697|Desculpa, não posso dizer nada.
+15698|Nem eu sei o que aconteceu.
+15699|Espera, está falando do Eren Jaeger, né? Mas, se um era ele, quem era o outro?
+15700|Aconteceu enquanto o Eren e o Erwin estavam sendo levados. Você não sabe nada sobre isso?
+15701|Então desculpa pela insistência. Acho que seus superiores também não te contaram nada.
+15702|Soube que houve muitos danos... E baixas também. Quem assume a responsabilidade por isso?
+15703|A Annie fez um belo trabalho em fugir do serviço com Stohess nesta bagunça.
+15704|Ela não está fugindo de nada.
+15705|É, quem dera você tivesse feito o mesmo.
+15706|Ela sempre teve jeito para isso.
+15707|Então ela simplesmente saiu correndo por aí? A gente devia estar no mesmo turno.
+15708|Como é? Quando é que eu teria tempo até de pensar em fugir naquele caos? Nunca houve Titãs dentro da Muralha Sina!
+15709|Ela sempre teve jeito para tudo... Que raiva!
+15710|Espera, ela não morreu lá, morreu? Não parece o jeito como ela partiria...
+15711|Você se diz soldado? Então pare de ficar aí parado e trabalhe!
+15712|Me mandaram fazer uma compra.
+15713|Não há nada a fazer.
+15714|Eu ia fazer isso agora mesmo!
+15715|Então pode comprar com a minha companhia. É uma mão lavando a outra.
+15716|Ah, é? Então para que o equipamento? Você mente muito mal.
+15717|Você não é um ladrão de impostos que foge do dever, é? É bom que não seja.
+15718|Nunca se esqueça de que são os impostos que pagamos que enchem a barriga de vocês, soldados.
+15719|Pouparam o Eren? A Ackermann deve estar aliviada.
+15720|Quer saber da relação deles?
+15721|E se ele tivesse sido condenado à morte...?
+15722|Também estou aliviado.
+15723|Do que está falando? Para mim, não faz diferença.
+15724|Dizem que ela é boa em arrancar pele. Não teria acabado bem para eles.
+15725|Ah, eu também, acredite. Precisamos dele.
+15726|É melhor eu voltar ao meu posto, para que vocês, da Exploração, não deixem a Estacionária mal na foto.
+15727|Então foram vocês que ajudaram o Eren a se safar, hein? Valeu! A viagem até o Distrito de Stohess deve ter sido dura.
+15728|Da próxima vez que for lá, dê uma passada nas lojas. Dizem que vendem coisas boas.
+15729|Ah, e talvez faça uns amigos na PM. Podem te ajudar a sair de um aperto um dia.
+15730|Filha da...! E pensar que a Annie ficou calada tanto tempo... Ela vai pagar quando sair de lá!
+15731|(É melhor eu me juntar aos outros esquadrões...)
+15732|Certo, que bom que escapou. Siga em frente e se junte ao esquadrão ao norte.
+15733|(Ao norte... Era para lá que a Sasha estava indo...)
+15734|Vou para o sul, e Nanaba vai para o oeste. Isso nos separa, mas sei que você vai se sair bem.
+15735|Pronto para partir, [0:HERO_FRND]?
+15736|Já não era sem tempo. Vamos sair daqui a pouco.
+15737|Entendo. Ande logo. O tempo é curto.
+15738|Não acredito que o Miche se ofereceu para ser a isca. Ele é louco! Só espero que sobreviva...
+15739|Ele vai sair vivo dessa.
+15740|Só nos resta acreditar nele.
+15741|(Estou com um mau pressentimento...)
+15742|Tem razão. Ele só perde para o capitão Levi. Sempre acha um jeito de sobreviver.
+15743|Claro. Vimos com nossos próprios olhos do que ele é capaz. Ele vai conseguir.
+15744|Você está bem? Não se preocupe, o Miche vai ficar bem.
+15745|Não temos ideia de como esta batalha vai terminar, mas não adianta se preocupar.
+15746|(Consegui ajudar a salvar o esquadrão da Sasha...)
+15747|A gente não teria conseguido sem você. Espera, você não tinha sido designado para outro lugar?
+15748|Consegui escapar de fininho.
+15749|Estão me revezando entre os esquadrões.
+15750|Senti que vocês estavam em perigo...
+15751|Isso é insubordinação! Por que me conta isso depois de nos salvar?
+15752|Não é pouca coisa... Mas foi sorte você ter chegado naquela hora!
+15753|V-Você consegue fazer isso?! Incrível! Seu instinto é melhor que o meu!
+15754|Enfim, você estava indo para a frente leste, né? Não quero te atrasar!
+15755|Tome cuidado! Estou torcendo por você!
+15756|Obrigada. Comecei a correr e achei alguém que podia ajudar, como a moça disse!
+15757|Me desculpe, mas peço que se junte a nós no reforço da frente leste.
+15758|Deixe a menina e a outra cidadã conosco.
+15759|Vou acompanhá-lo até a frente leste. Está pronto?
+15760|Ótimo. Vamos!
+15761|Seja rápido, por favor.
+15762|Sobrevivi de novo... Tenho a melhor sorte nas piores situações...
+15763|(Partimos pela manhã. Parece que posso descansar até lá...)
+15764|... Hã? O que foi?
+15765|Você parece cansado.
+15766|Está pensando em alguma coisa?
+15767|Estou com fome. Você não?
+15768|Estamos em alerta o dia inteiro desde que aquele Titã apareceu. Quem não estaria cansado?
+15769|Não achamos onde a muralha foi rompida. Isso não te incomoda?
+15770|Ah, é. Mais tarde a gente devia ver se sobrou alguma coisa por aqui.
+15771|Acho que devíamos descansar um pouco.
+15772|Você não está tentando evitar alguém, está?
+15773|É triste o que aconteceu com a vila do Conny. Espero que todos estejam bem.
+15774|Aquele Titã me lembrou uma coisa.
+15775|Esquece o que eu disse. Você também deve achar que estou louco.
+15776|De jeito nenhum.
+15777|Eu não vi, então...
+15778|Não perca o sono por isso.
+15779|Mentira. Só queria que a Ymir também não tivesse rido tanto.
+15780|É... Acho que você também veria. Tipo, se comparasse com um retrato da minha mãe...
+15781|É, tem razão. Não dá para perder tempo se preocupando com o que não se sabe.
+15782|Vou dormir. Estou acabada.
+15783|Trouxe alguma coisa para comer, [0:HERO_FRND]? Tenho que alimentar a Christa.
+15784|E você?
+15785|E os outros?
+15786|Não tinha comida nenhuma.
+15787|Andei beliscando escondida, então estou bem. E aí, tem alguma coisa?
+15788|E os outros? Você tem alguma coisa?
+15789|Nada de comida? Que inútil.
+15790|Fazer o quê? Vou ter que vasculhar o castelo depois.
+15791|Hah! E eu esse tempo todo achando que o Conny era só um idiota. Talvez ele seja mesmo um gênio!
+15792|Descanse enquanto pode. Temos outro dia cheio pela frente.
+15793|Achei umas bebidas no castelo. Em outras circunstâncias, eu tomaria um gole.
+15794|Não está cansado, [0:HERO_FRND]? Devia descansar.
+15795|Pode deixar.
+15796|Quero conversar mais um pouco.
+15797|Descanse bem. Também vou dormir.
+15798|Tá. Mas trate de descansar, viu?
+15799|(Até os veteranos estão em mau estado...)
+15800|O quê, este braço? Foi mordido por um dos Titãs que entraram no castelo.

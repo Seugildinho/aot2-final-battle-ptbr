@@ -1,0 +1,499 @@
+4589|Melhoria da Izumo Hyaku-Shiki. A função básica aumentou para dar vantagem nas batalhas aéreas.
+4590|O modelo supremo da série Hyaku-Shiki. O acabamento superior é visível em seu belo visual.
+4591|Bainha criada com foco na pressão do gás. O exterior funcional é sua marca. Não é a melhor em capacidade do cilindro.
+4592|Bainha criada com foco na pressão do gás. Tecnologia de ponta aumentou sua função básica.
+4593|Bainha melhorada, especializada em pressão do gás. O desempenho foi otimizado a partir da Gebrüllscheide.
+4594|Bainha melhorada, especializada em pressão do gás. O ótimo desempenho permite se mover à vontade entre os Titãs.
+4595|Bainha superior com foco na pressão do gás. A aceleração excepcional ajuda a mandar os Titãs direto para o inferno.
+4596|Bainha com mais capacidade de lâminas, graças a avanços em tecnologia de materiais leves. A pressão do gás também aumentou um pouco.
+4597|Bainha que comporta mais lâminas reservas. Melhorias na estrutura aumentaram sua função básica.
+4598|Bainha que comporta mais lâminas reservas. Foi melhorada a fundo sem perder essa vantagem.
+4599|Bainha que comporta mais lâminas reservas. A estrutura interna foi revista para aumentar muito a função básica.
+4600|O modelo perfeito da bainha. Os dados de batalha de cada protótipo foram analisados para maximizar o desempenho.
+4601|Bainha para batalhas importantes, feita sem pensar na viabilidade da produção. Tem altíssimo desempenho ao reduzir as lâminas reservas.
+4602|Bainha para batalhas importantes, que acelera mais e dura mais em lutas longas. Permite um movimento sem precedentes.
+4603|Bainha artística para batalhas importantes, com velocidade e capacidade de cilindro. Dizem que deixa chamas em seu rastro.
+4604|Bainha para batalhas importantes, levada ao limite em tudo. A aceleração incrível lembra as bolas de fogo do purgatório.
+4605|Bainha para batalhas importantes com aceleração e capacidade máximas. Arde como o sol ao queimar os Titãs, como um farol da vitória da humanidade.
+4606|Bainha criada em segredo absoluto como arma antititã para batalhas importantes. Comporta muitas lâminas reservas.
+4607|Combustível Alfa melhorado. A função básica aumentada facilita o uso em batalha.
+4608|Sucessor do Combustível Beta. Melhora ainda mais o desempenho geral, mantendo as lâminas reservas.
+4609|Combustível Ípsilon melhorado. Bem usado, alcança o que nenhum soldado jamais experimentou.
+4610|Bainha criada em segredo absoluto como a arma antititã suprema para batalhas importantes. Não há falhas em seu desempenho.
+4611|Bainha Perfeita melhorada com materiais recém-descobertos. Feita com a melhor engenharia ao alcance da humanidade.
+4612|Novo tipo de bainha, feita com técnicas especiais. Aumenta ainda mais o ganho de poder do conjunto quando partes do corpo são destruídas.
+4613|Bainha feita com técnicas de ponta. Aumenta ainda mais o ganho de poder do conjunto quando partes do corpo são destruídas.
+4614|Bainha criada com uma mistura de tecnologias atuais e outras ainda não compreendidas. É envolta por um brilho misterioso.
+4615|Protótipo modificado do Caixão das Trevas. Como a produção em massa é difícil, só alguns foram distribuídos.
+4616|Bainha especial que parece conceder o poder de um demônio. Comporta muitas lâminas, o que lhe dá ótima longevidade em batalha.
+4617|Novo tipo de bainha com um mecanismo que aumenta a velocidade após um ataque, permitindo massacrar os inimigos.
+4618|Propulsor Crono aprimorado, com um mecanismo que aumenta a velocidade após um ataque.
+4619|Nova bainha com mecanismo ajustado. Além do altíssimo desempenho, sua aparência primorosa cativa.
+4620|Bainha especial feita para aproveitar novas tecnologias. A pressão de gás melhorada facilita ainda mais o uso.
+4621|A forma suprema do Propulsor Crono. Há quem diga que dá aos soldados o poder de controlar o próprio tempo.
+4622|Bainha forjada com novas inovações da engenharia. Tem um dispositivo especial que ajuda na mobilidade ao trocar as lâminas.
+4623|Versão aprimorada da Bainha da Fúria, com um dispositivo especial que ajuda na mobilidade ao trocar as lâminas.
+4624|Versão da Bainha da Fúria melhorada com dados de batalha da Exploração. Muito fácil de manejar.
+4625|Bainha da Fúria feita especialmente para render mais. Difícil de produzir em massa, mas vale o trabalho.
+4626|Bainha especializada de forma diferente da Bainha Perfeita. Usa tecnologias mantidas em segredo até agora.
+4627|Versão modificada da Bainha Reforçada com novos materiais. Bem equilibrada e feita para durar em batalha.
+4628|Versão modificada da Koenigscheide com novos materiais. Valeu toda a pesquisa necessária para produzi-la.
+4629|Versão modificada da Onda Zero com novos materiais. Muita pesquisa lhe deu mais capacidade e pressão de gás.
+4630|Versão modificada da Asa com novos materiais. A função geral melhorou muito, com a mesma capacidade de lâminas reservas.
+4631|Versão modificada da Bainha Pesada com novos materiais, fácil de reconhecer pelo visual vermelho e rústico. Capacidade de gás máxima.
+4632|Versão modificada do Estojo Crescente com novos materiais. A função melhorou, mantendo o ótimo equilíbrio.
+4633|Versão modificada da Tempestade Infernal Sombria com novos materiais, com tudo o que se pode querer em missões secretas.
+4634|Versão modificada da Diamant Fliegen com novos materiais. Agora mais durável e com maior capacidade de gás.
+4635|Versão modificada da Bainha do Deus Demônio com novos materiais. Mais pressão de gás para guerreiros prontos para a batalha.
+4636|Versão modificada da Onogoro com novos materiais. Dizem que quem a usa leva os companheiros à vitória.
+4637|Versão modificada da Helleisen com novos materiais. Tem ótima eficiência de gás e é mais fácil de usar do que parece.
+4638|Protótipo de Estojo com novos materiais. Apesar do tamanho, dá a mobilidade necessária para voar sobre o campo de batalha.
+4639|Versão modificada do Eixo Solar com novos materiais. Dá o poder de cruzar o campo de batalha em alta velocidade.
+4640|Versão modificada do Combustível Ômega com novos materiais. Mais eficiência de gás, com a mesma capacidade de lâminas reservas.
+4655|=
+4656|=
+4657|=
+4658|=
+4659|=
+4660|=
+4661|=
+4662|Cauda de Pantera Zero
+4663|Cauda de Leopardo Zero
+4664|Cauda de Guepardo Zero
+4665|Gavião Zero
+4666|Camélia Zero
+4667|Símbolo
+4668|Símbolo II
+4669|Símbolo III
+4670|Cauda de Unicórnio
+4671|Cauda de Unicórnio II
+4672|Cauda de Unicórnio III
+4673|Crista Rozen
+4678|DMT Pesado de Ferro Perfeito
+4679|DMT Espiritual
+4680|DMT Espiritual II
+4681|DMT Ancestral
+4682|DMT Ancestral II
+4683|DMT Crescente
+4684|Vislumbre Sombrio
+4685|Trovão Sombrio
+4686|Relâmpago Sombrio
+4687|Clarão Sombrio
+4688|Arco-íris Sombrio
+4689|=
+4690|=
+4691|=
+4692|=
+4693|=
+4694|DMT Diabrete
+4695|DMT Diabrete Mk II
+4696|DMT Demônio
+4697|DMT Demônio Mk II
+4698|DMT do Deus Demônio
+4699|=
+4700|=
+4701|=
+4702|=
+4703|=
+4704|=
+4705|=
+4706|=
+4707|=
+4708|=
+4709|Protótipo de DMT de Assalto I
+4710|Protótipo de DMT de Assalto II
+4711|Protótipo de DMT de Assalto III
+4712|Protótipo de DMT de Assalto IV
+4713|DMT de Assalto Supremo
+4714|Maquinário de Calor
+4715|Maquinário de Fogo
+4716|Maquinário Ardente
+4717|Maquinário Infernal
+4718|Maquinário Solar
+4719|Unidade Alfa
+4720|Unidade Beta
+4721|Unidade Gama
+4722|Unidade Sigma
+4723|Unidade Ômega
+4724|DMT Perfeito - Supremo
+4725|Motor Mágico
+4726|Motor do Caos
+4727|Motor das Trevas
+4728|Motor de Éter
+4729|Motor Maligno
+4730|Ceifador Crono I
+4731|Ceifador Crono II
+4732|Ceifador Crono III
+4733|Ceifador Crono IV
+4734|Ceifador Crono Phos
+4735|DMT da Fúria
+4736|DMT da Fúria Mk II
+4737|DMT da Fúria Mk III
+4738|DMT da Fúria Mk IV
+4739|DMT da Fúria - Supremo
+4740|DMT Reforçado Divino
+4741|=
+4742|Brilho Zero
+4743|Crista de Sangue
+4744|DMT Pesado Ver.6 - Chama Viva
+4745|DMT Crescente II
+4746|Arco Lunar Sombrio
+4747|=
+4748|DMT do Deus Demônio Mk II
+4749|=
+4750|=
+4751|DMT de Assalto Alado
+4752|Maquinário Flamejante
+4753|Unidade Ômega Sol
+4754|DMT padrão. Projetado para ser fácil de usar, tem capacidades medianas.
+4755|DMT padrão. A manutenção melhorou seu desempenho geral.
+4756|DMT padrão. Modificado com dados de batalhas reais para um desempenho maior.
+4757|DMT padrão. Uma melhoria geral do DMT de Primeira Geração.
+4758|DMT padrão. Uma melhoria do DMT de Segunda Geração com base na opinião de soldados em campo.
+4759|DMT padrão. Materiais de alta qualidade melhoraram seu desempenho geral.
+4760|DMT padrão. Série limitada feita para soldados de elite.
+4761|DMT padrão. Versão atualizada da série limitada do DMT de Terceira Geração.
+4762|DMT padrão. Equipamento de última geração, criado com dados de batalhas reais da série limitada.
+4763|DMT feito com a tecnologia e os materiais mais recentes. Sua velocidade incrível dá força para mudar o mundo.
+4764|DMT projetado para durar. Destaca-se em situações como expedições, quando os suprimentos podem faltar.
+4765|DMT ainda melhor, graças aos dados de batalha.
+4766|DMT melhorado com tecnologia de ponta. Criado para a Exploração, em série limitada para soldados de elite.
+4767|DMT com foco no alcance da âncora. Tem o alto desempenho de que os Exploradores precisam.
+4768|DMT feito para ser fácil de usar. A âncora foi reforçada para lutar bem perto dos Titãs.
+4769|Versão melhorada da Schuzrumhaken. A âncora é muito forte e deixa a manobra tridimensional mais segura.
+4770|Versão superior da Schuzrumhaken. Feita com novos materiais para aumentar a força da âncora.
+4771|Versão melhorada da Blitzhaken. Os materiais de ponta dificultam a produção em massa, então só certos esquadrões de elite a usam.
+4772|Versão superior da Blitzhaken. Tem uma âncora mais forte para ambientes hostis.
+4773|A Jagthaken foi melhorada com tecnologia de ponta para aumentar muito a força da âncora.
+4774|DMT de altíssimo nível que leva o nome de um rei. A força da âncora faz jus ao nome.
+4775|DMT especializado em combate móvel. Um mecanismo especial recolhe a âncora ainda mais rápido.
+4776|Versão melhorada da Cauda de Pantera Zero, muito fortalecida com materiais de alta qualidade.
+4777|DMT de ponta para combate móvel. A prioridade absoluta foi o movimento em alta velocidade no campo de batalha.
+4778|DMT feito por um processo especial. O exterior é azulado, e a âncora tem grande alcance.
+4779|DMT reprojetado para os soldados da linha de frente. Criado para não ter igual em velocidade de recolhimento.
+4780|DMT cerimonial da Polícia Militar. Equipamento de ponta feito com técnicas diferentes das anteriores.
+4781|Versão modificada do Símbolo. O alcance da âncora aumentou sem perder a beleza do antecessor.
+4782|Símbolo feito dos melhores materiais. O incrível alcance da âncora faz parecer que o usuário tem asas.
+4783|Versão do Símbolo com o nome de uma criatura sagrada. Só alguns soldados de elite podem usar este equipamento de ponta.
+4784|Versão superior da Cauda de Unicórnio. Não só o desempenho, mas também a aparência impressiona.
+4785|Versão suprema da Cauda de Unicórnio. Coberta de belos ornamentos, tem a mais alta qualidade em desempenho e aparência.
+4786|DMT com o nome da rosa que simboliza a Tropa Estacionária. Sua aparência é digna de qualquer soldado de elite.
+4787|DMT especial distribuído à Tropa de Exploração.
+4788|DMT especializado na força da âncora. O peso torna o recolhimento um pouco mais lento que o dos outros.
+4789|Versão ainda melhor do DMT Pesado, com âncora mais forte.
+4790|Versão melhorada do DMT Pesado, com âncora mais forte graças a materiais recém-criados.
+4791|Versão de ponta do DMT Pesado, que sacrifica a velocidade de recolhimento por uma âncora fortíssima.
+4792|DMT Pesado de ponta feito com fartura dos melhores materiais, com uma âncora tão forte que desafia o bom senso.
+4793|DMT com foco no alcance da âncora. O recolhimento é um pouco mais lento que o dos outros.
+4794|Versão do DMT Espiritual melhorada para aumentar o alcance da âncora.
+4795|Versão superior do DMT Espiritual. Grandes mudanças na estrutura aumentaram o alcance da âncora.
+4796|DMT Ancestral melhorado. Os pesquisadores se dedicaram de corpo e alma a levar o alcance da âncora ao máximo.
+4797|Um mecanismo recém-criado dá a este DMT de ponta um alcance de âncora incrível.
+4798|DMT cuja criação exige novas estratégias de batalha. Pode não ter as qualidades dos outros, mas é muito silencioso na manobra tridimensional.
+4799|Melhoria do Vislumbre Sombrio. Permite a soldados competentes chegar perto dos Titãs sem serem detectados.
+4800|Trovão Sombrio com estrutura interna e materiais melhorados. Permite se esconder nas sombras ao cruzar o campo de batalha.
+4801|DMT especializado em movimento furtivo. Muitos soldados de elite o preferem por permitir chegar perto dos Titãs.
+4802|Versão superior da série Sombria. Permite massacrar Titãs em silêncio total, à custa de todas as outras capacidades.
+4803|DMT feito de minerais muito duros. Os cabos são especialmente fortes, e o conjunto é equilibrado.
+4804|DMT feito de minerais muito duros. Pequenas modificações melhoraram o desempenho geral.
+4805|DMT feito de minerais muito duros. O desempenho central melhorou após a revisão da estrutura.
+4806|DMT feito de minerais muito duros. A função central foi modificada para se adequar melhor à batalha.
+4807|DMT feito dos minerais mais duros. Obra-prima do artesanato, com desempenho notável.
+4808|DMT especializado em recolhimento rápido. O projeto não levou em conta o barulho, o que facilita ser notado pelos Titãs.
+4809|DMT especializado em recolhimento rápido. Melhorado com a opinião dos soldados arruaceiros que o usaram.
+4810|DMT melhorado, especializado em recolhimento rápido. Permite manobras velozes para lidar com os Titãs como quiser.
+4811|DMT melhorado, especializado em recolhimento rápido. O desempenho geral aumentou, para alegria de quem gosta de sair quebrando tudo.
+4812|DMT melhorado, especializado em recolhimento rápido. Só soldados fortes, escolhidos a dedo, podem usar esta arma violentíssima.
+4813|DMT especial de maior durabilidade. A função básica é fraca, mas um mecanismo único ajuda a reduzir a velocidade das quedas.
+4814|DMT especial de maior durabilidade. O projeto foi alterado para melhorar o desempenho geral.
+4815|Melhoria da Mizuchi Hyaku-Shiki. Aproveitar sua capacidade de reduzir a velocidade das quedas leva à vitória.
+4816|Melhoria da Orochi Hyaku-Shiki. A função básica aumentou para dar vantagem nas batalhas aéreas.
+4817|A forma suprema do DMT Hyaku-Shiki. Além do desempenho excepcional, tem um exterior primoroso.
+4818|DMT com foco na velocidade de recolhimento. O projeto é equilibrado e fácil de usar.
+4819|DMT com foco na velocidade de recolhimento. Tecnologia de ponta aumentou sua função básica.
+4820|Sucessora da Gebrüllhaken. O desempenho melhorou em tudo para facilitar o uso.
+4821|Versão melhorada da Hellhaken. A velocidade excepcional permite massacrar Titãs com facilidade.
+4822|DMT superior com foco na velocidade de recolhimento. Sua rapidez extraordinária manda os Titãs direto para o inferno.
+4823|Protótipo de DMT com a tecnologia mais recente. É equilibrado e fácil de usar. O alcance da âncora é especialmente longo.
+4824|Protótipo de DMT com a tecnologia mais recente. Melhorias na estrutura aumentaram a função básica.
+4825|Protótipo de DMT com a tecnologia mais recente. O alcance foi mantido, e todo o resto melhorou.
+4826|Protótipo de DMT com a tecnologia mais recente. A estrutura interna foi revista para aumentar muito a função básica.
+4827|A versão perfeita do DMT de Assalto. Os dados de batalha de cada protótipo foram analisados para maximizar o desempenho.
+4828|DMT para batalhas importantes, feito sem pensar na viabilidade da produção. Alcance e recolhimento seguem padrões altíssimos.
+4829|DMT para batalhas importantes, melhorado além do projeto original para se mover melhor. Tem o poder de derrubar o senso comum.
+4830|DMT para batalhas importantes, otimizado nos mínimos detalhes para maximizar o movimento. Quem o usa se move como o fogo e alcança qualquer Titã.
+4831|DMT para batalhas importantes, com desempenho do mais alto nível. Seu movimento ofusca até as chamas do purgatório.
+4832|DMT para batalhas importantes, que permite o movimento perfeito. Quem o usa lembra o sol nascente ao perseguir os Titãs.
+4833|DMT criado em segredo absoluto como arma antititã. A durabilidade da âncora é altíssima.
+4834|Unidade Alfa melhorada. A função básica aumentada facilita o uso em batalha.
+4835|Unidade Beta melhorada. As falhas dos modelos anteriores foram superadas, com melhora em tudo.
+4836|Unidade Ípsilon melhorada. Bem usada, alcança o que nenhum soldado jamais experimentou.
+4837|DMT criado em segredo absoluto como a arma antititã suprema. Não há falhas em seu desempenho.
+4838|DMT Perfeito melhorado com materiais recém-descobertos. Feito para levar o usuário muito além do que há pela frente.
+4839|Novo tipo de DMT, feito com técnicas especiais. Prolonga o ganho de poder do conjunto quando partes do corpo são destruídas.
+4840|DMT criado com tecnologia de ponta. Prolonga o ganho de poder do conjunto quando partes do corpo são destruídas.
+4841|DMT criado com uma mistura de tecnologias atuais e outras ainda não compreendidas. É envolto por um brilho misterioso.
+4842|Protótipo modificado do Motor das Trevas. Como a produção em massa é difícil, só alguns foram distribuídos.
+4843|DMT especial que parece conceder o poder de um demônio, capaz de aterrorizar quem põe os olhos nele.
+4844|DMT com um mecanismo que prolonga os efeitos do conjunto: mais velocidade para o usuário e menos para os alvos.
+4845|Versão aprimorada do Ceifador Crono, que prolonga os efeitos do conjunto: mais velocidade para o usuário e menos para os alvos.
+4846|Novo tipo de DMT com mecanismo ajustado. Além do altíssimo desempenho, sua aparência primorosa cativa.
+4847|DMT especial feito para aproveitar novas tecnologias. O recolhimento mais rápido facilita ainda mais o uso.
+4848|A forma suprema do Ceifador Crono. Há quem diga que dá aos soldados o poder de controlar o próprio tempo.
+4849|DMT construído com novas inovações da engenharia. Prolonga o ganho de desempenho do conjunto ao trocar as lâminas.
+4850|Versão aprimorada do DMT da Fúria, construída com novas inovações da engenharia para prolongar o ganho de desempenho do conjunto ao trocar as lâminas.
+4851|Versão do DMT da Fúria melhorada com dados de batalha da Exploração. Muito fácil de manejar.
+4852|DMT da Fúria feito especialmente para render mais. Difícil de produzir em massa, mas vale o trabalho.
+4853|DMT especializado de forma diferente do DMT Perfeito. Dá ao usuário o poder de traçar o próprio destino.
+4854|Versão modificada do DMT Reforçado com novos materiais, agora com ajustes detalhados.
+4855|Versão modificada da Koenighaken com novos materiais. Pesquisa intensa lhe deu uma âncora aprimorada.
+4856|Versão modificada da Camélia Zero com novos materiais. O recolhimento fenomenal permite voar por todo o campo de batalha.
+4857|Versão modificada do Símbolo com novos materiais. Maravilha da engenharia humana, é uma obra-prima na aparência e no desempenho.
+4858|Versão modificada do DMT Pesado com novos materiais. Uma obra-prima, com força de âncora muito acima de qualquer outra.
+4859|Versão modificada do DMT Crescente com novos materiais. Simples na aparência, oferece ótimo desempenho e versatilidade.
+4860|Versão modificada do Arco-íris Sombrio com novos materiais. A função geral melhorou muito, mantendo o mecanismo silenciador.
+4861|Versão modificada do Diamant Motor com novos materiais. O desempenho está à altura da beleza.
+4862|Versão modificada do DMT do Deus Demônio com novos materiais. Concede poderes demoníacos, mas cobra um preço do usuário.
+4863|Versão modificada da Kagutsuchi com novos materiais. A função básica melhorou muito, mantendo o mecanismo especial.
+4864|Versão modificada da Hellbogen com novos materiais. A pesquisa deles lhe deu um recolhimento ainda mais rápido.
+4865|Versão modificada do DMT de Assalto com novos materiais. Melhora a força da âncora e a velocidade de recolhimento.
+4866|Versão modificada do Maquinário Solar com novos materiais. Sua superfície dourada e cintilante lembra chamas.
+4867|Versão modificada da Unidade Ômega com novos materiais. As peculiaridades do desempenho põem à prova a técnica do usuário.
+4868|Baio
+4869|Alazão
+4870|Baio Escuro
+4871|Tordilho
+4872|Preto
+4873|Branco
+4874|Palomino
+4875|Cavalo de pelo acastanhado. Transporte essencial nas expedições.
+4876|Cavalo de pelo castanho-amarelado. Mais veloz que um baio.
+4877|Cavalo de pelo castanho-escuro. Tem mais vigor que um baio.
+4878|Cavalo de pelo cinza. Tem velocidade e vigor altos.
+4879|Cavalo de pelo totalmente preto. Tem velocidade altíssima.
+4880|Cavalo de pelo totalmente branco. Tem vigor altíssimo.
+4881|Cavalo de pelo dourado. A beleza e a extrema raridade fazem dele um favorito da aristocracia.
+4882|Restaurador
+4883|Gás
+4884|Granada de Luz
+4885|Granada de Som
+4886|Bomba Incendiária
+4887|Sinal de Construção
+4888|Arma de Contenção
+4889|Rojão
+4890|Balas de Escudo
+4891|Balas Destruidoras de Base
+4892|Balas Paralisantes
+4893|Balas de Tinta
+4894|Pó Brilhante
+4895|Cortina de Fumaça
+4896|Pedra
+4897|Sinal de Socorro
+4898|Sinal de Reforço
+4899|Tônico
+4900|Carregador de Munição Rústica
+4901|Carregador de Munição Dispersa
+4902|Carregador de Munição Incendiária
+4903|Carregador de Munição Paralisante
+4904|Carregador de Munição de Desgaste
+4905|Carregador de Munição Explosiva
+4906|Âncora Potente
+4907|Carregador de Munição Comum
+4908|Remédio de primeiros socorros. Recupera a saúde.
+4909|Cilindro de gás reserva. Repõe o medidor de gás.
+4910|Lâminas reservas. Repõe o medidor de fio.
+4911|Bomba especial não letal. Um clarão forte paralisa os Titãs no lugar.
+4912|Bomba especial não letal. Um barulho alto paralisa os Titãs no lugar.
+4913|Bomba incendiária de arremesso.
+4914|Sinal de fumaça especial. Reduz por um tempo o consumo de gás e lâminas. Também aumenta o poder de ataque.
+4915|Sinal de fumaça necessário para construir uma base.
+4916|Arma usada para capturar Titãs. Dispara uma rede.
+4917|Sinal de fumaça especial que não causa ferimentos. Atrai os Titãs com um som alto e um clarão.
+4918|Item exclusivo do modo online. Protege por um tempo contra balas paralisantes e de tinta.
+4919|Item exclusivo do modo online. Destrói uma base.
+4920|Item exclusivo do modo online. Sinal de fumaça especial que paralisa um jogador e limita seus movimentos por um tempo.
+4921|Item exclusivo do modo online. Faz surgir tinta na tela dos oponentes por um tempo.
+4922|Pó brilhante. Facilita atrair a atenção dos Titãs.
+4923|Bomba de fumaça para se esconder. Dificulta atrair a atenção dos Titãs.
+4924|Uma pedra comum. Pode ser jogada nos Titãs para chamar a atenção deles.
+4925|Sinal de fumaça especial. Recarrega na hora as Ações em Dupla.
+4926|Sinal de fumaça especial. Permite se unir ao soldado mais próximo.
+4927|Remédio de emergência. Permite se mover rápido mesmo ferido.
+4928|Munição de má qualidade. Causa dano, mas o impacto é mínimo.
+4929|Um só disparo espalha vários tiros por uma grande área, mas cada um tem impacto mínimo.
+4930|Munição que deixa o alvo em chamas.
+4931|Munição que paralisa o alvo.
+4932|Munição que reduz o vigor do alvo.
+4933|Munição que explode no impacto e causa dano em uma grande área.
+4934|Âncora lançada com mais força, com menos chance de se soltar.
+4935|Equipamento necessário para uma batalha de duelo.
+4936|Munição comum, adequada ao combate do dia a dia.
+4937|Transformação em Titã
+4938|Ataque em Mergulho
+4939|Corte Giratório
+4940|Golpe Múltiplo
+4941|Arrancada Múltipla
+4942|Troca de Lâminas no Ar
+4943|Primeiros Socorros no Ar
+4944|Movimento Aéreo
+4945|Guarda com Lâmina
+4946|Velocidade do Relâmpago
+4947|Âncora-lança
+4948|Atirador Livre
+4949|Balas Extras
+4950|Domínio do Equipamento de Duelo
+4951|Troca de Gás no Ar
+4952|Exaltação
+4953|Recomeço
+4954|Lobo Solitário
+4955|Seleção Criteriosa
+4956|Vingança
+4957|Recarga no Ar
+4958|Recarga Automática
+4959|Força Total
+4960|Inspeção de Armas
+4961|Recompensa por Abate
+4962|Asas da Esperança
+4963|Mestre Cavaleiro
+4964|À Queima-roupa
+4965|Ás da Recarga
+4966|Força de Vontade
+4967|Apuros
+4968|Instinto de Sobrevivência
+4969|Dádiva da Deusa
+4970|Sorriso da Deusa
+4971|Pronto para Tudo
+4972|Bem Preparado
+4973|Chamariz
+4974|Furtividade
+4975|Manobra Secreta
+4976|Manobra Secreta Nv. 2
+4977|Manobra Secreta Nv. 3
+4978|Morte Súbita
+4979|Morte Súbita Nv. 2
+4980|Morte Súbita Nv. 3
+4981|Duelista
+4982|Duelista Nv. 2
+4983|Duelista Nv. 3
+4984|Ataque Surpresa
+4985|Ataque Surpresa Nv. 2
+4986|Ataque Surpresa Nv. 3
+4987|Laços Fortes
+4988|A Força da União
+4989|Formação de Cerco
+4990|Tática Natural
+4991|Motivador
+4992|Motivador Nv. 2
+4993|Motivador Nv. 3
+4994|Perseguição
+4995|Perseguição Nv. 2
+4996|Perseguição Nv. 3
+4997|Batalha Decisiva
+4998|Devoto
+4999|Base de Pesquisa
+5000|Coração de Pesquisador
+5001|Mestre dos Itens
+5002|Mestre dos Itens Nv. 2
+5003|Mestre dos Itens Nv. 3
+5004|Virada Final
+5005|Fácil de Agradar
+5006|Arte da Lâmina
+5007|Arte Suprema da Lâmina
+5008|De Volta do Abismo
+5009|Não Desista Nunca
+5010|Não Desista Nunca Nv. 2
+5011|Não Desista Nunca Nv. 3
+5012|Técnica Avançada de DMT
+5013|Técnica Avançada de DMT Nv. 2
+5014|Técnica Avançada de DMT Nv. 3
+5015|Economia de Gás
+5016|Economia de Gás Nv. 2
+5017|Economia de Gás Nv. 3
+5018|Economia de Lâminas
+5019|Economia de Lâminas Nv. 2
+5020|Economia de Lâminas Nv. 3
+5021|Caçador de Titãs
+5040|Bom Tratamento
+5041|Bom Tratamento Nv. 2
+5042|Bom Tratamento Nv. 3
+5043|Bravura
+5044|Bravura Nv. 2
+5045|Bravura Nv. 3
+5046|Investida do Tesouro
+5047|Investida do Tesouro Nv. 2
+5048|Investida do Tesouro Nv. 3
+5049|Roubo
+5050|Roubo Nv. 2
+5051|Roubo Nv. 3
+5052|Soldado Exemplar
+5053|Arte da Negociação
+5061|Sobre os Titãs: Volume 1
+5062|Sobre os Titãs: Volume 2
+5063|Sobre os Titãs: Volume 3
+5064|Permite virar Titã ao usar um sinal de alerta de batalha.
+5065|Desça de cima do inimigo para dar um poderoso ataque em mergulho.
+5066|Acelere e dê um poderoso ataque giratório.
+5067|Pressione várias vezes ao atacar para acertar múltiplos golpes.
+5068|Pressione o botão várias vezes ao atacar para dar um poderoso ataque de múltiplos golpes.
+5069|Dê arrancadas em sequência.
+5070|Troque as lâminas no ar.
+5071|Permite usar restauradores até no ar.
+5072|Aumenta o alcance dos pulos aéreos.
+5073|Ataque o braço do Titã quando ele agarrar você.
+5074|Permite avançar na hora quando a mira do ataque furtivo está alinhada.
+5075|Permite causar dano com o disparo do gancho.
+5076|Causa mais dano ao atacar sem travar a mira.
+5077|Aumenta as balas de cada carregador.
+5078|Reduz o consumo do medidor de equipamento de duelo.
+5079|Permite trocar os cilindros de gás no ar.
+5080|Aumenta o poder de ataque após eliminar um Titã sem sofrer dano.
+5081|Repõe gás e munição, restaura a durabilidade das lâminas e recupera a saúde ao reabastecer em bases de suprimentos.
+5082|Aumenta o poder de ataque enquanto um aliado unido a você está em recarga.
+5083|Quanto menos tipos de itens você leva para a batalha, maior o poder de ataque.
+5084|Causa mais dano a Titãs que já agarraram você.
+5085|Permite recarregar no ar.
+5086|Recarrega automaticamente o mesmo tipo de munição ao tentar atirar com o carregador vazio.
+5087|Aumenta o poder de ataque do equipamento de duelo.
+5088|Permite recuperar uma vez o medidor de equipamento de duelo ao passar por uma base de suprimentos durante o uso.
+5089|Rende mais materiais no fim da batalha após dez Abates Completos.
+5090|Quanto mais partes do corpo dos Titãs destruídas, mais popularidade no fim da batalha.
+5091|Aumenta o vigor do cavalo.
+5092|Aumenta o poder de ataque ao atirar à queima-roupa.
+5093|Facilita as recargas perfeitas.
+5094|Mantém a velocidade de movimento mesmo ferido.
+5095|O poder de ataque aumenta quando ferido.
+5096|O poder de ataque aumenta muito quando ferido.
+5097|Obtém um item ao se unir a soldados aliados.
+5098|Obtém vários itens ao se unir a soldados aliados.
+5099|Aumenta os itens que podem ser levados à batalha.
+5100|Aumenta muito os itens que podem ser levados à batalha.
+5101|Aumenta a chance de ser alvo dos Titãs.
+5102|Reduz a chance de ser alvo dos Titãs.
+5103|Reduz a chance de ser detectado pelos Titãs.
+5104|Reduz bastante a chance de ser detectado pelos Titãs.
+5105|Reduz muito a chance de ser detectado pelos Titãs.
+5106|Seu poder de ataque aumenta um pouco ao entrar na zona de perigo.
+5107|Seu poder de ataque aumenta bastante ao entrar na zona de perigo.
+5108|Seu poder de ataque aumenta muito ao entrar na zona de perigo.
+5109|Aumenta um pouco o poder de ataque contra Titãs que miram em você.
+5110|Aumenta bastante o poder de ataque contra Titãs que miram em você.
+5111|Aumenta muito o poder de ataque contra Titãs que miram em você.
+5112|Aumenta um pouco o poder de ataque contra Titãs que não miram em você.
+5113|Aumenta bastante o poder de ataque contra Titãs que não miram em você.
+5114|Aumenta muito o poder de ataque contra Titãs que não miram em você.
+5115|O poder de ataque aumenta quanto mais soldados lutam juntos.
+5116|O poder de ataque aumenta muito quanto mais soldados lutam juntos.
+5117|O poder de ataque dos soldados aliados aumenta quanto mais soldados lutam juntos.
+5118|O poder de ataque dos soldados aliados aumenta muito quanto mais soldados lutam juntos.
+5119|Reduz um pouco o tempo de recarga das Ações em Dupla.
+5120|Reduz bastante o tempo de recarga das Ações em Dupla.
+5121|Reduz muito o tempo de recarga das Ações em Dupla.
+5122|Aumenta um pouco o poder de ataque contra Titãs com menos partes do corpo restantes.
+5123|Aumenta bastante o poder de ataque contra Titãs com menos partes do corpo restantes.
+5124|Aumenta muito o poder de ataque contra Titãs com menos partes do corpo restantes.
+5125|Aumenta o poder de ataque durante um sinal de alerta de batalha e prolonga seus efeitos.
+5126|Aumenta muito o poder de ataque durante um sinal de alerta de batalha e prolonga seus efeitos.
+5127|Aumenta o dano dos ataques com ferramentas.
+5128|Aumenta muito o dano dos ataques com ferramentas.
+5129|Prolonga um pouco os efeitos dos itens.
+5130|Prolonga bastante os efeitos dos itens.

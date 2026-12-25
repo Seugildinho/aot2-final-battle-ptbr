@@ -1,0 +1,43 @@
+4641|DMT de Primeira Geração
+4642|DMT de Primeira Geração Mk II
+4643|DMT de Primeira Geração Mk III
+4644|DMT de Segunda Geração
+4645|DMT de Segunda Geração Mk II
+4646|DMT de Segunda Geração Mk III
+4647|DMT de Terceira Geração
+4648|DMT de Terceira Geração Mk II
+4649|DMT de Terceira Geração Mk III
+4650|DMT Perfeito
+4651|DMT Reforçado Ver.1
+4652|DMT Reforçado Ver.2
+4653|DMT Reforçado Ver.3
+4654|DMT Reforçado Perfeito
+4674|DMT Pesado Ver.1
+4675|DMT Pesado Ver.2
+4676|DMT Pesado Ver.3
+4677|DMT Pesado Ver.4
+5022|Força +3
+5023|Força +5
+5024|Força +10
+5025|Destreza +3
+5026|Destreza +5
+5027|Destreza +10
+5028|Concentração +3
+5029|Concentração +5
+5030|Concentração +10
+5031|Agilidade +3
+5032|Agilidade +5
+5033|Agilidade +10
+5034|Saúde +3
+5035|Saúde +5
+5036|Saúde +10
+5037|Liderança +3
+5038|Liderança +5
+5039|Liderança +10
+5054|Habilidade Diária 004
+5055|Habilidade Diária 005
+5056|Habilidade Diária 006
+5057|Habilidade Diária 007
+5058|Habilidade Diária 008
+5059|Habilidade Diária 009
+5060|Habilidade Diária 010

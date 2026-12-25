@@ -1,0 +1,380 @@
+17261|Sou um soldado e sei que isso quer dizer que provavelmente vou morrer lá fora lutando contra um Titã...
+17262|Não se importa de morrer lá fora?
+17263|Você deve sobreviver, Mitabi.
+17264|Estou pronto para o mesmo.
+17265|Claro que me importo. Só espero que ao menos minha morte tenha sentido.
+17266|Pode estar brincando, mas eu aceito. É bom ouvir isso mesmo assim.
+17267|Bom, é, você é da Exploração. Para vocês é ainda mais perigoso.
+17268|Tenho certeza de que o comandante Pyxis não vai mandar o Esquadrão de Elite para mortes sem sentido...
+17269|O Ian é um líder muito melhor do que eu jamais seria.
+17270|Você não leva jeito para líder?
+17271|A Rico não leva jeito para líder?
+17272|Se precisa de um líder, estou aqui.
+17273|O máximo que eu poderia fazer é liderar meu próprio esquadrão. É fácil tomar decisões na hora.
+17274|Ela não é ruim, mas até ela diz que o Ian é um líder melhor.
+17275|Um novato como você...? Confiança com certeza não falta, hein...
+17276|O Ian é mesmo a melhor aposta. Até o comandante Pyxis já disse isso.
+17277|Pelo que ouço, o pessoal da Exploração é bem esquisito. Acho que a Estacionária é bem sem graça em comparação...
+17278|Mas quem comanda vocês é um cara bem esquisito.
+17279|É, você também é bem sem graça, né.
+17280|Mas você parece bem confiável.
+17281|Ah ha ha, acho que as peculiaridades do comandante Pyxis são famosas, né.
+17282|Bom... o Esquadrão de Elite é considerado o melhor deles, pelo menos...
+17283|Confiável, hein? Isso me serve. É o que precisamos ser como defensores da cidade.
+17284|E a Polícia Militar parece tão corrupta. Acho que nenhum de nós brilha muito, né...
+17285|Precisamos fazer com que aquele garoto, o Jaeger, e a transformação dele em Titã joguem a nosso favor.
+17286|Senão, teremos perdido nossos companheiros por nada.
+17287|Também seria bom para a imagem do Esquadrão de Elite.
+17288|A humanidade está em uma bela enrascada, né?
+17289|Exatamente. Sabe quantos perderam a vida por ele?
+17290|Ei, vá lá, ninguém de nós se preocupa com algo tão mesquinho.
+17291|É, já perdemos vezes demais. Temos que começar a reagir antes que tudo desmorone.
+17292|Ele ainda é só um garoto, mas não temos escolha a não ser acreditar que ele vai conseguir...
+17293|Esses malditos Titãs... É bom estarem prontos, porque vou rasgar o traseiro deles.
+17294|Não devia mirar na nuca?
+17295|A bunda dos Titãs é um ponto fraco?
+17296|Que boca suja.
+17297|Bom, sim, claro. É só modo de dizer.
+17298|Espera aí, não leve a sério... Sim, o ponto fraco deles é a nuca.
+17299|Ah, vá, dá um desconto. Um soldado não pode fazer uma piada ou outra?
+17300|Diga eu como disser, vou picar aqueles malditos Titãs.
+17301|Entrei para consertar a corrupta Polícia Militar por dentro. Quando eu chegar ao topo, as coisas vão ser diferentes.
+17302|Eles embolsam dinheiro de impostos, se apropriam de terras ilegalmente... E todo mundo sabe.
+17303|A Hitch e a Annie fazem corpo mole demais. Será que só eu aqui levo as missões a sério?
+17304|Os superiores da Polícia Militar começam a beber, jogar e vadiar já ao meio-dia. Fazem os novatos trabalharem no lugar deles.
+17305|Que horror.
+17306|Por que não dá uma bronca neles?
+17307|Por que o comandante Nile não faz nada?
+17308|É mesmo. São só um bando de egoístas imprestáveis.
+17309|Já tentei, mas não deu em nada. Sou só um novato, então não ligam para o que digo.
+17310|Com certeza ele está ocupado com a capital e outras missões. Não tem tempo para vigiar cada soldado.
+17311|O único jeito de consertar isso é eu subir na carreira. E não vou demorar!
+17312|Sempre achei que a Annie não falasse muito, mas, quando começa, é como qualquer um.
+17313|É mesmo...
+17314|Isso é bem a cara dela.
+17315|Vocês passaram três anos juntos no Corpo de Cadetes do Sul, não foi? Como você não sabe?
+17316|Acho que você a conhece há mais tempo que eu. Aliás, eu queria que me contasse mais sobre ela.
+17317|Enfim, nós dois vamos trabalhar juntos daqui em diante, então vou ter tempo de sobra para conhecê-la.
+17318|A Polícia Militar perdeu vários oficiais na batalha fora da Muralha Rose outro dia...
+17319|Queria que você estivesse lá com a gente.
+17320|Isso deve facilitar sua subida na carreira.
+17321|Havia muitos Titãs lá fora.
+17322|Fui designado para cuidar da situação no Distrito de Stohess, mas... Com certeza eu teria lutado bem lá.
+17323|Espero que não ache que penso assim... Não sou tão egoísta.
+17324|Imagino que tenha sido o inferno na terra. Prefiro não morrer lá fora, se puder evitar...
+17325|Hoje até a Polícia Militar tem que encarar Titãs na linha de frente. Nossa situação ficou mesmo tão desesperadora?
+17326|Hã? Você queria ter ração de carne de vez em quando...? Aqui a gente come com bastante frequência.
+17327|Que sorte!
+17328|Dá para mandar um pouco para mim?
+17329|Não deixe a Sasha ouvir isso.
+17330|A Exploração não come carne, hein... Que pena.
+17331|Você não acha mesmo que eu ia contrabandear ração, acha?
+17332|Sasha...? Ah, aquela sua colega da Exploração? Espera, você não acha mesmo que ela roubaria da Polícia Militar, acha?
+17333|Mas são vocês que estão lá na linha de frente. Queria que pelo menos mandassem um pouco de carne para vocês.
+17334|Ei, quanto tempo você acha que vou levar para chegar ao topo da Polícia Militar?
+17335|Um ano.
+17336|Dez anos.
+17337|Vinte anos.
+17338|Isso com certeza não vai acontecer. Eu perguntei a sério.
+17339|Dez anos, hein... Seria bem rápido. Heh.
+17340|É, acho que é mais ou menos o esperado. Eu teria a idade que o comandante Nile tem hoje.
+17341|Mas não me importa se levar até 30 ou 40 anos: eu VOU chegar ao topo!
+17342|Me mandaram em missão de novo... Eles fazem mesmo os novatos trabalharem por eles.
+17343|A Polícia Militar é podre até o osso. Quer dizer, acho que foi por isso que entrei.
+17344|O Marlo é divertido de ver. Mas no começo eu achava ele bem chato.
+17345|Hã? Andam espalhando que eu trapaceei para entrar na Polícia Militar? E como foi que eu fiz isso?
+17346|Suborno.
+17347|Coação.
+17348|Bom, olhando para os superiores daqui, aposto que a maioria faria qualquer coisa pelo preço certo.
+17349|Ei, a não ser que minha família fosse de nobres, mercadores ricos ou do clero, não vejo como eu coagiria alguém.
+17350|O quê? É tão ruim assim que você nem consegue dizer?
+17351|Mas, mesmo que eu tivesse trapaceado, não ia confessar aqui.
+17352|Como vocês conseguem encarar aqueles Titãs? Espero nunca ver uma batalha.
+17353|Não lutamos porque queremos.
+17354|Mas você parece ter habilidade.
+17355|É uma grande honra lutar pela humanidade.
+17356|"Alguém tem que fazer", "os mais fortes devem fazer", é o que dizem. Não caio nessa. Não, obrigada.
+17357|É? Habilidade, hein? Não ouço muito isso...
+17358|Não acredito, você está falando sério! Cara, você é tão engraçado quanto o Marlo.
+17359|Bom, continuem aí com o que fazem. Tentem não morrer lá fora.
+17360|De todos os dez primeiros do Corpo de Cadetes do Sul, só a Annie entrou para a Polícia Militar... O que raios aconteceu lá?
+17361|O discurso do Eren causou impacto.
+17362|A batalha no Distrito de Trost teve um grande impacto.
+17363|Poucos de nós queriam ir para a Polícia Militar.
+17364|Eren? Quer dizer o Eren Jaeger, o cara do Titã? Acho que ele é mais do que só isso, hein.
+17365|Espera, eles deixaram a Polícia Militar de lado depois de um combate de verdade...? Não deviam fazer justamente o contrário?
+17366|Está brincando, né? Entrar para a Polícia Militar é a melhor chance de ter um bom futuro.
+17367|Tanto faz. Acho que vocês, cadetes do Sul, são só um bando de esquisitos.
+17368|A Annie não é a garota mais sociável do mundo... É como se quase tivesse medo de lidar com as pessoas.
+17369|Ela sabe ser bem sociável.
+17370|Não fale mal dela.
+17371|O quê? Está me dizendo que ela só não gosta de nós aqui? Não... Não caio nessa.
+17372|Né? Mas com o que será que ela se preocupa tanto?
+17373|Então vocês dois eram amigos? Ela tem alguma qualidade, pelo menos?
+17374|Mas agora estou presa com ela, então é melhor tentar me dar bem.
+17375|Hitch se apresentando! Ah... É só você.
+17376|Achou que eu fosse um oficial?
+17377|Parabéns pela missão cumprida!
+17378|Então às vezes você leva o trabalho a sério.
+17379|É. Eu estava meio no mundo da lua.
+17380|Hã? O quê? Está tirando sarro de mim?
+17381|Alguns oficiais pegam pesado se acham que você está fora da linha...
+17382|Cara, que desperdício de energia. Logo quando eu estava curtindo a preguiça.
+17383|Só queria acabar logo com isto e sair para beber...
+17384|Eren, Mikasa, Armin... Sem aqueles três, as coisas não são as mesmas.
+17385|Os soldados da Estacionária em Trost não podem baixar a guarda. Agora somos a última linha de defesa da humanidade...
+17386|A Mikasa sempre derrubou os valentões do bairro com um golpe só. Aposto que hoje é um soldado de primeira.
+17387|Violência não é a solução.
+17388|Isso é bem a cara dela.
+17389|Qual é o segredo dela?
+17390|Bom, normalmente ela aparecia para salvar o Eren de levar uma surra de um bando de moleques.
+17391|Né? Ela luta de forma excepcional desde criança.
+17392|Nem eu sei te dizer. Ela derrubava crianças com o dobro do tamanho dela.
+17393|Nunca imaginei que lutaria ao lado de alguém como a Mikasa.
+17394|Pensando bem, quase sinto falta da época em que me chamavam de imprestável e desperdício de imposto.
+17395|Isso não parece um elogio.
+17396|O senhor gostava de ser zombado?
+17397|Não há nada melhor para um soldado do que não ter trabalho.
+17398|Bom, se me chamavam de imprestável, é porque ninguém tinha muito com que se preocupar.
+17399|Não, não é isso! Você não entendeu bem, né?
+17400|Exatamente! Quando temos trabalho, é porque as coisas vão mal.
+17401|Queria poder ter de volta aqueles dias de preguiça... Tomar um gole ou dois à tarde.
+17402|Como ex-morador do Distrito de Shiganshina, espero que vocês, Exploradores, consigam retomar a Muralha Maria.
+17403|Vamos fazer o possível.
+17404|Vamos retomá-la ainda este ano.
+17405|Vai levar mais 20 anos.
+17406|Ah, não me venha com essa. A Exploração tem algum plano, né?
+17407|Hah! É assim que se fala! Mas um ano deve ser otimista demais.
+17408|É o que o Erwin diz? Até lá, vou estar velho.
+17409|Só espero poder ver gente vivendo uma vida normal em Shiganshina de novo antes de morrer.
+17410|Antes mesmo de você nascer, houve uma epidemia no Distrito de Shiganshina, e foi o pai do Eren, o Dr. Jaeger, quem curou todo mundo.
+17411|Eu tinha ouvido falar.
+17412|Por que falar disso agora?
+17413|O senhor também ficou doente?
+17414|Imaginei. Foi uma situação bem séria.
+17415|Ah, vá... Um velho não pode relembrar o passado?
+17416|Não, eu fiquei bem, mas minha esposa adoeceu...
+17417|Todos nós devemos a vida ao Dr. Jaeger. Espero poder ao menos ajudar a salvar o filho dele.
+17418|Carla... Ainda não consigo me perdoar por não ter salvado a mãe do Eren.
+17419|A culpa é do Titã Colossal, não sua.
+17420|Compense da próxima vez.
+17421|O que o senhor poderia ter feito?
+17422|É. Deixando a humanidade de lado, aquela coisa é inimiga jurada minha e do Eren!
+17423|É... Como soldado da Estacionária, vou salvar cada vida que puder se aquelas coisas entrarem na cidade de novo!
+17424|É o que o Eren também diz, mas ainda não consigo superar...
+17425|Mas não sou mais o covarde daquela época. Agora, talvez eu pudesse mesmo fazer alguma coisa.
+17426|Vocês do 104º... Não vou admitir que nenhum de vocês se acovarde.
+17427|Aquele Conny Springer... É bom que pelo menos já acerte a continência.
+17428|Podem ser novatos, mas já viram batalha. É bom que isso tenha mudado cada um de vocês.
+17429|Tem mantido o treino de manobra tridimensional? Digam o que disserem, é a habilidade mais importante que existe.
+17430|Tenho treinado por conta própria.
+17431|Devo treinar o bastante em batalha...
+17432|Ótimo. Acho que você não é tão vadio quanto pensei. Continue assim.
+17433|Hmph. Bem, agradeço a sinceridade. Mas comece a treinar hoje mesmo!
+17434|Seu tolo! Um erro lá fora custa a vida! Treine, todo santo dia, até dominar!
+17435|Se não quer morrer lá fora, o treino de manobra tridimensional é essencial.
+17436|A maioria dos cadetes se segurava no treino de combate corpo a corpo. ...Que cara é essa?
+17437|A Annie sempre se segurava!
+17438|Eu nunca me segurei!
+17439|O senhor notou?
+17440|De que adianta me contar isso agora? De nada!
+17441|Eu sei. Você não conseguiria nem se tentasse.
+17442|Claro que notei. Podia não valer nota, mas aquele treino mostrava quem cada um era de verdade.
+17443|O combate corpo a corpo talvez nunca seja útil, mas isso não quer dizer que não tenha seu mérito.
+17444|Eren Jaeger... Hmph, é impressionante que ele tenha chegado tão longe.
+17445|No começo, ele era um desastre.
+17446|Talvez ele tivesse talento, afinal.
+17447|Foi puro esforço dele.
+17448|No treino de controle de postura? Era mesmo.
+17449|Ora, veja só... Você ousa contrariar os anos de experiência que tenho com cadetes?
+17450|É mais ou menos isso. Ele sabia muito bem para que estava treinando.
+17451|Mas, depois do que aconteceu no Distrito de Trost, a importância dele já não tem nada a ver com suas outras capacidades...
+17452|Aquela Sasha Braus... Já aprendeu um mínimo de autocontrole?
+17453|Continua gulosa como sempre.
+17454|Agora ela é uma verdadeira dama.
+17455|Aquela história do pum era mentira.
+17456|Claro que continua. Aquela obsessão por comida não vai passar fácil.
+17457|Você nem consegue ficar sério. Se vai mentir, ao menos seja convincente!
+17458|Aquela vez no refeitório? Hah... Seja quem for, disfarçou com maestria.
+17459|Braus... Desde cedo eu sabia que ela não servia para trabalho em equipe.
+17460|E pensar que a maioria dos dez primeiros do 104º entraria para a Exploração...
+17461|É tarde demais para eu ir para a Polícia Militar?
+17462|As coisas pareceram mesmo acaloradas na noite antes da cerimônia... Talvez aquele Jaeger tenha mesmo algo de especial.
+17463|Então você percebeu algo diante da batalha... Hum, e eu aqui achando que vocês eram um bando de crianças inúteis.
+17464|Ora, seu imprestável de uma...
+17465|Se quer sobreviver na Exploração, tem que estar um passo acima dos outros.
+17466|Hum, sim, parece que você está indo bem lá fora.
+17467|Você devia dar uma volta de vez em quando para esfriar a cabeça.
+17468|Quer se juntar a nós? Não, estou brincando...
+17469|Com a chance que Eren Jaeger nos deu, a humanidade pode finalmente ter achado um jeito de vencer.
+17470|Enquanto tivermos o Eren, podemos vencer!
+17471|Se perdermos o Eren, perdemos tudo.
+17472|Ainda tenho dificuldade para imaginar nossa vitória.
+17473|Que vigor! Sim, talvez possamos mesmo.
+17474|Bem, então nossa missão é garantir que isso não aconteça.
+17475|Sim, acho que é verdade. Ainda nem sabemos o que estamos enfrentando.
+17476|A Exploração terá um papel fundamental no sucesso da humanidade. Espero que você esteja pronto para isso.
+17477|Não podemos permitir que mais nenhuma terra caia. Se os Titãs romperem a Muralha Rose...
+17478|Incontáveis pessoas seriam devoradas.
+17479|Seria o começo do fim.
+17480|Não vamos deixar.
+17481|Mais assustador seria ver as pessoas se voltarem umas contra as outras. O espaço restante não sustentaria tanta gente.
+17482|Exatamente... Não podemos permitir que isso aconteça.
+17483|Muito bem dito! Com novatos como você, talvez o futuro ainda seja brilhante.
+17484|O melhor seria retomar a Muralha Maria antes de termos que nos preocupar com isso.
+17485|Recebi a autoridade sobre a defesa das terras mais vitais da humanidade. E, em uma hora assim, preciso tomar decisões impiedosas.
+17486|Seguirei todas as suas ordens.
+17487|Não quero que minha morte seja em vão.
+17488|Tenho o direito de recusá-las...?
+17489|Sim, muitos soldados são tão obedientes quanto você... E muitos perderam a vida por ordem minha.
+17490|Nenhum de nós quer. Não peço aos meus soldados que morram em vão.
+17491|Não vou pedir que obedeça cegamente... Decida por si o que vale a sua vida.
+17492|Eu queria ter vivido o resto dos meus dias em paz. Infelizmente, me deram uma carga pesadíssima.
+17493|Ele parece bem.
+17494|É difícil se aproximar dele.
+17495|Sim, para um novato imagino que seja mesmo.
+17496|É um homem difícil de decifrar...
+17497|É um belo farsante. Se os superiores não ficarem atentos, ele lhes passa uma rasteira.
+17498|[0:HERO_FRND], você pode ser um novato, mas já viu incontáveis Titãs em batalha...
+17499|Todos eram repugnantes.
+17500|Alguns têm uma cara quase engraçada.
+17501|Mas não vi AQUELA...
+17502|É mesmo... Sim, todos os que vi também eram horríveis de se ver.
+17503|É mesmo... Mas não consigo imaginar um que me desse gosto de ver.
+17504|Você é bem perspicaz, não é? Mas, claro, não teria visto...
+17505|Será que não existe nenhuma bela Titã por aí...?
+17506|Como vamos confiar em um cara que vira Titã?!
+17507|Não entendo o comandante. Ele deve ver algo que o resto de nós não vê...
+17508|Todo soldado é obrigado a agir conforme as regras! Todo traidor deve ser punido com o máximo rigor!
+17509|Um comandante deve eliminar todos os riscos o quanto antes! É a vida dos soldados que está em jogo!
+17510|Mas tentar matar o Eren...
+17511|Dá para ver que o senhor se importa com os soldados.
+17512|Isso mesmo! Até um novato como você deve entender o que quero dizer!
+17513|Dá um tempo! Naquela altura, ele era só um monstro de que não sabíamos nada! Era a única escolha certa!
+17514|O rei pôs esses soldados sob meus cuidados! De que eu serviria se simplesmente os deixasse morrer?
+17515|O Jaeger e a Ackermann devem ter certo rancor de mim, mas a raiva deles está no alvo errado!
+17516|Os Titãs se transformaram em humanos e nos levam a armadilhas... Agora todos devem ver como eu tinha razão!
+17517|O senhor sabe mesmo falar.
+17518|Mas o Eren não era nosso inimigo.
+17519|O senhor tem um olhar bem aguçado.
+17520|Não me venha com essa! Eu basicamente tinha razão sobre a Titã Fêmea!
+17521|Mas havia outros Titãs além dele escondidos entre nós, não havia?
+17522|Né? Alguém mais na época disse algo sequer parecido?
+17523|Não entendemos direito o comportamento dos Titãs! Temos que supor o pior e depois prever algo pior ainda!
+17524|Tenho admiração pela Exploração. Não consigo me imaginar indo para fora das muralhas lutar contra aqueles Titãs...
+17525|Gostaríamos da sua ajuda.
+17526|Todos temos nossos deveres.
+17527|Eu agradeço.
+17528|D-Dá um tempo! Estou ocupado com as tarefas da Estacionária!
+17529|De fato... Vocês, Exploradores, só podem sair em missão porque a Estacionária está aqui defendendo as Muralhas e a cidade.
+17530|Você pode ser um novato, mas eu não negaria sua coragem.
+17531|A Estacionária pode se juntar a vocês na frente quando a situação exigir, mas nosso papel é ser uma linha de defesa.
+17532|O quê? Acha que Mitabi Jarnach e eu temos barbas parecidas?
+17533|Não dá trabalho cuidar dela?
+17534|E ainda tem a do generalíssimo Zachary...
+17535|Tem certeza de que o Mitabi não está copiando o senhor?
+17536|Dá algum trabalho, sim. Afinal, um soldado de verdade nunca deve parecer desleixado.
+17537|Está querendo dizer que copio o generalíssimo? Que absurdo!
+17538|Nunca ouvi isso, mas... Heh, acho que eu não me importaria se fosse verdade.
+17539|Por que está perguntando da minha barba, afinal? Você também é bem estranho, hein...
+17540|Você acha que ser chamado de "delicado como um cervo" é um elogio?
+17541|Provavelmente não.
+17542|Claro que é.
+17543|Ah, assim fico sem graça.
+17544|É-É, não é, né... Acho que vou levar como palavras de incentivo mesmo assim.
+17545|É, né! Acho que vou tentar ser ainda mais delicado daqui em diante.
+17546|Eu não estava falando de você... Alguém disse isso de mim.
+17547|Mas, não importa o que o comandante Pyxis diga de mim, ele é meu líder, e vou continuar a segui-lo...
+17548|Como soldados, juramos lealdade à capital. É natural que nos tratem de forma diferente do público.
+17549|Posso comandar as três tropas, mas não estou em posição de ignorar a vontade da capital.
+17550|É nas mãos de Pyxis que me sinto seguro para deixar toda a força de defesa da nossa região sul.
+17551|Dediquei-me à monarquia, e foi essa dedicação que me trouxe a este cargo.
+17552|O senhor parece gostar do rei.
+17553|Então até o generalíssimo tem que seguir ordens.
+17554|E isso basta para o senhor?
+17555|Dou essa impressão? Bem, de certo modo, acho que sim.
+17556|Assim é a vida de soldado. Seja você generalíssimo ou comandante.
+17557|Hmph, longe disso. Ainda há muito que pretendo fazer.
+17558|Se você tem seus próprios sonhos, sugiro que dê um passo a cada dia para realizá-los.
+17559|O destino de Eren Jaeger foi decidido por um Tribunal Militar Especial... Foi um caso muito incomum.
+17560|Eu percebi.
+17561|Com certeza foi uma situação difícil.
+17562|Achei que o senhor fizesse isso o tempo todo.
+17563|Até um novato como você deve ter sentido a tensão no ar.
+17564|De fato... Encarei o tribunal sabendo que minha decisão poderia afetar diretamente o futuro da humanidade.
+17565|Estaríamos em sérios apuros se tivéssemos com frequência problemas tão grandes quanto humanos virando Titãs.
+17566|Alguns devem guardar rancor de mim por aquele dia, mas não decidi com base em um simples palpite.
+17567|Fiquei muito impressionado quando Erwin sugeriu a formação de busca de inimigos a longa distância.
+17568|Sei como o senhor se sente.
+17569|Formação de busca de inimigos a longa distância?
+17570|Ela foi adotada de imediato?
+17571|Imagino... Você viveu essa formação na pele, então deve saber como é incrível.
+17572|Não me diga que esqueceu...? Vocês a usaram na 57ª Expedição, não foi?
+17573|Não, na verdade levou algum tempo até passar pela capital. Muitos lá não gostam das expedições externas.
+17574|Foi uma ideia que mudou tudo. Entrar em formação não para derrubar Titãs o mais rápido possível, mas para evitá-los ao máximo.
+17575|O bandido que Erwin tirou das ruas é hoje considerado o maior soldado vivo...
+17576|O senhor fala do capitão Levi?
+17577|Então os boatos eram verdade.
+17578|Está falando de mim?
+17579|Sim, Levi. Você mesmo já o viu em ação, não viu?
+17580|De fato. A maioria dos boatos sobre ele é verdadeira.
+17581|Ora, por que eu falaria de você...? Creio que você não veio das ruas, veio?
+17582|Levi não foi o único que ele tirou das ruas, mas os outros viraram comida de Titã bem depressa...
+17583|Se estivesse no meu lugar, o que você faria?
+17584|Apostaria tudo no Eren.
+17585|Deixaria as coisas como estão.
+17586|Encheria os bolsos.
+17587|De fato. Talvez, apostando nele, encontremos uma saída.
+17588|Eu esperava de você uma visão mais jovem e ousada...
+17589|Hah... Bem, pelo menos você é sincero. Talvez eu goste mais de você por isso.
+17590|Ouvir nossos soldados mais jovens de vez em quando estimula uma mente velha... Devo dizer que não me desagrada.
+17591|Não tenho nenhuma habilidade especial como o Miche, mas de algum jeito ainda consigo sobreviver.
+17592|Parece que tenho cheiro de fruta ou algo assim... Mas nunca notei.
+17593|Você escolheu ser soldado, então esteja sempre pronto para ir à batalha a qualquer momento.
+17594|Por que entrei para a Exploração? Para vencer a batalha pela humanidade, claro.
+17595|Eu também.
+17596|Eu esperava mais detalhes.
+17597|Nisso somos diferentes.
+17598|A maioria dos Exploradores deve sentir o mesmo. Aqui não é lugar para quem não tem grandes ideais.
+17599|Retomar a Muralha Maria e ampliar nossas terras... Precisava mesmo que eu explicasse?
+17600|Então por que você entrou? Foi para derrubar o Titã Blindado?
+17601|De qualquer forma, temos que dar tudo na missão atual. É assim que todos vamos conseguir o que queremos.
+17602|O 104º parece ter tido mais talentos do que o normal. Como aquele...
+17603|A Mikasa?
+17604|Já ouvi muito sobre ela. Dizem que foi fora de série na batalha do Distrito de Trost.
+17605|É. Mas acho que, mais do que talentoso, ele é basicamente insubstituível. 
+17606|Talvez eu estivesse falando de você, sim.
+17607|Enfim, só espero que todos vocês do 104º continuem vivos lá fora. Sobrevivam e fiquem mais fortes.
+17608|O Miche chama atenção pelo olfato, mas também luta muito bem e tem uma força de vontade sem igual.
+17609|Olfato?
+17610|Luta bem?
+17611|Força de vontade?
+17612|Não me diga que não sabia...? Achei que todo mundo soubesse.
+17613|Provavelmente é o segundo mais forte de toda a Exploração. Mas acho que aquele nariz tem algo a ver com isso.
+17614|Ele nunca desiste, nem nas piores situações. Todos nós podíamos aprender com ele.
+17615|O Miche é muito confiável. Pretendo segui-lo até o fim.
+17616|O Gelgar gasta as lâminas rápido demais em batalha. Só de ver já fico com os nervos à flor da pele.
+17617|É só trocar rapidinho.
+17618|É só o estilo do Gelgar.
+17619|Concordo plenamente.
+17620|Essas lâminas são as únicas armas que temos capazes de derrubar Titãs. Todos devíamos preservá-las o máximo possível.
+17621|Ele mesmo já disse isso, e admito que cada um tem seu estilo de luta, mas...
+17622|Você também? Seria melhor se ele ouvisse, mas...
+17623|Tome cuidado em batalha. Tenha sempre um bom estoque de lâminas.
+17624|Me acha andrógino...? Ah, vá, basta uma olhada para saber.
+17625|Você é homem...?
+17626|Você é mulher...?
+17627|Você é que nem Titã, não dá para saber.
+17628|Hum... Então é assim que você me vê?
+17629|Não era bem o que eu esperava. Mas, é, com eles também não dá para saber.
+17630|Bom, pense o que quiser. Somos todos soldados que lutam contra Titãs, homens e mulheres.
+17631|Sei que não deve acontecer no campo de batalha, mas, se eu fosse morrer, queria tomar um último gole antes.
+17632|Acha que vou deixar um Titã babar em mim? Não vou cair tão fácil.
+17633|O Miche confia em mim. Tenho que retribuir, por mais difícil que seja.
+17634|Desperdiço lâminas e gás demais, hein... Então é isso que Nanaba pensa de mim.
+17635|Na verdade, penso o mesmo.
+17636|Que falta de educação.
+17637|Não precisa mudar.
+17638|Ah, olha só o novato falando... Bom, talvez eu devesse tomar mais cuidado.
+17639|Não, não é isso. No fundo, só se preocupam comigo.
+17640|É o estilo que descobri que combina comigo. Me sinto bem confiante lutando assim.

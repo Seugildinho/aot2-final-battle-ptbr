@@ -1,0 +1,371 @@
+23641|Calma! Ache o monte de escombros mais próximo!
+23642|...Agora! Hora de se aproximar!
+23643|Ele se move devagar... Mantenham a calma e observem bem os movimentos.
+23644|A Ymir não pode estar morta... Por favor... não deixe que esteja...
+23645|A Ymir está cuidando do Titã Blindado. Vamos nos concentrar no Colossal.
+23646|Os movimentos dele são lentos... Se chegarmos perto o bastante, não deve ser difícil cortar a nuca.
+23647|Recuar, todos!
+23648|Está se protegendo com um vapor mais forte! Agora não dá para atacar... O-O que fazemos?
+23649|Só nos resta esperar... Armin, venha comigo! Vamos enfrentar o Titã Blindado!
+23650|Quero ver por quanto tempo ele consegue queimar o próprio corpo... Mas, mais cedo ou mais tarde, vai ter que sair de lá.
+23651|Ao contrário da Titã Fêmea, o corpo dele é sempre duro. Deve haver um jeito de lidar com isso...
+23652|Mikasa! Vamos recuar e procurar o ponto fraco do Titã Blindado!
+23653|Agh! Somos completamente inúteis aqui!
+23654|Não... Se o corpo todo fosse duro como pedra, ele não conseguiria correr assim.
+23655|Nas armaduras das guerras antigas, havia partes sem metal... Como as axilas, a virilha... e a parte de trás do joelho.
+23656|(Você era um cara tão legal, Reiner.)
+23657|(Eu queria ser forte como você...)
+23658|(Não sei o que está pensando agora, Reiner, mas vocês são mesmo o pior lixo humano.)
+23659|(Só de lembrar de você e dessa cara de santo já fico enjoado.)
+23660|(É hora de exterminar você, sua praga enorme!)
+23661|A blindagem dele caiu!
+23662|Espera, essa não é... a técnica que a Annie usava?
+23663|(Funcionou...! Aquele golpe de derrubada funcionou! Eu... ainda posso lutar!)
+23664|O quê?! Que rápido!
+23665|(Derrubar o adversário é rápido e poderoso. Não há como se defender!)
+23666|(Se não vai desistir... então que seja! Só saia da minha frente!)
+23667|O Titã Blindado está agindo estranho... Será que tem um truque na manga?)
+23668|Eren! Não! Você nunca vai ganhar em uma briga de socos!
+23669|Será que ele... perdeu o controle?!
+23670|Eren, aguenta firme! Vou fazer o que puder para ajudar...!
+23671|Eu devia ter arrancado a cabeça dos dois... quando tive a chance...
+23672|Era a minha última chance... Não vou ter outra. Por que... por que não fiz isso?
+23673|O Eren voltou a si...! Talvez ainda consiga!
+23674|Trago uma mensagem! Avistamos Titãs vindo para cá, e são diferentes de tudo que já vimos!
+23675|Droga, que azar o nosso... Não podemos deixar que se metam.
+23676|São uma ameaça à humanidade como os outros. Lutem e fiquem atentos!
+23677|Conseguimos... Que alívio. Mas estou preocupado com o Eren. Vamos voltar logo!
+23678|...Eren...!
+23679|Todas as unidades, espalhem-se, procurem o Eren e o resgatem!
+23680|O Eren deve estar em algum lugar da floresta. Vamos achá-lo, rápido...!
+23681|Ergh... Está infestado de Titãs. Como vamos procurar o Eren?!
+23682|Primeiro temos que derrubar alguns destes Titãs! Aí fica mais fácil achá-lo.
+23683|O Reiner e o Bertholdt eram mesmo nossos inimigos esse tempo todo...? Só vou acreditar quando ouvir deles.
+23684|Christa, você não devia ir para a linha de frente...
+23685|Não importa quantas vezes me digam. Não posso ficar parada enquanto a Ymir está sequestrada.
+23686|Reiner... Bertholdt... Por que fizeram isso...?
+23687|Vão sequestrar o Eren se não formos rápidos...!
+23688|Acha que o Eren cairia sem lutar? Não se preocupe, ele vai lutar enquanto tiver forças. Vai ficar bem!
+23689|Droga... São demais... Fique bem, Eren...
+23690|AAAARRRRGGGGHH!
+23691|Esse grito... Foi a Ymir?
+23692|Não podemos deixar que levem a Christa também! Atrás deles!
+23693|Hora de começar a missão... Primeiro, destruir todos os Anormais da floresta!
+23694|Só queremos os Anormais, ignorem os Titãs comuns! Não temos muito tempo... Rápido!
+23695|A presença dos Anormais atrapalha a missão! Todos, derrubem-nos o mais rápido possível!
+23696|Não temos um segundo a perder... Derrotem logo esses Anormais!
+23697|O que o Erwin quer dizer com só derrubar os Anormais?!
+23698|Ele deve ter algum motivo... Que plano está tramando, Erwin?!
+23699|Uau...! Este Anormal atacou do nada! Alguém me ajuda!
+23700|Obrigado pelo apoio lá atrás... Ajudou muito.
+23701|Não esperava que aquele Anormal atacasse de repente... Alguém me ajude a abatê-lo!
+23702|Eu consegui, graças a você.
+23703|Preparativos completos... Atenção, todos os esquadrões! Deixem os Titãs seguirem vocês e venham comigo!
+23704|Droga... A missão demorou demais. Agora não há esperança para o Eren... nem para a humanidade...
+23705|É agora! É neste momento que decidimos o destino da humanidade! Todos, atacar!
+23706|YAAAGGHHHH!
+23707|Foi a Ymir... Se ela vai ficar no meu caminho, vou ter que matá-la primeiro.
+23708|Espera, Mikasa! Não mata a Ymir!
+23709|...Isso depende dela! Vou matar todos que ficarem no caminho! A escolha é dela!
+23710|Vão matar a Ymir se ela não fizer o que o Reiner e o Bertholdt mandam! Ela não tem escolha!
+23711|São poucas as vidas que me importam de verdade... Meus inimigos tornaram isso fácil de decidir há seis anos.
+23712|Então não venha me pedir compaixão. Não tenho mais tempo nem espaço no coração para isso.
+23713|Christa, você escolhe o Eren ou a Ymir? Qual dos dois? Também vai ficar no meu caminho?
+23714|YAAGHHH!
+23715|Parem a Ymir! Não revida! Você vai morrer!
+23716|Por quê, Ymir... Não temos tempo!
+23717|Sai da frente, Ymir! Se ficar no meu caminho, não vou hesitar em te matar!
+23718|Então, Ymir... Você também vai nos trair, é isso?
+23719|Ymir, você também, não...! Por favor, pare!
+23720|Aquela é a Ymir...? Se ela ficar no nosso caminho, não teremos escolha a não ser matá-la.
+23721|Comandante Erwin! ...Droga!
+23722|Não me diga... Aquele Anormal quer atrapalhar logo a nossa base?!
+23723|Certo! Agora podemos atrair os Titãs para cá!
+23724|Derrubem logo esses Titãs! Vamos apoiar as tropas da frente!
+23725|Obrigado pela ajuda... Com esta base, podemos atrair os Titãs para cá!
+23726|Aquele Titã é... daquele dia!
+23727|...Viu aquilo?! Vou resgatar o Eren e trazer de volta aqueles dias calmos e sem graça de antes!
+23728|Argh! Eu... não consegui protegê-lo... de novo...
+23729|A Ymir não vai nos parar! Todos, para cima do Titã Blindado!
+23730|Eren... Estou indo te buscar...!
+23731|...Um sinal de fumaça! Estou com um mau pressentimento...
+23732|Já temos coisas demais acontecendo... Vamos resolver isto logo e voltar a salvar o Eren!
+23733|Muito bem! Agora, de volta aos outros!
+23734|Pegaram o comandante Erwin...?! Como vamos continuar a missão...?
+23735|O Reiner está jogando Titãs agora?! Droga, está nos separando!
+23736|A humanidade está acabada se fugirem com o Eren...! Temos que achá-lo o quanto antes!
+23737|Não podemos ser imprudentes, ou será tarde demais...! Primeiro temos que ir até aquele sinal de fumaça!
+23738|Corremos perigo enquanto estivermos separados assim...! Resgatem outros esquadrões e reorganizem as unidades!
+23739|Talvez a gente consiga informações sobre o Eren também... Vamos resgatar o máximo que pudermos!
+23740|Droga, os Titãs estão atacando a Polícia Militar! Vão morrer se não os ajudarmos...!
+23741|Eu nunca quis sair das Muralhas... Por que isto tinha que acontecer comigo?! Droga!
+23742|Estou procurando Eren Jaeger. Sabe de alguma coisa...?!
+23743|Quem liga para o Eren?! É por culpa dele que estamos nesta confusão, não é?!
+23744|Malditoooo!
+23745|Merda, chegamos tarde demais...!
+23746|Calma, Christa! Droga, mal dá para conversar com estes Titãs por perto!
+23747|Conny, vocês estão bem?!
+23748|Me dá cobertura, [0:HERO_FRND]! Quero falar com a Christa e os outros!
+23749|Valeu! Agora finalmente podemos falar com eles!
+23750|Só temos que convencer a Christa e a Ymir e voltar para a linha de frente!
+23751|Y-Ymir...?! AGGHH!
+23752|Cadê a Christa?! Foi devorada de novo?!
+23753|A Ymir a agarrou e fugiu! Nós vamos procurar o Eren, então vocês cuidam das duas!
+23754|É só questão de tempo até eu virar comida de Titã... Socorro!
+23755|Ufa, achei que fosse o meu fim... Obrigado!
+23756|Você viu Eren Jaeger?
+23757|Desculpe, não vi... Mas, quando terminarmos os preparativos, vamos ajudar.
+23758|AAHHHH!
+23759|Merda... Quantas vidas já perdemos...?
+23760|Vai me devorar...! Alguém venha rápido!
+23761|Entrei para a Polícia Militar porque não queria lutar contra Titãs...
+23762|Sabe onde está Eren Jaeger? Temos que garantir que ele esteja bem...!
+23763|Não faço ideia! Deve estar no estômago de um Titã!
+23764|NÃÃÃO!
+23765|Droga, não conseguimos salvá-lo...!
+23766|A Estacionária está lutando contra os Titãs! Não dá para ignorar... Temos que ajudar!
+23767|Eu não teria sobrevivido sem você...!
+23768|Estamos procurando Eren Jaeger...! Sabe onde ele pode estar?
+23769|Não sei... Mas vi alguém da Exploração ao sul.
+23770|Se é da Exploração, pode ter estado com o Eren na linha de frente... Vamos!
+23771|Também estou preocupado com o Eren... mas e a Mikasa?
+23772|A Exploração encontrou o inimigo...! Vamos dar cobertura!
+23773|Você nos salvou... Obrigado!
+23774|Você viu o Eren? Precisamos achá-lo o quanto antes para protegê-lo!
+23775|O Eren? Acho que tenho uma ideia de onde ele está... Venham, vamos!
+23776|O que diabos está acontecendo? Os Titãs correram na direção do Reiner!
+23777|Não sei... Mas, se vamos recuar, a hora é esta!
+23778|Vamos precisar de cavalos para recuar... Vou prepará-los. Enquanto isso, protejam o Jaeger!
+23779|(Não podemos deixar que levem o Eren de volta. Hora de acabar com isto de vez...!)
+23780|Isto é uma piada...?! Está chovendo Titã por todo lado!
+23781|Não quero morrer...! Temos que derrotá-los!
+23782|Por mais que a gente mate, sempre há mais...! É só questão de tempo até nos dominarem...!
+23783|Já chega, Reiner...! Seu grandessíssimo merda!
+23784|Ymir, quando estou com você, não importa aonde a gente vá nem quanto tudo piore, não tenho medo!
+23785|Não cheguem perto de mim, seus idiotas!! Droga, eu mato vocês!!
+23786|Eu DISSE para ficarem longe de mim, seus desgraçados! Vou fazer vocês em pedaços!
+23787|Meu gás e minhas lâminas estão acabando...! Preciso de proteção para montar esta base!
+23788|Agora podemos reabastecer...! Valeu!
+23789|Não dá para reabastecer, não assim! O que fazemos...?!
+23790|Não me restam muitas lâminas nem gás...! Vou criar uma base, então me dê cobertura!
+23791|Obrigado pela ajuda! Agora podemos reabastecer!
+23792|Ainda mais companheiros estão morrendo...! Temos que acabar com isto com as lâminas e o gás que restam!
+23793|O Eren e a Mikasa não têm condições de lutar...! Não podemos deixar que se afastem demais!
+23794|Os cavalos ainda não estão prontos...! Temos que aguentar mais um pouco...!
+23795|Droga, os cavalos ainda não estão prontos! Não aguento muito mais...!
+23796|Droga... O Reiner vem direto para mim!
+23797|Não! Fizemos tudo para proteger o Eren dos outros Titãs...!
+23798|(Eles não estavam tentando proteger o Eren?! O que fazem aqui?!)
+23799|Os cavalos logo vão estar prontos. Aguente só mais um pouco...!
+23800|O que diabos pensa que está fazendo, Reiner? Me responde!
+23801|Não adianta, Jean! Só nos resta... derrubá-lo!
+23802|(Eu achava que você era bom, [0:HERO_FRND], mas não tanto...)
+23803|(...Você pode dar mais trabalho do que eu esperava.)
+23804|Como posso parar o Reiner? O que tenho que sacrificar para mudar a situação...?!
+23805|(Você é persistente, [0:HERO_FRND]! Agora chega disso e desiste logo!)
+23806|Dividimos suor, sangue e lágrimas por três anos! Como se atreve a nos encarar com essa cara de indiferença...
+23807|(Sou um guerreiro... Cumpro meus objetivos, não importa o que tenha que fazer...!)
+23808|É aqui... que eu...? Droga, não!
+23809|Eren! Não, não pode ser...
+23810|Os cavalos estão prontos! Peguem o Eren e saiam daqui!
+23811|AAGGGGHHHHH!
+23812|Ugh... Droga... não!
+23813|Isto é como um... pesadelo... Haha...
+23814|Mais Titãs...?! Como se já não estivesse ruim o bastante...!
+23815|Temos que abatê-los antes que algo ruim aconteça...!
+23816|Obrigado por derrotá-los! Agora talvez a gente tenha uma chance...!
+23817|Protejam nossa última linha de defesa com a vida! Se os Titãs passarem daqui, toda a esperança da humanidade se acaba!
+23818|Deixem o combate com a Estacionária e a Exploração! A Polícia Militar vai se concentrar na defesa da base!
+23819|O destino da humanidade depende deste momento, desta luta! Agora é a hora... de oferecer seus corações!
+23820|As pedras causaram danos graves... Esquadrão de Elite! Quero aquele Titã Bestial morto!
+23821|Não temos soldados suficientes para a linha de defesa... Alguns estão ocupados com Titãs e não podem se juntar a nós.
+23822|Não podemos perder... Não podemos deixar que passem pela Muralha Sina...
+23823|Ugh, Titãs idiotas...! Estão chegando cada vez mais perto!
+23824|O Titã Bestial... É ainda mais poderoso do que eu imaginava. Não podemos perder tempo com outros Titãs agora.
+23825|Os Titãs estão bloqueando o caminho! Não dá para avançar mais...
+23826|O que fazemos? Temos que achar um jeito de passar...!
+23827|Muito obrigado! Agora podemos ir para a linha de defesa!
+23828|Estou indo! Vamos vencer esta batalha e voltar vivos para casa, eu sei!
+23829|Ele vai parar de jogar pedras se o matarmos! Temos que derrotá-lo de algum jeito!
+23830|Entendido, líder! Escute aqui, Titã Bestial! Pelo bem da humanidade, temos que te derrubar...!
+23831|Cuidado, líder! Ele é tão esperto quanto um humano!
+23832|Merda, escapou! Mas pelo menos não vai jogar mais pedras!
+23833|Líder Rico! ...Droga, ainda não acabou! Temos que derrotar aquela coisa para que pare de jogar pedras!
+23834|Droga, escapou... Mas pelo menos não precisamos mais nos preocupar com as pedras!
+23835|Um sinal de fumaça... e vem de uma área crucial para ampliar nossa linha de defesa!
+23836|Droga, os Titãs estão no caminho! Não dá para criar uma base assim! Me ajudem!
+23837|Se criarmos mais bases de defesa, podemos reforçar nossa linha.
+23838|A base está funcionando!
+23839|Agora também vamos participar!
+23840|Nossa linha de defesa ainda não caiu. Temos que garantir que resista!
+23841|Continuem mantendo a linha de defesa!
+23842|Nosso desempenho hoje mostra que a humanidade é superior!
+23843|...Acho que ainda não acabou. O que será que aquele Titã Bestial quer?
+23844|O Titã Colossal está dentro das Muralhas! Destruíram o portão interno da Muralha Sina!
+23845|Ele quer destruir a Muralha por dentro! Temos que derrotar o Titã Colossal e manter a linha de defesa ao mesmo tempo!
+23846|Se ele romper a parte de fora, é o fim da humanidade. Temos que derrotá-lo antes que chegue à Muralha!
+23847|Aquele sinal de fumaça é do esquadrão que está montando uma base? Sem ela, vai ser difícil ampliar a linha de defesa!
+23848|Droga... Não vou perder para um Titã idiota!
+23849|Não tenho como vencer esta coisa... Alguém ajuda!
+23850|Obrigado pela ajuda! Agora ainda temos uma chance!
+23851|Acho que vou estar mais seguro com vocês... Deixem-me lutar ao seu lado.
+23852|Ergh, me feri... Por favor, use isto no meu lugar para montar uma base!
+23853|Obrigado. Ampliamos nossa linha de defesa graças a você.
+23854|Demoramos demais para criar a base... Não conseguimos ampliar a linha de defesa...
+23855|Eu também vou! Vou matar cada um deles!
+23856|Desse jeito, a coisa não vai bem... Quero que lute comigo, [0:HERO_FRND].
+23857|Ugh... Aquele brutamontes desajeitado é irritante mesmo...
+23858|Bertholdt... Vou te matar nem que seja a última coisa que eu faça!
+23859|Não tenho mais dúvidas... Desta vez, vou te matar.
+23860|Bertholdt... Desculpa, mas não posso deixar você fazer isso!
+23861|Droga, seu Titã desengonçado! Vou te matar aqui e agora!
+23862|Como se atreve a nos apunhalar pelas costas, Bertholdt...! Pode vir, eu te desafio! Você não vai me vencer de jeito nenhum!
+23863|Ainda não acredito que você fez isso! Mesmo assim...
+23864|Tantos companheiros morreram por sua causa... Hora da vingança!
+23865|Este monstro... Derrubem-no!
+23866|Não me subestime só porque sou da Polícia Militar. Não vou cair fácil!
+23867|Há tantas coisas que quero perguntar... Seja bonzinho e se acalme, Bertholdt.
+23868|Finalmente é hora de acertar as contas com você, de uma vez por todas...
+23869|Ngh... A Exploração tem que lutar contra esta coisa também...?!
+23870|O quê?! É o Titã Colossal?! Como vamos vencer aquela coisa?!
+23871|Não deixem o Titã Colossal escapar!
+23872|Então ele só atacava a Muralha para ganhar tempo para resgatar a Titã Fêmea... Não o deixem escapar!
+23873|Que ótimo, a hora perfeita para o meu DMT pifar...
+23874|O Titã Blindado fugiu! Deixem a defesa e vão atrás daquela coisa!
+23875|O Titã Colossal está sem forças... mas o portão externo não está seguro enquanto o Titã Blindado viver.
+23876|Atrás do Titã Blindado! Não podemos deixá-lo escapar.
+23877|Vai com calma, Eren. A gente cuida do Reiner!
+23878|Que bom que você se recuperou, Eren. Mas não temos tempo para descansar...
+23879|Aí está você, Titã Bestial... Agora vou te matar!
+23880|Eu cuido do Titã Bestial. Ele vai cair.
+23881|Droga, escapou...! Mas pelo menos não precisamos mais nos preocupar com pedras voando em nós.
+23882|Ei... Aonde você vai?! Droga!
+23883|Preciso matá-lo... mas não consigo... me mexer...
+23884|Droga... Não é hora de o meu DMT parar de funcionar...
+23885|Chega de hesitar... Desta vez vou matar o Titã Blindado.
+23886|Temos que lutar! Não podemos deixá-lo escapar!
+23887|Droga...! Não vou deixar você fugir, Reiner!
+23888|Sinceramente, eu mesmo ainda não acredito... Mas não temos escolha!
+23889|Temos que fazer isto... Você não vai a lugar nenhum, Reiner!
+23890|Você pode ser humano... Mas é inimigo da humanidade.
+23891|Você é um monstro que fingia ser humano! E agora chegou a sua hora de morrer...!
+23892|Não vou deixar você se safar, Titã Blindado...! Você não sai vivo daqui!
+23893|Pelo futuro da humanidade... Não podemos deixar você escapar.
+23894|Seu corpo parece bem duro... Mas mesmo assim vou abri-lo e te arrancar daí.
+23895|Aquele é o Titã Blindado... Será que dá mesmo para vencê-lo?
+23896|Não tem jeito! Como vamos derrotar aquela coisa?!
+23897|Certo, paramos o Titã Blindado... Bom trabalho, pessoal.
+23898|Então o Titã Bestial também recuou...? Não precisamos persegui-lo. A missão acabou.
+23899|Nossa base está sofrendo danos! Derrubem logo esses Titãs!
+23900|A base de defesa sofreu danos graves... Derrotem logo esses Titãs e façam de tudo para manter a linha de defesa!
+23901|Vão romper nossa linha de defesa... Protejam-na com a vida!
+23902|Romperam nossa linha de defesa...! Acho que a humanidade só vai até aqui...
+23903|O Titã Colossal está chegando perto da Muralha! Parem-no antes que a arrebente!
+23904|Ele vai romper a Muralha. Todos, derrubem o Titã Colossal o mais rápido possível!
+23905|Agora o Titã Blindado vai fugir. Não podemos deixá-lo escapar!
+23906|Rápido! Se o Titã Blindado escapar, a humanidade estará em grave perigo!
+23907|Aquele sinal de fumaça... Deve ter aparecido um Titã poderoso. Prefiro não enfrentar outros Titãs ao mesmo tempo.
+23908|Está atrapalhando a missão! Abatam-no, rápido!
+23909|Terminamos aqui... Rápido! Não deixem o Titã Blindado escapar!
+23910|Droga... Titãs idiotas... Estou um lixo...
+23911|Meus ferimentos são graves demais...
+23912|Ergh... Não temos escolha a não ser recuar. Que merda.
+23913|Nada mau... Mas ainda precisamos recuar...
+23914|Nossa missão não pode continuar! Estou fora!
+23915|Só consigo ir até aqui. Eu sabia que não era forte o bastante...
+23916|Você não vai escapar! Vamos te pegar, bem aqui, agora mesmo!
+23917|Tantos companheiros morreram por causa daquela coisa...
+23918|Agora! Ataquem juntos!
+23919|É agora! Coordenem os ataques!
+23920|Você está com o equipamento que te dei antes, né? Pode usá-lo para capturar o Titã!
+23921|Concentrem os ataques no Titã! Usem o equipamento para capturá-lo!
+23922|Tudo bem falhar! Temos muito mais equipamento para vocês usarem!
+23923|Antes de capturar um Titã grande, é preciso deixá-lo mais lento!
+23924|Cortando as duas pernas, o Titã perde o equilíbrio e cai!
+23925|Depois de derrubar o Titã, dispare por cima da cabeça dele!
+23926|Use seu bom senso e capture-o com o máximo cuidado!
+23927|Titãs grandes precisam ser enfraquecidos antes da captura!
+23928|Certo! Agora é só usar o equipamento para capturá-lo!
+23929|Mire nas pernas, mas cuidado para não matá-lo sem querer!
+23930|Muito bem, comandante!
+23931|Não precisa exagerar. Infelizmente, este você vai ter que deixar com a comandante.
+23932|Agora não dá para capturá-lo nem com o equipamento! Primeiro é preciso cortar as pernas e derrubá-lo!
+23933|Não há dúvida: aquela coisa é inimiga da humanidade, e não podemos deixá-la escapar!
+23934|Parece que esta missão vai ser bem difícil, mas a gente consegue, né?
+23935|Vamos acabar com esses Titãs e fazer desta missão um sucesso! Certo, [0:HERO_FRND]?
+23936|Isso, conseguimos! Missão cumprida!
+23937|Preciso dizer: não teria ido tão bem se eu estivesse sozinho. Essa vitória foi toda graças a você.
+23938|Já trabalhamos juntos há um bom tempo, hein? Acho que formamos uma ótima equipe!
+23939|Espero que o Eren esteja bem... E o Armin...
+23940|Certo, olha. Vamos nos concentrar nas ameaças imediatas. Se você ajudar também, acabamos mais rápido.
+23941|Obrigada, [0:HERO_FRND]. Foi bem mais fácil com a sua ajuda.
+23942|Não consigo deixar de me preocupar com o Eren e o Armin. Sei que eles se viram, mas... Vamos voltar, tá?
+23943|Devo conseguir usar a experiência desta missão para tornar meus treinos mais eficazes.
+23944|Queria observar bem o seu jeito de lutar. Espero que me deixe assistir.
+23945|Se você concordar, com certeza vou melhorar o treino em que estou trabalhando. Afinal, você luta muito bem.
+23946|Obrigado por aceitar ajudar, [0:HERO_FRND]! Uau, abriu mesmo os meus olhos!
+23947|Como eu pensava, o combate real é bem diferente das simulações do treino. Acho que vou fazer umas mudanças quando voltar.
+23948|Vamos pôr todo aquele treino especial em prática, hein? Hora de virarmos soldados de verdade!
+23949|...Ei, a propósito, você conversa muito com a Christa?
+23950|Tenho quase certeza de que ela gosta... Quer saber? Devíamos nos concentrar na missão agora.
+23951|Certo, inimigo neutralizado! Agora penso com total clareza lá fora.
+23952|Graças a você, me sinto um soldado completo agora, [0:HERO_FRND].
+23953|Não é a primeira vez que me dizem isso. Que tenho habilidade, mas preciso de mais garra.
+23954|Acho que, para ganhar confiança, eu... Bom, tenho que achar um jeito de fortalecer minha vontade.
+23955|Não vou desistir disto. Você fica por perto e me ajuda a conseguir?
+23956|Isso! Foi um desempenho bem convincente, hein? Finalmente sinto que posso ser útil ao Reiner e aos outros.
+23957|Não teria conseguido sem você, tenho certeza. Obrigado, [0:HERO_FRND]. Agradeço muito.
+23958|Vi como os Titãs devoram os humanos. Por um tempo, quis muito fugir de tudo isto. Nunca mais enfrentar um Titã.
+23959|Mas, bom, foi isto que escolhi fazer. E, se é para lutar, é melhor dar tudo de si.
+23960|Sem falar que o Marco riria de mim lá do além se eu não fizesse nada para melhorar.
+23961|Fiz bem em pedir sua ajuda. Nada substitui o combate de verdade, isso é certo.
+23962|Agora sou soldado o bastante para pelo menos não decepcionar ninguém. Os amigos mortos podem descansar em paz.
+23963|E, com essa nova habilidade, talvez... eu até consiga continuar vivo na Exploração!
+23964|Certo, é a oportunidade perfeita para pôr em prática todo aquele treino extra! Podem vir, Titãs! Estou pronto!
+23965|Nunca fui bom nas aulas, mas, depois de todo aquele treino especial, com certeza estou mais esperto do que nunca! Só observe!
+23966|Isso! Derrubamos todos! Estou muito melhor em combate do que antes ou não?
+23967|Valeu, [0:HERO_FRND], você me ajudou mesmo. Foi você que me trouxe até aqui, sabia?
+23968|E agora luto bem o bastante para que o que eu disse àquela garota basicamente valha.
+23969|Então, hã, me conta... Qual é... sua comida... favorita? 
+23970|Eu gosto de comer de tudo. Mas acho que tenho que dizer que mandioca com carn'... Quer dizer... Ahem! Batata e carne são minhas favoritas.
+23971|...Mas acho que não é hora de falar de comida. Melhor se concentrar na missão, né?
+23972|Conseguimos! Mas não sei por que inventei de tentar usar meu sotaque de verdade no meio da missão! Que besteira!
+23973|Mesmo assim, obrigada por toda a ajuda. Ainda acho que você se move igualzinho a um caçador. Acho demais!
+23974|Estou tão feliz que veio comigo. Vamos achar aquela planta para ajudar o pai daquela menininha!
+23975|...Só não corra riscos demais, tá? Não podemos perder a vida para salvar outra.
+23976|Missão cumprida! E olha! Achei a planta de que precisamos!
+23977|Muito obrigada por aceitar fazer isto comigo. Nunca teria dado tão certo sem você.
+23978|Com certeza isto vai fazer toda a diferença! Vamos voltar agora mesmo!
+23979|Mas que sac... Hmph, pelo menos com você por perto devemos acabar rápido. Certo?
+23980|Não quero ficar muito tempo longe da Christa. Se bem que... eu não me importaria de me ferir se fosse ela a cuidar do machucado.
+23981|Enfim, se vou ter que fazer minha parte aqui, é bom você fazer a sua em dobro, tá?
+23982|Ai, esse maldito arranhão no dedo... Vou ter que pedir para a Christa cuidar de mim.
+23983|Não estou dizendo que sua dívida acabou, mas você ajudou a facilitar as coisas. Valeu.
+23984|Esta situação é maluca demais para chamar de treino! Mas é tarde para desistir! ...Ei, você! Está tremendo aí?!
+23985|Tsc, choramingue se quiser, mas é bom não decepcionar o comandante Erwin. Ele espera muito de você.
+23986|Volte vivo e sem marca de dente de Titã, entendeu, [0:HERO_FRND]? No mínimo!
+23987|Estou impressionado. Você ainda está bem verde, mas foram belos movimentos lá fora.
+23988|Talvez o Erwin tivesse razão quando me mandou treinar você.
+23989|Se esta missão der certo, será uma enorme vitória para a minha pesquisa. Não podemos falhar!
+23990|Ah, mas não quero dizer que você deva correr riscos demais, tá? Não quero o Levi brigando comigo de novo por causa disso!
+23991|É só isso? Os Titãs já se foram todos?
+23992|A missão foi um sucesso, [0:HERO_FRND]! Haha, minha ajuda de confiança não falhou!
+23993|Agora tenho todos os materiais de que preciso! Vamos voltar logo e provar enfim a minha hipótese! 
+23994|Fora das Muralhas, você está sempre a segundos de um perigo mortal. Não posso garantir que volte vivo.
+23995|Mas temos veteranos teimosos e duros na queda na tropa. Vamos torcer para vocês, novatos, manterem a tradição!
+23996|Tenho muita fé em você. Não quero perder um talento tão raro.
+23997|Continue com o bom trabalho e ganhe o máximo de experiência que puder, [0:HERO_FRND]. Quero que aprenda o que precisa para se manter vivo.
+23998|Se todos os novatos melhorarem como você, a Exploração terá um futuro brilhante!
+23999|(Snif, snif) Sinto cheiro de Titã.
+24000|Certo, vou logo atrás para te dar cobertura, então você comanda. Talvez assim a gente desperte essa sua habilidade especial.
+24001|(Snif, snif) Certo, os Titãs se foram. Você está bem, né, [0:HERO_FRND]?
+24002|Parece que continuamos sem saber nada do seu talento oculto. Mas não desanime.
+24003|Você lutou bem. E vamos achar um jeito de despertar sua habilidade secreta. Da próxima vez, tentamos de outra forma.
+24004|Esta missão pode ser dura para um novato, [0:HERO_FRND]. Mas vamos estar por perto para dar apoio, tá?
+24005|É, se conseguir não me atrapalhar, você também vai ter ao seu lado o Explorador com mais abates.
+24006|Ah, é? Me lembra, quem é que vivia atrapalhando os outros quando era novato, hein?
+24007|Tá, tá, chega de falar dos velhos tempos! Só... vai com tudo, [0:HERO_FRND]!
+24008|Os Titãs estão se aproximando. Vamos fazer uma varredura na área, por segurança. Vocês podem voltar para a base.
+24009|Tá, certo. Fiquem atentos. Lá fora não é nenhum piquenique, né?
+24010|Mais um dia, mais uma missão. E mais uma vez em que eu roubei a cena, né?
+24011|Não sei que cena você viu, mas a estrela hoje foi [0:HERO_FRND], sem dúvida.

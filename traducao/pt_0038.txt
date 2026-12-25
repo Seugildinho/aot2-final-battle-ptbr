@@ -1,0 +1,380 @@
+16881|O quê? Dá um tempo. Sério? Você estava se segurando no treinamento ou algo assim?
+16882|Enfim, passamos por tudo aquilo, então já devemos estar prontos para derrubar uns Titãs!
+16883|(Snif, snif, snif...)
+16884|Ah, [0:HERO_FRND], achei que fosse você. Seu cheiro estava no ar.
+16885|Quando terminarmos, descansamos...
+16886|(Snif, snif, snif...) O cheiro está no ar.
+16887|Está dizendo que eu cheiro mal...?
+16888|De Titãs, você diz?
+16889|Vai acontecer alguma coisa?
+16890|Não é você...
+16891|Não farejo só Titãs.
+16892|Nem eu consigo farejar tanto assim.
+16893|Eu só... estava registrando as pessoas daqui.
+16894|(Snif, snif, snif...) Hah.
+16895|Qual é a graça?
+16896|Está sentindo um cheiro estranho?
+16897|Não é a primeira vez que nos vemos...
+16898|Qual será, não é...
+16899|Talvez sim. Talvez não.
+16900|É verdade...
+16901|Não dê importância.
+16902|(Snif, snif, snif... Cof...)
+16903|Sentiu algo estranho?
+16904|Sentiu algum cheiro forte?
+16905|Farejou demais?
+16906|Não...
+16907|Só acontece de vez em quando.
+16908|Conheço o Erwin há muito tempo.
+16909|Quanto tempo?
+16910|Que tipo de homem ele é?
+16911|Que cheiro ele tem?
+16912|Muito tempo mesmo...
+16913|Ele é exatamente como você vê.
+16914|Descubra por conta própria, se quiser.
+16915|Conheço o Erwin há muito tempo, mas ainda não o entendo.
+16916|[0:HERO_FRND], você acha que tem chance contra os Titãs?
+16917|Acho!
+16918|Não vou ser derrotado!
+16919|Entendo...
+16920|Sim, sim, nem eu.
+16921|Nunca se sabe se vamos vencer, mas, enquanto continuarmos lutando, não perdemos.
+16922|O capitão Levi acredita em nós, e é isso que nos motiva a segui-lo.
+16923|Quando voltarmos, talvez eu vá para casa, para variar. Meu pai deve estar morrendo de preocupação.
+16924|Estamos confiando no Eren, então queria que ele confiasse em nós também.
+16925|Pensei em escrever para o meu pai, mas não sei o que contar...
+16926|Escreva sobre o capitão Levi.
+16927|Escreva sobre o Oruo.
+16928|Escreva sobre o Esquadrão Levi.
+16929|Ah ha ha, na verdade, foi exatamente o que fiz da última vez. Talvez desta vez eu escreva sobre o esquadrão.
+16930|Espera, sério? Sobre o Oruo? Hum... Talvez eu só escreva sobre o esquadrão desta vez.
+16931|Que ótima ideia! Eu queria mesmo contar a ele sobre todo mundo daqui.
+16932|Certo, está decidido. Assim que voltarmos desta missão, vou escrever para casa.
+16933|Gah... Será que o Eld não podia esquecer que aquilo aconteceu?
+16934|Aquilo o quê?
+16935|Sua primeira missão?
+16936|Ah, AQUILO, você diz...
+16937|Hã? Ah! Não, hã, não é nada! Só estou falando sozinha! Heh...
+16938|Segura essa língua, [0:HERO_FRND]. Mais uma palavra e você vai ver!
+16939|Gaah! Chega, [0:HERO_FRND]! Só quero apagar isso da minha cabeça!
+16940|[0:HERO_FRND], se o Eld te contar alguma coisa, deixe entrar por um ouvido e sair pelo outro!
+16941|O Oruo anda tão estranho ultimamente. Desde que o Eren entrou para o Esquadrão Levi.
+16942|Se ele está tentando imitar o capitão, queria muito que parasse.
+16943|Para quem reclama tanto dele, vocês até que se dão bem.
+16944|Mas ele é um bom soldado.
+16945|O que será que o capitão acha?
+16946|É, apesar de tudo, ainda confio nele. Fomos da mesma turma e passamos por muita coisa juntos.
+16947|É mesmo. E já derrubou incontáveis Titãs. Mesmo assim, queria que parasse de imitar o capitão.
+16948|Quem sabe... Mas pode apostar que não está feliz.
+16949|Enfim, [0:HERO_FRND], é melhor seguir o exemplo do capitão ou de outros soldados do que o do Oruo.
+16950|Como será que o capitão era antes de entrarmos para a Exploração? Queria tê-lo conhecido naquela época.
+16951|Dizem que ele era um bandido bem conhecido...
+16952|Você devia perguntar a ele.
+16953|Você devia perguntar ao comandante.
+16954|É, também ouvi umas coisas. Mas um dia queria saber a história toda.
+16955|Assim... na lata? Não, mas ainda quero saber!
+16956|Ao comandante?! De jeito nenhum. Aí já é demais!
+16957|Mas, se ouvir alguma coisa, me conta, tá?
+16958|[0:HERO_FRND], você e o capitão já lutaram juntos algumas vezes, né? O que achou dele?
+16959|Ele é muito forte.
+16960|Ele é demais.
+16961|Ele é bem mais normal do que eu esperava.
+16962|Né! Eu podia passar anos treinando e nunca chegaria ao nível dele.
+16963|Né! Também sempre acho isso. Ah, quer dizer, não só eu, claro. O Oruo e o Gunther também, com certeza.
+16964|Ha ha, é, talvez. Mas ele ainda é fora de série. Dá para perceber lutando ao lado dele.
+16965|E ele me escolheu. É por isso que estou pronta para arriscar a vida lutando por ele.
+16966|Ei, novato, não vá ficar se achando.
+16967|[0:HERO_FRND], é em você que a Hange está de olho, né. Só, hã, não morra lá fora.
+16968|Você tem um longo caminho até chegar ao meu nível. Pelo menos mais uns 10 anos, eu diria.
+16969|Gah, mordi a língua... Está olhando o quê, [0:HERO_FRND]?
+16970|Não devia falar em cima do cavalo.
+16971|Não vá arrancar a língua, hein.
+16972|Acho que vou tomar mais cuidado.
+16973|O qu... Cala a boca, novato! O quê, vai me dizer que nunca mordeu a língua?
+16974|Não me venha com essa, moleque! Como se eu fosse morrer assim!
+16975|Está de brincadeira comigo, moleque? Isto não é nada. Quando você for como eu, nem vai ligar.
+16976|Ei, [0:HERO_FRND]... Nunca fale daquela primeira missão. MUITO MENOS com o Eld ou o Gunther.
+16977|Por que não?
+16978|Ah, você diz aquilo...
+16979|Pergunta isso de novo e eu te dou um soco!
+16980|Nada mal essa resposta, novato.
+16981|Maldito Eld...
+16982|Me diga, [0:HERO_FRND]: sabe o que diferencia um bom soldado dos outros?
+16983|O número de Titãs que ele derruba?
+16984|A inteligência?
+16985|A liderança?
+16986|É, exatamente. Você é inteligente para um novato. Vai longe, garoto.
+16987|Bom, é, isso também importa. Mas o mais importante é quantos Titãs você derruba, né?
+16988|É, para os chefões, isso importa, mas, para nós, soldados, o mais importante é quantos Titãs derrotamos, né?
+16989|Só que, quando você chegar ao meu nível, eu já vou estar bem além. Heh.
+16990|Ei, [0:HERO_FRND], tem algo a me dizer? Com certeza foi a Petra que te mandou falar alguma coisa.
+16991|Você admira o capitão?
+16992|Não gosta da Hange?
+16993|O que há entre você e a Petra?
+16994|O capitão Levi está acima dos outros. Quem não quer ser como ele?
+16995|Não, não é isso... É só que ela é meio perigosa. Tome cuidado perto dela.
+16996|Como assim? Fomos da mesma turma. Por quê? Ela anda falando mal de mim de novo?
+16997|Hmph... Então é disso que ela fala com vocês, novatos...
+16998|O que você quer, [0:HERO_FRND]? Tem algum problema com o jeito como eu falo?
+16999|Por que você age assim?
+17000|Está imitando o capitão Levi?
+17001|É que eu te acho demais!
+17002|Hmph, quem se importa?
+17003|O que está querendo? Chegar aqui falando igualzinho à Petra...
+17004|Ah, você acha? Pois fique sabendo, garoto: não dá para ser tão bom quanto eu só fingindo.
+17005|[0:HERO_FRND], dando duro como sempre, pelo visto.
+17006|Não se empolgue demais, [0:HERO_FRND].
+17007|Você nunca descansa, né, [0:HERO_FRND]?
+17008|Sei que não tivemos muito tempo para descansar, mas como você está?
+17009|Por enquanto, estou bem.
+17010|Estou só o pó...
+17011|Não há tempo para reclamar!
+17012|É? Bom ouvir isso.
+17013|Sei como é... Só trate de descansar entre as missões.
+17014|Tudo bem, essa serve. Só não vá desmaiar quando a coisa apertar.
+17015|Um bom soldado sabe se manter em plena forma. É importante não exagerar.
+17016|Ei, [0:HERO_FRND], já está se acostumando à Exploração?
+17017|Acho que sim!
+17018|Nem um pouco...
+17019|É? Então tome cuidado. Quem se acostuma fica desleixado. Fique alerta, ouviu?
+17020|É? Bom, nunca é ruim sentir um pouco de pressão. Contamos com você nessas missões.
+17021|Se precisar de alguma coisa, estou à disposição.
+17022|Todos do Esquadrão de Operações Especiais são escolhidos a dedo pelo capitão, mas você sabe por que ele nos escolhe?
+17023|Pelo número de Titãs derrubados?
+17024|Pela habilidade em combate?
+17025|Pela organização?
+17026|Quem vai para o campo de batalha acumula abates. Não foi por isso que nos escolheram.
+17027|Nossa capacidade de cumprir as missões é importante, claro, mas não foi por isso.
+17028|Na mosca. Somos a melhor equipe de limpeza que a Exploração já... Não! Claro que não.
+17029|Ele nos escolheu pela persistência. Encaramos a morte de frente e aprendemos a voltar vivos.
+17030|Ei, [0:HERO_FRND]. O Oruo está te dando trabalho?
+17031|A gente se dá bem.
+17032|O Oruo é gente boa.
+17033|Ele me trata como um pirralho.
+17034|Ah, vocês ficaram amigos? Acho que não precisava ter me preocupado.
+17035|É, não parece, mas ele é mesmo um cara bom que se importa com os amigos.
+17036|Isso deve ser parte da imitação que ele faz do capitão. Espero que você o perdoe.
+17037|Apesar do que parece, ele é um bom soldado. Fique de olho nele, e pode aprender uma coisa ou outra.
+17038|Bom, é hora de voltar ao alojamento e fazer faxina.
+17039|Mania de limpeza, hein?
+17040|Talvez fosse melhor descansar.
+17041|Precisa de ajuda?
+17042|Não exatamente. Mas nunca se sabe quando o capitão vai aparecer para uma inspeção.
+17043|Não há tempo para isso. Nunca se sabe quando o capitão vai aparecer para uma inspeção.
+17044|Tem certeza de que o seu quarto está em ordem? Nunca se sabe quando o capitão vai aparecer para uma inspeção.
+17045|Além disso, manter tudo em ordem nunca faz mal. Você também devia fazer uma faxina.
+17046|[0:HERO_FRND], verifique se seu equipamento está funcionando bem.
+17047|Boa sorte na próxima missão também, [0:HERO_FRND].
+17048|Devíamos reunir todo mundo e ver como andam as coisas.
+17049|Eu comando este esquadrão quando o capitão Levi não está. Lembre-se disso.
+17050|Não é o Gunther que comanda?
+17051|Então você é o segundo no comando?
+17052|Gostei da resposta. Quando o capitão está por perto, responda a ele.
+17053|Ah, vá, você acha mesmo que o Gunther seria uma escolha melhor? Sei que ele é gente boa e tal, mas...
+17054|Não é questão de estar no topo, é só responsabilidade. Mas, é, estou acima do Oruo e da Petra, sabia?
+17055|Você deve trabalhar com nosso esquadrão de vez em quando. Contaremos com você.
+17056|Parece que o capitão Levi te tem em alta conta.
+17057|Ah, duvido.
+17058|Espero estar à altura.
+17059|Mais do que a Mikasa, você acha?
+17060|Não tinha notado? É bom provar que ele tem razão.
+17061|É assim que se fala. Só não vá fazer imprudências.
+17062|Mikasa? Ah, aquela novata que todos dizem ser especial, né. Não sei muito sobre ela.
+17063|Você tem o que é preciso para ir longe, então boa sorte lá fora, [0:HERO_FRND].
+17064|Fique de olho no Eren, [0:HERO_FRND]. Nem sempre podemos estar lá para vigiá-lo.
+17065|Não consigo pará-lo se ele perder o controle.
+17066|Vou ficar por perto.
+17067|Vou ficar de olho nele de longe.
+17068|Nem espero que consiga. Só nos avise na hora se acontecer alguma coisa.
+17069|Agradeço. O Eren deve ficar mais à vontade com os colegas por perto também.
+17070|Não precisa ficar tão longe. Vocês dois se dão bem, né?
+17071|A Exploração foi encarregada de vigiar e proteger o Eren. Contamos com você.
+17072|[0:HERO_FRND], quem você acha que é o melhor do Esquadrão de Operações Especiais?
+17073|Você ou o Gunther.
+17074|O Oruo.
+17075|A Petra.
+17076|Ah, vá, não consegue escolher um de nós? Bom, acho que estamos praticamente no mesmo nível.
+17077|Ele pode ter mais abates, mas ser soldado não é só isso, né?
+17078|Boa escolha. Ela tem mais assistências que qualquer um. Aposto que não há parceira melhor em batalha do que ela.
+17079|Bom, aqui não se trata de indivíduos mesmo. O mais importante é se o esquadrão consegue trabalhar junto e cumprir a missão.
+17080|Você e o Eren são os únicos novatos que conheço de verdade. Tem mais alguém interessante na turma?
+17081|Talvez a Sasha...
+17082|Talvez o Conny...
+17083|Talvez o Daz...
+17084|(Você fala da Sasha...)
+17085|Ela estava comendo uma batata na cerimônia de entrada? Uau, ela parece fora de série.
+17086|(Você fala do Conny...)
+17087|Um autoproclamado gênio que claramente é um tapado, hein. Parece gente boa.
+17088|(Você fala do Daz...)
+17089|Espera, ele entrou para a Estacionária? Eu queria saber de alguém da Exploração.
+17090|Você devia me apresentar, se tivermos a chance. Somos da mesma tropa, então é bom nos conhecermos.
+17091|Nossa comandante sempre exagera. Não dá para deixá-la sozinha nem por um minuto.
+17092|Ela até dá nome aos Titãs que capturamos. Loucura, né...?
+17093|Todos nós da Exploração precisamos estar preparados para as missões.
+17094|A situação em Ragako nos deixou abalados, mas nem imagino o quanto é pior para o Springer.
+17095|Dá pena só de olhar para ele.
+17096|Ragako...?
+17097|Ele age como se estivesse tudo bem...
+17098|Você também, hein... Mas parece que ele tenta disfarçar para que ninguém perceba.
+17099|Você não esqueceu mesmo, esqueceu...? Foi até lá quando surgiram os Titãs dentro da Muralha Rose, né?
+17100|Ele é assim mesmo. Mas com certeza, no fundo, ficou muito abalado.
+17101|Só quero que os colegas cuidem dele. Há coisas que vocês podem fazer por ele e que eu, como oficial, não posso.
+17102|Você já está na Exploração há um tempo, então me diga: o que acha da comandante Hange?
+17103|Ela perdeu de vista nosso objetivo.
+17104|Ela é imprudente demais.
+17105|Ela pega todo mundo de surpresa.
+17106|Não é bem assim. Conhecer os hábitos e os pontos fracos dos Titãs é parte importante de salvar a humanidade.
+17107|Exatamente o que eu acho! Quando o Eren transformou só o braço, ela correu direto para lá, mesmo com aquilo ainda soltando vapor...
+17108|Nisso concordamos. Aliás, sinto que sobra tudo para mim...
+17109|Queria que ela fosse um pouco mais prudente. Não escuta nem o comandante nem o capitão Levi.
+17110|Poucos dos nossos soldados de cinco anos atrás ainda estão conosco. Isso me deixou entre os mais antigos.
+17111|Você deve ser forte.
+17112|A chance de sobreviver não parece grande.
+17113|Sua experiência impõe respeito.
+17114|E sortudo também. É um dos principais motivos de eu ainda estar vivo.
+17115|É. Assim é a Exploração. É um lugar cruel...
+17116|Ah, não me venha com essa. Nem me vejo desse jeito.
+17117|Vi muitos amigos caírem em batalha... E agora tenho que lutar por todos eles.
+17118|Imagino que trabalhar sob alguém tão notável quanto o capitão Levi também tenha suas dificuldades.
+17119|Você daria conta, Moblit.
+17120|Para mim, é fácil.
+17121|Como é trabalhar com a Hange?
+17122|Não vou fingir que não gostei de ouvir isso. Não que eu me sinta à altura.
+17123|Um pouco de confiança é sempre bom, mas cuidado para não ficar arrogante.
+17124|Ela é tão obcecada com a pesquisa. É difícil acompanhar.
+17125|Mas acho que não existe trabalho fácil na Exploração.
+17126|Mas houve alguém do 104º que me pareceu promissor.
+17127|A Annie?
+17128|O Armin?
+17129|Ela nem está na Exploração, está? Do que você está falando?
+17130|Bom, tê-lo aqui nos dá mesmo esperança de desvendar o mistério dos Titãs, sim.
+17131|É. A cabeça daquele garoto com certeza ainda vai ser útil para nós.
+17132|Com vocês, novatos, aqui, espero que tirem um pouco do peso dos meus ombros...
+17133|[0:HERO_FRND], como vão suas missões?
+17134|Estamos mesmo lutando contra Titãs, hein... Acho que a Estacionária não pode mais fingir que não é com ela.
+17135|Não posso decepcionar o comandante Pyxis...
+17136|A Estacionária é a maior das três tropas. E o Esquadrão de Elite reúne os melhores entre eles.
+17137|Que bom ter vocês.
+17138|Os mais fortes entre os fortes, hein?
+17139|Quero entrar.
+17140|É. Considero o Esquadrão de Elite algo em que toda a humanidade pode confiar.
+17141|Os mais fortes da Estacionária, sim.
+17142|Então o que você faz na Exploração? Não tem um objetivo a alcançar?
+17143|Mesmo assim, não temos muita experiência de combate. Na hora do aperto, ainda vamos depender da Exploração.
+17144|[0:HERO_FRND], como o cadete Jaeger tem passado desde então?
+17145|Está fazendo o que pode.
+17146|Parece estar se acostumando a se transformar.
+17147|Talvez esteja um pouco esgotado.
+17148|Parece um grande avanço. Afinal, não podemos deixar que ele perca o controle.
+17149|É mesmo... Sei que ele carrega muito nos ombros, mas está aguentando?
+17150|Ele pode ser a chance de que a humanidade precisa. Espero mesmo que ele consiga.
+17151|[0:HERO_FRND], você e a cadete Ackermann são próximos?
+17152|Mais ou menos, sim.
+17153|Somos do mesmo lugar.
+17154|Então me responda: ela sempre foi assim? Não demonstrou o menor pânico nem com a própria vida em risco.
+17155|Certo. Você também é do Distrito de Shiganshina... Outro sobrevivente daquela tragédia.
+17156|É mesmo? Mas vocês foram da mesma turma, não? Bom, ela parece mesmo difícil de abordar.
+17157|Pelo que vejo, ela é mesmo fora de série. Perdê-la seria devastador para a humanidade.
+17158|[0:HERO_FRND], você conhece o capitão Kitz?
+17159|Somos bem próximos.
+17160|Já fomos apresentados.
+17161|Quem era esse mesmo?
+17162|Espera, sério...? Então você deve ser mesmo especial.
+17163|Entendo. Não sei o que você achou dele, mas o comandante Pyxis tem o capitão em alta conta.
+17164|Nunca encontrou mesmo o capitão? Devia pelo menos tê-lo visto.
+17165|Ele segue o regulamento à risca, sem flexibilidade nenhuma, mas há poucos soldados tão dedicados.
+17166|Nunca se sabe quando os Titãs vão arrebentar as muralhas de novo. Quando isso acontecer, a Estacionária terá que ser o escudo da humanidade.
+17167|Acha que vão romper as Muralhas de novo?
+17168|E a Exploração...?
+17169|E a Polícia Militar...?
+17170|Seria difícil acreditar que nunca mais vai acontecer, né?
+17171|Se estiverem dentro das Muralhas, lutaremos lado a lado. Seria tranquilizador ter Exploradores experientes conosco.
+17172|Não sei se eles ficariam conosco na linha de frente, mas precisamos deles para manter a ordem dentro das muralhas.
+17173|Todos nós, soldados, temos o dever de defender a humanidade, então vamos servir com tudo o que temos.
+17174|Acho que agora somos o esquadrão de "elite". Mas precisamos cuidar para não ceder ao orgulho.
+17175|Estou pronto para oferecer minha vida... Só não quero que seja por nada.
+17176|A Estacionária existe em torno do comandante Pyxis. A defesa do território sul não seria possível sem ele.
+17177|O tipo físico pouco importa na luta contra os Titãs. Afinal, até alguém pequena como eu pode ser considerada "elite".
+17178|Talvez até te dê mais agilidade.
+17179|Esse seu jeito de lutar é maravilhoso.
+17180|O capitão Levi também é bem baixo.
+17181|Isso já deve ter me salvado mais de uma vez. Já gente como o Mitabi se sai melhor usando o peso do corpo.
+17182|Sabe que, dito assim, do nada, parece falta de sinceridade, não sabe?
+17183|Sim, o homem chamado de o mais forte... Mas dizem que a habilidade dele não tem proporção nenhuma com o tamanho.
+17184|Mas, sim, talvez seja melhor dizer que há muitos estilos de combate para diferentes tamanhos e corpos.
+17185|Quando a Estacionária cercou o Jaeger no Distrito de Trost, podia muito bem tê-lo eliminado ali mesmo...
+17186|Mas você o salvou.
+17187|Mas a Mikasa o salvou.
+17188|Mas o Armin o salvou.
+17189|Eu não fiz nada... O Ian pelo menos tentou convencer o capitão Woermann.
+17190|Acho que a exaltação da Ackermann serviu mesmo para ganhar tempo.
+17191|Salvou, com certeza. Aquele garoto tem bons amigos.
+17192|Aí o comandante Pyxis apareceu na última hora e mandou parar os canhões... Pensando bem, o Jaeger tem muita sorte.
+17193|Ainda lembro de cada cadete com quem dividi a mesa na época do treinamento...
+17194|Quantos caíram diante dos Titãs?
+17195|Nunca vou esquecer meus colegas.
+17196|Há quanto tempo foi isso?
+17197|Mais do que alguns. Ainda mais os que entraram para a Exploração.
+17198|Acho que quase ninguém esquece. Afinal, são três anos se ajudando nos momentos difíceis.
+17199|Não sei bem aonde você quer chegar, mas acho que não era para lá que eu queria levar a conversa.
+17200|Todo soldado é colega de alguém, família de alguém, importante para alguém... Não podemos deixá-los morrer como cães lá fora.
+17201|A propósito, há uma comandante de divisão na Exploração que usa óculos, não é?
+17202|Há?
+17203|É, a Hange.
+17204|Uma fanática por pesquisa de Titãs, sim.
+17205|Espera aí. Está me dizendo que não lembra nem da sua própria tropa? Não tem consideração pelos seus companheiros...?
+17206|Sim, ela mesma. Não somos muitos os que usam óculos.
+17207|É mesmo... A Exploração é bem... peculiar.
+17208|Não é fácil lutar de óculos, sabe. Às vezes o sangue espirra bem em cima deles...
+17209|Sendo da Exploração, você deve ter mais experiência com os Titãs inteligentes. Então me diga: qual é a maior diferença entre eles e os Anormais?
+17210|Eles sabem muito bem como matar humanos.
+17211|Eles conseguem sumir em um instante.
+17212|É só olhar para o Eren para entender.
+17213|Certo. Lembro de ouvir que a Titã Fêmea agarrava os cabos do DMT e esmagava os soldados no chão.
+17214|O Titã Colossal que apareceu no Distrito de Trost fez exatamente isso, não foi?
+17215|Só o vi no controle naquele breve momento entre recuperar a consciência e tapar o buraco na muralha...
+17216|Provavelmente teremos que enfrentar Titãs assim de novo. É melhor reunir toda informação que pudermos.
+17217|Nenhum problema hoje, hum...
+17218|A patrulha está atrasada...
+17219|Hum? [0:HERO_FRND], está em alguma missão?
+17220|[0:HERO_FRND], como anda o Erwin?
+17221|Como sempre.
+17222|Parece estar com algo na cabeça.
+17223|Não faço ideia...
+17224|Erwin não é de demonstrar quando está tramando algo ou se sentindo pressionado.
+17225|Claro que está. Ele sempre parece estar tramando alguma.
+17226|Eu devia imaginar... Acho que ninguém à nossa volta consegue decifrá-lo.
+17227|O que será que ele está tramando agora? Não é o tipo de homem com quem se pode baixar a guarda.
+17228|Parece que Erwin gostou de você, hein? Ele não exige demais de você?
+17229|Eu só sigo as ordens do comandante.
+17230|Será que ele "gostou de mim" mesmo?
+17231|Tem certeza de que só não percebeu ainda?
+17232|É bom ser obediente, mas não às cegas. A decisão final deve ser sempre sua.
+17233|Não tinha notado? Erwin parece ter você em alta conta.
+17234|Não vou tentar convencê-lo de nada, mas não vá morrer por causa de alguma trama dele.
+17235|Todos nós da Polícia Militar também somos soldados. Estamos prontos para lutar na linha de frente, se for preciso.
+17236|Contaremos com vocês.
+17237|Todos na Polícia Militar pensam assim?
+17238|O senhor arriscaria até a própria vida?
+17239|Provavelmente lutaremos lado a lado um dia. Quando essa hora chegar, vamos todos trabalhar juntos.
+17240|Infelizmente não posso falar por todos. Mas, quanto a mim, estou nisso de coração.
+17241|Vou entender isso como não acreditar em mim. Fizemos o mesmo juramento de lutar pela humanidade que vocês, sabia?
+17242|Mas só o pior dos cenários levaria a Polícia Militar para fora das Muralhas. Vamos torcer para não chegar a isso.
+17243|Defendi a execução de Eren Jaeger no Tribunal Militar Especial, mas... Bem, no fim, fico feliz por não ter conseguido.
+17244|O senhor não tinha como saber.
+17245|Foi sorte não ter acontecido.
+17246|O senhor pediu desculpas a ele?
+17247|Fico feliz que entenda nossa posição.
+17248|É... Sem ele, talvez não tivéssemos como superar isto.
+17249|Não sei se um pedido de desculpas é mesmo necessário. O que eu disse era perfeitamente válido naquele momento.
+17250|A Polícia Militar tem o dever de manter a paz aqui e cumprir a vontade da capital. Nossa posição afeta nossas decisões. Você precisa entender.
+17251|A Exploração tem sua cota de gente incomum, como o próprio Erwin. Mas e você?
+17252|Eu sou normal!
+17253|Eu sou esquisito!
+17254|Entendo... Bem, é claro que qualquer um diria isso de si.
+17255|Não precisa fingir... Vocês, novatos, não deviam deixar o ambiente mudá-los tanto.
+17256|Entendo. Bem, você entrou para a Exploração por escolha própria. Só isso já não é muito normal.
+17257|Não digo que as peculiaridades deles sejam ruins. Só tente não perder a visão de uma pessoa normal.
+17258|O Ian e a Rico são dois ases. Tenho que acompanhar o ritmo.
+17259|Escutem aqui, Titãs grandes e burros... A humanidade não vai perder para vocês.
+17260|Nunca imaginei que o destino do mundo dependeria daquele pirralho mimado, o Jaeger.

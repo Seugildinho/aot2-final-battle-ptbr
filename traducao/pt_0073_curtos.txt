@@ -1,0 +1,77 @@
+3721|Saudar
+3757|Assentir
+3786|Pomada
+2211|Cão
+2381|Rumo a Casa
+6282|Lamento Crítico
+6284|Resposta Crítica
+4461|Tormenta Sombria
+507|Sua Posição
+2134|Planícies: Muralha Maria
+5265|Evita, por um tempo, recuar ao ser atingido.
+3782|Pena
+2245|Soldado com Saudade
+6324|Estratégia: Êxito
+5872|Meu eu real
+71|Partilha de Dados
+1829|Transmitindo ao vivo...
+3706|Traje de Torcida
+186|Vel. de Recolhimento
+918|Faltam fundos para isso.
+3902|Sala dos Soldados
+535|Gestos
+5825|Memórias em comum
+207|Freq. de Ataque
+3916|Residência
+109|Recompensa: Rank
+774|Vel. do Projétil
+5741|O Nome Dela
+663|Período: %s
+3700|Traje Chinês
+2335|Guerra Além da Muralha
+6038|Segredos Vergonhosos
+2464|Uma cidade da linha de frente está sob ataque! Elimine a ameaça e salve o povo.
+5136|Sobrevive uma única vez à morte.
+393|Pedindo Desenvolvimento Conjunto
+6022|Óculos e Proteção
+3521|Registro 8
+3522|Registro 9
+3523|Registro 10
+3524|Registro 11
+3525|Registro 12
+3526|Registro 1
+3527|Registro 2
+3528|Registro 3
+3529|Registro 4
+3530|Registro 5
+3531|Registro 6
+3532|Registro 7
+3533|Registro 13
+3534|Registro 14
+3535|Registro 15
+3536|Registro 16
+3537|Registro 17
+3538|Registro 18
+3539|Registro 19
+3540|Registro 20
+3541|Registro 21
+3542|Registro 22
+3543|Registro 23
+3544|Registro 24
+3545|Registro 25
+3546|Registro 26
+3547|Registro 27
+3548|Registro 28
+3549|Registro 29
+3550|Registro 30
+3551|Registro 31
+3552|Registro 32
+3553|Registro 33
+3554|Registro 34
+3555|Registro 35
+3556|Registro 36
+3557|Registro 37
+3558|Registro 38
+3559|Registro 39
+3560|Registro 40
+1587|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Sua Posição [$PAD_CANCEL]Voltar [$PAD_DECIDE]Detalhes do Usuário

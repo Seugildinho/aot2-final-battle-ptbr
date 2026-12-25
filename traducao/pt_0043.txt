@@ -1,0 +1,380 @@
+18671|Então, não vou enrolar. Tem alguma fofoca quente para mim?
+18672|Bom, o comandante Erwin é...
+18673|Bom, o capitão Levi é...
+18674|Não tenho permissão para dizer.
+18675|O QUÊ?! Sério?! ...Nossa, n-não posso publicar isso!
+18676|É, eu já imaginava. Vou ter que cavar os podres sozinho!
+18677|Cada soldado tem um emblema diferente conforme a tropa, né? A Exploração tem as Asas da Liberdade, a PM tem o unicórnio, e...
+18678|E a Estacionária tem, hã... Erm... O que é mesmo?
+18679|Lírios
+18680|Rosas
+18681|Flores de cerejeira
+18682|Hã? Sério, é isso? Achei que fosse outra coisa...
+18683|É isso! Duas rosas. Obrigado por refrescar minha memória.
+18684|Ei, minha filha anda falando em virar soldado. Então, hã...
+18685|O que você acha? Devo deixá-la entrar para o Corpo de Cadetes, como ela quer?
+18686|Se ela tiver preparo físico.
+18687|Se ela tiver força de vontade.
+18688|Eu não recomendaria.
+18689|Bom, ela é bem forte. Mas será que força basta para escapar do perigo? Não sei...
+18690|Acho que é isso. Hum... Talvez eu tenha uma conversinha com ela.
+18691|O quê? Nem parou para pensar, hein?! Acha mesmo que seu trabalho é tão ruim?
+18692|Desde que romperam a Muralha Maria, o preço da comida só sobe.
+18693|Haaah... O que vamos jantar hoje? O que vocês, soldados, costumam comer?
+18694|Batata.
+18695|Carne.
+18696|Batata? Hum, boa ideia. Talvez eu faça um prato com batata hoje. Obrigada pela dica.
+18697|Nossa, para a nossa família isso é impossível! Vocês, soldados, têm sorte, hein? Carne de graça.
+18698|Oi, pode me contar algo sobre o capitão Levi? Sou muito fã. Como ele é?
+18699|O capitão é...
+18700|Infelizmente não posso dizer.
+18701|É, mas vocês não devem ser tão próximos, né? Afinal, ele é capitão. Não, não acredito.
+18702|Uau, ele é assim mesmo? Acho que agora gosto ainda mais dele!
+18703|Ah, vá, alguma coisa você pode contar, não pode?
+18704|Trabalho, trabalho, trabalho, todo santo dia! Haaah... Bom, é melhor eu voltar.
+18705|Vocês, soldados, são incríveis, trabalhando tanto todo dia. A não ser que... às vezes matem o serviço?
+18706|Bom, só de vez em quando...
+18707|Não. Dou duro todo dia!
+18708|Não posso te culpar, mas é meio preocupante ouvir isso. Só esteja em serviço se aparecerem Titãs, tá?
+18709|É mesmo? Uau! Então acho que não temos com que nos preocupar. Quando os Titãs aparecerem, você vai estar pronto.
+18710|Com licença, soldado. Pode me mostrar o caminho do alojamento? Tenho uma entrega.
+18711|Desculpe, não posso.
+18712|Obrigado, ajudou muito! Agradeço de verdade.
+18713|Não é como se ficasse em um lugar secreto, né? Haaah, bom, deixe para lá...
+18714|Me diga, o que você faz na folga? Se tiver tempo, pode me ajudar na loja?
+18715|Estou meio ocupado.
+18716|Sua loja não é problema meu.
+18717|Sério? Obrigado! Você não faz ideia do quanto isso significa para mim!
+18718|Ah, entendo. Que pena...
+18719|É, a-acho que não. Desculpe ter perguntado.
+18720|Não tenho mais dinheiro nem para comer. Não teria um trocado para me dar?
+18721|O dinheiro do meu bolso?
+18722|Posso pegar dos fundos da tropa.
+18723|Nossa, que generosidade. É uma oferta tão gentil.
+18724|Você... Não pode fazer isso, pode?!
+18725|Passou por aqui um sujeito insuportável. Não sei a patente dele, mas claramente se achava um presente de Deus!
+18726|Tinha uma barbicha, e tenho quase certeza de que usava o emblema das rosas. Ouvi o nome dele, mas já esqueci.
+18727|Hannes?
+18728|Mitabi Jarnach?
+18729|Kitz Woermann?
+18730|Não, não era esse.
+18731|É, é esse! Era assim que o chamavam. Kitz! Nossa, você descobriu bem pela minha descrição.
+18732|Olha só você. Tão jovem! Sabe, um dia eu também quis ser soldado.
+18733|Mas o treinamento era duro demais para mim, então fugi. Aposto que acha isso patético, né?
+18734|Acontece muito.
+18735|Você tomou a decisão certa.
+18736|É a vida.
+18737|Mas não com todo mundo. Olha só você. Acho que sempre fui um idiota inútil...
+18738|O quê, quer dizer que, se um inútil como eu virasse soldado, já estaria a sete palmos mesmo? É isso que está dizendo?
+18739|Haha, que bondade a sua. Ainda tento fazer o melhor que posso na vida, acredite.
+18740|Sabe, há anos eu trabalhava lá. Naquela cidade, hã... Como é mesmo o nome?
+18741|Aquele lugar da Muralha Maria onde os Titãs apareceram. Claro, foi totalmente arrasado.
+18742|Distrito de Calaneth?
+18743|Distrito de Shiganshina?
+18744|Distrito de Ehrmich?
+18745|Não, Calaneth fica na Muralha Rose, né? E não foi danificado.
+18746|É, o Distrito de Shiganshina! Que saudade daquele lugar... Será que um dia vou poder voltar...?
+18747|Não, Ehrmich fica na Muralha Sina, né? E nunca houve Titãs lá!
+18748|Sabe o que é importante mesmo? Sonhar alto! Então, quer ouvir meu sonho?
+18749|Se quiser me contar.
+18750|Ei, me dá uma força! Bom, vou contar mesmo assim...
+18751|Muito bem! Lá vai...
+18752|Você não parece tão interessado. Bom, vou contar mesmo assim...
+18753|Meu sonho é morder um bife suculento enquanto viro uma bebida de primeira! ...É um sonho e tanto, né?
+18754|Vocês precisam retomar logo o território da Muralha Maria! Senão vamos viver como miseráveis para sempre!
+18755|E, enquanto a gente sofre, vocês, soldados, sempre têm comida no prato, né? Tsc! E eu aqui me matando de trabalhar!
+18756|Chega disso!
+18757|Posso ajudar?
+18758|É porque arriscamos a vida.
+18759|Hmph. Não esperava que vocês, da Exploração, entendessem.
+18760|Ah! Hã... Não, não, tudo bem. Eu só estava desabafando. Desculpe.
+18761|Bom, devorado por um Titã ou morto de fome, o resultado é o mesmo. Todos nós arriscamos a vida!
+18762|Será que... pode me explicar uma coisa, por favor?
+18763|Alguém da Polícia Militar me ajudou outro dia, mas não peguei o nome.
+18764|Tinha uma cara muito séria. E... um corte de cabelo meio diferente também.
+18765|Annie Leonhart?
+18766|Hitch Dreyse?
+18767|Hã, bem, tenho quase certeza de que era um homem. Desculpe, não estou ajudando muito, não é?
+18768|Marlo Freudenberg? Sim... Sim, acho que é esse! Preciso encontrá-lo e agradecer.
+18769|Só uma vez na vida... Só uma vez, queria poder comer uma carne deliciosa!
+18770|Quer que eu prepare para você?
+18771|Precisamos retomar nosso território.
+18772|Nossa, não prometa o que não pode cumprir! Mas agradeço a intenção.
+18773|Acho que vocês, Exploradores, também não comem tão bem assim, né?
+18774|É, tem razão. Todos contamos com vocês para isso!
+18775|Onde será que ela se meteu? Com licença, soldado, você viu minha filha?
+18776|Com certeza ela está por estas ruas. Só não consigo encontrá-la.
+18777|Eu ajudo a procurar.
+18778|Não a vi.
+18779|É mesmo? Ah, que bondade a sua. Ela não deve estar longe.
+18780|Ah... Onde será que ela se meteu? Vou ter que continuar procurando...
+18781|Mamãe... Mamãe... Cadê você, mamãe?
+18782|...Hã? A mamãe está me procurando? Você a viu?
+18783|Obrigada por me avisar! Vou direto para onde você disse que a viu!
+18784|Ei, escute só isto! Você não vai acreditar no que um Explorador fez na minha loja!
+18785|Quebrou uma mercadoria minha e foi embora sem pedir desculpas, muito menos se oferecer para pagar! Não pode fazer alguma coisa?
+18786|Vou avisar meus superiores.
+18787|Não dá para deixar passar?
+18788|Eu mesmo pago o prejuízo.
+18789|Obrigado, seria ótimo. Não posso me dar ao luxo de perder mercadoria assim. Já estou com pouco dinheiro.
+18790|Não dá, não! Essas coisas custam dinheiro, sabia?!
+18791|Ah, não, eu não podia aceitar. Aquele soldado devia pelo menos voltar aqui e me pedir desculpas!
+18792|...Hum? Quem pensa que é para falar comigo? Ponha-se no seu lugar!
+18793|No entanto, se há algum assunto que deseja tratar, suponho que posso atendê-lo brevemente. Então... Fale!
+18794|Não tenho nada a lhe dizer.
+18795|Gostaria de contribuir com os fundos da tropa?
+18796|Está atrapalhando. Saia!
+18797|Tsc! E isso depois de eu demonstrar tanta boa vontade. Pois, se não tem nada a dizer, suma!
+18798|Ora, ora, quanta ousadia para alguém tão jovem! Hum, vou pensar.
+18799|O qu...! Seu fedelho insolente! Se não fosse só uma criança, estaria mais encrencado do que pode imaginar!
+18800|Já basta! Você é mesmo um inútil! Está despedido! Imediatamente! Tsc, agora terei que achar um novo criado... Ah!
+18801|Você aí! Parece ter a cabeça no lugar. Pagarei muito bem se aceitar ser meu novo criado. E então?
+18802|Desculpe, ser soldado já me ocupa.
+18803|Desculpe, sou burro demais para isso.
+18804|Quem é o senhor mesmo?
+18805|Bem, estou impressionado. É evidente que você tem muito orgulho da sua profissão.
+18806|Um verdadeiro tolo não é esperto o bastante para saber que é um. A mim você não engana!
+18807|Santo Deus! Isso nunca vai funcionar se eu tiver que lhe explicar cada coisa que já deveria saber!
+18808|Hmph, encontrar um novo criado promete ser um suplício. Suponho que terei de baixar meus padrões. Está contratado!
+18809|Ah, ótimo, aí está você. Andei refletindo sobre os Titãs e tenho uma pergunta.
+18810|Dizem que os membros deles crescem de novo, mesmo que sejam totalmente decepados. Então, como se matam essas criaturas horrendas?
+18811|Cortando em pedacinhos.
+18812|Cortando a nuca deles.
+18813|Espetando no traseiro.
+18814|Está zombando de mim? Mesmo com uma lâmina em cada mão, ninguém conseguiria fatiar um Titã!
+18815|A nuca? Entendo... É esse o ponto fraco deles?
+18816|N-No traseiro? Isso é um absurdo... não é?
+18817|Você aí! Empreste-me seu DMT! Desejo voar!
+18818|É perigoso demais.
+18819|Se não se importa de se machucar.
+18820|Como ousa falar comigo desse jeito? Esqueceu quem eu sou?
+18821|Ah, representa perigo, é? Hmph, então talvez seja melhor eu me conter.
+18822|Agora, tenho um pequeno favor a pedir...
+18823|Perdi minha esposa de vista. Poderia ir procurá-la, por favor?
+18824|Claro.
+18825|Ótimo. Avise-me se achar que a viu. Não imagino que esteja longe.
+18826|Está em missão? Bem, então deixe para lá.
+18827|Onde será que ele se enfiou? Aquele homem vive saindo sozinho e se perdendo!
+18828|Ah, encontrou minha esposa! Ótimo, ótimo!
+18829|Você acaba de me salvar de uma terrível bronca. Fico muito grato!
+18830|Ah ha ha! Olhe só isto!
+18831|Que joia deslumbrante, não é? Meu marido comprou para mim.
+18832|Que homem gentil.
+18833|É muito extravagante.
+18834|Isso seria útil no nosso maquinário.
+18835|Não é mesmo? Eu simplesmente tinha que mostrar a alguém. Obrigada pela atenção.
+18836|Isso é algum tipo de queixa?
+18837|Ah ha ha! Você faz piadas muito divertidas!
+18838|Você aí! Faça a gentileza de levar esta bagagem, sim?
+18839|Com certeza.
+18840|Nem pensar.
+18841|Não é meu trabalho.
+18842|Obrigada. É muita gentileza sua.
+18843|O quê? Recusa-se a ajudar um cidadão? Hmph! Muito bem, pedirei a outra pessoa.
+18844|As ruas estão tão perigosas hoje em dia. É deplorável. A Polícia Militar devia mesmo trabalhar mais.
+18845|Posso patrulhar aqui, se quiser.
+18846|Aprenda a se proteger.
+18847|A senhora tem razão.
+18848|Mas... você não é da Exploração? Não vá se sobrecarregar. De todo modo, agradeço o gesto. É muita gentileza.
+18849|Santo Deus, eu jamais teria um comportamento tão incivilizado! Haaah, não sei mesmo o que fazer...
+18850|Tenho mesmo, sim. Você é da Exploração, não é? Talvez a Polícia Militar devesse seguir o exemplo de vocês, hein?
+18851|Uma vez, por acaso, vi o comandante da Tropa de Exploração. Um homem encantador.
+18852|Você é da Exploração, não é? Pode me contar algo sobre ele?
+18853|Que pena... Mas entendo sua posição. E, claro, o mistério só deixa o homem mais fascinante!
+18854|Que fascinante! Mas... tem certeza de que devia revelar uma informação tão importante? Claro que fico muito feliz que tenha contado...
+18855|Nem garantir uma residência no interior é garantia de segurança, não é? Simplesmente não há como escapar do terror.
+18856|Haaah... Se ao menos não tivéssemos que viver com medo daqueles Titãs horrendos o tempo todo.
+18857|No fim, vamos esmagá-los.
+18858|Tudo depende do ponto de vista.
+18859|Hum... Bem, não estou contando com isso. Mesmo assim, agradecemos seu esforço.
+18860|Está sugerindo que não se deve ter medo dos Titãs? Que ideia absurda!
+18861|Vou ser soldado quando crescer. Será que vou virar um herói e salvar todo mundo?
+18862|Claro que vai.
+18863|Sem chance.
+18864|Você só vai acabar morrendo.
+18865|Obrigado! Vou ser um soldado ainda melhor que o capitão Levi!
+18866|Ah... Mas nunca vou saber se não tentar!
+18867|Não se preocupe! Vou começar a treinar hoje mesmo!
+18868|E-E se os Titãs quebrarem as Muralhas e e-entrarem... Ugh... Estou, estou com tanto medo...
+18869|Corra para o interior, e vai ficar tudo bem.
+18870|Eles não conseguem quebrar as Muralhas.
+18871|O exército vai te proteger.
+18872|Mas e se eu não correr rápido o bastante? Parece que a gente não está seguro em lugar nenhum...
+18873|Mas já aconteceu antes, não foi? Parece que a gente não está seguro em lugar nenhum...
+18874|Vão? Vocês, soldados, vão mesmo nos proteger? Sei que vão! Acredito em vocês!
+18875|Queria poder explorar além das Muralhas um dia. Mas as pessoas sempre ficam bravas quando digo isso.
+18876|Talvez não devesse dizer.
+18877|Fora das Muralhas é um inferno.
+18878|Todo mundo é livre para sonhar.
+18879|É, acho que sim. Será que vou ter que passar a vida inteira aqui dentro das Muralhas...?
+18880|Sei que dá medo. Mas mesmo assim, eu... Ah, deixa para lá.
+18881|...! Uau, você é a primeira pessoa que diz isso! Tá, então não vou desistir do meu sonho!
+18882|Ah! Com licença! Quero perguntar uma coisa.
+18883|Pode ver se a minha mãe está por perto?
+18884|Se você a vir, sussurre no meu ouvido, tá? Só sussurre, hein!
+18885|Ah... Tá bom, então.
+18886|Francamente, esse menino! Aonde ele foi? Largou todas as tarefas e fugiu para algum lugar!
+18887|Ei, ela está lá? A mamãe está lá?
+18888|...Ela está brava? Achei que estaria. É que eu devia estar fazendo minhas tarefas.
+18889|Obrigado por me ajudar. Acho melhor eu ir pedir desculpas à mamãe...
+18890|Hã, com licença... Posso perguntar uma coisa?
+18891|Os humanos vão derrotar todos os Titãs um dia? Ou os Titãs vão nos derrotar?
+18892|Ainda não sabemos.
+18893|Vamos derrotar os Titãs!
+18894|Os Titãs vão nos derrotar.
+18895|Ei, você não sabe de nada? Nessas horas, a gente conta uma mentirinha e diz que vai ganhar.
+18896|Né? Estou pensando em entrar para o exército quando crescer.
+18897|Hã, com licença! Posso pedir um favor?
+18898|Eu estava com meu amigo, mas agora não acho ele... Pode me ajudar a procurar?
+18899|Se você o vir, volte e me conte, tá? Com certeza ele está por aqui em algum lugar.
+18900|Ah... Acho que soldados são muito ocupados, né?
+18901|Ei! Não fale comigo! Estou tentando me esconder aqui! Não quero que ela me ache!
+18902|Ah, achou meu amigo?
+18903|...Hã? É lá que ele está?
+18904|Obrigada! Vou ver se consigo achar ele!
+18905|Oi de novo! Hã, na verdade, tenho outro favor para pedir.
+18906|Eu, hã... perdi meu amigo de novo. Pode me ajudar a procurar?
+18907|Me conte se achar ele, tá? Sei que está por aqui em algum lugar.
+18908|Ei! Que maldade!
+18909|Agh! O-O que está fazendo aqui? ...Ah, ela mandou você me procurar de novo?
+18910|E aí? Achou meu amigo?
+18911|...Não acredito! É lá que ele está escondido?
+18912|Obrigada! Vou ver se consigo achar ele de novo!
+18913|Haah... Não acho ele em lugar nenhum...
+18914|Ah, é você de novo! Perdi ele outra vez!
+18915|Já andei pela cidade toda, mas não acho ele em lugar nenhum! Por favor, diz que vai me ajudar!
+18916|Tá, eu ajudo.
+18917|Procure você mesma.
+18918|Vai? Obrigada! Volte e me conte assim que achar ele, tá?
+18919|Eu mesma? ...Acho que você tem razão. Tá bom! Não vou desistir até achar ele!
+18920|Ah, não! Você não está me procurando de novo, está? Assim não vale!
+18921|Teve sorte? Você viu ele?
+18922|...Sério? É esse o esconderijo dele? Eu não fazia ideia!
+18923|Você é incrível para achar pessoas. Queria ser tão boa quanto você!
+18924|Você tem que me ajudar! Por favor! É muito sério!
+18925|Não acho ele em lugar nenhum! E já faz horas e horas que perdi ele!
+18926|Por favor, me ajude a procurar! Diz que sim!
+18927|Obrigada! Vou ficar aqui, tá? Para o caso de ele voltar enquanto você procura.
+18928|Ah... Então acho que vou ter que procurar sozinha.
+18929|A-achei que ninguém fosse me achar! Fiquei preso! Não conseguia sair sozinho.
+18930|...Hã? Ela estava me procurando de novo? Bom, a-acho que eu devia agradecer.
+18931|E aí? Teve sorte? Achou ele?
+18932|...Não acredito! Ainda bem que você achou ele!
+18933|Obrigada por toda a ajuda. Vou lá falar com ele agora.
+18934|Adivinha? Quero que me ajude a procurar meu amigo de novo.
+18935|Por favoooor! Você ajuda?
+18936|Estou muito ocupado.
+18937|Muitíssimo obrigada! Assim que achar ele, venha me contar, tá?
+18938|Entendi. Desculpa incomodar.
+18939|Ugh, você de novo, não! O que foi desta vez? Não me diga que ela está me procurando de novo? Agh, dá um tempo!
+18940|Ela não desiste nunca? Por que vive tentando me achar?
+18941|E aí, achou ele? Onde está desta vez?
+18942|...Hã? Naquele lugar de novo, não!
+18943|Tá, hoje eu vou dizer para ele exatamente o que sinto! Espere aqui!
+18944|Então, segundo o capitão... o trabalho em equipe vai ser crucial na próxima missão.
+18945|Pronto para partir?
+18946|Vamos, [0:HERO_FRND]! Vamos arrasar!
+18947|Volte assim que estiver pronto!
+18948|Parece que, na próxima missão, nosso esquadrão de reconhecimento vai sair antes da unidade principal.
+18949|Já está pronto?
+18950|Acho que já devíamos estar em formação. Vamos agora!
+18951|Vamos, a gente vai se atrasar!
+18952|O treino é muito importante, mas isso não quer dizer que podemos descuidar das missões fora das Muralhas.
+18953|Pronto para ir, [0:HERO_FRND]?
+18954|Tá, então vamos. E vamos garantir que todos voltem vivos!
+18955|Ah, tá. Bom, me avise assim que estiver.
+18956|Vou dar tudo de mim nesta próxima missão!
+18957|Certo! Vamos lá!
+18958|Então vá lá fazer! Eu espero aqui.
+18959|Ei, hã... Obrigado por vir comigo. Se esta missão der certo, com certeza vou ter mais confiança na próxima.
+18960|Está pronto, [0:HERO_FRND]?
+18961|Ótimo! Então vamos fazer o nosso melhor, né?
+18962|Ah... Bom, não tem pressa, eu acho.
+18963|A próxima missão vai ser uma ótima oportunidade de ganhar experiência em batalha de verdade.
+18964|Está pronto?
+18965|Ótimo. Também estou empolgado com esta! Vamos lá, hein, [0:HERO_FRND]!
+18966|Ah, tá. Me avise quando terminar o que tem a fazer.
+18967|Não sei por quê, mas agora me sinto pronto para tudo! Hora de mostrar a todos o que o treino fez por mim!
+18968|Você também está pronto, [0:HERO_FRND]?
+18969|Muito bem! Então vamos lá!
+18970|Bom, me avise quando estiver. Vou esperar aqui.
+18971|Recebi permissão para ir nesta missão junto com você, [0:HERO_FRND]!
+18972|Está tudo pronto para partir?
+18973|Demais! Conto com você, hein!
+18974|O quê? Então anda logo!
+18975|Que bom que o oficial comandante concordou com isto, né? É melhor irmos bem na missão. E achar as ervas de que precisamos.
+18976|Tá, então vamos. Mas lembre-se: não corra riscos à toa.
+18977|Não? Bom, é importante se preparar bem, claro.
+18978|Oi. Então não esqueceu que disse que viria na missão comigo, hein?
+18979|Pronto para ir?
+18980|Ótimo. Lembre-se: o trabalho todo é seu!
+18981|Está de brincadeira? Anda logo, vamos acabar com isso.
+18982|A próxima missão pode ser um pouco difícil para um soldado recém-formado, mas... Bom, só não corra riscos.
+18983|Então, está pronto, [0:HERO_FRND]?
+18984|Certo, então vamos!
+18985|Prepare-se por completo. O que fizer agora pode ser a diferença entre a vida e a morte.
+18986|Então finalmente vai ver como se derrubam Titãs. Mas isto é para valer. É perigoso.
+18987|Tem certeza de que está pronto, [0:HERO_FRND]?
+18988|Certo. Então vamos.
+18989|Tsc... Não me faça esperar para sempre, entendeu?
+18990|Como prometido, na próxima missão você vai trabalhar ao meu lado.
+18991|Já se preparou?
+18992|Então vamos.
+18993|Não há muito tempo. Seja rápido, soldado.
+18994|O combate real talvez revele sua habilidade especial, seja ela qual for.
+18995|Está pronto para a missão?
+18996|Certo. Venha comigo.
+18997|Então vá se preparar logo.
+18998|Uma missão dessas é moleza para nós. Só relaxe e aproveite o espetáculo, garoto!
+18999|Então, está pronto?
+19000|Então vamos! Tente acompanhar, tá?
+19001|Vamos, anda logo! Tenho coisas a fazer depois, sabia?
+19002|Certo, a ideia é avaliar sua capacidade, mas, mesmo assim... Se a coisa ficar feia, deixe com a gente.
+19003|Certo, lá vamos nós! Vamos resolver isto rapidinho!
+19004|Não? Então prepare-se direito, tá?
+19005|Certo, como eu disse antes, eu assumo o comando na ausência do capitão.
+19006|É isso que gosto de ouvir! Então vamos lá!
+19007|Certo. Me avise quando estiver, e partimos.
+19008|Não me decepcione, [0:HERO_FRND]. Lembre-se: você é da Exploração. Encare a missão como um Explorador deve encarar.
+19009|E então, pronto para ir?
+19010|Certo, espero ver algo impressionante!
+19011|Você faz bem em se preparar com cuidado. É importante. Me avise quando estiver pronto.
+19012|Se esta missão der certo, será um grande passo para a nossa pesquisa. Vamos torcer, [0:HERO_FRND]!
+19013|Então, está pronto?
+19014|Certo, vamos! Contamos com você, hein!
+19015|Não precisa ter pressa. Prepare-se direito.
+19016|Já acertei tudo sobre esta missão com seus superiores. Não deve haver problemas.
+19017|Está pronto para partir agora?
+19018|Certo, então vamos.
+19019|Odeio apressar, mas precisamos ir logo.
+19020|Quer mesmo ajudar em uma missão da Estacionária, hein? Bem, para mim tanto faz.
+19021|Então, tudo pronto para ir?
+19022|Certo, então venha comigo.
+19023|Certo. Prepare-se e depois volte a falar comigo.
+19024|Ah, [0:HERO_FRND]! Como vê, falei com seus superiores sobre esta missão de extermínio.
+19025|Pronto para partir agora mesmo?
+19026|Certo, então vamos lá, [0:HERO_FRND]!
+19027|Tudo bem, ainda há tempo. Prepare-se por completo.
+19028|Como já deve saber, a próxima missão fora das Muralhas está prestes a começar.
+19029|Certo. Comigo, soldado!
+19030|Então vá se preparar!
+19031|Ugh, droga, odeio isto! Quer dizer, que bom que você está aqui, mas... eu nunca devia ter aceitado!
+19032|Estou com tanto medo! E-está pronto?
+19033|Está? Ah... Bom, a-acho que é melhor a gente ir, então...
+19034|Não está? Bom, sem pressa! Pode demorar!
+19035|Certo, como o Miche disse, você vai com nosso esquadrão na próxima missão.
+19036|Certo, então vamos.
+19037|Não precisa ter pressa. É melhor garantir que esteja tudo pronto.
+19038|Você vai com nosso esquadrão na próxima missão, né, [0:HERO_FRND]?
+19039|Então, pronto para ir?
+19040|Muito bem, então vamos lá!
+19041|Não? Então anda logo!
+19042|É para mim? Então acho que vou aceitar.
+19043|Posso ficar com isto? Obrigado.
+19044|Ah, obrigado. Vou usar bem.
+19045|Ei, posso mesmo ficar com isto? Uau, valeu!
+19046|Está me dando isto? Tá, acho que vou aceitar.
+19047|Para mim? ...Obrigada.
+19048|Posso ficar? Ganhei o dia. Obrigado.
+19049|Espera, está mesmo me dando isto? Obrigado. Um dia eu retribuo.
+19050|Hã... Está me dando isto? O-Obrigado...

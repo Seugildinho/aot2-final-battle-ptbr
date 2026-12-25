@@ -1,0 +1,711 @@
+8240|[0:HERO_FAMN], é? Mais um nome patético e imprestável! O que veio fazer aqui, tampinha?
+8241|Vim derrotar o Titã Blindado!
+8242|Ah, é? Mirando alto, hein? Lembre de marcar o corpo de algum jeito, para facilitar a identificação do cadáver!
+8243|Vim retomar Shiganshina!
+8244|Admiro sua dedicação! Vamos pôr você bem na frente. Vai ser um petisco para os Titãs antes do prato principal!
+8245|Vim pelas rações!
+8246|Ah, você acha que isto aqui é só um refeitório? Se não quer lutar, volte para a sua zona de conforto, entendeu?
+8247|(O instrutor-chefe Keith continua o rito de passagem, interrogando os cadetes sem piedade...)
+8248|Muito bem, 104º, prestem atenção!
+8249|Por enquanto, vocês só servem para alimentar os Titãs e atrasá-los!
+8250|Mas vamos ensinar vocês a lutar contra eles! Se não quiserem virar ração de Titã, sugiro que aprendam, e que aprendam rápido!
+8251|Hoje, vamos treinar o uso correto do DMT!
+8252|Se algum dos paspalhos aí se sente desajeitado, pegue o equipamento agora mesmo e volte para o interior! ...Certo, vamos à ação!
+8253|(Os cadetes respondem à ordem de Keith: "Sim, senhor!")
+8254|Ei, você aí! ...É, você.
+8255|Deixou cair uma coisa. O que é isto? Um diário?
+8256|(Você pega o objeto de volta do soldado da Estacionária.)
+8257|Bom, cuidado para não deixar cair mais nada, hein? Então... você é do novo 104º Corpo de Cadetes, é?
+8258|Muito obrigado.
+8259|Imagina, não foi nada. Aliás, eu sou o Hannes. Sou capitão na Estacionária.
+8260|Quem é você?
+8261|Você não devia se apresentar primeiro, hein? Bom, enfim, eu sou o Hannes. Sou capitão na Estacionária.
+8262|Você é da Tropa Estacionária?
+8263|Isso mesmo. Sou capitão. Meu nome é Hannes. Prazer em conhecer você, soldado.
+8264|Se você é do 104º, deve conhecer o Eren Jaeger, não?
+8265|(Você se apresenta a Hannes e explica sua ligação com Eren.)
+8266|É mesmo? Você também estava em Shiganshina? Como o Eren, eu e os outros.
+8267|Bom, nesse caso, deve conhecer a Mikasa e o Armin também. Eles também são cadetes do 104º e de Shiganshina.
+8268|Todos perderam os pais de verdade, então... Bom, hoje eu sou meio que um pai para eles. Algo assim, pelo menos.
+8269|Como você também é do nosso distrito, pode me procurar se tiver algum problema, tá?
+8270|Eu agradeço.
+8271|Certo. Da próxima vez, traga o Eren e os outros com você, que tal?
+8272|Sim, senhor! Obrigado, senhor! Capitão, senhor!
+8273|Ei, menos formalidade! A gente pode conversar normalmente.
+8274|Como eram aqueles três quando eram mais novos?
+8275|Como eles eram? Hum... Para ser sincero, acho que não mudaram muito. Por que não pergunta a eles?
+8276|Enfim, a gente se vê. E, hã... Desculpe, mas dei uma espiada nesse seu diário antes.
+8277|Preciso dizer: sua atenção aos detalhes impressiona! É uma qualidade de que nossas tropas precisam.
+8278|Aposto que esse diário ainda vai ser útil para você um dia. Continue assim, soldado!
+8279|(Eu não devia ter perdido algo tão importante...)
+8280|Ah, é você. Não me diga que veio nos procurar para agradecer?
+8281|A gente se ajuda, né? Soldados fazem isso. Não precisa dar tanta importância toda vez.
+8282|Reiner! Bertholdt! Vocês estão aí?
+8283|Vocês também? O que foi?
+8284|Vocês dois são feras com o DMT, né? Me deem umas dicas! Por favor?
+8285|...Desculpe, não tenho muito para ensinar.
+8286|Não...
+8287|Me digam, vocês três são de Shiganshina, né? Sabem bem do que os Titãs são capazes. Então por que quiseram se alistar?
+8288|No meu caso, não dava para ficar só assistindo depois de perder a família naquela estratégia ridícula do governo de retomar território.
+8289|Então... de onde vocês dois são?
+8290|Eu e o Reiner viemos de uma vilazinha nas montanhas, a sudeste da Muralha Maria.
+8291|Então...
+8292|Não deu tempo de avisar a vila quando os Titãs apareceram naquele dia. Não lembro direito o que aconteceu depois.
+8293|Eu me alistei querendo entrar para a PM e servir atrás da Muralha Sina, mas, se não der, talvez eu largue tudo... Nunca consigo decidir.
+8294|É bom saber dar valor à própria vida, sabia?
+8295|Eu só quero voltar para a minha terra natal. É só isso que me interessa. E você, Eren?
+8296|Eu jurei matar todos eles. Matar até o último Titã com minhas próprias mãos, se for preciso.
+8297|E você? Por que quis se alistar?
+8298|(Você explica sua situação a Eren, Reiner e aos outros...)
+8299|Então você também estava lá... Minha mãe morreu naquele dia...
+8300|Não me admira que tenha decidido virar cadete depois disso. Por vingança...
+8301|É, eu entendo.
+8302|Bom, parece que não sou o único que quer reconquistar o lugar de onde veio. E, para isso, precisamos treinar.
+8303|Será que esse dia vai chegar...?
+8304|Quem sabe? Mas uma coisa é certa: se a gente não tentar, nada vai mudar. O primeiro passo é entrar para o corpo de cadetes.
+8305|É, é isso aí!
+8306|Muito bem, tropa, vamos começar este treino noturno especial!
+8307|Este exercício é diferente dos outros. Não se trata de capacidade individual: ele vai testar a cooperação do esquadrão e sua capacidade tática.
+8308|A divisão dos esquadrões é a que já foi informada. Terminem os preparativos e sigam para os locais designados. Vamos!
+8309|Não entendi direito o que ele disse, mas parece moleza. ...Para um gênio como eu, pelo menos.
+8310|Tá, isto é diferente do nosso treino normal, mas deixem comigo. Quando o assunto é floresta, eu sei do que estou falando.
+8311|Sério, por que a gente tem que treinar a esta hora? Só quero voltar para a cama...
+8312|O instrutor disse que vai avaliar nossa cooperação. Será que isto vai dar certo...?
+8313|Só tem um jeito de descobrir! Vamos nessa!
+8314|(Você divide a apreensão de Marco...)
+8315|Droga, por que não está dando certo? Todo mundo está fazendo a sua parte...
+8316|Ficamos sem gás e sem lâminas. Graças a você, que foi com tudo o tempo inteiro, Conny!
+8317|No quesito cooperação, este esquadrão afobado já nasceu condenado, né?
+8318|Se continuarmos assim, vamos ter que nos separar. Precisamos fazer alguma coisa...
+8319|Vamos repor gás e lâminas e nos reagrupar.
+8320|É, boa ideia. Desta vez, vamos nos preparar direito.
+8321|Quero descansar um pouco.
+8322|Eu também. Precisamos repor umas coisas. Gás, por exemplo. E comida.
+8323|Quero ir para casa.
+8324|Eu também. Mas precisamos de suprimentos até para voltar, né? Droga!
+8325|Repor gás e lâminas é importante, claro. Mas, antes, todos nós precisamos entrar em sintonia.
+8326|É, você tem razão. Desculpem por ter forçado tanto antes. De agora em diante, vamos pensar na equipe toda.
+8327|Certo, então... Proponho que [0:HERO_FSTN] lidere o esquadrão. O que acham? Você parece levar jeito para manter todo mundo em sintonia.
+8328|Obrigado! Também vou ajudar no que puder, então é só chamar se precisar de uma mão.
+8329|Que equipe unida, hein?
+8330|Claro! E agora é hora de mostrar a todos do que somos capazes juntos!
+8331|Então vocês vão ter que me chamar de capitão!
+8332|Uau, você não demorou nada para entrar no papel! Mas eu também sou assim. Tem que agarrar o touro pelos chifres, né? Vai nessa!
+8333|Certo, estamos nas suas mãos! Assuma a liderança e ponha a gente em forma, capitão!
+8334|Hora de fazer uma surpresinha para os outros!
+8335|Estes novos recrutas parecem equilibrados. Acho que podemos esperar grandes coisas.
+8336|Ackermann é claramente um destaque... Eu diria que os primeiros colocados já estão praticamente definidos.
+8337|É, muitos deles prometem. Mas um bom soldado é mais do que as próprias habilidades.
+8338|A maioria dos encontros com Titãs depende de trabalho em equipe. Às vezes, é a cooperação com os companheiros que salva a sua pele.
+8339|É para isso que serve este treino. Descobrir quem joga em equipe e quem não joga.
+8340|Não sei como você fez isso, mas, de algum jeito, voltamos aos trilhos! Obrigado!
+8341|Não teríamos conseguido sem você, Marco.
+8342|É, o Marco mandou bem, mas acho que foi você quem fez a gente chegar a outro nível!
+8343|Foi graças ao esforço de todos.
+8344|Foi graças a você! Essa coisa de cooperação é mais importante do que eu pensava. Acho que vamos arrasar neste treino!
+8345|Bom, o Daz ajudou muito.
+8346|Quem, eu? É que é fácil trabalhar com você. Se a gente lutar assim em uma batalha de verdade, vai ser incrível.
+8347|(Não é sempre que se encontra um soldado capaz de unir um grupo desse jeito e extrair o melhor dele.)
+8348|(Mas, desta vez...)
+8349|(Parece que talvez tenhamos alguém com esse talento nato.)
+8350|(*Vários cadetes conversam animados: "Saúde!", "Parabéns!" etc.)
+8351|Foi por pouco. Pensei que você fosse ficar entre os dez primeiros.
+8352|Eu não esperava ir tão bem assim.
+8353|É mesmo? Todo mundo achava que sim.
+8354|Não ligo para a nossa colocação.
+8355|Não? Ficar entre os dez primeiros permite escolher a Polícia Militar, se quiser.
+8356|Mas foi bem perto, né? Para mim, você é tão forte quanto os dez primeiros.
+8357|Como o careca disse, o treino não mostra tudo mesmo. Não diz necessariamente quem vai se sair bem em uma luta de verdade.
+8358|É sério que você não vai para a Polícia Militar, Eren? Você está entre os dez primeiros! Pode escolher!
+8359|Eu já tinha decidido antes de começar. Treinei para lutar contra os Titãs, mais nada.
+8360|Deixa ele com a vontade de morrer dele, Marco. Nosso futuro no interior está garantido! Vamos ter vida mansa!
+8361|Finalmente posso sair deste buraco maldito na linha de frente! Haha!
+8362|Ah, Jean, todo mundo sabe que você tem vida mansa em qualquer lugar.
+8363|Hã? O que você...?
+8364|Calma, Jean...
+8365|Está me chamando de burro, Eren? Está enganado. Eu só vejo a verdade que ninguém mais vê.
+8366|Ficou bem óbvio quando perdemos vinte por cento de toda a população. Não dá para vencer os Titãs!
+8367|É, eles levaram vantagem até agora, é verdade. Mas só porque não sabíamos nada sobre eles.
+8368|Está sugerindo que a gente jogue fora todos os avanços militares que custaram dezenas de milhares de vidas e deite para morrer? Cai na real, Jean!
+8369|O que sabemos agora nos dá esperança, certo? A humanidade ainda não está acabada!
+8370|Eu pretendo exterminar todos os Titãs que aparecerem e me libertar destas Muralhas. Como Explorador!
+8371|Hã? Ei, espera, Eren!
+8372|Fique à vontade, Eren. Vai para onde quiser. Você não me fez mudar de ideia. Para mim, é a Polícia Militar!
+8373|Hã...? A Tropa de Exploração? Você ficou em oitavo, Conny! Pensei que fosse para a Polícia Militar...
+8374|Parece que o discurso do Eren ontem mexeu mesmo com o pessoal.
+8375|C-cala a boca! Eu decidi sozinho!
+8376|Não fique assim. Você não é o único.
+8377|Ei, gente... Consegui roubar um pouco de carne da despensa dos oficiais.
+8378|O quê?
+8379|Você vai se encrencar feio.
+8380|Se descobrirem, vão jogar você na solitária!
+8381|Como esperado dos dois que disputam o título de mais burro da turma.
+8382|É, sabe, gente burra me impressiona mesmo... Espera, por que está todo mundo olhando para mim?
+8383|Certo, deixem comigo! Eu grelho para a gente.
+8384|É assim que eu gosto! Um pedaço bem grande para mim, por favor! Hummm...
+8385|Não se preocupem, gente. No fim, vai ficar tudo justo. Quando retomarmos nossa terra dos Titãs, vai sobrar espaço para gado e ovelhas, né?
+8386|Hã?
+8387|Então estamos comemorando a retomada da Muralha Maria? Certo... Eu como a isso!
+8388|É, eu também! Guarda um pedaço para mim, tá? Bom, de volta ao trabalho?
+8389|Ah, espera, todo mundo disse para onde quer ir. E você?
+8390|Vou para a Exploração, é claro.
+8391|Você também? Demais! A gente vai arrasar!
+8392|Mal posso esperar para sair das Muralhas.
+8393|É, eu também! Deve ter tanta coisa lá fora que a gente nunca nem viu...
+8394|A Polícia Militar é um lixo!
+8395|Tá, tá, sem se gabar.
+8396|Você também estava lá naquele dia, né? Em Shiganshina... Nós dois temos contas a acertar com os Titãs.
+8397|Ei, vocês! Voltem logo ao trabalho, ou os oficiais vão perceber!
+8398|Já vamos!
+8399|Muito bem, tropa! Formem os esquadrões e vão caçar e destruir esses Titãs!
+8400|O esquadrão de interceptação da Estacionária será a vanguarda, o esquadrão de apoio do Corpo de Cadetes ficará no centro, e o de elite da Estacionária, na retaguarda!
+8401|Vamos defender a Muralha Rose até o fim! Deem tudo de si! Dispensados!
+8402|Eren... Se as coisas ficarem feias lá fora, fique perto de mim, não...
+8403|Ackermann! Junte-se ao esquadrão de elite da retaguarda!
+8404|Mas, mas, senhor! Eu não sou boa o bastante! Vou ser um peso...
+8405|Mikasa! A humanidade está por um fio! Esqueça o que você quer. Faça o que precisa ser feito!
+8406|...Desculpe, você tem razão! Só... Só me prometa uma coisa... Não morra lá fora.
+8407|(Não morrer? Sem chance. Ainda tenho muito que descobrir sobre o mundo...)
+8408|Ah...
+8409|Armin? Você está bem? Está com uma cara horrível.
+8410|Você não está no esquadrão do Eren e dos outros? Para onde eles foram?
+8411|Armin? Não... Não me diga que...
+8412|Não está na cara? Foram dizimados! Até o último deles! Menos este pobre coitado.
+8413|Cala a boca! Deixa o Armin falar, tá?
+8414|Aqui não é lugar para conversa. Estamos muito expostos. Os Titãs vão devorar a gente também!
+8415|Parem com isso, vocês dois! Vamos, precisamos nos proteger. Consegue andar, Armin?
+8416|Não é hora de descansar, gente! Os Titãs estão chegando!
+8417|Os civis ainda correm perigo. Se os Titãs passarem pela retaguarda, aí sim estaremos encrencados.
+8418|Eu sei, mas...
+8419|Aconteceu alguma coisa?
+8420|É o Armin. Ele está estranho.
+8421|Claro que aconteceu alguma coisa, mas...
+8422|Não há sinal do Eren nem dos outros.
+8423|Também não vimos nenhum deles.
+8424|Olha, não há tempo para isso agora! Vamos reunir os sobreviventes e fazer o que ainda pudermos contra os Titãs!
+8425|Vão na frente. Logo alcançamos vocês.
+8426|Aí estão vocês! Ainda bem que estão bem! Cadê o Eren e a Mikasa? Não me digam que eles...
+8427|Temos ordens de sigilo absoluto... Não posso dizer nada. Mas duvido que isso fique em segredo por muito tempo...
+8428|Todo mundo vai saber, mais cedo ou mais tarde. Se a humanidade ainda existir até lá, claro.
+8429|Acabou! Não dá para continuar lutando até todo mundo ser devorado! Temos que fugir daqui!
+8430|Para, Daz! Se controla! Todo mundo está com medo, tá? Não é só você!
+8431|Olha a Sasha! Ela continua de cabeça erguida mesmo depois de um Titã pegar ela de surpresa!
+8432|...Aaaaaargh!
+8433|Minha barriga... Está doendo muito! Eu... acho que não consigo mais lutar.
+8434|Eu... eu não aguento mais!
+8435|Argh, chega disso!
+8436|Dá para pôr um pouco de juízo na cabeça desses dois?
+8437|Precisamos controlar o medo e continuar lutando.
+8438|É, falar é fácil! Como é que vocês ficam tão calmos o tempo todo?
+8439|Eu também quero fugir.
+8440|Espera, o quê? Não era esse o discurso que eu esperava.
+8441|Quer que eu busque um remédio para o estômago?
+8442|Hã, não, obrigada! Estou bem!
+8443|Sério, estamos ficando sem tempo!
+8444|O que foi isso? Foi um tiro?
+8445|...?! O que está acontecendo aqui...? Ei, você! Está tudo bem?!
+8446|Eren?! Isso...
+8447|Não sei! Mas não vejo como eu possa falar de novo com a Tropa Estacionária depois disso.
+8448|Vou sair daqui...!
+8449|Para onde? Como?!
+8450|Qualquer lugar! Assim que eu virar Titã de novo!
+8451|Se não precisarem mais me proteger, talvez vocês escapem com vida. De agora em diante, preciso ir sozinho.
+8452|Eu também vou, Eren. Não precisa me esperar. Nem me obedecer.
+8453|Calma, Mikasa. Tem outro jeito. Não diga absurdos...
+8454|Armin, se você acha que consegue convencer a Tropa Estacionária de que não sou uma ameaça, eu acredito em você.
+8455|...Eren. Por que está pondo tudo isso nas minhas mãos?
+8456|Na hora do aperto, você sempre faz a coisa certa, não é? Por isso quero confiar em você.
+8457|Por que você decidiu isso?
+8458|Aconteceu muita coisa, né? Se você não tivesse chamado o Hannes há cinco anos, a Mikasa e eu teríamos sido devorados.
+8459|Armin... Se você tiver uma ideia, eu também topo.
+8460|Certo, imagino que todos já saibam, mas o Tribunal Militar Especial decidiu, e este garoto vai entrar oficialmente para a Exploração.
+8461|Eren Jaeger, senhor! Às suas ordens, senhor!
+8462|A meu ver, Eren é a maior esperança da humanidade para vencer os Titãs. Nosso principal objetivo agora é provar que tenho razão.
+8463|Por enquanto, ele ficará sob a supervisão do capitão Levi. As demais posições serão decididas no devido tempo. É só. Dispensados!
+8464|Hã... o que essa pessoa está fazendo aqui...?
+8465|Ah, sabe como é, a Tropa de Exploração vive com falta de pessoal. E, com você aqui, vamos ter ainda mais trabalho. Então vim dar uma mão.
+8466|Mas, comandante... Tudo bem trazer novatos que ainda nem terminaram oficialmente o treinamento?
+8467|Já está tudo acertado com os superiores, não se preocupe. E vai ser mais fácil para você ter amigos por perto, não é, Eren?
+8468|É, isso é verdade.
+8469|Nossa, tem cada figura na Tropa de Exploração. Que bom que você está aqui!
+8470|Soube que Hange escolheu você pessoalmente. Por que será? Alguns dos outros também tiraram notas boas, né?
+8471|Talvez goste do meu temperamento.
+8472|É, deve ser isso.
+8473|Deve ser por causa da minha beleza.
+8474|É, não teve graça.
+8475|Bom, eu sempre quis entrar para a Exploração mesmo, então está ótimo para mim. Vou dar o meu melhor.
+8476|Não sei por quanto tempo você vai ficar, mas... É bom trabalhar com você.
+8477|Muito bem, Exploradores! Nossa tarefa é eliminar os Titãs que restam perto da Muralha, como parte da operação para recuperar Trost.
+8478|Vamos resolver isso logo para começar a preparar a próxima missão de reconhecimento fora das Muralhas. Vocês sabem o que fazer! Ao trabalho!
+8479|Erwin, o que acha dos novatos participarem desta operação?
+8480|Hum. Pode não parecer grande coisa, mas certamente enfrentaremos Titãs, Hange. Tem certeza de que estão prontos?
+8481|Acho a oportunidade perfeita para ganharem uma experiência valiosa. Vou ficar de olho neles, não se preocupe.
+8482|Bem, não quero forçar ninguém. O que acha, soldado?
+8483|Quero participar da ação, senhor!
+8484|Certo, se é assim que se sente, está dentro. Que a experiência só faça de você um soldado melhor.
+8485|Só se não for "matar ou morrer", senhor!
+8486|Também não quero que morra. Não podemos desperdiçar novas tropas promissoras. Seria o fim da nossa tropa.
+8487|Certo, Hange, foi você quem trouxe a criança, então sirva de babá.
+8488|Claro, senhor! E escute, [0:HERO_FSTN], pode me procurar a qualquer hora se tiver algum problema, tá?
+8489|É, você diz isso, mas, assim que um Titã aparecer, eles só vão atrapalhar.
+8490|Disse alguma coisa aí, Oruo?
+8491|Ah, hã, nada. Haha.
+8492|Quero que todos ajudem os novos recrutas o máximo possível, entendido? Dispensados!
+8493|Bom, sobrevivemos.
+8494|Vocês, veteranos, são incríveis. Não só o capitão Levi, mas todos vocês.
+8495|Então você se impressionou, é? Pois é, eu sou bem impressionante.
+8496|Mas ainda falta muito para chegar ao meu nível. Espere até ter mais umas cem missões, hein?
+8497|Acha que um dia vai chegar ao nível do capitão Levi?
+8498|Heh, não vou mirar no impossível. Certas pessoas têm um dom, sabe?
+8499|Acho que vou escolher outra meta.
+8500|Boa ideia. Você não vai querer acabar se achando o máximo e mordendo a própria língua o tempo todo.
+8501|Petra, você não entende nada mesmo, né? Não faz ideia do que eu sou capaz.
+8502|Muito bem, tropa, bom trabalho. Cumprimos nosso dever aqui em Trost.
+8503|Agora que a Muralha está segura de novo, vamos para uma missão de reconhecimento externa, partindo do Distrito de Calaneth.
+8504|Eren... Você vai entrar no Esquadrão de Operações Especiais desta vez.
+8505|O Esquadrão de Operações Especiais, senhor?
+8506|Todo mundo chama de Esquadrão Levi. É a equipe de elite que ele escolheu a dedo.
+8507|De agora em diante, você fica sob o meu comando, no meu esquadrão.
+8508|Vai ficar com Petra Ral, Oruo Bozad, Eld Gin e Gunther Schultz.
+8509|Assim, se você sair do controle na forma de Titã, teremos gente à mão para acabar com você.
+8510|Ugh...
+8511|Não se preocupe, Eren. É só você manter o controle, e vai dar tudo certo.
+8512|E eu vou fazer tudo o que puder para ajudar nisso.
+8513|Então, veja, acho que os poderes do Eren seriam muito úteis para o sucesso desta missão de captura de Titãs.
+8514|Não. Ele ainda não controla por completo a transformação.
+8515|Eu sei, mas é vital capturarmos algumas dessas criaturas. Não esqueça que o principal propósito da Exploração é entender a verdadeira natureza dos Titãs.
+8516|Cala a boca, quatro-olhos. Quem decide como o Eren será usado é o comandante.
+8517|Mas qual é o problema? Ai, ai... Tenho pena do Eren, perdendo a chance de participar disto.
+8518|O novato nem concordou em participar ainda, né?
+8519|Talvez não, mas o fato é que não temos muitos candidatos adequados para a missão... Ah, tive uma ideia.
+8520|E se eu levar [0:HERO_FSTN]? Alguma objeção?
+8521|Não vou forçar ninguém. Se [0:HERO_FSTN] concordar, por mim tudo bem.
+8522|Missões de captura de Titãs são duras. O histórico não é bom. Se quiser desistir, a hora é esta. E então?
+8523|Se é para aprender mais sobre os Titãs, eu topo!
+8524|Eu sabia que você ia topar! Haha, viu? Sei escolher um bom soldado!
+8525|Ah, comandante! Usar um novato em uma missão dessas... É loucura!
+8526|Faço isso por Hange!
+8527|Que criança boazinha! Bem que uns e outros da tropa podiam ser tão obedientes.
+8528|De quem está falando, hein?
+8529|Bem, se há vontade, não vou criar caso. Eu permito. Só fique longe da linha de frente, certo?
+8530|Certo, vamos começar os preparativos! Temos muito a fazer! Uhul!
+8531|Ficar perto dessa figura vai mandar você mais cedo para a cova.
+8532|Levi, leve os outros quatro, menos o Eren, e dê apoio.
+8533|Você não quer que nossas novas tropas tenham um fim trágico, quer?
+8534|Hmph, não... senhor.
+8535|Uau! Uma captura com vida! É incrível!
+8536|Agora vou poder fazer todos os experimentos que planejei. Preciso montar logo um plano detalhado. Por onde será que eu começo...?
+8537|Descobrir onde eles sentem dor.
+8538|Isso. Precisamos ver se há outros pontos fracos além da nuca.
+8539|Privá-los da luz do sol.
+8540|Isso. Será que param mesmo de se mexer sem luz? Quero ver se isso varia de Titã para Titã.
+8541|Dissecar a nuca deles.
+8542|É a última coisa que podemos fazer! Não adianta capturá-los vivos se formos matá-los logo em seguida.
+8543|Mas, antes de tudo, precisamos chegar a algum tipo de compreensão mútua.
+8544|Compreensão de quê? Até onde sabemos, os Titãs só são movidos pelo desejo de devorar humanos.
+8545|Talvez, mas há exemplos na história que sugerem algo mais. Temos o caderno de uma soldada chamada Ilse Langnar, por exemplo...
+8546|Ela escreveu que encontrou um Titã falante! ...Quero perguntar a estes dois sobre isso. É a oportunidade perfeita.
+8547|Se há algo que as anotações de Langnar nos dizem com certeza é que ainda sabemos muito pouco sobre os Titãs.
+8548|Temos que continuar tentando entendê-los. Mesmo que não seja muito, qualquer coisa é melhor que nada.
+8549|Acredito que, um dia, pesquisas assim vão permitir que a humanidade vire o jogo.
+8550|Certo!
+8551|Comandante, é perigoso demais ficar debatendo aqui, fora das Muralhas. Precisamos pôr os Titãs capturados no transporte o quanto antes.
+8552|Ah, ainda não dei nomes a eles! Esqueci completamente!
+8553|Com todo o respeito, acho que não...
+8554|Oi. Ouvimos falar muito de você. Eu sou Nanaba. Este é o Gelgar.
+8555|Fazemos isso há muito tempo. Qualquer sinal de problema, é só avisar, tá?
+8556|Ah, e o homem do seu lado é o comandante de divisão Miche Zacharius.
+8557|(Snif, snif)
+8558|O que... o que está cheirando?
+8559|Você está... meio perto demais...
+8560|É, não ligue para o Miche. Ele sempre cheira as pessoas quando as conhece. E às vezes não consegue segurar um ronco quando ri.
+8561|Mas outra coisa que você precisa saber é que o olfato dele é tão bom que ele nos avisa quando há Titãs por perto.
+8562|Ah, e, depois do capitão Levi, ele é praticamente o soldado mais capaz da tropa.
+8563|Certo, chega de conversa, vocês.
+8564|É preciso explicar os seus hábitos estranhos, senão vão pensar que você é um... sabe... esquisitão.
+8565|...Certo, quero que ajude a montar esta Base de Suprimentos. 
+8566|Sabe para que ela serve? Montamos um posto na rota planejada da próxima missão para deixar suprimentos com antecedência para as tropas.
+8567|É um trabalho fora das Muralhas, então normalmente não envolveria novatos. Mas você parece dar conta.
+8568|Eu dou conta!
+8569|Sem medo, hein? Você tem coragem!
+8570|Não sei, não...
+8571|É, era essa a reação que eu esperava.
+8572|Bom, também não vamos longe. Não deve ser tão perigoso.
+8573|Mas certamente encontraremos Titãs. Se quiser voltar com vida, fique alerta. Entendeu?
+8574|(Alvoroço no alojamento após a morte dos Titãs capturados. "Será que foi você?", "Por que alguém os mataria?" etc.)
+8575|O que está acontecendo? Está todo mundo estranho.
+8576|É, por que essa agitação toda?
+8577|Ah, comandante Zacharius!
+8578|O que aconteceu?
+8579|Os espécimes... Os dois Titãs capturados... Os dois foram mortos.
+8580|Por quem?
+8581|Ainda não sabemos. Quando os guardas perceberam, o culpado já tinha sumido. Usando um DMT.
+8582|Então foi um soldado? Hum... Como Hange está reagindo? 
+8583|Acho que vai demorar para superar.
+8584|É.
+8585|Nãããão! Sawney! Beane! Nãããão! Alguém me diga que é só um pesadelo!
+8586|O que você acha? Quem é o inimigo aqui?
+8587|Não sei.
+8588|O que quer dizer, senhor?
+8589|Não exatamente...
+8590|Desculpe, eu não devia ter perguntado isso.
+8591|Ei, você não recebeu a ordem?
+8592|Ordem de quem?
+8593|Da Polícia Militar. Todos os cadetes foram convocados.
+8594|Hã? Como assim?
+8595|Examinaram o DMT de todo mundo. Porque foi assim que quem matou os Titãs capturados fugiu.
+8596|Mas não acharam nada. Acho que você não entrou na lista de suspeitos porque estava em serviço.
+8597|Você está ajudando na Tropa de Exploração, né? E já lutou contra um Titã, não foi? Que incrível!
+8598|Eu nunca mais quero ver um Titã na vida. Aaah, mas preciso decidir em que tropa entrar...
+8599|Ei, Annie, você escolheu a Polícia Militar, né? Talvez eu devesse fazer o mesmo.
+8600|Pense nisto: se alguém mandasse você morrer, você morreria?
+8601|Do que você está falando? Claro que não! Não quero morrer!
+8602|Então faça o que achar certo para você. E você, Armin?
+8603|Sei que pode chegar a hora em que eu tenha que dar a vida pelo dever. Se eu conseguir entender o motivo, acho que conseguiria. Não ia querer, mas conseguiria.
+8604|Então você está pronto para isso, hein? Você não é muito forte, mas pelo menos tem coragem.
+8605|No fundo, você se preocupa bastante com os outros, né, Annie?
+8606|Bom, dá para ver que você não quer que a gente entre para a Exploração. E você escolheu a Polícia Militar. Tem um motivo, né?
+8607|Não exatamente. Só quero ajudar as pessoas, só isso.
+8608|Haha! Hahaha! Finalmente! O dia chegou! Finalmente vamos testar a transformação do Eren em Titã!
+8609|Hã, comandante... Talvez seja melhor conter um pouco o entusiasmo.
+8610|Haha! Mas a próxima expedição além das Muralhas está chegando. Precisamos testar o Eren direito!
+8611|Isso é trabalho ou diversão para você, hein?
+8612|Não me entenda mal, sei que esta missão é importante para a Exploração. Mas eu mentiria se dissesse que não acho divertido!
+8613|Só que isso não muda o fato de que este experimento pode ser crucial para a sobrevivência da humanidade. Então... não nos decepcione, Eren.
+8614|Boa sorte, Eren!
+8615|Obrigado. Não sei se estou à altura, mas... só tem um jeito de descobrir.
+8616|Estaremos logo atrás de você!
+8617|É... Se eu perder o controle lá e começar a... Esquece. Vou fazer dar certo, não se preocupem.
+8618|É assim que se fala! Muito bem, todos em posição! Vamos começar o experimento!
+8619|Desculpem por eu não ter conseguido me transformar...
+8620|Não precisa. Deu para ver que você tentou de verdade. Deve haver um motivo para não ter acontecido.
+8621|Na batalha para retomar Trost, você se transformou três vezes. A primeira, dentro do estômago do outro Titã; depois, na mira dos canhões da Estacionária...
+8622|E depois... Sim, é verdade. Eu me transformei pela terceira vez para levar aquela rocha gigante até o buraco da Muralha.
+8623|Deve haver algum ponto em comum entre as três. Alguma ideia, [0:HERO_FSTN]?
+8624|Todas aconteceram em áreas habitadas.
+8625|É verdade, há uma ligação em termos de local. Mas acho que pode haver algo mais relevante...
+8626|Havia outros Titãs por perto.
+8627|Hum, mas será que estavam mesmo tão perto? Sinto que há algo além disso...
+8628|Todas foram situações de risco de vida.
+8629|É exatamente a hipótese que eu ia levantar.
+8630|Pode ser que o Eren só consiga ativar o poder quando há uma crise ou risco de vida.
+8631|Mas é só uma hipótese. Precisa ser testada. Então, da próxima vez, faremos o experimento fora das Muralhas.
+8632|O quê? Está falando sério, Hange?
+8633|Sei que é arriscado atrair Titãs de propósito para provocar a transformação do Eren. Mas é o jeito mais rápido de obter resultados.
+8634|Acha que o comandante Erwin vai concordar?
+8635|O comandante disse que provaria a utilidade do Eren com o sucesso de uma expedição além das Muralhas.
+8636|Então, se sairmos e o Eren não conseguir virar Titã, teremos perdido em todos os sentidos. Este experimento PRECISA acontecer.
+8637|Tenho certeza de que ele vai concordar. Então prepare-se para o que vem aí, Eren. E você também, [0:HERO_FRND].
+8638|Entendido. Desta vez, não vou decepcionar vocês!
+8639|Comandante Hange, conseguimos atrair a atenção dos Titãs. Estão vindo para cá!
+8640|Ótimo trabalho, Esquadrão Levi! Certo, vamos nos preparar para o combate.
+8641|Eren... Como você sabe, estamos acostumados a enfrentar Titãs. Mas isso não quer dizer que possamos proteger você.
+8642|Às vezes, as coisas fogem do controle. Se quiser viver, tem que estar pronto para lutar pela vida.
+8643|(Espero que ele fique bem...)
+8644|Estou pronto. Vamos lá!
+8645|Ótima atitude, Eren! Certo, [0:HERO_FRND], vamos assumir nossas posições também.
+8646|Estou preocupado com o Eren.
+8647|Tenho certeza de que ele vai conseguir. Vamos garantir que a gente também faça o nosso trabalho direito.
+8648|Obrigado! Estou decidido a fazer dar certo desta vez!
+8649|Vamos, quatro-olhos, já chega, não? Demos conta de todos os Titãs desta área. Acabou!
+8650|O quê? Não! O Eren ainda não se transformou!
+8651|O que está acontecendo, Eren? Essa mordida no seu braço nem está cicatrizando.
+8652|Desculpem, eu... Droga, por que não funciona?
+8653|Talvez o nível de ameaça não seja alto o bastante?
+8654|Não sei. Não consigo imaginar alguém que não sinta a vida em perigo diante de um Titã.
+8655|Talvez ele só não esteja sentindo isso, por algum motivo.
+8656|Hum, é possível. Da próxima vez, devíamos variar um pouco mais.
+8657|Bom, parece que minha teoria estava errada. Vamos repensar isso.
+8658|Mas... se não conseguirmos fazer o poder do Eren funcionar fora das Muralhas... Voltamos à estaca zero, né?
+8659|Argh! Eu me sinto tão inútil!
+8660|Bem... vamos encerrar por hoje e recuar. Moblit e eu vamos escrever o relatório e depois encontramos vocês.
+8661|Descanse, Eren. Cuide dos ferimentos dele e fique de olho nele, tá, [0:HERO_FRND]?
+8662|Não faz sentido... Era o cenário perfeito para ele sentir a vida em perigo...
+8663|Você não se lembra de nada? Nadinha?
+8664|Não. Desculpe. Sei como é importante eu liberar meus poderes de Titã, mas... não.
+8665|Hmph. Se seus poderes não puderem ajudar, tapar a brecha da Muralha Maria não passa de um sonho impossível.
+8666|Então é uma ordem! Faça alguma coisa!
+8667|Na verdade, acho que estou chegando perto das condições certas para provocar a transformação.
+8668|O primeiro experimento mostrou que se ferir não bastava. E o risco de vida também não.
+8669|Falhamos todas as vezes. Mas o fato é que ele SE TRANSFORMOU sozinho quando foi pegar aquela atadura. E na batalha anterior.
+8670|Deve haver uma diferença crucial entre essas situações e nossos experimentos. Você consegue ver qual é, [0:HERO_FRND]?
+8671|A condição física do Eren, talvez?
+8672|Sim, não acho que seja totalmente irrelevante, mas creio que há uma diferença mais gritante.
+8673|Destino?
+8674|Não, acho que não é nada tão vago assim.
+8675|Ainda não posso provar, mas acho que, além de se ferir, o Eren precisa de um propósito claro. Um objetivo definido.
+8676|Um objetivo?
+8677|Na primeira vez, pegar uma atadura não era lá um grande objetivo. Então, só a mão direita se transformou. Mas e a segunda vez?
+8678|Eu vi todas aquelas pessoas sendo devoradas pelos Titãs... Eu estava decidido a lutar...
+8679|Exatamente! Você tinha um propósito claro e distinto em mente! Acho que foi assim que conseguiu a forma completa de Titã!
+8680|Pena que você não conseguiu manter a consciência, mas, bem... deixa para lá! Tenho certeza de que, com o tempo, vai dominar isso!
+8681|Ai... Parece... que julgamos mal você. É só um pequeno pedido simbólico de desculpas. Não que mude alguma coisa.
+8682|É que nosso trabalho é manter você na linha. Só estávamos cumprindo nosso dever.
+8683|Desculpe, Eren. Acho que todos nós ficamos com um pouco de medo do seu poder.
+8684|Mas ainda contamos com você. E queremos que sinta que pode contar conosco. Confie em nós, tá?
+8685|Mikasa! Armin!
+8686|Eren! Eles maltrataram você?
+8687|Não. Nada disso. ...Né?
+8688|Bem, e o capitão Levi?
+8689|Aquele baixinho se acha demais. Um dia, vou fazer ele pagar por isso.
+8690|Bem, e a comandante Hange?
+8691|O que ela fez com você? Humilhou você com um exame físico minucioso? Ou anda torturando você psicologicamente?
+8692|Bem, e o Oruo?
+8693|Quem é esse? Preciso fazer ele pagar?
+8694|Ei, calma aí, tá? ...Hum?
+8695|O que vocês estão fazendo aqui? Quer dizer que entraram para a Exploração? Então só sobraram o Jean, a Annie e o Marco na Polícia Militar, eu acho.
+8696|Não, só a Annie... O Marco morreu.
+8697|Jean! Você entrou também? Eu não... Espera, o que você disse? O Marco morreu?
+8698|Parece que também não foi uma morte gloriosa. Ninguém sabe como ele morreu. Não havia ninguém lá para ver.
+8699|Me contaram que você tentou acabar com a Mikasa quando estava em forma de Titã. Então você não controla totalmente os seus poderes, é isso?
+8700|Vamos precisar de alguma garantia sua, Eren. Precisamos saber se vale a pena morrer por você.
+8701|Então é melhor você estar à altura, Eren! Entendeu?
+8702|Tá...
+8703|Ei, não leve tão a sério, Eren. Estamos com você.
+8704|É, a gente pode ajudar.
+8705|Tsc, você vai assustar a Christa com essa cara!
+8706|Os Titãs da região foram eliminados. Devemos conseguir avançar sem obstáculos.
+8707|Vamos deixar tudo pronto aqui antes de nos juntarmos ao resto da tropa. Deve haver tempo até entrarem em formação.
+8708|Sabe, você tem feito um trabalho muito bom até agora.
+8709|É, você evoluiu tanto neste último mês. Vai tirar esta expedição de letra.
+8710|É, comparado com a nossa primeira missão, isto é...
+8711|Ah... Quer mesmo falar da sua primeira missão, hein, Oruo?
+8712|Por quê? O que aconteceu, Oruo?
+8713|Esquece, tá. Tem coisas que novatos não precisam saber.
+8714|O que foi, Petra?
+8715|Hã? O quê? N-nada! Eu... eu não sei de nada! Não tenho nada a ver com isso!
+8716|O que aconteceu na primeira missão de vocês?
+8717|Argh! Nada! Nadinha! Só esquece! Não precisa dizer mais nada, Eld!
+8718|Digamos que todo mundo tem uma primeira vez. E, comparado com esses dois, você parece ter bastante costume com o combate real.
+8719|Do que vocês estão tagarelando de novo? Mexam-se!
+8720|Capitão! Sim, senhor! Agora mesmo, senhor!
+8721|Aqui nos separamos. Volte à sua posição antes de entrarmos em formação.
+8722|Você tem coragem, não nego. Só cuide para que ela não mate você.
+8723|Então... Uma missão fora das Muralhas...
+8724|Não se preocupe, vou voltar com vida!
+8725|(Conversa com o Esquadrão Levi após passar pela cidade velha.)
+8726|Parece que só voltou um cavalo. Bom, acho que já é alguma coisa.
+8727|Todos nós precisamos dos cavalos! Droga, sem eles estamos presos aqui!
+8728|(Não podemos ficar sem fazer nada...)
+8729|(Se é Eren que eles querem, precisamos avisá-lo imediatamente!)
+8730|Vou avisar o Esquadrão Levi.
+8731|O quê, você vai correr mais que aquele Titã e chegar ao Levi antes?
+8732|Você nunca vai conseguir. Aquele Titã é inteligente, lembra? É muito mais perigoso que um comum.
+8733|Vou sozinho atrás do Titã!
+8734|Sozinho? Quer enfrentar aquilo por conta própria?
+8735|Não dá para ficarmos aqui sem fazer nada!
+8736|É verdade, mas só voltou um cavalo. Seria loucura qualquer um de nós ir sozinho atrás do Titã.
+8737|Antes de fazer qualquer coisa, precisamos nos preparar. Não temos escolha a não ser esperar os cavalos voltarem.
+8738|(Parece que eles querem esperar os cavalos, mas...)
+8739|Estamos só perdendo tempo aqui!
+8740|Você não está pensando em ir sem ninguém, está, [0:HERO_FRND]?
+8741|Vou na frente, por conta própria.
+8742|Sem nenhum apoio? Não pode, [0:HERO_FRND]!
+8743|Tenho que fazer alguma coisa!
+8744|Você não pode agir por conta própria, [0:HERO_FRND]! É perigoso demais!
+8745|Calma, tá? Não podemos deixar você ir assim para a morte certa.
+8746|Não faça loucura, [0:HERO_FRND]! Espera!
+8747|Ei, Armin... Tem alguma coisa acontecendo no fundo da floresta. Tenho um palpite do que estão tramando.
+8748|Devem ter atraído a Titã Fêmea até aqui para capturá-la. Ou melhor, para capturar quem está dentro dela.
+8749|Era o plano do comandante Erwin desde o início.
+8750|Os Titãs que tentaram romper a Muralha devem ser humanos como o Eren, capazes de se transformar. Então a prioridade é identificar quem são.
+8751|Se capturarmos a Titã Fêmea, que com certeza conspira com eles, poderemos finalmente descobrir a verdade sobre o que acontece no mundo.
+8752|Você conseguiu! Como está a situação lá?
+8753|Capturaram a Titã Fêmea.
+8754|Então eu tinha razão. Aquele barulho que ouvimos antes era o Titã sendo preso.
+8755|Muita gente boa morreu.
+8756|É... Mas... pelo menos você conseguiu.
+8757|Só que como o comandante sabia que levar o Eren para fora das Muralhas faria aquela coisa aparecer?
+8758|Quando atacaram Trost, desistiram no meio da batalha.
+8759|Mesmo que o objetivo deles com certeza fosse destruir o portão interno da Muralha Rose.
+8760|Algo deve ter acontecido para detê-los. Algo mais importante do que destruir a Muralha.
+8761|Só pode ter sido a transformação e o contra-ataque do Eren. É a única explicação que faz sentido.
+8762|O quê, acha que havia espiões por perto? Entre as pessoas que viram o Eren se transformar?
+8763|Bom, isso explicaria por que só alguns escolhidos sabiam desta operação.
+8764|Mas ainda não faz muito sentido. Com mais gente, tudo teria sido diferente.
+8765|Com certeza.
+8766|Né? Com mais gente em campo, talvez tivéssemos evitado tantas baixas.
+8767|Acho que não.
+8768|É, eu também não.
+8769|Enfim, depois é fácil dizer o que deveria ter sido feito. Mas ninguém tem como saber se teria feito diferença.
+8770|Sempre há escolhas a fazer. Escolhas que precisam ser feitas.
+8771|O comandante escolheu arriscar a vida de cem soldados pela vida dos civis dentro das Muralhas.
+8772|Ainda não tive a chance de ficar velho e sábio, mas de uma coisa eu tenho certeza...
+8773|Se você quer fazer diferença neste mundo, precisa estar pronto para fazer sacrifícios.
+8774|Quem chega ao ponto de ter que deter monstros precisa ser capaz de abandonar a própria humanidade.
+8775|As pessoas não conseguem mudar nada se não forem capazes de abrir mão de algo...
+8776|Depois de toda aquela conversa no tribunal, agora isto. Se voltarmos assim, o que vai acontecer com o Eren? Com todos nós?
+8777|Primeiro vamos voltar; depois nos preocupamos com isso. Por enquanto, vamos nos concentrar em chegar em casa sem mais perdas.
+8778|Vou buscar meu esquadrão.
+8779|Espere, Levi. Reponha as lâminas e o gás primeiro.
+8780|Por quê? O tempo é curto. O que tenho deve bastar.
+8781|É uma ordem. Obedeça.
+8782|Sim, senhor. Confio no seu julgamento.
+8783|...Ah, é você. Por que está demorando tanto?
+8784|Acabei de repor os suprimentos.
+8785|Então saia logo daqui! Precisamos ser rápidos!
+8786|Desculpe, senhor! Já vou!
+8787|Termine de repor os suprimentos, se precisar, soldado.
+8788|Todas as tropas, recuar! A missão acabou. Vamos para casa!
+8789|Por que mandou o Levi repor lâminas e gás com tão pouco tempo, comandante?
+8790|Vi o Titã ser devorado. Mas não vi o humano dentro dele ter o mesmo destino. Você viu?
+8791|Não me diga que...
+8792|Como você já supôs uma vez, podemos estar lidando com um tipo que ainda consegue se mover até certo ponto, mesmo depois de voltar ao normal.
+8793|Se essa pessoa já estivesse com o DMT...
+8794|...o inimigo pode estar andando entre nós, disfarçado como um dos nossos.
+8795|Mas não pode ser. Não se pensarmos no estado em que Eren ficou ao perder a forma de Titã.
+8796|O equipamento dele quebrou, o uniforme sumiu. Ele nem tinha força para ficar de pé!
+8797|Bem, não podíamos prever que ela seria capaz de chamar outros Titãs com aquele grito. No fim, foi por isso que falhamos.
+8798|Está claro que este Titã é muito habilidoso. Seria um erro medi-lo com a mesma régua de um novato como Eren.
+8799|Precisamos pensar rápido em um plano para fazer o inimigo sair da toca.
+8800|Se essa pessoa consegue poupar energia, talvez possa virar Titã uma segunda vez.
+8801|Por que estão demorando? Vamos, comandante, depressa! Desse jeito, a PM vai chegar primeiro.
+8802|Aposto que ele está com prisão de ventre, demorando no banheiro.
+8803|Hahaha! O senhor está bem falante hoje... capitão.
+8804|Cala a boca. Eu sempre falo bastante.
+8805|...Desculpe. Se eu tivesse escolhido diferente, não estaríamos nesta...
+8806|Como eu já disse, não dá para saber como as coisas teriam terminado.
+8807|Comandante!
+8808|O que vocês todos...?
+8809|Identificamos quem acreditamos ser a Titã Fêmea. Desta vez, não vamos deixá-la escapar!
+8810|Faremos a operação no Distrito de Stohess, ao passarmos por lá rumo à capital. É nossa primeira e única chance de pegá-la.
+8811|Vamos atrair o alvo para uma passagem subterrânea. Mesmo que ela se transforme, ficará presa, e nós a capturaremos.
+8812|Se ela desconfiar e se transformar antes de chegar lá, vamos precisar da sua ajuda, Eren.
+8813|Eren, Mikasa e Armin farão contato com o alvo. O resto da tropa estará disfarçado de civis e vai imobilizá-la.
+8814|Por precaução, quero um esquadrão totalmente equipado na cola dela. Você fica nesse esquadrão, certo? Vai observar o alvo.
+8815|O comportamento do alvo deve ser imprevisível. Fique de olho o tempo todo.
+8816|É uma operação arriscada.
+8817|Do que está falando? Tudo isto foi arriscado. Agora não temos escolha.
+8818|O alvo é membro da Polícia Militar de Stohess. Armin conseguiu deduzir isso para nós.
+8819|Há bons motivos para crer que ela também matou os dois Titãs que capturamos. A suspeita é do 104º Corpo de Cadetes, como vocês.
+8820|O quê? É sério? Do nosso corpo?
+8821|Sim. Acreditamos que a verdadeira identidade da Titã Fêmea...
+8822|...é Annie Leonhart!
+8823|Annie... Você parece mesmo em casa na Polícia Militar.
+8824|Armin...? O que está fazendo no Distrito de Stohess?
+8825|Eu queria pedir sua ajuda para tirar o Eren daqui. Desse jeito, vão matá-lo.
+8826|Mas preciso desesperadamente da ajuda de alguém da Polícia Militar para passar pelo controle da Muralha Sina.
+8827|E você achou que eu seria uma boa aposta?
+8828|Bem... Não sei se "boa". Não gosto de rotular as coisas.
+8829|Quer dizer, parece que você só acha alguém bom se a pessoa faz as coisas do jeito que você quer.
+8830|Então, se você decidir não ajudar, vai ser uma pessoa "má" aos meus olhos.
+8831|...Tudo bem. Conta comigo.
+8832|Então vamos... Esta passagem subterrânea leva ao portão externo.
+8833|...O que foi, Annie? Precisamos passar por aqui. Você não tem medo de lugares escuros e apertados, tem?
+8834|Não, eu não vou entrar. É assustador... Só ajudo se formos pela superfície.
+8835|Do que você está falando?! Está brincando, né?!
+8836|Ei, não me olhe assim, Armin. Isso dói.
+8837|Annie... Por que... Por que você está com o DMT do Marco?
+8838|Depois que mataram aqueles Titãs capturados e todos nós passamos pela inspeção...
+8839|Eu reconheci o equipamento dele pelos arranhões e amassados. Foi você quem matou aqueles dois Titãs?
+8840|Talvez... Mas por que não fez nada, se já desconfiava de mim há um mês?
+8841|Não consigo acreditar, nem agora... Eu queria muito estar errado...
+8842|Annie! Ainda dá tempo de você se explicar... De explicar esta piada sem graça...
+8843|Só venha até aqui! Você pode provar sua inocência entrando nesta passagem! Venha e prove!
+8844|...Eu não vou entrar.
+8845|Eu falhei em me tornar uma guerreira.
+8846|Então, a maior parte dos reparos será feita depois do pôr do sol. ...Comece a falar!
+8847|Que Titã é este? Por que está dentro da Muralha? Como é que você sabia disso o tempo todo e não disse nada?
+8848|Estou muito ocupado agora! Graças a vocês, a Igreja e os fiéis estão um caos! Depois mando a conta de todos os reparos!
+8849|O-o que está fazendo? Enlouqueceu?
+8850|Vocês sabem o que nós, Exploradores, fazemos? Por que arriscamos a vida?
+8851|Para recuperar a liberdade que os Titãs roubaram da humanidade! Eu arrisquei a vida por essa causa!
+8852|G-guarde essa espada!
+8853|Mate-me, se quiser! Aí vocês vão saber! Vão saber que nós VAMOS cumprir nossa missão! Custe o que custar!
+8854|...Então está bem. Morra!
+8855|Meu... Deus...
+8856|Haha! É só brincadeira! Então me diga, pastor Nick... As Muralhas são todas feitas de Titãs? 
+8857|Ah, eu tinha esquecido como é... Não me sentia assim desde a primeira vez que saí das Muralhas...
+8858|É assustador.
+8859|Ah, que bom que você está aqui. Preciso de um favor.
+8860|Os danos aqui em Stohess são grandes. Vamos precisar ficar mais um tempo.
+8861|Então quero que você conte ao Miche e aos outros o que aconteceu. Eles estão em uma instalação afastada, no sul da Muralha Rose.
+8862|Pegue um cavalo veloz e conte tudo aos Exploradores que vigiam o resto do 104º. Entendeu?
+8863|Claro! Agora mesmo, senhor!
+8864|Ótimo. Então deixo isso com você.
+8865|Pode repetir o que eu tenho que fazer?
+8866|Qual é o seu problema? Tem musgo no lugar do cérebro? É só ir contar ao Miche o que aconteceu. Só isso!
+8867|Mas a gente devia estar fazendo a limpeza.
+8868|Hmph, vou abrir uma exceção só desta vez.
+8869|E, depois de cumprir a tarefa, pode voltar para os seus amigos do 104º, certo?
+8870|Reponha os suprimentos antes de sair. Só por garantia. Está dispensado!
+8871|Você! O que faz tão longe?
+8872|Tenho algo a relatar.
+8873|Sobre a Titã Fêmea? Desculpe, temos um problema maior agora!
+8874|Pode haver uma brecha na Muralha Rose. Você faz o relatório quando sairmos desta enrascada!
+8875|O que está acontecendo aqui?
+8876|Parece que a Muralha Rose foi rompida. Odeio fazer isso com quem acabou de chegar, mas... estamos de saída.
+8877|Se queria algo conosco, vai ter que esperar. Primeiro, precisamos sair desta enrascada.
+8878|Ainda bem que você veio com bastante suprimento. Vamos precisar da sua ajuda. Certo?
+8879|O 104º e o restante das tropas armadas vão se dividir em quatro esquadrões. Um para cada ponto cardeal.
+8880|Evitem o combate o máximo possível e concentrem-se em espalhar o alerta. Se encontrarem alguém ou um povoado, comecem a evacuação.
+8881|Os esquadrões sul e oeste também vão localizar a brecha. ...Alguém conhece bem esta área?
+8882|Hã, sim, senhor! Minha terra natal fica em uma floresta logo ao norte daqui. Conheço bem os arredores. E tem o Conny também...
+8883|Minha terra natal fica no sul, senhor. Onde eles... De onde os Titãs vieram... Posso guiar o esquadrão por lá. Peço permissão para entrar na minha vila quando chegarmos, senhor!
+8884|Mesmo que... já deva ser tarde demais... Mas preciso ir ver, senhor!
+8885|Permissão concedida. Então você guia o esquadrão sul.
+8886|Eles estão perto! Quem tiver equipamento, ajude a desviar a atenção dos Titãs! Enquanto estiverem distraídos, vocês, cadetes, partem!
+8887|Hã, entendido!
+8888|Você nos dá apoio, certo? Está em condições de lutar?
+8889|É assim que se fala. Estou contando com você, soldado!
+8890|Não sei se vou ajudar muito...
+8891|Não se diminua.
+8892|Vamos exterminá-los!
+8893|Haha, gosto da sua atitude!
+8894|Todos os esquadrões, vamos nessa! Já!
+8895|Agora que chegamos até aqui, estamos a salvo, né? Não há sinal de Titãs por perto.
+8896|Eu, hã, agradeço muito. Graças a você, conseguimos escapar.
+8897|Vou retribuir de algum jeito...
+8898|Pode me pagar com esse pão.
+8899|O quê? Meu pão? Ah, eu não... Quer dizer, metade serve? ...Não?
+8900|Pode me pagar com uma batata.
+8901|Uma batata!? Ah, não... Eu achava mesmo que todo mundo tinha esquecido disso.
+8902|Pode me pagar com carne.
+8903|Carne!? Você, você quer carne? E-eu sei que te devo uma, mas carne? Ah, por favor! Seja razoável!
+8904|Ah, vocês conseguiram!
+8905|Não se feriram? ...E quem é você?
+8906|Sasha Braus, senhor! Do 104º! Nosso comandante mandou espalhar o alerta de uma possível brecha.
+8907|Entendo. Bom trabalho. Ainda mais sem nenhum equipamento. Vou levar você e essa criança para um lugar seguro.
+8908|Já você parece poder lutar. Talvez possa se juntar à Tropa Estacionária ali na frente.
+8909|Soube que a Linha Leste de defesa está ameaçada. Prepare-se e parta assim que puder!
+8910|Prometo que vou retribuir tudo! Só não com comida. Então não morra lá fora, tá? Promete!
+8911|Você é da Exploração, é? Bom, se sabe lutar, não me importa quem seja. Entre em formação, soldado!
+8912|Eu me lembro de você na batalha para retomar Trost, não é? Que ótimo! Precisamos de gente boa de luta agora.
+8913|Em posição, todos! Já! Temos que agir rápido!
+8914|Precisamos deter os Titãs aqui de algum jeito. Senão... Senão todas aquelas vidas perdidas em Trost terão sido em vão.
+8915|Vamos! Você vai dar uma mão, né?
+8916|Claro!
+8917|Obrigada. Contamos com a sua habilidade.
+8918|Estou só o pó.
+8919|É, sei que você esteve em muitas batalhas ultimamente. Mas precisamos muito de você agora.
+8920|Não podemos deixar os Titãs passarem! Nem um só!
+8921|Devíamos estar perto da brecha. Mas ainda não encontramos um único Titã.
+8922|Que estranho...
+8923|Conseguimos, capitã Rico! Parece que vamos conseguir manter a linha de defesa!
+8924|Não vamos relaxar. A verdadeira ameaça dos Titãs é a quantidade. Se aparecerem mais, ainda podem romper nossas fileiras.
+8925|Não sei o que pensar disto...
+8926|O que você acha da situação?
+8927|Parece que demos sorte.
+8928|Hmph, que otimismo! Eu, por mim, estou inquieta com isto...
+8929|Talvez não haja brecha.
+8930|Mas, se for assim... de onde vieram esses Titãs?
+8931|Com você no comando, vai dar tudo certo!
+8932|Desculpe, soldado. Elogios não rendem favores por aqui.
+8933|Muito bem, novato. Terminamos por aqui. Pode voltar para a Tropa de Exploração.
+8934|O esquadrão sul continuou procurando uma brecha na Muralha, mas sem sucesso. Encontrou o esquadrão oeste, liderado por Nanaba, que vinha pela muralha na direção oposta.
+8935|Depois de longas horas em movimento, os Exploradores estavam à beira da exaustão.
+8936|Decidiram descansar em um velho castelo em ruínas perto da Muralha Rose. Um lugar chamado Castelo Utgard.
+8937|Partimos quatro horas antes do nascer do sol. Vamos nos revezar na vigia, então vocês, cadetes, descansem agora.
+8938|Hã... se a Muralha não foi rompida, como os Titãs estão entrando?
+8939|Talvez a situação não seja tão ruim quanto temíamos.
+8940|Pode ser. Há poucos Titãs. Pelo menos em comparação com o que se esperaria de um buraco na Muralha.
+8941|Descobriremos isso amanhã. Por enquanto, tentem descansar.
+8942|Aliás, como você está? Andou por todo lado, né? Deve estar caindo de cansaço.
+8943|Todo mundo está caindo de cansaço.
+8944|É, era de se esperar. Nunca pensei que chegaria a isto...
+8945|Ainda tenho fôlego.
+8946|Uau, você é incrível! Queria ter essa energia!
+8947|Estou morrendo de fome!
+8948|Idem. Eu também. Pena que não tem comida largada nesta ruína velha.
+8949|Vamos trocar mais informações antes de dormir. Parece que você viu muita coisa hoje, né? O que descobriu da situação?
+8950|Ei, Conny, aliás, como estava a sua vila?

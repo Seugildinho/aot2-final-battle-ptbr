@@ -1,0 +1,716 @@
+11105|Talvez eu não devesse.
+11106|Vamos, você esteve nessa ideia desde o começo. Devia participar até o fim.
+11107|Entendo o seu lado. Somos o Esquadrão Levi, então devia vir de nós. Mas você quer ver a reação dele, não quer?
+11108|É, você tem que ir! Arranje um tempo na agenda, tá?
+11109|(Então vou estar por perto depois da próxima missão, quando entregarem o presente ao capitão.)
+11110|Ei, que manobras impressionantes, ainda mais para um novato! Preciso rever minha opinião sobre você.
+11111|É, comparado com a gente na época de novato, você foi incrível! Ótimo trabalho!
+11112|Concordo. Bom trabalho. Todos nós esperamos grandes coisas de você no futuro.
+11113|Espero que a gente ainda se veja muito, [0:HERO_FRND]. Ah, espera, a gente vai se ver logo mais, claro.
+11114|É, vamos entregar o presente ao capitão Levi daqui a pouco. Até lá!
+11115|(Finalmente chegou o dia de dar o presente ao capitão Levi.)
+11116|Hã, capitão! Podemos, hã... falar um instante?
+11117|O que é isso? Algum problema?
+11118|Ah, não, senhor. Nenhum problema. Capitão Levi! Gostaríamos que ficasse com isto, senhor!
+11119|...Qual é a de vocês?
+11120|Por favor, aceite o presente.
+11121|É uma lembrancinha de todos nós. Esperamos que seja útil.
+11122|E por que arrastaram o novo recruta para isso?
+11123|É um pequeno sinal da gratidão de todos.
+11124|Exatamente. E [0:HERO_FRND] nos ajudou a escolher o que dar.
+11125|Quando vocês acharam tempo para comprar isto? O que significa tudo isso?
+11126|Bem, é que... Todos nós queríamos mostrar o quanto somos gratos por o senhor sempre acreditar em nós.
+11127|Então pensamos em dar este presente. ...Gostou, senhor?
+11128|Seus idiotas!
+11129|Em vez de perder tempo pensando em presentes para mim, deviam treinar mais para não morrer lá fora!
+11130|Nos desculpe.
+11131|Desculpe, senhor! Só queríamos mostrar como somos gratos ao senhor.
+11132|Hum, então está bem. Mas garantir que vocês tenham o que é preciso para continuar vivos é mais importante, ouviram?
+11133|A gente se esforçou tanto para escolher.
+11134|Quieto, seu cabeça-oca! Não vê que ele está dando bronca para o nosso bem?
+11135|Hum... Na verdade, é muito bonita. Com certeza vou usar da próxima vez que tomar chá.
+11136|Capitão! Obrigada!
+11137|Estamos com o senhor até o fim! E vou treinar feito louco todos os dias de agora em diante para não decepcioná-lo, senhor!
+11138|Obrigada por participar disso, [0:HERO_FRND]. Deu tudo muito certo graças à sua ajuda.
+11139|Hmph, bom, é, se você não tivesse insistido tanto em ouvir a opinião de todos, ainda estaríamos discutindo a melhor ideia.
+11140|É, o Oruo tem razão. Obrigado, [0:HERO_FRND]. Te devemos uma.
+11141|Talvez a gente ainda venha te pedir conselho outra vez. Espero que você tope nos ajudar.
+11142|Ugh... Que cansaço... Hange nunca dá trégua... Os documentos... tinham que estar prontos... até hoje de manhã...
+11143|Moblit, você está com uma cara horrível! Devia tirar um cochilo.
+11144|Não, temos a reunião da tropa à noite. Se eu dormir agora, nunca vou acordar a tempo.
+11145|(Nossa, Moblit parece exausto.)
+11146|Na verdade, preciso falar umas coisas com você, mas... Desculpe, se importa se deixarmos para depois? Não consigo pensar agora.
+11147|Sem problema. Quando você puder.
+11148|Obrigado. Ajuda muito.
+11149|Não se preocupe com isso. Você está bem?
+11150|Estou, obrigado. É gentileza sua perguntar.
+11151|Não exagere.
+11152|Haha, obrigado. Vou tentar.
+11153|Bom, trate de dormir depois da reunião, Moblit. Você está caindo de sono!
+11154|Do que está falando? Ele está ótimo! Você é forte, né, Moblit?
+11155|Comandante! Achei que a reunião fosse só à noite.
+11156|É mesmo. Mas tem um experimento que eu queria terminar a tempo de apresentar os resultados hoje à noite.
+11157|Isso é demais!
+11158|É, sério! Tenha piedade, comandante!
+11159|Não se preocupem, não é nada de mais. Não vai demorar.
+11160|O Moblit está à beira de um colapso.
+11161|É verdade, comandante! Estou mesmo! Preciso de uma pausa! Vou morrer aqui!
+11162|Não se preocupe, vai acabar antes que você perceba.
+11163|Certo, Eren, [0:HERO_FRND], a gente se vê por aí. Vamos, Moblit!
+11164|Não acredito! Ai, ai... Até mais, vocês.
+11165|(Moblit vai atrás de Hange.)
+11166|Ah, você de novo. Desculpe ter me visto tão acabado aquele dia.
+11167|(Moblit parece bem animado hoje.)
+11168|Eu estava mesmo exausto naquele dia.
+11169|Conseguiu descansar?
+11170|Não muito. Mas estou me sentindo muito bem agora. Parece que todos os nossos anos de pesquisa finalmente vão dar em algo!
+11171|Você merece uma pausa.
+11172|Obrigado. Mas estou me sentindo muito bem agora. Parece que todos os nossos anos de pesquisa finalmente vão dar em algo!
+11173|Você parece feliz hoje.
+11174|Notou? É, estou me sentindo muito bem agora. Parece que todos os nossos anos de pesquisa finalmente vão dar em algo!
+11175|Se este experimento der certo, a comandante vai às nuvens. É um trabalho duro, mas a recompensa é enorme quando... Hã?
+11176|Haha! Olha só isto! É carne! Carne suculenta! Consegui surrupiar um pouco!
+11177|...ARGH! Subcomandante Moblit! E-eu não vi o senhor aí. Hã... erm...
+11178|Um agrado para comemorar o sucesso do Moblit?
+11179|Hã, é... É! P-pensei em dividir um pedaço... Quer dizer... vocês não querem tudo... né?
+11180|Você ia dividir, né?
+11181|Sabe como foi arriscado conseguir isto? Mas acho que vocês todos merecem um pouco. Tá, só um pedaço...
+11182|Roubar comida é errado, Sasha. Desta vez, vou fingir que não vi, mas você precisa tomar jeito.
+11183|Obrigada!
+11184|Sua sorte é que estou de ótimo humor. Considere um agrado especial.
+11185|O senhor é um anjo!
+11186|Haha, também não é para tanto.
+11187|Enfim, lembra que eu disse que precisava falar com você?
+11188|Ótimo, então vou direto ao ponto. Estamos recrutando para uma missão de captura de Titãs. A comandante quer você na equipe.
+11189|Se conseguirmos a informação que buscamos nesta missão, pode ser um verdadeiro avanço para a nossa pesquisa. Então pense nisso, certo?
+11190|Você foi ótimo naquela missão. Graças aos seus esforços incríveis, conseguimos dados úteis para a pesquisa.
+11191|A comandante Hange vai ficar muito feliz quando eu mostrar. Agradeço muito.
+11192|Para ser sincero, achei que estivesse exigindo demais de um novato. Mas não precisava ter me preocupado. Hange tinha razão sobre você.
+11193|Espero que tenhamos mais chances de lutar juntos no futuro. É ótimo ter você como aliado!
+11194|Ai, ai... De volta à estaca zero. Parece que partimos de uma premissa totalmente errada.
+11195|Ânimo, comandante. Olha, eu te pago uma bebida hoje à noite, tá?
+11196|(Hange e Moblit estão conversando...)
+11197|Você também não tem umas palavras de incentivo para ela? Ela está muito para baixo desde que o experimento fracassou.
+11198|Sempre dá para aprender com o fracasso.
+11199|Bem dito! Para começar, agora sabemos que nossa hipótese estava errada, não é?
+11200|Da próxima vez vai ser melhor.
+11201|Isso mesmo, comandante, ouça [0:HERO_FRND]. E nós dois vamos ajudar no que pudermos.
+11202|Obrigada, vocês dois. Têm razão. Não devia ficar olhando para trás o tempo todo.
+11203|Então é hora de uma abordagem diferente. Vou formular um plano agora mesmo! Arrumem o laboratório, por favor?
+11204|Haha, ela vive correndo de um lado para o outro. Mas assim é Hange, né? Não vai deixar este fracasso detê-la.
+11205|Para mim, são pessoas como Hange, sempre olhando para a frente, que vão mudar o jogo no futuro.
+11206|É por isso que sempre vou ficar com ela. ...Isto é, se eu aguentar! Às vezes ela é uma chefe bem exigente!
+11207|Você a respeita muito, né?
+11208|Respeito, sim. Na minha opinião, a humanidade não se vira sem ela. E penso assim há muito tempo.
+11209|Cuidado para não se esgotar.
+11210|Haha, não se preocupe.
+11211|Enfim, já tomei bastante do seu tempo. Mas gostei de conversar com você. Devíamos repetir um dia desses.
+11212|Agora, pode me ajudar a pôr o laboratório em ordem? Está uma bagunça, mas, com mais um par de mãos, terminamos rapidinho.
+11213|(Moblit parece confiar muito em mim...)
+11214|Ian Dietrich e Mitabi Jarnach...
+11215|Droga, perdemos muita gente boa na retomada de Trost, mas aqueles dois eram especiais.
+11216|Sim, senhor, é uma verdadeira tragédia, senhor. Mesmo que tenha sido para proteger o Jaeger.
+11217|Ainda não estou convencido de que ele esteja mesmo do nosso lado. Embora tenha tapado aquele buraco na Muralha, eu acho...
+11218|O Eren é um aliado poderoso da humanidade.
+11219|Não vamos esquecer que ele é, na verdade, um Titã! Quem sabe quando pode se voltar contra nós? E o que você sabe, afinal? É só um novato!
+11220|Ele pode nos ajudar mais na forma de Titã.
+11221|Essa tática é arriscada demais para o meu gosto! Tá, em Trost deu certo desta vez. Mas foi só sorte.
+11222|O comandante confia nele.
+11223|Tenho dificuldade para entender as ideias do comandante Pyxis sobre isso. Claro, ele parece humano, mas não sabemos que diabos ele é por dentro!
+11224|Bem, capitão, vale lembrar que, no fim, tanto o Ian quanto o Mitabi confiaram nele.
+11225|Pode ser uma aposta, mas, sem o poder do Eren, provavelmente não teríamos vencido. Mesmo assim, admito que me preocupa depender mais dele no futuro.
+11226|Bom, não temos escolha. A decisão foi tomada acima de nós. Mas continuo convencido de que é perigoso depender desse sujeito.
+11227|Todos os colegas confiam nele.
+11228|É mesmo? Então você está dizendo que confiaríamos mais no Jaeger se o conhecêssemos?
+11229|Como soldados, temos que seguir ordens.
+11230|Sei muito bem disso.
+11231|Talvez ajudasse ouvir da boca dele. Pergunte ao Jaeger o que ele acha da situação.
+11232|O senhor devia falar com o próprio.
+11233|Você tem razão. Talvez a gente deva ouvir o que o Jaeger acha disso tudo.
+11234|Hmph, bom, ainda não confio nele, mas os superiores já decidiram. Acho que conversar com ele não faria mal.
+11235|Muito bem, então vá você falar com ele, [0:HERO_FRND]. Tenho outra missão que exige minha atenção.
+11236|Não seria melhor o senhor mesmo encontrar o Jaeger? Se quer mesmo entendê-lo melhor, quer dizer.
+11237|Tive uma ideia. Por que você não ajuda na missão, [0:HERO_FRND]? Assim ela acaba mais rápido, e o capitão Woermann pode ir com você ver o Jaeger.
+11238|Você topa? Sério?
+11239|Então está decidido. [0:HERO_FRND], vou acertar tudo com os seus superiores.
+11240|Graças a você, a missão foi bem mais rápida que o esperado. Você é um soldado habilidoso. Nos surpreendeu.
+11241|É. Você agiu como um verdadeiro veterano lá fora. Lutou para valer, mas seguindo as regras.
+11242|Com novos recrutas assim subindo nas fileiras, talvez ainda haja um fio de esperança para a humanidade.
+11243|Enfim, acho que isso abriu um espaço na sua agenda, capitão. Já pode ir se encontrar com o Jaeger.
+11244|Ah, hã... sim, claro... Então vamos acabar logo com isso!
+11245|Jaeger! A-ainda em forma humana, pelo que vejo. Mas lembre-se disto! Eu não confio em você.
+11246|Escute, Jaeger... Com o sucesso da missão em Trost, a Exploração planeja continuar usando seus poderes.
+11247|Mas eu vi com meus próprios olhos como eles são imprevisíveis. O que você mesmo acha da situação?
+11248|Sei que preciso controlar meu lado Titã. E rápido. Mas...
+11249|Bom, no momento, não posso me transformar sem a permissão dos meus superiores. Quero experimentar e entender meu poder, mas não posso.
+11250|Sei melhor do que ninguém que não sou estável na forma de Titã.
+11251|É por isso que estou decidido a controlá-la. Não quero decepcionar ninguém. Eu VOU dominá-la!
+11252|Ficou maluco!? Não pode arriscar se transformar SABENDO que sua forma de Titã é instável!
+11253|Só a sua determinação não vai fazer diferença. Você não tem a menor chance de controlar seu corpo de Titã se ele resolver sair destruindo tudo!
+11254|Ele controla melhor agora do que antes.
+11255|É verdade, Jaeger?
+11256|Na batalha em Trost, consegui um certo controle, sim. Tenho certeza de que vou me sair melhor da próxima vez!
+11257|Sem o poder do Eren, a humanidade está perdida.
+11258|Bem, é verdade que retomar o território dos Titãs vai levar décadas se dependermos só da Exploração.
+11259|E, se a Muralha Rose for rompida nesse meio-tempo, será o fim de todos nós. Não temos mesmo muitas opções aqui.
+11260|O Eren está preparado para ser morto, se for preciso.
+11261|É verdade, Jaeger? Você aceita que nosso pessoal acabe com você se perder o controle?
+11262|...Sim, senhor! Não desejo morrer, mas prefiro que acabem comigo a ver a tropa inteira dizimada.
+11263|Também não quero que o esquadrão de elite da Estacionária tenha morrido em vão. Preciso tornar minha forma de Titã viável!
+11264|Entendo. Você quer honrar a morte do Ian e do Mitabi, é? Todos nós sentimos o mesmo.
+11265|Muito bem, Jaeger, acho que agora já sei quem você é. Está dispensado.
+11266|Depois de falar com o Jaeger cara a cara, começo a sentir que posso confiar nele. É graças a você. Como posso retribuir?
+11267|Me ensine uns golpes do esquadrão de elite.
+11268|Se quer aprender, devia recorrer aos da sua própria tropa. A Exploração tem seu próprio jeito de fazer as coisas.
+11269|Só acreditem no Eren. É só o que eu quero.
+11270|Entendi. Nossa, isso me lembra a ótima relação que eu tinha com meus companheiros...
+11271|Me ajudem um dia desses.
+11272|Combinado. ...Quer dizer, se eu puder. Vocês, Exploradores, vivem se atirando de cabeça no perigo mortal.
+11273|Enfim, estamos em dívida com você, [0:HERO_FRND]. Você e seus companheiros podem se orgulhar.
+11274|Erwin! É raro vê-lo no interior. A que devemos o prazer?
+11275|Não posso ficar de braços cruzados enquanto arrastam o nome da minha tropa na lama, posso?
+11276|Hum. E quem é este jovem soldado com você?
+11277|Ah, é um dos nossos novos recrutas. Eu precisava de alguém que escreva rápido para fazer a ata da reunião.
+11278|[0:HERO_FRND], este é Nile Dawk, comandante da Polícia Militar.
+11279|(Você bate continência para o comandante Dawk.)
+11280|Certo, só tenho alguns assuntos a resolver. Pode esperar aqui, [0:HERO_FRND]?
+11281|Se estiver livre, talvez possamos conversar um pouco.
+11282|Claro, com prazer.
+11283|Ótimo, então faremos isso.
+11284|O senhor não está muito ocupado?
+11285|Tenho um tempinho livre na agenda.
+11286|No meu cargo, não tenho muitas oportunidades de falar com novatos da Exploração, então seria muito interessante. Não se importa, imagino, Erwin?
+11287|Por mim, não há problema. Tudo bem para você, [0:HERO_FRND]?
+11288|...Ótimo. Então, qual é a sua história, [0:HERO_FRND]?
+11289|(Você responde às perguntas do comandante Dawk e conta sua situação.)
+11290|Na verdade, já ouvi algumas coisas sobre você. Erwin o mencionou.
+11291|O senhor fala muito com o comandante?
+11292|Não, não muito. Mas conversamos sobre uma coisa e outra quando nos vemos.
+11293|Achei que o senhor e o comandante não se dessem bem.
+11294|Não me surpreende que pense isso, já que nossas funções são tão diferentes.
+11295|Você deve achar que a Exploração e a Polícia Militar têm uma relação ruim, não é?
+11296|Sim, atuamos em domínios diferentes, dentro e fora das Muralhas, mas nosso objetivo é o mesmo: proteger a humanidade.
+11297|Você e eu temos trabalhos diferentes, mas somos ambos soldados. Ambos lutamos pela sobrevivência do nosso povo.
+11298|Não se esqueça disso. Certo?
+11299|(Por instrução de Erwin, você visita Dawk para entregar uma carta.)
+11300|Ah, [0:HERO_FRND]. Veio a serviço do Erwin? Obrigado.
+11301|Pode ser urgente. É melhor eu ver o que diz imedia...
+11302|Parem ele! Ele levou minha bolsa! Parem aquele homem!
+11303|Deixe comigo, comandante. ...Você! Pare!
+11304|Hmph, nunca há um momento de tédio.
+11305|O interior também tem sua dose de ação, sabe? Nós, da Polícia Militar, estamos sempre ocupados.
+11306|Deve ser difícil.
+11307|Sim, manter a paz no reino não é tarefa fácil. Mas é nosso principal propósito.
+11308|O que mais vocês fazem?
+11309|Supervisionar a Exploração, fiscalizar a Estacionária... São nossos principais deveres. Mas também somos responsáveis pelo combate a incêndios.
+11310|Bem, este bilhete do Erwin que você me trouxe...
+11311|Parece que ele quer que você conheça um pouco do que fazemos aqui na Polícia Militar.
+11312|Para mim, vem muito a calhar. A Exploração não é a única tropa com falta de pessoal, sabe?
+11313|Talvez eu possa colocar você na ronda das ruas, [0:HERO_FRND]. Que tal?
+11314|Se o comandante Erwin ordenou...
+11315|Haha, leal até o fim, hein?
+11316|As rondas são vitais para manter a lei e a ordem. Acho que você vai aprender muito.
+11317|Vou providenciar tudo. Boa sorte!
+11318|(Por ordem do comandante Dawk, você acompanha Marlo e Hitch na ronda pelas ruas.)
+11319|Sorte sua que hoje está tranquilo. Tem dia que a gente corre o turno inteiro.
+11320|Não era alguém que estava dizendo outro dia que, se a Exploração trabalhasse melhor, haveria bem menos confusão no interior? Quem foi mesmo?
+11321|É um bom argumento.
+11322|Para com isso, Hitch. É só desculpa, e você sabe.
+11323|Será que é verdade mesmo?
+11324|Com certeza há vários motivos para nossos problemas no interior. Mas culpar só a Exploração já é demais.
+11325|Pode ser.
+11326|(Depois da ronda, todos se apresentam ao comandante Dawk.)
+11327|...É só isso, senhor.
+11328|Muito bem. Certo, estão dispensados. ...Mas você fica, por favor, [0:HERO_FRND].
+11329|Então, o que achou do seu primeiro dia de trabalho na Polícia Militar?
+11330|Percebi como o trabalho de vocês é duro.
+11331|Haha, bem, fico feliz em ouvir isso.
+11332|Me preocupa a desordem estar piorando.
+11333|É, estamos trabalhando em contramedidas neste exato momento.
+11334|Bem, enfim, acho que você viu algo a que normalmente não teria acesso. E ampliar os horizontes é parte importante de ser soldado.
+11335|Imagino que era isso que Erwin esperava. Está claro que ele espera muito de você.
+11336|Lembre-se do que eu disse, certo? Seja qual for a tropa, todos temos o mesmo objetivo: proteger nosso povo dentro das Muralhas.
+11337|E, como comandante da Polícia Militar, farei o máximo para cumprir esse objetivo. Tenho fé na causa!
+11338|A fé nos fortalece, [0:HERO_FRND]. Não deixe a sua vacilar. Acredito que você pode ser de grande valor para a humanidade!
+11339|Por que você deixou aquilo passar, Hitch? O cara está sonegando imposto!
+11340|Está falando sério? A Polícia Militar é corrupta, todo mundo sabe. Não adianta tentar combater.
+11341|É tão ruim assim?
+11342|Nem todo mundo entra para a Polícia Militar pelos motivos certos, tá?
+11343|Sonegar imposto é errado.
+11344|Ah, é, claro. Então vai você dar uma bronca nele.
+11345|Se a corrupção vem de cima, não tem saída.
+11346|Né? Não quero arranjar problema.
+11347|Droga, odeio como esta organização é podre! Tenho que chegar ao topo e consertá-la!
+11348|Lá vamos nós de novo. Você é uma figura, Marlo. Nunca deixa de divertir!
+11349|Não entendo como as pessoas ficam sentadas deixando as coisas assim. O que a Hitch tem na cabeça? ...Você concorda, né, [0:HERO_FRND]?
+11350|Talvez vocês devessem conversar mais.
+11351|Como? Ela não ouve uma palavra do que eu digo!
+11352|Companheiros deviam tentar se ajudar.
+11353|Ela não ouve uma palavra do que eu digo. Não vai começar a ajudar agora.
+11354|Você tem toda a razão, Marlo.
+11355|Né? Por que ela nunca ouve uma palavra do que eu digo?
+11356|...Ah, não, aquele oficial está fugindo! Não posso deixar passar! O cara é corrupto!
+11357|Ah, oi. Que bom que você apareceu. Você é do mesmo Corpo de Cadetes que a Annie, né? Do sul?
+11358|Você a viu ultimamente? Parece que ela sumiu desde o incidente em Stohess.
+11359|(A verdade sobre Annie é sigilosa...)
+11360|Ah, tá. Ando até matando o serviço para procurar por ela. A gente divide o dormitório, e as coisas dela estão por toda parte. Meio que atrapalha.
+11361|(Se continuarmos falando disso, vou acabar deixando algo escapar.)
+11362|Hitch... Ah, é você.
+11363|Como vão as coisas?
+11364|Nada bem. Acabei de ser chamado por causa daquilo com o oficial. De quando fui para cima dele por causa do imposto.
+11365|No que deu aquela história?
+11366|Do oficial que sonegava imposto? Acabei de levar a maior bronca por isso.
+11367|Você também está matando o serviço?
+11368|Olha, acabei de levar bronca por ter ido para cima daquele oficial. Não piore as coisas!
+11369|Ah, Marlo, eu vivo te dizendo. Se bater de frente com uma organização corrupta assim, mais cedo ou mais tarde vão... dar um jeito em você.
+11370|Tem que lutar com inteligência.
+11371|Então o quê, tenho que ignorar a corrupção debaixo do meu nariz? Não consigo. Vamos, Hitch, cadê a sua decência, hein?
+11372|Ai, como você é careta! Não é, [0:HERO_FRND]?
+11373|Tudo bem mesmo não ir atrás dessa gente?
+11374|Você viu o que aconteceu, né? O que dá para fazer, mesmo indo atrás deles?
+11375|A Hitch tem razão.
+11376|Finalmente alguém com juízo! Como eu disse, se quer enfrentar o sistema, tem que ser com inteligência.
+11377|Tudo bem deixar essas coisas passarem?
+11378|Por que não? O cara não veio pedir nossa opinião, veio?
+11379|Enfim, é melhor eu voltar ao serviço. Desculpa ficar falando de coisa tão chata!
+11380|Ei, você viu o Marlo por aí? Ele está uma hora atrasado. E o cara nunca se atrasa.
+11381|Ah, bom, também não tenho nada difícil hoje. Dou conta sozinha. Tomara que não tenham mesmo calado ele de vez.
+11382|Hitch! Desculpa o atraso. Tem um PM tentando pegar umas terras na malandragem. Eu estava seguindo ele para conseguir provas.
+11383|O quê? Então você achou que tudo bem largar o serviço?
+11384|Ah, para, Hitch! Não venha bancar a certinha comigo agora!
+11385|É... acho que sim...
+11386|Vou querer um pedido de desculpas, Marlo. E, depois disso, tenho umas coisas para te dizer.
+11387|Ah... Tá.
+11388|A gente devia ouvir o que ele tem a dizer.
+11389|Sei que errei ao chegar atrasado assim. Quero me desculpar por isso, tá?
+11390|Tsc, tudo bem. Mas, quando acabar de se desculpar, tenho umas coisas para te dizer.
+11391|Vocês deviam ouvir um ao outro.
+11392|Olha, sei que errei ao chegar atrasado assim. Mas, por favor, Hitch, escuta o que eu tenho a dizer, tá?
+11393|Tá, claro. Pode falar.
+11394|Bom, você sabe que quero melhorar a Polícia Militar, este lixo de lugar onde trabalhamos, né? Um a um, estou tentando acabar com cada ato de corrupção que vejo.
+11395|Precisamos cortar cada parte podre. É por isso que não posso deixar passar nada do que vejo.
+11396|Mas você é só um novato. Nenhum oficial vai te ouvir. Se quer mesmo alcançar seu objetivo, devia tentar ser promovido.
+11397|Então, por enquanto, só faz vista grossa. Aproxime-se dos chefões, onde dá para fazer diferença.
+11398|(Ela pode ter razão.)
+11399|Seu conselho me fez pensar bastante. Te devo muito.
+11400|Tentem parar de brigar o tempo todo.
+11401|É, tá. Acho que o Marlo finalmente meteu na cabeça o que estou tentando dizer.
+11402|Tente não preocupar a Hitch.
+11403|Tsc, só tenho medo de ficar entediada sem um idiota como o Marlo por perto.
+11404|Que bom que pude ajudar os dois.
+11405|Você não é como os outros. Queria que entrasse para a Polícia Militar com a gente e ajudasse a reformá-la.
+11406|Bom, pelo menos agora você viu a luz, Marlo. Tem que agir com inteligência. E é graças a [0:HERO_FRND].
+11407|Ahá, é você, [0:HERO_FRND]! Está com uma cara boa. Como estão o Eren, a Mikasa e o Armin?
+11408|Como sempre.
+11409|Haha, quer dizer que o Eren arranja encrenca, e a Mikasa e o Armin têm que juntar os cacos?
+11410|Acho que se acalmaram um pouco.
+11411|Que bom. Mas acredite: se o Eren está calmo, é só por enquanto!
+11412|Por que não vai vê-los?
+11413|Se eu tivesse tempo, iria. Mas as coisas mudaram nestes cinco anos. Hoje a vida é corrida na Tropa Estacionária!
+11414|Aqueles três não mudaram nada, sabia?
+11415|O Eren entra às cegas em qualquer briga. Não importa contra quantos. E nem luta tão bem assim!
+11416|Aí a Mikasa e o Armin têm que ir atrás e limpar a bagunça! A única diferença é que agora não lutam contra crianças bobas, e sim contra Titãs.
+11417|A camaradagem deles dá inveja. 
+11418|Tsc, é. Daquelas de até que a morte os separe!
+11419|Dá para ver que você fica bem de olho neles.
+11420|Eu? Bom, antes, trabalhar na Estacionária era moleza. Eu bebia muito em serviço e passava bastante tempo com eles.
+11421|Crianças bobas e Titãs são coisas bem diferentes.
+11422|Haha, nisso você tem razão!
+11423|Sempre tentei ser um bom exemplo para os três, mas hoje em dia nem consigo ver o que andam fazendo.
+11424|Não sei o que fazer. Não sei como posso apoiá-los mais.
+11425|...Opa, é melhor eu voltar ao trabalho. Enfim, vou tentar passar aqui outra vez para ver como vocês estão.
+11426|Hum, você entende mesmo de boa bebida, hein, Hannes? Não deixe de me avisar da próxima vez que tiver uma garrafa especial. Haha!
+11427|Cara, ele nunca aprende... Os subordinados vivem mandando ele largar a bebida.
+11428|Você é muito amigo do comandante Pyxis?
+11429|Não sei se dá para chamar de "muito amigo". Mas, sabe, estamos juntos na Tropa Estacionária há muito tempo.
+11430|Você entende muito de bebida?
+11431|Hum? Bom, sabe como é. Mas antes eu bebia bem mais.
+11432|Você também não devia beber demais, sr. Hannes.
+11433|Ah, não bebo nem perto do que bebia. ...Sério!
+11434|Há cinco anos, eu vivia bebendo em serviço. Quando a Muralha Maria caiu, não consegui ajudar o povo da cidade.
+11435|A mãe do Eren, a Carla... Também não consegui salvá-la. Cheguei até ela, mas um Titã se aproximava, e eu fiquei apavorado...
+11436|Quero muito compensar isso, mas tenho medo de, na hora da batalha, desmoronar de novo, vencido pelo medo... Sou o pior tipo de covarde.
+11437|Mas, sabe, tem muitos Titãs chegando perto das Muralhas ultimamente. Logo vão nos mandar para acabar com eles.
+11438|O problema é que, como sempre, faltam tropas. ...Ei, já sei. Você viria comigo nessa missão? Eu acertaria tudo com seus superiores.
+11439|Não posso deixar esse medo dos Titãs me vencer. Tenho que superá-lo. Com um novo recruta comigo, sei que não ia simplesmente fugir.
+11440|Sério? Vou te dever uma, soldado.
+11441|Se você fizer algo por mim.
+11442|Te pago uma bebida. ...Não? Que tal eu te levar para comer, então, hein?
+11443|Se você acha que eu posso ajudar...
+11444|Claro que pode. E eu agradeceria muito.
+11445|Quero te agradecer, [0:HERO_FRND]. Vou cuidar para não te pôr em perigo, então não se preocupe.
+11446|Missão cumprida! A gente se saiu bem lá, hein?
+11447|Eu mentiria se dissesse que não tenho mais medo daquelas feras, mas... Bom, acho que me saí bem na hora da luta.
+11448|E, em grande parte, foi porque você estava lá me dando apoio. Obrigado de novo, [0:HERO_FRND].
+11449|Então está certo! Hora de comemorar para valer, né? Por minha conta, claro!
+11450|Você me ajudou muito indo comigo naquela missão. Fizemos um bom trabalho juntos.
+11451|Até agora, toda vez que eu via um Titã, eu... A imagem da Carla sendo devorada não saía da minha cabeça, e o medo voltava.
+11452|Mas desta vez foi diferente. Consegui superar isso. Consegui lutar! E é tudo graças a você, [0:HERO_FRND]!
+11453|Nunca mais vou fugir de um Titã! Chega de decepcionar o Eren e a Mikasa!
+11454|Você não é uma decepção para eles.
+11455|Bom, eu adoraria acreditar nisso. Mas o fato é que, naquele dia, decepcionei a mim mesmo.
+11456|Às vezes, fugir é a coisa certa.
+11457|É, mas, se as tropas da Estacionária fugirem, é o fim de todos nós. Precisamos aguentar firme em uma crise.
+11458|Você salvou a vida do Eren e da Mikasa.
+11459|É... acho que sim, é.
+11460|Talvez já baste pensar que, pelo menos, consegui tirar o Eren e a Mikasa vivos de lá...
+11461|Agora só me resta achar aquele maldito Titã que devorou a Carla e mandá-lo para o inferno!
+11462|Ainda me lembro exatamente da cara dele. Nunca vou esquecer...
+11463|Conte comigo nessa missão.
+11464|Agradeço muito. Mas não posso te envolver mais nos meus assuntos.
+11465|Talvez ele já tenha sido morto.
+11466|É, talvez. A Exploração pode ter acabado com ele, eu acho.
+11467|Não se ponha mais em perigo.
+11468|Não se preocupe. Não vou sair sozinho em missão de vingança nem nenhuma besteira dessas. Tenho meus deveres na Estacionária.
+11469|Mas agora estou pronto. Quando chegar a hora de encarar aquela coisa, eu consigo. Eu VOU conseguir.
+11470|Enfim, quero agradecer de novo pelo que fez por mim. Se um dia precisar de um favor, é só pedir.
+11471|Afinal, sou comandante de divisão na Estacionária. Posso ser um cara útil de se conhecer, hein?
+11472|Ah, oi!
+11473|Você também está matando o serviço?
+11474|Estou na folga.
+11475|Ah, é, claro. É, a gente também.
+11476|Eu ia fazer um treino por conta própria.
+11477|Ah, é? Você é do tipo dedicado, hein?
+11478|A vida na Exploração é dura, então tem que descansar quando dá.
+11479|É, mas pelo menos, na folga, é mais fácil que na época de cadete. Não tem instrutor no nosso pé.
+11480|Nem me fale! Para mim, o Sadies é a coisa mais assustadora do mundo depois dos Titãs!
+11481|Como é que é, Springer?
+11482|O quê...? Er, hã... H-Há quanto tempo, senhor! Então, hã, Sasha, a gente ia fazer aquele treino, né? Né?
+11483|É! Treino! É, é melhor a gente ir, né? Com licença, senhor!
+11484|Hmph, aqueles dois não mudaram, pelo visto. Diga, como vão os outros do 104º?
+11485|Todos estão indo muito bem, senhor.
+11486|Muito bem, é? É isso que gosto de ouvir. Soldados precisam ficar inquietos para se manter alertas.
+11487|Uns bem, outros nem tanto.
+11488|Hmph, é o esperado. Cada um precisa de qualidades diferentes para virar soldado.
+11489|Não sei dizer.
+11490|O quê, não presta atenção nos companheiros? É dever de um soldado saber como estão as pessoas à sua volta.
+11491|Mas ver aqueles dois me deixou preocupado. Não dá para sempre fugir quando a coisa aperta. Não sendo soldado.
+11492|Acho melhor dar uma olhada nos novos recrutas. Só para garantir que ninguém esteja fazendo corpo mole.
+11493|Instrutor Sadies, senhor!
+11494|Então vocês escolheram a Exploração, é? O que estão achando?
+11495|Mais ou menos.
+11496|Tsc, que resposta é essa?
+11497|Estamos fazendo o nosso melhor, senhor!
+11498|Hmph, tomara que continue com essa atitude positiva daqui em diante, soldado.
+11499|Kirschtein, qual é a sua? Você ficou entre os dez primeiros, não foi? Achei que quisesse entrar para a PM.
+11500|Correto, senhor. Mas decidi depois de considerar tudo e pensar no que eu deveria fazer.
+11501|Entendo. E você, Arlelt? O que faz aqui? Achei que fosse para a estratégia ou algo assim.
+11502|É meu sonho ver o mundo lá fora, senhor.
+11503|E você? Por que escolheu a Exploração?
+11504|Quero retomar minha terra natal, senhor.
+11505|Certo. Você é do Distrito de Shiganshina, se bem me lembro.
+11506|Quero derrotar o Titã Blindado, senhor.
+11507|Vingança pelos seus pais, é? Entendo.
+11508|Bem, cada um tem seus motivos, pelo que vejo. Só tratem de ser fiéis àquilo em que acreditam.
+11509|Se buscarem seus objetivos sem convicção, vão morrer antes de chegar lá. Como soldados, precisam ganhar experiência e aprimorar suas habilidades.
+11510|A Tropa de Exploração logo vai planejar uma expedição além das Muralhas. Deem tudo de si e façam valer!
+11511|Então voltou vivo da missão. E com resultados impressionantes.
+11512|Sempre senti que seu verdadeiro potencial apareceria no combate real. Eu tinha razão.
+11513|Mas não fique se achando. Fora das Muralhas, você está sempre a um passo da morte, soldado. Lembre-se disso.
+11514|Continue com o bom trabalho.
+11515|(Sadies está falando com Eren e Mikasa.)
+11516|Ackermann, isto vale especialmente para você...
+11517|Por mais habilidosa que uma pessoa seja, isso não vale nada! Se quer resultados lá fora, tem que pôr a equipe à frente de si.
+11518|Ah, oi, [0:HERO_FRND]...
+11519|Ah, é você, é? Continua se esforçando, espero.
+11520|Estou fazendo o meu melhor, senhor.
+11521|Bom saber.
+11522|Estou meio cansado.
+11523|Então vá descansar. E, depois disso, volte ao trabalho!
+11524|Todos vocês do 104º são diferentes. Cada um tem seus próprios pontos fortes e fracos.
+11525|Vocês precisam enxergar quais são. Em si mesmos e nos outros. E depois garantir que cada um fique na função que vai cumprir bem.
+11526|Se conseguirem isso, vão sobreviver. Não tenho dúvida de que cada um de vocês pode ser um grande soldado.
+11527|Não faz muito que se formaram, mas vejo que todos já mudaram.
+11528|Não sinto que mudamos.
+11529|Acredite, eu consigo ver.
+11530|Graças ao senhor!
+11531|A mim? É isso que você acha? Eu, por mim, atribuo ao esforço de vocês.
+11532|Nem todos mudaram.
+11533|Não é verdade, soldado. Até certo ponto, todos vocês mudaram.
+11534|Tenho ficado de olho em todos os cadetes do 104º desde que deixaram meus cuidados. E vou continuar de olho daqui em diante.
+11535|Agora sou só um espectador, é verdade. Mas vou torcer por todos vocês de fora.
+11536|Ah, o comandante Pyxis está aqui. Eu devia ir cumprimentá-lo.
+11537|Que bom vê-lo, comandante. Vejo que hoje está passeando com mais uma bebida de primeira.
+11538|Hannes! É assim que começam os boatos, homem! Eu nunca andaria por aí com bebida de primeira. Esta é da barata!
+11539|É, bom, hã... Então, a libertação de Trost... Foi uma ótima decisão.
+11540|Hum? Eu sabia que tínhamos chance de vencer e aproveitei. Só isso. Você sabe que odeio perder.
+11541|Foi uma liderança excelente.
+11542|Você devia elogiar os cérebros da operação, não a mim. Foram os estrategistas que conseguiram.
+11543|O senhor é mesmo um excêntrico.
+11544|Haha, isso não posso negar, soldado. Mas prefiro "adaptável" a "excêntrico".
+11545|Será que o senhor só estava meio alto?
+11546|Nem eu beberia em uma situação daquelas. Não com nossa própria existência em jogo.
+11547|Bom, tenho uma missão, então com licença...
+11548|E você? Tem um tempinho? Será que pode me ajudar com uma coisa?
+11549|Procuro um parceiro de xadrez. Sabe jogar?
+11550|Conheço as regras, mas só isso.
+11551|Bem, então pode aprimorar sua técnica jogando comigo.
+11552|Não.
+11553|Bem, então posso ensinar uma boa base.
+11554|O xadrez é ótimo para afiar a mente, sabe? Você vai ver como é útil em combate.
+11555|(E assim o comandante Pyxis dá umas aulas de xadrez por um tempo.)
+11556|Certo, parece que já entendeu o básico. É hora de uma partida de verdade. Prepare-se para o choque, soldado!
+11557|Pronto, xeque-mate!
+11558|(Por mais que jogue, você não consegue vencer Pyxis.)
+11559|Hahaha! Desculpe, eu sei que devia pegar mais leve. Mas odeio perder. ...Então, mais uma?
+11560|Sim, obrigado!
+11561|Gosto da sua atitude, soldado! Certo, vamos arrumar as peças.
+11562|Acho que já chega para mim.
+11563|Não pode desistir, soldado! Vamos, arrume as peças.
+11564|Ah, se os humanos pudessem resolver todas as diferenças com uma partida de xadrez, hein?
+11565|Já ouviu isto, [0:HERO_FRND]? Como eram as coisas antes de os Titãs surgirem no topo da cadeia alimentar?
+11566|Dizem que nós, humanos, vivíamos em uma guerra sangrenta e sem fim, lutando por ideais diferentes e pela cor da pele.
+11567|Então, parece que alguém teve a ideia de que, se tivéssemos um inimigo mais forte que nós, nos uniríamos contra ele e pararíamos de lutar entre nós.
+11568|É uma visão bem limitada.
+11569|Nem me diga! A guerra agora é mais sangrenta do que nunca, e os Titãs nos têm pelo pescoço.
+11570|Bom, não estamos mais nos matando.
+11571|Talvez não. Mas a guerra sangrenta certamente não acabou. Não com os Titãs por aí.
+11572|Não posso falar pelos outros, mas eu não nos vejo vencendo os Titãs se não unirmos nossos esforços.
+11573|Se continuarmos assim, mais cedo ou mais tarde serei só mais um petisco de Titã. Se bem que...
+11574|Tive uma ideia! Se topar com uma Titã de parar o trânsito, quero que me avise, [0:HERO_FRND].
+11575|Sendo da Exploração, você sai das Muralhas com frequência, não é?
+11576|Hahaha! É, se eu achasse uma verdadeira beldade, talvez nem me importasse de ser devorado vivo!
+11577|...Hum? Ora, vejam só...! É xeque-mate, soldado!
+11578|(Pyxis chamou você, mas, quando chega, ele já está falando com outras pessoas.)
+11579|Sei que todos vocês estão sofrendo com a perda do Ian e do Mitabi. Mas precisam superar.
+11580|É que parece que a vida deles foi jogada fora, senhor. A estratégia era incerta, na melhor das hipóteses.
+11581|Entendo, Woermann. Assumo toda a responsabilidade. A culpa é minha.
+11582|Que culpa o senhor teve?
+11583|Eles não morreram por vontade própria, morreram? Eu ordenei que fossem para aquela batalha.
+11584|O senhor se arrepende das suas decisões?
+11585|Não me arrependo. Tenho que priorizar as vidas que posso salvar em vez das que preciso mandar para a morte.
+11586|Se eu puder fazer algo para dar à humanidade uma chance maior de sobreviver, farei. Se isso me torna um carniceiro, podem me chamar assim.
+11587|Ah, não, senhor, eu não quis culpá-lo, comandante. Por favor, aceite minhas desculpas.
+11588|Comandante Pyxis, queremos que saiba que tem nosso apoio inabalável. Não vamos questionar seu julgamento, senhor.
+11589|É animador ouvir isso. Enfim, estão dispensados. Descansem pelo resto do dia.
+11590|...Desculpe fazer você esperar. Então me conte, como foi? Achou para mim uma Titã deslumbrante?
+11591|Infelizmente, não tive essa sorte.
+11592|Entendo. Que pena.
+11593|Achei que o senhor estivesse brincando.
+11594|Hahaha, sim, não era exatamente sério. Mas, se a Titã fosse bonita o bastante, talvez não fosse um jeito tão ruim de partir.
+11595|Vi um Titã com cara de homem bonito.
+11596|O quê? Sério? Então há esperança! Se há um homem bonito por aí, pode haver uma bela Titã também.
+11597|Enfim, não desanimei. Não esperava que você achasse o que procuro logo de cara.
+11598|Afinal, tenho contato com Titãs há anos e nunca vi uma bela Titã.
+11599|Mas não seria incrível, [0:HERO_FRND]? Se ela existir, você não gostaria de vê-la só uma vez antes de morrer?
+11600|Então fique alerta, soldado! Não vá morrer antes de pormos os olhos no nosso objetivo. ...Entendido?
+11601|Ótimo, você chegou.
+11602|(Chamado pelo comandante Erwin, você encontra lá o chefe de todo o exército, o generalíssimo Dhalis Zachary.)
+11603|Então você é o novo recruta de quem Erwin tem falado, é? Como é mesmo o nome?
+11604|(Você grita seu nome bem alto.)
+11605|[0:HERO_FRND], é? É bom ver um jovem soldado tão cheio de energia.
+11606|(Você se apresenta normalmente.)
+11607|[0:HERO_FRND], é? Você tem uma boa compostura, soldado.
+11608|(Você diz seu nome com educação.)
+11609|[0:HERO_FRND], é? Hum, muito interessante...
+11610|Então... soube que você desenha muito bem.
+11611|Já vi o trabalho de [0:HERO_FRND], senhor. É notável.
+11612|Então parece a pessoa perfeita! Bem, [0:HERO_FRND], tenho um favor a pedir...
+11613|Meus outros deveres não me dão a oportunidade de observar o trabalho da Exploração na linha de frente. O que é uma pena.
+11614|É aí que você entra. Quero que desenhe cenas das missões da Exploração fora das Muralhas.
+11615|Não é uma ordem. É um pedido pessoal. Então, aceita?
+11616|Vejo que confia na sua capacidade. Excelente!
+11617|Não sei se vou fazer isso bem.
+11618|Não se preocupe, não vou levá-lo ao Tribunal Militar Especial se o trabalho não ficar bom. Relaxe!
+11619|Não quero que dramatize demais. Só desenhe o que vir.
+11620|E, obviamente, isso não pode atrapalhar a missão de forma alguma. Estou ansioso para ver o que vai trazer.
+11621|Ah, eu estava esperando sua visita. Vejo que me trouxe um desenho.
+11622|E então, como foi?
+11623|É o meu melhor trabalho.
+11624|É mesmo? Isso eu preciso ver!
+11625|Desenhei o que vi, senhor.
+11626|Ótimo. Era exatamente o que eu esperava.
+11627|Não sei se ficou bom, mas...
+11628|É modéstia ou sinceridade? Bem, deixe para lá.
+11629|Então mostre o que tem aí.
+11630|Hum, sim... Isto é muito bom.
+11631|Erwin acertou em cheio ao indicar você. É muito talentoso. Poderia ser um artista profissional.
+11632|Sim, isto transmite mesmo o clima das tropas depois de uma batalha dura. Vejo que até captou o cadáver retorcido do Titã abatido.
+11633|Gosto de você, soldado. Um dia, posso lhe mostrar meu próprio trabalho, se tiver interesse.
+11634|Mal posso esperar, senhor!
+11635|Ótimo. Assim você tem algo por que esperar.
+11636|Seu próprio trabalho?
+11637|Isso mesmo. Tenho certeza de que você acharia muito interessante.
+11638|Na verdade, é um sonho. Terminá-lo, pelo menos. Avanço aos poucos, mas ainda está longe de ficar pronto.
+11639|Então vamos garantir que ambos continuemos vivos até eu achar tempo de mostrá-lo, certo?
+11640|Bem, já tomei bastante do seu tempo, [0:HERO_FRND]. Desejo-lhe boa sorte lá fora, soldado.
+11641|(Um dia, você encontra Daz na cidade.)
+11642|Ah, o-oi. Você está com uma cara boa. C-como vai? Fazendo grandes coisas, aposto.
+11643|Bom, sabe como é...
+11644|Nossa, queria ter a sua confiança. Nem consigo me imaginar assim...
+11645|Não, nem tanto.
+11646|Ah, sem modéstia. A comandante te escolheu pessoalmente para a equipe, né? Isso é incrível. Nem consigo me imaginar assim...
+11647|É que a batalha em Trost me fez perceber. Não levo mesmo jeito para soldado. Queria poder desistir.
+11648|Nossa, Daz, você é um caso perdido. Olha só o que você fala. É um chorãozinho deprimente, né?
+11649|Ymir! E-eu não sabia que você estava ouvindo! Tem algum problema comigo?
+11650|Tenho um monte de problemas com você. Se quer desistir, por que não desiste logo?
+11651|Pelo amor de Deus, a vida é sua! Tome suas próprias decisões. Ninguém quer ficar nas mãos de um soldado como você mesmo.
+11652|Ah, Ymir! Ela sempre faz isso. Diz exatamente o que pensa e vai embora.
+11653|Ela só não é muito boa em se expressar. No fundo, ela... Bem, ela não é assim de verdade, tenho certeza.
+11654|Certo, então, hã... Você acha que ela estava tentando me animar? É isso? ...Ah, olha, vem vindo alguém.
+11655|Você aí! Da Estacionária, não é? Perfeito! Procuramos gente para ajudar em uma missão contra os Titãs.
+11656|Falta gente patrulhando as Muralhas ultimamente, e há Titãs demais por perto.
+11657|O quê? De jeito nenhum! Q-quer dizer, por favor, e-eu não quero...
+11658|Para de choramingar!
+11659|Você tem razão. Droga, eu sou um fracassado! Argh! Por que, por que eu não consigo...?
+11660|Lembre por que você virou soldado.
+11661|Por que eu virei...? Argh! Droga, por que, por que eu não consigo...?
+11662|Você é um soldado! Aja como tal!
+11663|Ah, cara, eu sou um fracassado... Droga, por que, por que eu não consigo...?
+11664|Eu só queria proteger minha família! Foi por isso que me alistei! Eu devia conseguir! O que tem de errado comigo?
+11665|...Não adianta. Estou com medo demais. Mas... talvez se você fosse comigo na missão? ...Não, não dá, né? Você é da Exploração.
+11666|Também tenho autorização para chamar a Exploração, se for preciso. Será um prazer ter você na equipe.
+11667|Você vai? Demais! Saber que você vai estar na missão me deixa bem melhor. Talvez eu até volte vivo!
+11668|(Será que ele vai conseguir?)
+11669|[0:HERO_FRND]! Obrigado de novo pelo apoio naquela missão. De algum jeito, voltei vivo!
+11670|Se você não estivesse lá, não sei se eu... Ugh, só de pensar já fico enjoado.
+11671|Enfim, estou pensando em dar um pulo na minha terra natal.
+11672|Encarar a morte daquele jeito me deu muita vontade de ver meus pais. Mas volto logo.
+11673|(Com isso, Daz vai embora.)
+11674|Oi, [0:HERO_FRND], há quanto tempo! Te encontrar me fez lembrar daquela missão.
+11675|Ugh... só de pensar já me arrepio! S-sinto que agora tenho ainda mais medo de Titãs.
+11676|Você foi ótimo, Daz.
+11677|Para ser sincero, eu estava tão focado em sair vivo que nem lembro direito. Com certeza fui um peso para você, né?
+11678|Eu também tenho medo de Titãs.
+11679|Então como você consegue lutar tão bem? Dá para ver que você tem algo de especial. Não é como eu...
+11680|Você precisa fazer a Ymir engolir as palavras.
+11681|Eu sei, mas é tão difícil. Eu perco a cabeça diante de um Titã. Não consigo pensar.
+11682|Enfim, de algum jeito, voltei vivo da última vez. Mas não vou mentir. Preferia nunca mais sair das Muralhas!
+11683|Só que, quando voltei para casa depois da missão e vi minha família de novo... Bom, percebi que a gente TEM que lutar.
+11684|Essas missões são assustadoras demais, mas não posso deixar que as pessoas que amo sejam devoradas por aqueles monstros horripilantes.
+11685|Você parece mais confiante agora.
+11686|Não sei, não. Não é confiança. Não é nada tão nobre assim.
+11687|Queria que a Ymir te ouvisse agora.
+11688|Nossa, não! Ela só ia rir de mim, como sempre.
+11689|Enfim, obrigado de novo por aceitar ir comigo naquela missão. Sei que, se não fosse você, eu estaria morto agora.
+11690|Quando deixamos a segurança das Muralhas, achei mesmo que nunca mais veria minha família. Ainda bem que eu estava errado.
+11691|Isso vai soar ridículo vindo de alguém como eu, mas... Se um dia precisar de uma mão, vou fazer o possível para ajudar.
+11692|(Você sente que Daz acredita mesmo em você.)
+11693|Haha, então é você mesmo.
+11694|O Miche disse que sentiu seu cheiro, então viemos ver se ele tinha razão.
+11695|Agora conheço seu cheiro, [0:HERO_FRND]. Sinto que você tem algum talento especial... Só não sei bem qual é.
+11696|Dá para sentir esse tipo de coisa pelo cheiro?
+11697|Ah, dá, o nariz do Miche é tipo... inacreditável!
+11698|É só uma sensação, na verdade. Mas não costumo errar por muito.
+11699|Cada pessoa tem um cheiro único?
+11700|É, basicamente.
+11701|Eu só sinto cheiro de suor em todo mundo.
+11702|Que cheiro têm os outros cadetes do 104º?
+11703|Tem muita gente interessante no 104º, isso é certo. Né, Miche?
+11704|Sei lá. Ainda não conheci muitos deles.
+11705|Enfim, como só o Miche sente todos esses cheiros, eu não o levaria muito a sério.
+11706|Hmph. Então, já se acostumou à vida no exército?
+11707|Se quiser saber alguma coisa, pergunte a esses dois. São ótimos soldados.
+11708|É, pode perguntar o que quiser. Tem alguma dúvida agora, [0:HERO_FRND]?
+11709|O que é mais importante em uma missão?
+11710|Boa pergunta. Eu diria que é a preparação. Você tem que entrar na missão com confiança. Senão, pode hesitar em um momento crítico.
+11711|O que faz um bom Explorador?
+11712|Tem que saber cooperar. Lobos solitários não vão longe fora das Muralhas.
+11713|Que cheiro vocês têm?
+11714|O Gelgar fede a bebida, e Nanaba tem um cheiro... frutado.
+11715|Ei, não me difame, Miche! Claro que gosto de beber, mas nunca em missão.
+11716|(Frutado? Como assim?)
+11717|Enfim, estamos aqui se precisar. Não tenha vergonha de pedir ajuda.
+11718|É, como soldados experientes, devemos poder dar uns conselhos úteis. Truques de combate, dicas psicológicas, esse tipo de coisa.
+11719|Oi. Acabamos de voltar de uma missão. Não me diga que veio só para saber como foi?
+11720|Hã, claro!
+11721|Ele está brincando com você, [0:HERO_FRND].
+11722|Eu só estava passando...
+11723|Haha, pelo menos é sincero, [0:HERO_FRND].
+11724|Enfim, veio em boa hora. Queria que você visse isto. Acabamos de quebrar o recorde de abates de Titãs.
+11725|É, mas seu estilo de luta deixa muito a desejar, Gelgar. Você gastou todas as lâminas e o gás.
+11726|Ei, esse é o meu jeito.
+11727|Enfim, desta vez tínhamos muitos suprimentos. E acho que o terreno também ajudou.
+11728|Como você resolveria, [0:HERO_FRND]? Se tivesse poucos suprimentos e fosse mandado para uma batalha dura.
+11729|Daria os suprimentos restantes aos soldados mais capazes.
+11730|Sabe que, se deixasse com alguém como eu, eu gastaria tudo rapidinho!
+11731|Mesmo assim, não é um plano ruim, né? Você pensa na equipe toda, não só em si. Essa é a chave.
+11732|Passaria aos soldados mais adequados na hora certa.
+11733|O problema é que é uma decisão difícil. Quando passar, e para quem?
+11734|Mesmo assim, não é um plano ruim, né? Na hora do aperto, só resta decidir da melhor forma possível.
+11735|Basicamente, é bom imaginar vários cenários e pensar com antecedência em como lidar com eles.
+11736|Se não fizer isso, você não vai estar preparado quando o pior acontecer.
+11737|Certo, a aula de hoje acabou. Vamos para o bar! Você vem também, né?
+11738|Gelgar! Talvez seja melhor guardar os convites para beber até [0:HERO_FRND] ter um pouco mais de idade, hein?
+11739|Tá, tá. Nossa! ...Então até mais, [0:HERO_FRND].
+11740|Ah, oi, [0:HERO_FRND]. Na hora certa.
+11741|O Miche acabou de me pedir para te buscar.
+11742|É hora do treino?
+11743|Quer treinar, é? Gosto da sua atitude.
+11744|É hora de festa?
+11745|Quem me dera!
+11746|Então, o que foi, Miche?
+11747|Quero [0:HERO_FRND] na nossa próxima missão.
+11748|O quê, com a nossa divisão?
+11749|É, só que tenho que ir em outra missão. Então vai caber a vocês dois garantir que o novo membro da equipe não se meta em encrenca.
+11750|Então está certo! Vamos nos preparar para a ação.
+11751|Por que ele me escolheu?
+11752|O Miche espera grandes coisas de você. Assim como todos nós.
+11753|Tenho medo de estragar tudo.
+11754|Vamos estar bem do seu lado, novato. Não se preocupe.
+11755|Queremos ver você se tornar um soldado de verdade, [0:HERO_FRND].
+11756|É, vamos ficar bem de olho, então vai com tudo, tá?
+11757|Você fez um ótimo trabalho naquela missão, [0:HERO_FRND].
+11758|Achei que teria que ficar mais de olho em você, mas não precisou.
+11759|Enfim, você deve estar só o pó. A gente pode fazer o relatório outra hora, se quiser.
+11760|É, vamos conversar depois que todos se recuperarem.
+11761|Então, o que achou? Da nossa missão fora das Muralhas.
+11762|Foi moleza!
+11763|É bom saber que dá para contar com você, [0:HERO_FRND]. Mesmo que seja só bravata.
+11764|Foi difícil!
+11765|É, toda missão é difícil. Mas você se saiu muito bem lá.
+11766|Você lidou com tudo perfeitamente, de cabeça fria. Tenho certeza de que, se formarmos equipe de novo, não teremos problema nenhum.
+11767|É, você tem muita coragem. Não é como a maioria dos novatos. Você é digno da Exploração, sem sombra de dúvida.
+11768|Isso me dá confiança.
+11769|É, devia dar mesmo. Mas você ainda não chega aos meus pés, lembre-se!
+11770|Ah, Gelgar, você tem mesmo que competir até com os novos recrutas?
+11771|Vocês foram incríveis!
+11772|Né? Que sorte a sua ter exemplos tão bons, hein?
+11773|Que tal você aprender um pouco de modéstia com [0:HERO_FRND], hein, Gelgar?
+11774|É, bom, agora está bem claro para mim que há esperança no futuro com você do nosso lado. Só trate de não morrer, tá?
+11775|Isso mesmo. É assim que se vira um grande Explorador. Jogue em equipe e se recuse a morrer!
+11776|De novo, não...
+11777|(Você diz seu nome ao instrutor.)
+11778|(Não estamos trabalhando juntos como eu queria. Se não mudarmos isso...)
+11779|Iih...!
+11780|(Depois da cerimônia de formatura, você encontra Eren e os outros.)
+11781|(Você encontra um soldado louco por uma folga...)
+11782|(Ter ouvido para os ruídos dos Titãs pode ser útil em batalha.)
+11783|(Você sente que está aprendendo a se mover sem ser detectado pelos Titãs...)
+11784|(Começa uma reunião de avaliação de rotina...)
+11785|...? Tá querendo me dizer alguma coisa?
+11786|Vi como você se saiu em combate outro dia. Queria falar com você sobre isso.
+11787|Ah, que gentileza, mas você sabe quem eu sou, né? E não sou seu aliado, entendeu? Mesmo que a gente lute sob a mesma bandeira.
+11788|Sim, sei quem você é. E sei que sua lealdade não é exatamente ao Estado.
+11789|Ei! Com quem você andou falando?
+11790|Com gente suficiente para saber tudo sobre você. Inclusive seu passado... duvidoso.
+11791|Vou ser direto. Chamei você aqui hoje para convidá-lo a entrar para a Exploração.
+11792|Ficou maluco? Achei que tivesse me investigado. Isso não vai dar certo.
+11793|Você e os seus homens não iam conseguir correr rápido o bastante para fugir de um assassino em série como eu nas suas fileiras.
+11794|É um risco que estou disposto a correr. Sua habilidade rivaliza com a do Levi. Se deixarmos a Polícia do Interior se "livrar" de você, será um golpe sério nas chances da humanidade contra os Titãs.
+11795|Quando a poeira baixar, eu gostaria que entrasse para a Exploração e trabalhasse comigo. O que me diz?
+11796|Foi assim que você convenceu o Levi, é? Pois não sou como aquele nanico. Na época, ele só conhecia o subterrâneo.
+11797|Já eu mirei mais alto há muito tempo. E pretendo usar meu cargo para conseguir o que quero.
+11798|Entendo... Que pena.
+11799|Mas fico até lisonjeado com o convite. Tomara que eu não precise te matar um dia desses.
+11800|*suspiro* Kenny Ackermann... Um verdadeiro enigma.
+11801|Ei, aquele não é o comandante Erwin?
+11802|Daqui não dá para ver o rosto... mas, é, deve ser. Aquele penteado é inconfundível.
+11803|É, o cara sempre parece que acabou de sair do salão. Era de se esperar que relaxasse um pouco na folga.
+11804|Falar é fácil com a cabeça raspada, né?
+11805|É, é bem fácil manter o cabelo arrumado, né, Conny?
+11806|Tá, chega de elogios! Eu estava falando do comandante, gente.
+11807|Tipo, mesmo em ação, ele nunca tem um fio fora do lugar, sabe? Que produto será que ele usa?
+11808|Na verdade, ouvi um boato sobre isso. Parece que ele é bem exigente com a pomada de cabelo que usa.
+11809|Pomada, é? Acho que isso explica o cheiro.
+11810|É, deve ser a pomada dele.
+11811|Que cheiro? Nunca notei nada.
+11812|É meio difícil de descrever. É só... cheiro de Erwin.
+11813|É, e, quando a barriga está roncando, nossa, dá água na boca!
+11814|Eu nunca senti nada.
+11815|Ei, já sei! Aposto que ele usa banha de porco!
+11816|É, essa foi longe, Sasha, até para você!
+11817|Hmph. Viver no limite assim acaba com o meu apetite, sabia?
+11818|E, por incrível que pareça, também não está bebendo. Largou de vez?
+11819|Ah, não. Só preciso ser discreto. Senão, uma certa subordinada bem-intencionada começa a me dar sermão.
+11820|É porque o senhor estava bebendo em missão.

@@ -1,0 +1,390 @@
+24391|Bom, lá se foi nosso meio de fuga. Então fracassamos...
+24392|Desculpe, Erwin... Eu fracassei... Não consegui alcançá-lo...
+24393|Você parece um pé no saco.
+24394|Foi mal. Não tenho tempo para brincar. Vou ter que ser rápido.
+24395|Morreu, hein? Você me custou um tempo precioso.
+24396|Alguém, socorro! Está atrás de mim!
+24397|Obrigado! Vou voltar a proteger os cavalos!
+24398|Se morrermos, os cavalos morrem. Temos que fazer alguma coisa!
+24399|Titãs! Precisamos de apoio aqui!
+24400|O senhor salvou minha vida! Obrigado! Vou voltar para os cavalos agora...
+24401|Mais um cavalo se foi? Mesmo que a gente consiga, quantos de nós vão ter montaria para voltar?
+24402|Titãs! Preciso de apoio!
+24403|Obrigado pelo apoio! Vou voltar a mover os cavalos!
+24404|Eu sabia que queriam os cavalos, mas... não conseguimos contê-los!
+24405|Não adianta! Eles nos venceram!
+24406|Desculpe. Perdemos alguns. Mas não vou deixar que matem mais nenhum cavalo!
+24407|Quantos cavalos restam? Será que dá para voltar?
+24408|Então... uso os outros Titãs como cobertura para me aproximar do Titã Bestial sem ser visto.
+24409|É a única jogada. Tenho que garantir que funcione.
+24410|Quando a investida começar, fique bem longe das fileiras do centro. Vai voar pedra para todo lado.
+24411|Conto com você para cuidar do Titã Bestial, Levi.
+24412|Se eu me aproximar demais do centro, tudo isto terá sido por nada. Tenho que acabar com aquele Titã Bestial!
+24413|Atacar!
+24414|Precisamos de mais fumaça! Temos que ser um alvo menos fácil para as pedras!
+24415|Usar estes desgraçados para chegar perto é o único jeito...
+24416|Tenho que acabar com isto!
+24417|Tenho que alcançar aquela fera!
+24418|Uaaagh!
+24419|Vaaaaai!
+24420|Patético... Eles nunca aprendem com os erros do passado...
+24421|Tudo porque o rei tirou a memória deles. É por isso que a história se repete. Que tragédia.
+24422|Ha ha. Por que estou levando isto tão a sério? Eu não sou o meu pai.
+24423|É só para se divertir, lembra? Agora vamos amaciar a carne destes bravos soldados!
+24424|Então este é o Levi de quem o Reiner e os outros tanto me falaram?
+24425|Você veio acabar com meus Titãs sozinho?
+24426|Então finalmente conheço a fera...
+24427|Olha como ele se move! Parece um raio!
+24428|Estas lâminas são todas para você!
+24429|Você pode ser uma aberração da natureza, mas até você deve ver que está em desvantagem. Não há como sobreviver.
+24430|Deixar você escapar não faz parte do plano!
+24431|Ai! Adeus, Levi.
+24432|Mais malditos capangas?!
+24433|Você não morre nunca, droga?
+24434|Não posso cair agora...
+24435|Eu te fiz uma promessa, Erwin... e vou cumpri-la!
+24436|Um sinal? Alguém sobreviveu mesmo àquilo?!
+24437|Como... Como ainda estou vivo...? Titãs...? Alguém...!
+24438|Capitão Levi...
+24439|Ainda deve haver gente nossa dentro de Shiganshina. Consegue ir por conta própria?
+24440|Sim, senhor. Eu... Eu vou procurar sobreviventes. Ah! Tome. Leve isto.
+24441|Não posso mais ficar aqui... Tenho que voltar para cima da Muralha...
+24442|Mais sobreviventes?
+24443|Outro pé no saco, hein? Então tem que morrer.
+24444|Tenho que ir atrás daquela coisa, e rápido!
+24445|Devo estar perto. Que azar topar com um Titã aqui.
+24446|Estou preocupada com o esquadrão de reconhecimento. Tinha muitos novatos e transferidos com pouca experiência.
+24447|Acho que temos que supor que a linha de frente foi eliminada.
+24448|Vamos eliminar todos os Titãs em volta e ir rápido para a área-alvo!
+24449|Ótimo. Cuidamos de todos os Titãs da área.
+24450|Um sinal de fumaça? Há mais Titãs ali? Mas não posso ir agora. Droga!
+24451|Eu vou ajudar. Você segue o plano e leva o pelotão para a área-alvo.
+24452|Se eu não chegar rápido até eles...
+24453|Aqui! Precisamos de reforços!
+24454|Enquanto aquele Titã estiver ali, estamos presos. Ele tem que sumir.
+24455|Estamos tão perto. Quase no mar. Nada vai ficar no nosso caminho!
+24456|Obrigado, capitão! Agora o caminho até a área-alvo deve estar livre.
+24457|Não... Venha comigo, Armin. Preciso de alguém com a cabeça no lugar.
+24458|Desculpe... A-Acho que não consigo mais lutar...
+24459|É, estou vendo. Certo, vá agora para a área-alvo.
+24460|Aquele sinal de fumaça veio do pelotão principal. Será que a Hange está em apuros?
+24461|É melhor eu ir rápido.
+24462|Não tenho tempo para ficar enrolando aqui. Preciso voltar ao pelotão principal.
+24463|Você está bem, Hange?
+24464|Nos ajuda aqui, Levi? Estes Titãs estão atrapalhando muito.
+24465|Certo, vamos acabar logo com eles para chegar à área-alvo.
+24466|Obrigada. Você é demais. Desculpa te meter nisto.
+24467|É para isso que estou aqui.
+24468|Muito bem, pessoal! Vamos em frente! Levi, venha junto!
+24469|Então aqui estamos, finalmente. A só um passo. Esta pode ser a grande chance da humanidade, Levi.
+24470|Pagamos um preço alto para chegar aqui. Alto demais. É bom que esse mar de que tanto falam seja incrível.
+24471|O pelotão principal chegou à área-alvo!
+24472|Finalmente conseguimos!
+24473|Quero uma linha de defesa do lado de dentro, por precaução. Conny, Sasha, cuidem disso.
+24474|Um sinal... Parece que é melhor eu ir ajudar.
+24475|Capitão! Me dê uma mão aqui! Tenho que proteger os novatos!
+24476|S-Socorro!
+24477|Obrigado! Eu estaria morto se não fosse o senhor!
+24478|Vocês, novatos, vão para a área-alvo. Entendido?
+24479|Parece que alguns Exploradores ainda estão lutando. Jean, venha comigo!
+24480|Droga! Tarde demais! ...Desculpe.
+24481|Ugh... Não adianta... Não... consigo... mais... lutar...
+24482|Eu me viro sem você. Vá para a área-alvo.
+24483|Agora ali, hein?
+24484|São tantos Titãs. Demais para chegar à área-alvo...
+24485|Pronto. Nos livramos deles. Capitão Levi, vamos para a área-alvo.
+24486|Tsc. Mais Titãs? Vamos acabar com eles, rápido.
+24487|Pronto. Esses Titãs já eram. Vamos para a área-alvo.
+24488|Ainda restam Titãs? Vamos ter que abrir caminho lutando... de novo.
+24489|Todos os Titãs eliminados, senhor.
+24490|Então não temos tempo a perder. Vamos direto para a área-alvo.
+24491|Finalmente, a área-alvo...
+24492|Não consigo continuar... Desculpe. Vou ter que recuar.
+24493|Estamos todos aqui? Então vamos para o mar!
+24494|Parece que ainda não acabamos com toda a merda.
+24495|Mas, depois de matar este bando, finalmente vamos terminar.
+24496|Este trabalho nunca fica mais fácil...
+24497|Certo, agora podemos ir para o mar. Vamos andando, pessoal.
+24498|Hyaaagh! Socorrooo!
+24499|Ei! Calma! ...Ah! Capitão, nos ajude aqui, por favor!
+24500|Pronto. Obrigada, capitão Levi.
+24501|Leve os novatos para a área-alvo. Entendido?
+24502|Ugh... Não consigo mais lutar... Vou na frente para a área-alvo.
+24503|Tsc! Tarde demais...
+24504|Guaaagh!
+24505|Droga! Tarde demais!
+24506|Devíamos estar montando uma base, mas com tantos Titãs é impossível!
+24507|Obrigado pela ajuda!
+24508|Assim que terminarem o serviço, vão para a área-alvo.
+24509|Não estou em condições de lutar... Vou voltar ao pelotão principal.
+24510|Tsc. Não fui rápido o bastante...
+24511|Queremos montar uma base aqui, mas estes Titãs não param de atrapalhar! Pode dar uma mão?
+24512|Isso! Obrigado!
+24513|Assim que terminarem aqui, vão para a área-alvo. Está claro?
+24514|N-Não consigo mais lutar... É melhor eu achar o pelotão principal...
+24515|Se eu tivesse sido um pouco mais rápido...
+24516|Um sinal de fumaça? Hum, parece um pouco diferente dos Titãs que vimos até agora...
+24517|Este não é um Titã comum. É melhor garantir que eu acabe com ele.
+24518|Aquela coisa me custou um tempo precioso.
+24519|Eles se deram ao trabalho de preparar uma carroça de isca? Parece que temos uma missão de busca.
+24520|Todas as unidades, separem-se e procurem a carroça!
+24521|E lembrem-se: inimigo humano ainda é inimigo. Na hora H, não hesitem nem por um segundo!
+24522|Um sinal de fumaça? Será que acharam a carroça?
+24523|Tenho que ir até onde soltaram aquele sinal! O Eren pode estar lá.
+24524|Mikasa? Aqui!
+24525|Estes caras não me deixam procurar a carroça. Pode me ajudar?
+24526|Daqui não vejo nenhuma carroça. Parece que estes caras só estão em ronda.
+24527|Isso é mau. Estamos sempre na defensiva. É como se previssem cada passo nosso.
+24528|Aqui já está limpo, né?
+24529|Obrigado, Mikasa.
+24530|Temos que achar a carroça que leva o Eren!
+24531|O que está esperando, Jean? Tem medo de lutar contra outros humanos?
+24532|Não estou com medo. Só estou... Droga!
+24533|Vamos lutar contra outros humanos, sabe. Esteja preparado para isso, Armin.
+24534|Eu sei. Estou pronto.
+24535|É um sinal de fumaça! Talvez tenham achado a carroça!
+24536|Um sinal! A carroça deve estar ali!
+24537|Um sinal! Vejam! Pode ser que tenham achado a carroça!
+24538|Aguente firme, Eren. Logo vou estar aí!
+24539|O sinal pode querer dizer que acharam a carroça. Rápido. Temos que ir ver!
+24540|É a Exploração! Acabem com eles, aqui mesmo!
+24541|O Eren está...!
+24542|Querem levar o Eren vivo! Aquela não é a carroça de verdade! É falsa, para nos confundir!
+24543|Querem levar o Eren vivo! Aquela carroça é uma isca para nos despistar!
+24544|Querem levar o Eren vivo! Aquela carroça é uma isca para nos dispersar.
+24545|Não podemos perder o Eren e a Historia! Temos que detê-los! Mesmo que seja preciso sujar as mãos.
+24546|Esses caras querem nos matar! Então é "sem piedade", né?
+24547|Droga. Caímos em uma armadilha?
+24548|Apoio, por favor! Alguém! Qualquer um!
+24549|Ufa! Obrigada! Achei que fosse o meu fim!
+24550|Sasha, sei que é difícil lutar contra outros humanos, mas você não pode hesitar. Sua vida depende disso.
+24551|Parece que você já se conformou, hein, Mikasa?
+24552|Tsc. Desculpa. Estou fora! Fique com meu gás e minhas lâminas.
+24553|Desculpa. Acho que ainda não estou pronta para isto.
+24554|Agh! Temos companhia!
+24555|Eles estão aqui também? A coisa não está boa...
+24556|Uau, valeu. Você salvou minha pele.
+24557|Se der um centímetro a esses caras, você ou seus companheiros vão acabar mortos. Entendeu, Conny?
+24558|É, entendi. Mas, mesmo assim...
+24559|Não consigo mais lutar! Toma. Fique com meu gás e minhas lâminas.
+24560|Não consigo fazer isto. Parece errado lutar contra humanos.
+24561|Há uma carroça indo para o portão interno pelas ruas de trás. Pode ser aquela!
+24562|Cansei disto. Se vai atrás daquela carroça, toma. Fique com meu gás e minhas lâminas.
+24563|Temos que achar aquela carroça agora!
+24564|Cala a boca! Vocês todos vão morrer aqui mesmo!
+24565|É uma operação bem grande. É óbvio que querem muito o Eren e a Historia.
+24566|Droga! Vou trazê-los de volta! Juro!
+24567|Ninguém tira o Eren de mim! Ninguém!
+24568|Calma, Mikasa. Está tudo bem. Vamos trazê-los de volta. Sei que vamos.
+24569|Achei que nosso trabalho fosse lutar contra Titãs, né?
+24570|É. O dever da Exploração não é proteger a humanidade? Por que estamos lutando contra outros humanos?
+24571|Bom, acabamos com todos os inimigos daqui. Agora... cadê o Eren?
+24572|Achei! A carroça está ali!
+24573|Não temos tempo para nos prender em uma luta contra Titã. Tem que ser rápido!
+24574|Perdemos um tempo precioso! Temos que ir atrás do Eren!
+24575|Eren... Me perdoa...
+24576|Isso. É só continuar assim.
+24577|Parece que acertamos o alvo.
+24578|Só espero que faça efeito.
+24579|Iuhuu! Na mosca!
+24580|Mas ainda não basta.
+24581|Ah, não! Erramos!
+24582|Não se preocupe. É só manter a calma e mirar com cuidado.
+24583|Historia, olhe bem para o alvo antes de disparar.
+24584|Eu sei. Estou fazendo o possível.
+24585|Por favor, parem-no!
+24586|Pai, por favor... Pare com isto!
+24587|Não podemos deixar que ele passe da Muralha!
+24588|Historia, você parou de disparar!
+24589|Não está ficando mais lento... Isto não faz efeito nenhum?!
+24590|Se não acharmos agora mesmo, nunca vamos achar!
+24591|Tenho que acabar com isto... com as minhas próprias mãos.
+24592|É isto que tenho que fazer. É meu destino.
+24593|É hora de cumprir meu destino!
+24594|Não... Onde está o ponto vital?
+24595|São tantos pedaços... Mas tenho que achar o certo!
+24596|Também não é este.
+24597|Pai!
+24598|Não consegui achar... Fracassamos...
+24599|Certo, escutem! Vamos entrar na Floresta das Árvores Gigantes. O plano é eliminar as ameaças e montar bases de campo!
+24600|Ainda não fazemos ideia de quantos Titãs pode haver lá. Não é um pouco imprudente?
+24601|Não. A prioridade é chegar à floresta. Temos que cumprir o objetivo o mais rápido possível.
+24602|Pensem bem antes de enfrentar qualquer Titã. Trabalhem com os companheiros para eliminar as ameaças.
+24603|Sim, comandante Erwin!
+24604|A base está montada. Vamos passar à defesa agora.
+24605|Desculpe. Falhamos na construção da base...
+24606|A base está pronta. Vamos começar a defesa agora.
+24607|Droga. Não conseguimos montar a base!
+24608|Construção da base concluída. Todas as unidades agora se concentram na defesa.
+24609|Muito bem. Vamos à próxima base, já!
+24610|Tsc. Temos que conseguir montar as outras bases!
+24611|Comandante, a construção de todas as bases está concluída!
+24612|Bom trabalho, pessoal! Completamos metade da missão.
+24613|Comandante, a construção das bases terminou. Não conseguimos a quantidade que queríamos, mas...
+24614|Entendo. Bem, não há o que fazer.
+24615|Relatório! Vários Titãs vindo do interior da floresta, senhor!
+24616|Derrubem todos os Titãs que chegarem perto demais! Protejam as bases a todo custo!
+24617|Deixem uma equipe mínima em cada base e mandem o resto das tropas para a área em volta, para caçar e destruir Titãs!
+24618|Se dispersarmos as unidades, seremos menos eficazes no todo. Não sei se reduzir a defesa das bases é a decisão certa...
+24619|Cale a boca e siga as ordens, Erwin. Se não gosta do meu jeito, azar!
+24620|Vários Titãs avistados no coração da floresta, senhor! Estão vindo para cá!
+24621|S-Socorrooo!
+24622|Perdemos a base?!
+24623|Desculpe, comandante!
+24624|Droga! Mais uma base, não!
+24625|Destruíram todas as bases que montamos!
+24626|Todas as bases foram destruídas, senhor!
+24627|Não vamos aguentar assim. Vamos ter que abandonar a missão.
+24628|Não vamos aguentar assim. Seria difícil continuar a missão...
+24629|Não vamos recuar! Não enquanto ainda houver soldados de pé!
+24630|Todos os Titãs da área eliminados, senhor.
+24631|Certo, bom trabalho. Pagamos um preço alto, mas pelo menos podemos continuar a missão.
+24632|Novos Titãs avistados, senhor! Um grupo vindo para cá!
+24633|Não dá para continuar a missão agora! Comandante, por favor! Dê a ordem de recuar!
+24634|Droga! Estamos ferrados! Temos que recuar! Comandante!
+24635|Como vamos nos virar com tão poucos recursos...?
+24636|Certo, todas as unidades, recuar! Saiam da floresta e se reagrupem na planície!
+24637|Aaaaagh! Socorro!
+24638|Por favor! Para! Não me devora!
+24639|Nós... A humanidade... nunca vai se render...
+24640|Por quê? Por que acabou assim? Será que estou fazendo algo fundamentalmente errado?
+24641|Comandante, há vários Titãs na planície também!
+24642|Droga. Vamos ser cercados se não tomarmos cuidado!
+24643|Dois Anormais à frente! Dos grandes! E estão se aproximando rápido!
+24644|Dois Anormais avistados à frente! Estão vindo para cá!
+24645|Os outros Titãs daqui ainda estão longe. Se derrotarmos estes dois, temos chance de sair daqui a cavalo.
+24646|Acabou! Todas as tropas, recuar a toda velocidade para a segurança das Muralhas!
+24647|Comandante, ainda há soldados na floresta. Devíamos esperar que nos alcancem.
+24648|Comandante, ainda há soldados na floresta. Vamos simplesmente abandoná-los?
+24649|Se demorarmos aqui, os Titãs vão nos cercar, e seremos todos aniquilados. Recuar já é a única opção!
+24650|Titãs aqui também? Então como vamos montar uma base de suprimentos aqui?
+24651|Sem essa base, não vamos poder lutar. Deem apoio já!
+24652|Obrigado! Vamos começar a construir a base agora mesmo.
+24653|Aaaaargh! Paraaa!
+24654|Há Titãs demais aqui para montar o posto de ataque.
+24655|Precisamos dessa base para nossa rota de fuga! Eliminem já todos os Titãs da área!
+24656|Obrigado! Vamos à construção da base agora mesmo.
+24657|Ngh... Eu... só queria... ir para casa...
+24658|Mãe... Me perdoa...
+24659|Aquele sinal de fumaça deve ser de um Titã poderoso. Vamos ter que eliminá-lo, e rápido.
+24660|Vai ser uma luta difícil. Preparem-se, todos!
+24661|Isso! Derrubamos! É disso que a Exploração é capaz!
+24662|Desculpe não ter sido mais útil. Vou ter que recuar.
+24663|Tsc! O quê? Outra missão suicida que com certeza vai matar dezenas de nós?
+24664|Precisamos sair daqui agora, antes que haja ainda mais mortos.
+24665|Devíamos aprender com a determinação do comandante. É disso que precisamos em um líder, né?
+24666|Então, no fim, não conseguimos ajudar o comandante... Espero ao menos voltarmos inteiros para ir à próxima missão.
+24667|Será que esta tática é boa? Eu só estou seguindo ordens, mas...
+24668|Vamos recuar, é? Perdemos muita gente boa de novo.
+24669|Precisamos eliminar todos os Titãs da área para montar esta nova guilhotina de Titãs.
+24670|Preciso que tirem do caminho todos os Titãs próximos para o Eren se concentrar no endurecimento.
+24671|O Eren não pode começar o endurecimento até eliminarmos estes Titãs daqui.
+24672|Todos os Titãs perto da Muralha foram exterminados.
+24673|É... É o sinal do esquadrão de reconhecimento pedindo apoio!
+24674|Desculpa, mas pode ir ver se eles estão bem? Podem estar em apuros.
+24675|Um sinal? Deve ser o esquadrão do Conny. Devem ter tido algum problema ao construir a base.
+24676|Queremos construir aqui, mas estes malditos Titãs atrapalham. Pode nos ajudar a acabar com eles?
+24677|Era só o que faltava agora.
+24678|Obrigado pela ajuda. A gente cuida da construção daqui em diante.
+24679|Com esta base, devemos conseguir atrasar os Titãs mesmo que avancem para a Muralha.
+24680|Não aguentamos mais. Desculpa, mas vou sair daqui enquanto posso!
+24681|Um sinal de fumaça? Parece que o pessoal da base teve algum problema.
+24682|Precisamos de apoio aqui! Se não eliminarmos estes Titãs, nunca vamos conseguir construir a base!
+24683|Odeio quando uma batalha se arrasta...
+24684|Obrigado. Agora vamos continuar a construção da base.
+24685|Mesmo que os Titãs avancem para a Muralha, devemos conseguir contê-los aqui.
+24686|Desculpa. Acho que não posso fazer muito mais. Vou recuar.
+24687|Lá estão eles! O esquadrão de reconhecimento! Ei, pessoal, a cavalaria chegou!
+24688|Ah, estávamos esperando por vocês. Nos ajudem com estes Titãs, tá?
+24689|Ainda restam alguns Titãs. Não dá para simplesmente deixá-los, dá?
+24690|Parece que há Anormais entre os Titãs que se aproximam.
+24691|Droga! Aqueles Anormais passaram por nós. Estão indo para a Muralha!
+24692|Temos que acabar com estes para ir atrás daqueles Anormais.
+24693|Não vejo mais Titãs. Obrigado!
+24694|Um sinal! Podem ser os Anormais que nos escaparam.
+24695|Se chegarem perto demais da Muralha, o Eren não vai conseguir terminar. Temos que pará-los!
+24696|Um sinal? Acho que é o esquadrão da Sasha naquele lado. Talvez tenham tido problemas ao construir a base.
+24697|Aqui! Estes Titãs rondando por aí estão me atrapalhando.
+24698|Temos que derrubar esses desgraçados rápido.
+24699|Obrigada! Vamos construir esta base agora mesmo.
+24700|Esta nova base deve nos permitir conter os Titãs quando aparecerem.
+24701|Desculpa... Para mim acabou.
+24702|Um sinal de fumaça? Não há um esquadrão construindo uma base ali?
+24703|Podem eliminar estes Titãs para nós? Estamos tentando construir uma base aqui!
+24704|Esses desgraçados são mesmo um pé no saco!
+24705|Conseguiram? Obrigado! Agora devemos conseguir construir a base.
+24706|Agora, mesmo que os Titãs se aproximem da Muralha, devemos conseguir contê-los.
+24707|Droga. Estou fora de combate! Desculpa, mas vou ter que recuar.
+24708|Ei, podem nos dar apoio aqui?
+24709|É para já! Esses desgraçados não vão durar muito!
+24710|Aonde vai? Ainda restam uns Titãs ali.
+24711|Não podemos deixar que aqueles Titãs vão para o norte. Temos que eliminá-los aqui e agora.
+24712|Esse apoio era tudo de que precisávamos. Obrigado por acabar com os Titãs.
+24713|Certo, parece que cumprimos nosso dever. Todos, de volta à Muralha!
+24714|Parece que a área está segura. Eren, pode começar.
+24715|Entendido. Vou dar o meu melhor!
+24716|Comandante Hange! Acaba de aparecer um Anormal enorme! Vai direto para o Eren!
+24717|Droga! O Eren precisa se concentrar no endurecimento. Os outros, impeçam que esse Anormal chegue perto dele!
+24718|Entendido. Vamos, pirralhos.
+24719|Infelizmente estamos ocupados aqui. Visitas não são bem-vindas.
+24720|O Eren está fazendo a parte dele. Tenho que fazer a minha.
+24721|Se os Titãs atacarem o Eren, a missão fracassa. Não deixem isso acontecer!
+24722|Alvo derrubado! O Eren ainda está fazendo a parte dele, né?
+24723|Vem outro Anormal grande!
+24724|Mais um? Levi, me diga que você cuida disso.
+24725|Tsc! Tenho escolha?
+24726|O Eren vai se ferrar se não derrubarmos esse desgraçado!
+24727|Morde a poeira, otário!
+24728|Ótimo trabalho, pessoal! Eren, comece o endurecimento imediatamente.
+24729|Ah, não! Se continuar assim, o Eren vai...
+24730|Se o plano der certo, vamos poder reduzir o número de Titãs sem ter que lutar contra eles.
+24731|Todos estão fazendo o que podem para ajudar. E pretendo fazer o mesmo.
+24732|Se me matarem agora, acabou tudo. O endurecimento, tudo...
+24733|Eren! Não!
+24734|Estou com um mau pressentimento sobre aquele sinal... Mas não dá para fingir que não vi.
+24735|Nossa, é sempre em horas assim que um maldito Titã mostra a cara feia!
+24736|Ufa! Escapei por muito pouco dessa...
+24737|Isso é mau. Titãs entraram na formação. Se não os eliminarmos rápido, ela vai se desfazer.
+24738|Se a formação cair, nunca vamos chegar a Shiganshina.
+24739|Um Titã, tão dentro assim? Deve ter passado despercebido pelos vigias.
+24740|Temos muitos novatos que vieram de outras tropas. Acho melhor supor que a formação não está em pleno potencial.
+24741|Pedidos de socorro? Por que tantos...?
+24742|Todos estão em apuros! Temos que ir ajudar!
+24743|São novatos. Não vão dar conta! Temos que ir ajudar!
+24744|Socorro! Vêm Titãs para cima de nós! Não consegui usar meu sinal de socorro!
+24745|Obrigado. Eu sabia que vocês viriam.
+24746|Não dá... para vencê-los... Os Titãs... ganharam...
+24747|Todos foram devorados! Um Anormal apareceu e... não consegui fazer droga nenhuma!
+24748|Obrigado. T-Tenho sorte de estar vivo.
+24749|Não... Não me devora!
+24750|Os veteranos nos ajudaram na nossa primeira missão, então agora é a nossa vez de ajudar os novatos.
+24751|Droga! A-Acho que não consigo...
+24752|Ei, se controla, cabelo de cuia! Não é hora de duvidar de si!
+24753|Valeu. Ei, viram o Floch? Ele saiu em reconhecimento e não voltou mais.
+24754|Talvez esteja em apuros. É melhor achá-lo antes que seja tarde!
+24755|Socorro! Por favor! N-Não consigo vencer um Titã desse tamanho!
+24756|Eu voltava do reconhecimento quando este Anormal atacou. Uma horda de Titãs vem do norte.
+24757|Obrigado. Você salvou minha pele. Vou levar essa informação aos outros esquadrões.
+24758|Ele disse que vêm Titãs do norte, não disse? Temos que fazer algo antes que desfaçam a formação.
+24759|Aquele sinal subiu ao norte daqui! Será que os Titãs de que o Floch falou já estão em cima de nós?
+24760|Ei, podem ajudar? Estamos tentando montar uma base de suprimentos aqui.
+24761|Obrigado! Aproveitem para reabastecer aqui antes de ir.
+24762|Boa ideia. Obrigado!
+24763|Sei quando perdi! Desculpa, mas vou recuar.
+24764|Se os Titãs passarem daqui, a formação vai se desfazer. Temos que fazer de tudo para impedir isso.
+24765|Não precisamos derrubar todos estes Titãs. É só distraí-los até a formação passar.
+24766|Se construirmos umas bases aqui, isso deve atrair a atenção dos Titãs!
+24767|Certo. Então vamos nos concentrar em derrubar os Titãs que atrapalham!
+24768|Certo, uma base pronta. Agora falta construir mais uma...
+24769|As bases estão prontas. Agora devemos conseguir atrair a atenção dos Titãs.
+24770|Desculpa. Fiquei sem gás e lâminas.
+24771|Não se preocupe. Deixe o resto conosco. Pode recuar.
+24772|Obrigado. Eu estava pronto para uma luta até a morte, mas vou deixar isso para vocês!
+24773|Agora a atenção dos Titãs deve se voltar para estas novas bases.
+24774|É melhor sairmos daqui agora.
+24775|Um sinal de fumaça? Quer dizer que alguém ainda está lutando!
+24776|Vamos correr muito perigo se demorarmos, Armin. O que fazemos? Você decide.
+24777|Sai daqui! Deixem a gente em paz, seus desgraçados!
+24778|Ufa... Obrigado!
+24779|Os novatos estão em apuros! Salvem o máximo que puderem!
+24780|Uau, devemos a vida a vocês!

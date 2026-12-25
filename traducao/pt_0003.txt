@@ -1,0 +1,430 @@
+901|[0:FACILITY_BF] já está no nível máximo de reforço.
+902|Quantas Asas da Liberdade você quer usar?
+903|Com quem você quer fazer o treino conjunto?
+904|Você vai iniciar [0:TRAINING]. Continuar?
+905|[0:TRAINING] já está no nível máximo. Continuar?
+906|Você vai iniciar [0:EXPERIMENT]. Continuar?
+907|O Titã parece agitado.
+908|O humor do Titã parece não ter mudado.
+909|O Titã parece indiferente.
+910|Manter este Titã na Sala de Pesquisa?
+911|[0:CHARA_G] agora consta no Diário de Exploração.
+912|Você não tem Asas da Liberdade suficientes.
+913|Nenhum Titã foi colocado aqui.
+914|Pontos de habilidade insuficientes.
+915|Essa habilidade já está equipada.
+916|Habilidades Diárias não podem ser removidas.
+917|Você não pode comprar mais.
+918|Você não tem dinheiro suficiente.
+919|Nenhuma base de reforço foi selecionada.
+920|Nenhum material de reforço foi selecionado.
+921|Este item não pode ser vendido.
+922|Você vai comprar [0:GIFT]. Continuar?
+923|Você vai vender [0:GIFT]. Continuar?
+924|Você vai comprar [0:MATERIAL]. Continuar?
+925|Você vai vender [0:MATERIAL]. Continuar?
+926|Voltar ao dia a dia do passado?
+927|Voltar ao presente, no campo de batalha?
+928|Não é possível partir em missões importantes durante lembranças do dia a dia.
+929|Você não tem presentes.
+930|O salvamento automático ficará desativado até você salvar manualmente. Iniciar o jogo sem salvar mesmo assim?
+931|Continuar sem salvar?
+932|Falha ao carregar.
+933|Continuar sem carregar?
+934|Estes dados foram criados por outro usuário. Se continuar o jogo com eles, você não poderá mais obter troféus.
+935|O salvamento automático ficará desativado até você carregar manualmente. Iniciar o jogo sem carregar mesmo assim?
+936|Criar novos dados salvos sem carregar?
+937|Substituir estes dados salvos?
+938|Criar um novo arquivo salvo?
+939|Carregar estes dados salvos?
+940|Dados salvos.
+941|Falha ao salvar.
+942|Dados carregados.
+943|Os dados salvos estão corrompidos.
+944|Falha ao verificar os dados salvos.
+945|A.O.T. 2 será instalado agora.
+946|Não há dados salvos de A.O.T. 2. Criar um novo arquivo salvo?
+947|Não há dados salvos de A.O.T. 2.
+948|Attack on Titan 2 será instalado agora.
+949|Não há dados salvos de Attack on Titan 2. Criar um novo arquivo salvo?
+950|Não há dados salvos de Attack on Titan 2.
+951|Você vai adquirir [0:WEAPON]. Continuar?
+952|Você vai adquirir [0:SCATTER]. Continuar?
+953|Você vai adquirir [0:ODMGEAR]. Continuar?
+954|Você vai vender [0:SCATTER]. Continuar?
+955|Você vai vender [0:ODMGEAR]. Continuar?
+956|Você vai aprimorar [0:WEAPON]. Continuar?
+957|Você vai aprimorar [0:SCATTER]. Continuar?
+958|Você vai aprimorar [0:ODMGEAR]. Continuar?
+959|Você vai reforçar [0:WEAPON]. Continuar?
+960|Você vai reforçar [0:SCATTER]. Continuar?
+961|Você vai reforçar [0:ODMGEAR]. Continuar?
+962|Equipar [0:WEAPON]?
+963|Equipar [0:SCATTER]?
+964|Equipar [0:ODMGEAR]?
+965|Você não tem os materiais necessários.
+966|Itens equipados não podem ser vendidos.
+967|Você vai adquirir [0:WARHORSE]. Continuar?
+968|Você vai vender [0:WARHORSE]. Continuar?
+969|Equipar [0:WARHORSE]?
+970|Você obteve [0:MATERIAL].
+971|A batalha será interrompida e você recuará para o acampamento. Prosseguir?
+972|Tem certeza de que quer voltar ao Menu Principal?
+973|O recrutamento atual para desenvolvimento conjunto será cancelado. Continuar?
+974|Desenvolvimento conjunto com %s concluído. Você obteve [%s].
+975|Você vai usar esta predefinição. Continuar?
+976|Recomeçar a seleção do início?
+977|Você vai confirmar as alterações. Continuar?
+978|Você vai salvar este personagem. Continuar?
+979|Você vai cancelar a edição. Continuar?
+980|Indisponível durante a versão beta.
+981|Há um campo em branco.
+982|Escolher uma das predefinições?
+983|Voltar ao editor?
+984|Agora você pode iniciar [0:CORPS_MNG].
+985|Agora você pode ir para [0:WARP_POINT].
+986|Agora você pode iniciar [0:EXPERIMENT].
+987|Agora você pode usar [0:GESTURE].
+988|A criação do personagem será encerrada e você passará à próxima etapa. Continuar? Se quiser editar mais, selecione [g]NÃO[/]. Também é possível fazer alterações depois.
+989|Criar um novo arquivo salvo e começar o jogo do início? [r]*Dados não salvos serão perdidos.[/]
+990|Você vai partir nesta missão de exploração. Continuar?
+991|Você vai recrutar para o aprimoramento de [0:WEAPON]. Continuar?
+992|Você vai recrutar para o aprimoramento de [0:SCATTER]. Continuar?
+993|Você vai recrutar para o aprimoramento de [0:ODMGEAR]. Continuar?
+994|Desenvolvimento conjunto concluído.
+995|É preciso estar online para enviar um pedido de socorro. Conectar agora?
+996|Você enviou um pedido de socorro. Se continuar, ele será cancelado. Continuar?
+997|Alguém respondeu ao seu pedido de socorro! Partir agora? *Se você recusar, o pedido de socorro será cancelado.
+998|Você precisa de um(a) [0:MATERIAL] para reforçar este equipamento além do limite normal. (Você tem: %d)
+999|Usando um(a) [0:MATERIAL], você pode reforçar este equipamento além do limite normal. (Você tem: %d) Fazer o reforço?
+1000|Agora você pode reforçar [0:WEAPON] além do limite normal!
+1001|Agora você pode reforçar [0:SCATTER] além do limite normal!
+1002|Agora você pode reforçar [0:ODMGEAR] além do limite normal!
+1003|Este equipamento não pode mais ser reforçado.
+1004|Todos os Titãs [0:TITAN_BIG_CATEGORY]/[0:TITAN_SMALL_CATEGORY] foram capturados! Você ganhou uma recompensa especial. Fundos da tropa: %d
+1005|Você aprendeu a habilidade "[0:SKILL]" porque o nível da Sala de Pesquisa de Titãs aumentou!
+1006|Agora você pode levar e usar "[0:ITEM]" porque o nível da Sala de Pesquisa de Titãs aumentou!
+1007|Você vai usar uma Asa da Liberdade para iniciar um relatório de pesquisa. Continuar?
+1008|Para partir para esta batalha, você precisa equipar [g]gás[/] e [g]lâminas[/].
+1009|Para partir para esta batalha, você precisa equipar um [g]restaurador[/].
+1010|Para partir para esta batalha, você precisa equipar uma [g]arma de contenção[/].
+1011|Trocar o traje de [0:CHARA_G]?
+1012|Este é o traje atual.
+1013|O selo %u foi liberado.
+1014|Você não tem os materiais necessários. Obter o que falta na Loja de Aquisição de Materiais antes de prosseguir? Custo total: %d
+1015|Efeito de Conjunto ativado! "[0:SKILL]"
+1016|Efeitos de Conjunto ativados! "[0:SKILL]" "[1:SKILL]"
+1017|Você vai sair desta sessão. Continuar?
+1018|Recomeçar do último ponto de controle?
+1019|Reduzir a dificuldade só nesta batalha e recomeçar do último ponto de controle?
+1020|Recomeçar a batalha do início?
+1021|A batalha será interrompida e você voltará ao acampamento. Continuar?
+1022|A batalha será interrompida e você voltará ao menu principal. Continuar?
+1023|Você vai fechar o Editor de Personagem. Continuar?
+1024|Você não tem popularidade suficiente.
+1025|Você ainda não capturou este Titã.
+1026|Você recebeu um convite para jogar. Aceitar?
+1027|O convite será aceito quando todos os Resultados da Batalha terminarem.
+1028|Iniciando preparativos para entrar na sessão.
+1029|Não foi possível entrar na sessão porque não há dados salvos de Attack on Titan 2.
+1030|Indo para a tela de seleção de personagem para entrar na sessão.
+1031|Tem certeza de que não quer entrar na sessão?
+1032|Pular?
+1033|O Efeito de Conjunto não pode ser removido.
+1034|Esgotado no momento.
+1035|Agora você pode usar [0:CHARA_G] em Outro Modo.
+1036|Você não tem os materiais necessários. Obter o que falta na Loja de Aquisição de Materiais e desenvolver "[0:WEAPON]"? Custo total: %d
+1037|Você não tem os materiais necessários. Obter o que falta na Loja de Aquisição de Materiais e desenvolver "[0:SCATTER]"? Custo total: %d
+1038|Você não tem os materiais necessários. Obter o que falta na Loja de Aquisição de Materiais e desenvolver "[0:ODMGEAR]"? Custo total: %d
+1039|Você não tem os materiais necessários. Obter o que falta na Loja de Aquisição de Materiais e aprimorar "[0:WEAPON]"? Custo total: %d
+1040|Você não tem os materiais necessários. Obter o que falta na Loja de Aquisição de Materiais e aprimorar "[0:SCATTER]"? Custo total: %d
+1041|Você não tem os materiais necessários. Obter o que falta na Loja de Aquisição de Materiais e aprimorar "[0:ODMGEAR]"? Custo total: %d
+1042|Não foi possível pegar todo o equipamento porque seu inventário está cheio.
+1043|Graças ao sucesso da missão, agora você pode cobrir uma área maior ao explorar.
+1044|Os materiais que não couberam no inventário foram vendidos.
+1045|Não é possível desenvolver mais este item.
+1046|Nenhum outro jogador encontrado! Você vai sair desta sessão.
+1047|Atualize o aplicativo para usar os recursos de rede.
+1048|Ocorreu um erro de comunicação.
+1049|Há membros sem o conteúdo para download necessário. A seleção de missão será cancelada.
+1050|Comunicando...
+1051|Não foi possível entrar na sessão porque as condições de jogo não foram cumpridas ou o episódio necessário não foi concluído.
+1052|Não foi possível entrar na sessão do convite.
+1053|Não há vagas livres. Não foi possível entrar na sessão.
+1054|Os dados em andamento serão apagados se você entrar na sessão. Continuar?
+1055|A conexão com a rede foi perdida.
+1056|A conexão com a sessão foi perdida.
+1057|A conexão com o anfitrião foi perdida.
+1058|%s saiu da sessão.
+1059|%s não pôde entrar na sessão porque não cumpriu as condições de jogo ou não concluiu o episódio necessário.
+1060|Nenhuma sessão encontrada.
+1061|Falha ao registrar na classificação.
+1062|Não foi possível conectar à sessão.
+1063|Verificando conteúdo baixado...
+1064|Agora você pode construir: [0:FACILITY_BF].
+1065|Mesmo após concluir o jogo, você pode continuar aproveitando o Modo História. Há conteúdo novo que só é liberado depois de zerar o jogo.
+1066|Modo Inferno liberado! No Modo Inferno, você enfrenta um mundo sem piedade. Prepare-se bem no Modo História antes de encarar o desafio!
+1067|Instalando. Você poderá continuar jogando quando a instalação terminar.
+1068|Instalando. Você poderá selecionar este modo quando a instalação terminar.
+1069|Instalando. Você poderá entrar na sessão quando a instalação terminar.
+1070|[0:CHARA_G] agora pode usar a habilidade "[0:SKILL]".
+1071|Usar estes materiais no reforço não aumentará a força.
+1072|Outro Modo foi liberado no Menu Principal.
+1073|É mais fácil avançar no jogo na dificuldade [g]"Fácil"[/]. Definir a dificuldade como [g]"Fácil"[/]? (Você pode mudar isso a qualquer momento em "Configurações do Jogo", nas "Opções".)
+1074|Este jogo é compatível com a [g]vibração[/] do controle. Ativar a [g]vibração[/]? (Você pode mudar isso a qualquer momento em "Configurações do Jogo", nas "Opções".)
+1075|Este jogo mostra sangue e outras formas de violência. Para limitar isso ao máximo, defina o nível de violência como [g]"NÃO"[/]. Definir o nível de violência como [g]"NÃO"[/] antes de jogar? (Você pode mudar isso a qualquer momento em "Configurações do Jogo", nas "Opções".)
+1076|A Estação de Equipamento agora oferece mais equipamentos!
+1077|[0:CHARA_G] agora pode aparecer no dia a dia do Modo História.
+1078|[0:CHARA_G] agora pode aparecer no dia a dia do Modo Inferno.
+1079|Você vai partir nesta missão. Continuar?
+1080|Agora você pode levar e usar "[0:ITEM]".
+1081|Aguardando resposta do anfitrião...
+1082|Missão de exploração cumprida. A sessão será encerrada.
+1083|Sincronizando...
+1084|Um jogador convidado está no meio de uma cena de evento. Pular o evento?
+1085|Procurando jogadores para dar apoio...
+1086|A conexão com jogador(es) do grupo de resgate foi perdida.
+1087|Falha ao obter a classificação.
+1088|Você saiu da sessão.
+1089|Registrando na classificação...
+1090|Você não tem os materiais necessários. Tudo está disponível na Loja de Aquisição de Materiais, mas seus fundos são insuficientes.
+1091|Você não tem os materiais necessários. Nenhum deles está disponível na Loja de Aquisição de Materiais.
+1092|Você não tem os materiais necessários. Nem todos estão disponíveis na Loja de Aquisição de Materiais. Obter os que estão disponíveis? Custo: %d
+1093|Você não tem os materiais necessários. Nem todos estão disponíveis na Loja de Aquisição de Materiais, e seus fundos são insuficientes para comprar os disponíveis.
+1094|A resolução selecionada será aplicada. Continuar?
+1095|Dados salvos de "Attack on Titan" encontrados. Você ganhou este bônus por ter dados do título anterior: [g]Fundos da tropa: 50.000[/]
+1096|Não foi possível entrar na sessão porque Outro Modo não foi liberado.
+1097|Iniciando preparativos para começar a sessão.
+1098|Não foi possível iniciar a sessão porque Outro Modo não foi liberado.
+1099|Indo para a tela de seleção de personagem para iniciar a sessão.
+1100|Instalando. Você poderá iniciar uma sessão quando a instalação terminar.
+1101|Tem certeza de que não quer iniciar a sessão?
+1102|Não foi possível entrar na sessão porque não há dados salvos de A.O.T. 2.
+1103|Dados salvos de "A.O.T. Wings of Freedom" encontrados. Você ganhou este bônus por ter dados do título anterior: [g]Fundos da tropa: 50.000[/]
+1104|Falha nos preparativos para iniciar a batalha.
+1105|Não foi possível entrar na sessão porque convites não estão disponíveis para desenvolvimento conjunto.
+1106|Não foi possível entrar na sessão porque os convites não estão disponíveis.
+1107|Partir com estes membros?
+1108|Você vai cancelar o relatório de pesquisa biológica dos Titãs. Continuar?
+1109|Nenhum material selecionado. Use [$PAD_RL] para definir um.
+1110|[0:HERO_FAMN] agora pode usar a habilidade "[0:SKILL]" de [0:CHARA_G]!
+1111|Você obteve um(a) [0:MATERIAL].
+1112|Você vai cancelar o Treino de Abate de Titãs (Expulsão). Continuar?
+1113|Você vai cancelar o Treino de Abate de Titãs (Duelo). Continuar?
+1114|É preciso estar conectado para fazer o desenvolvimento conjunto. Conectar à PlayStation[$FONT_EX_TM]Network?
+1115|É preciso estar conectado para ver a classificação. Conectar à PlayStation[$FONT_EX_TM]Network?
+1116|É preciso estar conectado para participar da batalha. Conectar à PlayStation[$FONT_EX_TM]Network?
+1117|Você pode fazer até três desenvolvimentos conjuntos por dia.
+1118|Você vai fornecer materiais para o aprimoramento de [0:WEAPON]. Continuar?
+1119|Você vai fornecer materiais para o aprimoramento de [0:SCATTER]. Continuar?
+1120|Você vai fornecer materiais para o aprimoramento de [0:ODMGEAR]. Continuar?
+1121|O desenvolvimento conjunto falhou.
+1122|Todos os espaços de %s estão ocupados. É preciso ter pelo menos um livre para fornecer materiais.
+1123|Receber a recompensa ultrapassará o limite de espaços, e você não ficará com os itens excedentes. Continuar?
+1124|Você vai receber uma recompensa. Continuar?
+1125|Você vai cancelar e não receberá a recompensa. Continuar?
+1126|Você vai trocar Asas da Liberdade por [0:MATERIAL]. Continuar?
+1127|Você não tem as Asas da Liberdade necessárias para a compra.
+1128|As configurações foram restauradas.
+1129|Você vai criar uma sala. Continuar?
+1130|Nem todos os campos foram preenchidos.
+1131|Falha ao criar a sala.
+1132|Você vai cancelar a criação da sala. Continuar?
+1133|ID da Sala definido. Só quem souber o ID poderá entrar.
+1134|A predefinição foi registrada.
+1135|Já existe uma predefinição registrada. Substituir?
+1136|Você vai carregar uma predefinição. Continuar?
+1137|A predefinição foi carregada.
+1138|A predefinição não existe.
+1139|Nenhuma missão foi selecionada.
+1140|Nenhuma dificuldade foi selecionada.
+1141|Nenhum episódio/modo foi selecionado.
+1142|Você vai buscar uma sala. Continuar?
+1143|Falha na busca de salas.
+1144|Você vai cancelar a busca de salas.\nCancelar a busca?
+1145|É preciso selecionar uma categoria de cenário.
+1146|Você vai carregar uma predefinição.\nContinuar?
+1147|Entrada inválida. Digite um número de 8 dígitos.
+1148|Falha na atualização.
+1149|Os resultados da busca serão apagados e novos critérios serão definidos. Continuar?
+1150|Falha ao entrar na sala.
+1151|Você vai entrar em uma sala. Continuar?
+1152|Nenhuma sala corresponde aos critérios da busca.
+1153|Você vai sair da sala. Continuar? (A função de anfitrião será transferida, e a sala continuará existindo mesmo que você saia.)
+1154|Você vai sair da sala. Continuar?
+1155|A sala foi banida pelo anfitrião.
+1156|A função de anfitrião foi transferida para %s.
+1157|A sala foi fechada.
+1158|Você vai partir com os membros que terminaram os preparativos. Continuar?
+1159|Você pode jogar cenários sozinho enquanto espera outros membros. Continuar?
+1160|Falha na mobilização.
+1161|O estado da sala mudou. O estado "A Postos" foi cancelado.
+1162|Você vai entrar em um jogo já em andamento. Continuar?
+1163|Você vai atualizar o estado da sala. Continuar?
+1164|Falha na atualização.
+1165|Nenhum jogador foi selecionado para assumir como anfitrião.
+1166|Você vai tornar o jogador especificado o anfitrião. Continuar?
+1167|Falha ao transferir a função de anfitrião.
+1168|Nenhum jogador foi selecionado para banimento.
+1169|Você vai banir o jogador especificado da sala. Continuar?
+1170|Falha ao banir o membro da sala.
+1171|Você vai fechar a sala. Continuar? (Todos os membros serão obrigados a sair.)
+1172|Falha ao fechar a sala.
+1173|Você vai partir em resposta ao pedido de socorro especificado. Continuar?
+1174|Não foi possível partir em resposta ao pedido de socorro.
+1175|No momento, não há pedidos de socorro para responder.
+1176|Não foi possível enviar o pedido de socorro.
+1177|Você recebeu uma recompensa.
+1178|Você vai partir na missão especificada.\nContinuar?
+1179|Não é possível mudar o estado da sala, pois há membros a postos para partir.
+1180|Não foi possível entrar na sessão por causa de uma diferença entre os conteúdos de DLC.
+1181|Você vai trocar o personagem jogável. Continuar?
+1182|Seu nível de batalha subiu para Nv. %d!
+1183|Você ainda não obteve este título. Cumpra as condições para obtê-lo.
+1184|Você vai trocar o título exibido pelo especificado. Continuar?
+1185|Você já está usando este título.
+1186|Agora você pode usar [0:CHARA_G] em Outro Modo. Agora você pode selecionar [0:CHARA_G] no Modo Recuperação de Território.
+1187|Agora você pode usar [0:CHARA_G] em Outro Modo. [1:CHARA_G] agora pode aparecer no Modo Recuperação de Território.
+1188|Os membros mobilizados iniciaram a missão final. Não é possível entrar em uma missão em andamento. Aguarde o retorno deles.
+1189|Não é possível entrar em uma missão em andamento. Aguarde o retorno dos membros.
+1190|Você obteve o novo título "%s"!
+1191|Você tem uma recompensa de missão diária para receber.
+1192|Você tem uma recompensa da classificação semanal para receber.
+1193|A seleção de itens que podem ser trocados por Asas da Liberdade foi atualizada.
+1194|A missão diária foi atualizada.
+1195|As alterações da sala serão canceladas. Continuar?
+1196|A função de anfitrião foi transferida.
+1197|Agora você é o anfitrião.
+1198|A missão correspondente ainda não foi liberada, então não é possível realizá-la.
+1199|As configurações da sala não permitem entrar no meio do jogo, então você não poderá participar da batalha em andamento.
+1200|[0:CHARA_G] agora faz parte da tropa.
+1201|Não dá para fugir desse Titã. Será preciso eliminá-lo!
+1202|Você retomou todo o território! Bônus de Recuperação de Território: Materiais de Base +%d
+1203|Você retomou %s dos Titãs! Bônus de Recuperação de Território: Materiais de Base +%d
+1204|Você retomou %s dos Titãs! Agora você pode avançar para uma nova região! Bônus de Recuperação de Território: Materiais de Base +%d
+1205|[0:CHARA_G] não pode participar desta batalha. Troque o pessoal.
+1206|Há personagens incompatíveis presentes. Altere a composição da tropa.
+1207|Você excedeu as vagas da tropa. Altere a composição da tropa.
+1208|Esta zona não pode mais ser ampliada.
+1209|Você não tem materiais de base suficientes.
+1210|Seus materiais de base foram repostos em resposta ao pedido de socorro. Materiais de base obtidos: %d
+1211|Seus artigos de luxo foram repostos em resposta ao pedido de socorro. Recuperação de fadiga do pessoal: pequena.
+1212|Seus artigos de luxo foram repostos em resposta ao pedido de socorro. Recuperação de fadiga do pessoal: média.
+1213|Seus artigos de luxo foram repostos em resposta ao pedido de socorro. Recuperação de fadiga do pessoal: grande.
+1214|Não é possível partir com seu personagem ferido. Troque o personagem do jogador.
+1215|Membros do esquadrão feridos não podem partir. Partir mesmo assim?
+1216|A camaradagem entre [0:CHARA_G] e [1:CHARA_G] aumentou. Recompensa de [0:CHARA_G]: %s. Recompensa de [1:CHARA_G]: %s
+1217|Este item será liberado quando você avançar mais no Modo História. Usar %d Asas da Liberdade para liberá-lo antes? (Você também poderá usá-lo no Modo História.)
+1218|Agora você pode levar e usar [0:ITEM].
+1219|Esta política será liberada quando você avançar mais no Modo História. Usar %d Asas da Liberdade para liberá-la antes? (Você também poderá usá-la no Modo História.)
+1220|Agora você pode usar a política "[0:CORPS_MNG]".
+1221|Esta base será liberada quando você avançar mais no Modo História. Usar %d Asas da Liberdade para liberá-la antes? (Você também poderá usá-la no Modo História.)
+1222|Você tem uma nova opção de reforço militar para usar.
+1223|Este equipamento será liberado quando você avançar mais no Modo História. Usar %d Asas da Liberdade para liberá-lo antes? (Você também poderá usá-lo no Modo História.)
+1224|A Estação de Equipamento agora oferece mais equipamentos!
+1225|Novos materiais serão liberados quando você avançar mais no Modo História. Usar %d Asas da Liberdade para liberá-los antes? (Você também poderá usá-los no Modo História.)
+1226|Agora você pode comprar mais materiais na loja de aquisição de materiais!
+1227|Este cavalo será liberado quando você avançar mais no Modo História. Usar %d Asas da Liberdade para liberá-lo antes? (Você também poderá usá-lo no Modo História.)
+1228|Agora você pode comprar mais cavalos de guerra!
+1229|A ação em dupla de [0:CHARA_G] mudou.
+1230|[0:CHARA_G] aprendeu a habilidade "[0:SKILL]".
+1231|Este personagem não pertence a uma tropa no momento, então não pode ser dispensado.
+1232|Este personagem está no comando da tropa, então não pode ser dispensado.
+1233|Este personagem não pode ser dispensado.
+1234|Este personagem não pertence a uma tropa no momento, então não pode assumir o comando.
+1235|Nenhum dos personagens atuais pode assumir o comando.
+1236|Nenhum personagem consegue se mover. Seus materiais \nde base serão perdidos e você voltará à base.
+1237|Você vai abandonar seus materiais de base \ne voltar à base. Continuar?
+1238|Travar batalha neste ponto estratégico?
+1239|Encerrar a expedição além das Muralhas \ne voltar à base da tropa?
+1240|Alguém deixou a tropa, então a \ncomposição dela mudou
+1241|Você vai apagar seu progresso de recuperação e \niniciar o Modo Recuperação de Território. Continuar?
+1242|Você vai iniciar o Modo Recuperação de Território \nno nível Inferno. Continuar?
+1243|Você vai iniciar o Modo Recuperação de Território \nno nível Superinferno. Continuar?
+1244|Agora você pode usar mais insígnias.
+1245|Os suprimentos da expedição acabaram. \nSeus materiais de base serão perdidos e você \nvoltará à base.
+1246|Você encontrou materiais de base. \nMateriais de base +%d.
+1247|Você encontrou materiais. \n[0:MATERIAL] +%d.
+1248|Você conseguiu suprimentos para a expedição. \nTurnos restantes +%d.
+1249|Parte dos suprimentos se perdeu no \nataque dos Titãs. Turnos restantes -%d.
+1250|Os Titãs atacaram, mas vocês \nescaparam sem danos graças ao ótimo trabalho \ndo esquadrão de reconhecimento.
+1251|[0:CHARA_G] sofreu ferimentos.
+1252|[0:CHARA_G] já se recuperou dos ferimentos.
+1253|Parece haver soldados em combate com Titãs.
+1254|Você encontrou [0:CHARA_G].
+1255|Suprimentos da expedição: %d turno(s) restante(s).
+1256|Você vai partir em uma expedição \nalém das Muralhas. Continuar?
+1257|Suas predefinições foram salvas.
+1258|Suas predefinições foram carregadas.
+1259|Materiais de base encontrados: +%d
+1260|Materiais encontrados. [0:MATERIAL] +%d
+1261|Suprimentos de expedição obtidos. Turnos restantes +%d
+1262|Suprimentos de expedição perdidos. Turnos restantes -%d
+1263|[0:CHARA_G] sofreu ferimentos.
+1264|[0:CHARA_G] já se recuperou dos ferimentos.
+1265|Soldados em combate localizados.
+1266|[0:CHARA_G] apareceu.
+1267|Você vai avançar para o ponto estratégico especificado. Continuar? Turnos necessários: %d
+1268|Um novo episódio foi adicionado!
+1269|Agora você pode usar [0:CHARA_G] em episódios de batalha além das Muralhas.
+1270|Agora você pode usar [0:CHARA_G] em Outro Modo! [0:CHARA_G] agora pode aparecer no Modo Recuperação de Território!
+1271|A habilidade de apoio de [0:CHARA_G] no Modo Recuperação de Território mudou para "[0:SUPPORT_SKILL]"!
+1272|A aptidão [0:GROUP] de [0:CHARA_G] no Modo Recuperação de Território subiu para %s!
+1273|Seu medidor de Asas da Liberdade subiu para %d! Use-o no Modo História, em Outro Modo ou no Modo Recuperação de Território.
+1274|A Estação de Equipamento agora oferece mais equipamentos! Você pode desenvolver o novo equipamento no Modo História, em Outro Modo ou no Modo Recuperação de Território.
+1275|Você vai ampliar %s. Continuar?
+1276|Você vai pedir o fornecimento de materiais de base. Continuar?
+1277|Você vai pedir o fornecimento de artigos de luxo. Continuar?
+1278|Você vai recrutar voluntários. Continuar?
+1279|Recomeçar do início, apagando a recuperação de território além das Muralhas. Fora isso, os demais elementos serão mantidos sem alterações. São preservados:\n-Ampliação da base\n-Pessoal convidado\n-Camaradagem\n-Materiais de base que você possui
+1280|Na dificuldade Inferno, também se aplica o seguinte:
+1281|Na dificuldade Éden, também se aplica o seguinte:
+1282|-As habilidades dos Titãs são aprimoradas.
+1283|-São precisos mais turnos para se recuperar de ferimentos.
+1284|-Se os turnos restantes chegarem a zero, é fim de jogo.
+1285|-Bônus melhores por vencer batalhas.
+1286|-Mais experiência, dinheiro e popularidade.
+1287|Você pode obter materiais de base. Gaste mais do medidor de Asas da Liberdade para aumentar a chance de conseguir mais materiais.
+1288|Peça artigos de luxo para recuperar a tropa da fadiga. Gaste mais do medidor de Asas da Liberdade para aumentar a chance de uma recuperação maior.
+1289|Recrute voluntários. Alguns soldados só podem entrar na tropa assim.
+1290|Você vai usar %d Asas da Liberdade para redistribuir os pontos de atributo. Continuar?
+1291|Não foi possível obter o estado da batalha em que você vai entrar. Aguarde um momento.
+1292|A batalha terminou. Você voltará à sala.
+1293|-Não será possível enviar pedidos de socorro.
+1294|%s entrou na sala.
+1295|%s saiu da sala.
+1296|Aguardando %s entrar...
+1297|O limite de nível agora é 120.\nO limite de rank agora é 15.
+1298|Você obteve a habilidade grátis "[0:SKILL]".
+1299|Você vai usar %d Asas da Liberdade para obter pontos de despertar para [0:CHARA_G]. Continuar?
+1300|Você vai usar %d Asas da Liberdade para redistribuir os pontos de despertar de [0:CHARA_G]. Continuar?
+1301|Nenhum ponto de despertar foi distribuído.
+1302|Cada atributo tem valor máximo de %d. O que passar disso não fará diferença em combate. Continuar com o fortalecimento?
+1303|A habilidade latente de [0:CHARA_G] não pode mais ser desenvolvida.
+1304|Você cumpriu certos objetivos de batalha nos episódios da História da Tropa de Exploração e liberou missões especiais com alvos de abate crítico.\nObtenha o rank geral "S" e elimine todos os alvos de abate crítico para alcançar o rank geral máximo "SS" e ganhar recompensas especiais.
+1305|Você cumpriu certos objetivos de batalha nos episódios da História do 104º Corpo de Cadetes e liberou missões especiais com alvos de abate crítico.\nObtenha o rank geral "S" e elimine todos os alvos de abate crítico para alcançar o rank geral máximo "SS" e ganhar recompensas especiais.
+1306|Conclua todos os episódios da "História da Tropa de Exploração" e da "História do 104º Corpo de Cadetes" para liberar ainda mais episódios.
+1307|Você cumpriu certos objetivos de batalha nos episódios da História dos Guerreiros e liberou missões especiais com alvos de abate crítico.\nObtenha o rank geral "S" e elimine todos os alvos de abate crítico para alcançar o rank geral máximo "SS" e ganhar recompensas especiais.
+1308|Agora você pode usar o mesmo equipamento do Modo História, de Outro Modo e do Modo Recuperação de Território em todos os episódios do Modo Episódios de Personagem.
+1309|Não há personagens que você possa remover.
+1310|[0:CHARA_G] assumirá o comando. Continuar?
+1311|Você vai remover [0:CHARA_G] da tropa. Continuar?
+1312|Você vai substituir uma predefinição pelo equipamento atual. Continuar?
+1313|Você vai substituir uma predefinição pela habilidade atual. Continuar?
+1314|Esta predefinição contém equipamento que você não tem. Não foi possível carregá-la.
+1315|Esta predefinição contém uma habilidade que você não tem. Não foi possível carregá-la.
+1316|Você vai voltar ao menu principal. Todo progresso não salvo será perdido. Continuar?
+1317|A batalha será interrompida e você voltará à expedição além das Muralhas. Isso contará como derrota. Continuar?
+1318|Você vai usar %d pontos de despertar para aumentar os atributos de [0:CHARA_G]. Continuar?
+1319|Restam poucos suprimentos de expedição. Voltando à base.
+1320|O distrito residencial foi ampliado. Máx. de Pessoal: %d -> %d
+1321|O campo de treino foi ampliado. O poder de ataque de todos os soldados aumentou.
+1322|A sala de guerra foi ampliada. Limite de Posicionamento de Pessoal %d -> %d
+1323|A praça foi ampliada. Turnos de expedição %d -> %d
+1324|Você liberou os episódios da "História do 104º Corpo de Cadetes"! Neles, você acompanha a história do ponto de vista de personagens diferentes dos da "História da Tropa de Exploração".
+1325|Você liberou os episódios da "História dos Guerreiros"! Neles, você acompanha a história do ponto de vista de personagens diferentes dos da "História da Tropa de Exploração" e da "História do 104º Corpo de Cadetes".
+1326|A habilidade de transformação em Titã de Armin foi liberada!
+1327|Você tem um Bônus de Login para receber.
+1328|Você tem poucos companheiros. Convide alguns.
+1329|A batalha será encerrada e você voltará à tela de Seleção de Episódio. Continuar?
+1330|Tropa: %s\nComando: [0:CHARA_G]\nVocê vai iniciar a administração da tropa com estas configurações.\nContinuar?

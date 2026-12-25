@@ -1,0 +1,324 @@
+1681|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Trocar Detalhes [$PAD_RL]Renomear Predefinição [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1682|Muda as configurações de dificuldade e exibição.
+1683|Muda as configurações dos botões.
+1684|Muda as configurações de controle da câmera.
+1685|Muda o volume da música e dos efeitos sonoros.
+1686|Muda o nível de violência e a qualidade visual.
+1687|Outro Modo (Jogo Online)
+1688|Galeria/Opções
+1689|Controles
+1690|Controles (Teclado)
+1691|A Tela de Batalha
+1692|Informações do jogador/membros da equipe
+1693|Ícones de alvo
+1694|A Tela de Informações
+1695|Modo Recuperação de Território 1
+1696|Modo Recuperação de Território 2
+1697|Galeria / Opções
+1698|Controles (Usando Lâminas)
+1699|Controles (Usando Armas de Fogo)
+1700|Operação com Teclado e Mouse (Dia a Dia)
+1701|Operação com Teclado e Mouse (Em Batalha)
+1702|Informações do jogador
+1703|Informações dos membros da equipe
+1704|Quando há aliados por perto, efeitos surgem entre você e eles. Nesses momentos, você recebe certos benefícios, como reposição gradual de gás e lâminas e bônus de sequência ao acertar partes do corpo dos Titãs.
+1705|Pontos por abate são recebidos ao eliminar Titãs em batalha. Destruir partes do corpo antes do abate rende ainda mais pontos, então mire em outras partes antes de atacar a nuca para somar o máximo possível.
+1706|Pontos por defesa de base são recebidos ao construir novas bases durante a batalha. Você também ganha pontos extras enquanto elas existirem no campo, então construa e mantenha o máximo de bases que puder.
+1707|Quanto menos tempo restar no relógio, mais pontos você pode receber. O aumento aparece na tela pós-batalha como bônus de tempo. Aproveite bem esse bônus para acumular muitos pontos.
+1708|Você será avisado quando a equipe inimiga usar balas de tinta ou balas paralisantes. Nessas horas, use balas de escudo para proteger você e os aliados na área.
+1709|Se usar balas destruidoras de base perto da base da equipe inimiga, talvez consiga destruí-la. Dê tudo de si sempre que encontrar uma instalação dessas.
+1710|Balas paralisantes são itens de interferência que impedem membros da equipe inimiga de se mover por algum tempo. Escolha bem o momento para atrapalhar o inimigo com eficácia.
+1711|Balas de tinta são itens de interferência que mancham a tela da equipe inimiga. Use-as para atrapalhar as ações do inimigo e ganhar vantagem.
+1712|Em raras ocasiões, um Titã mais poderoso que o normal aparece no campo de batalha. Coopere com seus aliados para eliminá-lo e ganhar uma enorme quantidade de pontos.
+1713|Construir e manter bases no campo de batalha rende pontos. Cada ganho é pequeno, mas a soma faz uma diferença considerável. Por outro lado, sempre que encontrar bases inimigas, destrua-as com balas destruidoras de base.
+1714|Quem somar mais pontos na batalha ganha o prêmio de MVP, que dá EXP de batalha extra. Mire no MVP para subir na classificação.
+1715|O objetivo não é apenas eliminar os Titãs atacando a nuca, mas também somar pontos destruindo seus membros. Para obter a maior pontuação, destrua braços e pernas antes do golpe final.
+1716|Bônus de sequência rendem muitos pontos. É bem mais eficaz eliminar um Titã com bônus de sequência do que tentar derrubá-lo sozinho.
+1717|Quanto mais aliados por perto, mais gás e lâminas são repostos. Coopere com seus amigos ao enfrentar Titãs.
+1718|No Jogo Versus Online, você recebe EXP de batalha de acordo com os pontos obtidos. A EXP de batalha afeta a classificação: quanto mais você tiver, mais alto será seu rank.
+1719|Aproxime-se da área do sinal de fumaça verde para iniciar a missão. Muitos aristocratas aparecerão na área. Devore-os e some o máximo de pontos possível.
+1720|Destrua construções para ganhar alguns pontos. Isso também enche o medidor de fúria.
+1721|Você ganha pontos pisando em humanos ou devorando-os. Devore-os com [$PAD_RL] para ganhar ainda mais pontos.
+1722|Segurar [$PAD_R1] ao se mover consome vigor, mas permite correr e atacar os inimigos à sua frente.
+1723|Quando Levi estiver mirando em você, ataque outro jogador para desviar o foco dele para esse jogador.
+1724|Com o medidor de fúria cheio, use [$PAD_RR] para ativar uma habilidade e ganhar vantagem na batalha.
+1725|Cada Titã tem habilidades diferentes. Escolha um que combine com seu estilo de jogo.
+1726|Titãs poderosos, como Eren ou a Titã Fêmea, aparecerão no campo de batalha. Eles podem derrubar você com um só golpe, então evite enfrentá-los.
+1727|Ao derrotar um Titã, você pode fazer Titãs poderosos, como Eren ou a Titã Fêmea, sumirem do campo por algum tempo. Conhecer dicas de sobrevivência assim é a chave da vitória em um campo de batalha cruel.
+1728|Se você derrotar Levi ou Eren, seus pontos obtidos serão reduzidos.
+1729|Use [$PAD_RU] para atacar à frente. Atacar outros jogadores atrapalha a caçada deles.
+1730|Quanto menos tempo restar no relógio, mais pontos você pode receber. Aproveite bem esse bônus de tempo para acumular muitos pontos.
+1731|Você será avisado quando o inimigo estiver prestes a usar balas de tinta ou balas paralisantes. Use balas de escudo antes disso.
+1732|Balas paralisantes são itens de interferência que impedem o inimigo de se mover por algum tempo. Escolha bem o momento para atrapalhá-lo com eficácia.
+1733|Balas de tinta são itens de interferência que mancham a tela do inimigo. Use-as para atrapalhar as ações dele e ganhar vantagem.
+1734|Em raras ocasiões, um Titã mais poderoso que o normal aparece no campo de batalha. Elimine-o sempre que o encontrar para ganhar uma enorme quantidade de pontos.
+1735|Melhore sua capacidade de combate ao se unir a um soldado aliado.
+1736|Você ganha ainda mais pontos eliminando Titãs que aparecem em missões secundárias.
+1737|Se um Titã derrotar você, seus Pontos por Abate de Titãs diminuem. Por isso, talvez seja melhor fugir quando estiver em apuros.
+1738|Você decide: escolher o tipo de conjunto de habilidades que combina com seu estilo de jogo ou adaptar seu estilo ao conjunto escolhido.
+1739|As combinações de armas e itens variam conforme o tipo de conjunto de habilidades. Escolha o tipo que tem as armas e os itens que você quer.
+1740|Eliminar Titãs pequenos rende muitos pontos, então dê prioridade a eles sempre que os encontrar.
+1741|Em raras ocasiões, um Titã mais poderoso que o normal aparece no campo de batalha. Eliminá-lo reduz bastante o medidor do oponente.
+1742|O objetivo não é apenas eliminar os Titãs atacando a nuca, mas também reduzir o medidor do oponente destruindo os membros deles. Para causar o maior dano possível, destrua braços e pernas antes do golpe final.
+1743|Cumpra missões secundárias com sinal de fumaça verde para ter soldados aliados poderosos ao seu lado. Use ações em dupla com eles para melhorar sua capacidade de combate.
+1744|Construir bases repõe suas armas de contenção em intervalos fixos. Quanto mais bases, menores os intervalos. Você também pode destruir as bases do oponente com balas destruidoras de base.
+1745|Melhorar sua avaliação de abates enche o medidor de explosão. Encha-o por completo para entrar no modo explosão, em que seu poder de ataque aumenta muito por algum tempo.
+1746|Titãs poderosos aparecem em missões secundárias com sinal de fumaça amarelo. Elimine-os para causar muito dano ao oponente.
+1747|Tipo Geral
+1748|Tipo Expulsão
+1749|Tipo Mobilidade
+1750|Tipo Conjunto
+1751|Tipo Surpresa
+1752|Tipo Sobrevivência
+1753|Tipo Arremesso
+1754|Tipo Sobre-humano
+1755|Tipo Líder
+1756|Tipo Golpe Mortal
+1757|Soldado Comum
+1758|Soldado da Linha de Frente
+1759|Logístico
+1760|Captor
+1761|Médico
+1762|Tenente
+1763|Soldado Furtivo
+1764|Soldado Atirador
+1765|Soldado Móvel
+1766|Comandante
+1767|Estratégia de Missão
+1768|Estratégia de Missão de DLC
+1769|Juntar Materiais
+1770|Juntar Fundos
+1771|Subir na Classificação
+1772|Obter Avaliação Positiva
+1773|Buscar Alvos de Abate Crítico
+1774|Obter Avaliação SS
+1775|Imersão Total
+1776|Concluir Rápido
+1777|Proibido Destruir Partes do Corpo
+1778|Foco em Destruir Partes do Corpo
+1779|Foco em Abates
+1780|Proibido Abater
+1781|Foco em Capturas
+1782|Proibido Capturar
+1783|Iniciantes Bem-vindos
+1784|Procurando Experientes
+1785|Só para Amigos
+1786|Aberto a Todos
+1807|Priorizar Lâminas
+1808|Priorizar Armas de Fogo
+1809|Proibido Usar Lâminas
+1810|Proibido Usar Armas de Fogo
+1811|Priorizar Construção de Bases
+1812|Proibido Construir Bases
+1813|Priorizar Construção de Artilharia Automática
+1814|Priorizar Construção de Bases de Bombas
+1815|Priorizar Construção de Artilharia Manual
+1816|Priorizar Construção de Bases de Suprimentos
+1817|Priorizar Construção de Bases Avançadas
+1818|Priorizar Construção de Bases de Mineração
+1819|Priorizar Construção de Bases de Guarnição
+1820|Priorizar Construção de Bases de Fabricação
+1821|Priorizar Construção de Bases de Ataque
+1822|Andar em Grupo
+1823|Agir Separadamente
+1824|Agir Livremente
+1825|Priorizar Missões Principais
+1826|Priorizar Missões Secundárias
+1827|Priorizar Chat de Voz
+1828|Proibido Chat de Voz
+1829|Transmissão ao vivo em andamento...
+1839|Estratégia de Missão Complementar
+1840|Comum
+1841|Estilo de Jogo
+1842|Limites de Equipamento
+1843|Missão Diária
+1844|Diversos
+1845|Valor Inválido
+1846|Primeira Vez Online
+1847|Soldado Mais Hediondo da Humanidade
+1848|Soldado Mais Forte da Humanidade
+1849|Franco-atirador
+1850|Pistoleiro
+1851|Fã de Tiro Disperso
+1852|Fã de Tiro Incendiário
+1853|Fã de Tiro Paralisante
+1854|Fã de Tiro Explosivo
+1855|Fã de Tiro de Desgaste
+1856|Entusiasta da Munição Comum
+1857|Esperança da Humanidade
+1858|Encarnação da Fúria
+1859|Reflexos de Relâmpago
+1860|Construtor em Série
+1861|Assassino
+1862|Cientista Maluco
+1863|Arma Humana de Duelo
+1864|Uma Mão Lava a Outra
+1865|Veterano de Resgates
+1866|Maníaco do Modo História
+1867|Maníaco das Missões de Exploração
+1868|Maníaco dos Episódios de Personagem
+1869|Maníaco da Recuperação de Território
+1870|Maníaco do Modo Aniquilação
+1871|Maníaco do Modo Predador
+1872|Maníaco do Modo Expulsão
+1873|Maníaco do Modo Duelo
+1874|Viciado em Trabalho
+1875|Pensador de Carreira
+1876|Carrasco
+1877|Artista da Captura
+1878|Maior Pontuador
+1879|Coroa Dupla
+1880|Coroa Tripla
+1881|Coroa Quádrupla
+1882|Soldado de Elite
+1925|Mestre de "Keith (Jovem)"
+1926|Mestre de "Eren (Cabelo Comprido)"
+1927|Soldado Sem Nome
+1928|Caminho
+1929|Detentor de Títulos Novato
+1930|Detentor de Títulos Iniciante
+1931|Detentor de Títulos Intermediário
+1932|Detentor de Títulos Especialista
+1933|Detentor de Títulos Profissional
+1934|Detentor de Títulos de Bronze
+1935|Detentor de Títulos de Prata
+1936|Detentor de Títulos de Ouro
+1937|Detentor de Títulos de Platina
+1938|Titã de Ataque
+1939|Cadete
+1940|Líder de Esquadrão
+1941|Comandante de Divisão
+1942|Capitão
+1943|Subcomandante
+1944|Generalíssimo
+1945|Por ficar online pela primeira vez.
+1946|Por derrotar pelo menos %d humanos com lâminas.
+1947|Por derrotar pelo menos %d Titãs com lâminas.
+1948|Por derrotar pelo menos %d humanos com armas de fogo.
+1949|Por derrotar pelo menos %d Titãs com armas de fogo.
+1950|Por acertar pelo menos %d tiros dispersos.
+1951|Por acertar pelo menos %d tiros incendiários.
+1952|Por acertar pelo menos %d tiros paralisantes.
+1953|Por acertar pelo menos %d tiros explosivos.
+1954|Por acertar pelo menos %d tiros de desgaste.
+1955|Por acertar pelo menos %d tiros com munição comum.
+1956|Por se transformar em Titã pelo menos %d vezes.
+1957|Por derrubar pelo menos %d inimigos durante a transformação.
+1958|Por acertar pelo menos %d investidas com gancho.
+1959|Por construir pelo menos %d bases.
+1960|Por acertar pelo menos %d ataques furtivos.
+1961|Por capturar pelo menos %d Titãs.
+1962|Por eliminar pelo menos %d Titãs com equipamento de duelo.
+1963|Por usar uma ação em dupla pelo menos %d vezes.
+1964|Resgate um jogador caído pelo menos %d vezes!
+1965|Jogue o Modo História com outro jogador pelo menos %d vezes!
+1966|Jogue missões de exploração em Outro Modo com outro jogador pelo menos %d vezes!
+1967|Jogue o Modo Episódios de Personagem com outro jogador pelo menos %d vezes!
+1968|Jogue o Modo Recuperação de Território com outro jogador pelo menos %d vezes!
+1969|Jogue o Modo Aniquilação pelo menos %d vezes!
+1970|Jogue o Modo Predador pelo menos %d vezes!
+1971|Jogue o Modo Expulsão pelo menos %d vezes!
+1972|Jogue o Modo Duelo pelo menos %d vezes!
+1973|Alcance pelo menos a posição %d na Classificação de Conclusões!
+1974|Alcance pelo menos a posição %d na Classificação de Conclusões com Rank S.
+1975|Alcance pelo menos a posição %d na Classificação de Abates!
+1976|Alcance pelo menos a posição %d na Classificação de Capturas!
+1977|Alcance pelo menos a posição %d na Classificação de Primeiros Lugares Online!
+1978|Alcance pelo menos a posição %d em duas Classificações Semanais ao mesmo tempo!
+1979|Alcance pelo menos a posição %d em três Classificações Semanais ao mesmo tempo!
+1980|Alcance pelo menos a posição %d em quatro Classificações Semanais ao mesmo tempo!
+1981|Alcance pelo menos a posição %d em todas as Classificações Semanais ao mesmo tempo!
+2024|Por vencer pelo menos %d batalhas usando Sadies (Jovem).
+2025|Por vencer pelo menos %d batalhas usando Eren (Cabelo Comprido).
+2026|Por vencer pelo menos %d batalhas usando seu próprio personagem.
+2027|Por vencer pelo menos %d batalhas com cada personagem jogável.
+2028|Obtenha pelo menos %d títulos!
+2029|Obtenha todos os títulos possíveis!
+2030|Conclua todas as missões diárias!
+2031|Conclua pelo menos %d missões diárias!
+2032|Jogue pelo menos %d cenários no Modo Aniquilação!
+2033|Jogue pelo menos %d cenários no Modo Duelo!
+2034|Jogue pelo menos %d cenários no Modo Predador!
+2035|Jogue pelo menos %d cenários no Modo Expulsão!
+2036|Conclua [1:NUMBER] missões de dificuldade [0:NUMBER][$FONT_EX_STAR] ou maior!
+2037|Este jogo salva os dados automaticamente. Não feche o jogo nem desligue o sistema durante o salvamento.
+2042|Ctrl Esquerdo
+2043|Shift Esquerdo
+2044|Shift Direito
+2046|Alt Direito
+2047|Espaço
+2067|Conversão
+2068|Sem conversão
+2070|Ctrl Direito
+2080|Win Esquerdo
+2081|Win Direito
+2082|Tecla Menu
+2083|Ação
+2084|Ação (Titã)
+2085|Teclado
+2086|Controle
+2087|Selecione a ação cujas configurações você quer mudar.
+2088|Pressione a tecla ou o botão que quer atribuir.
+2089|Essa tecla ou botão não pode ser usado.
+2090|Essa ação não pode ser alterada no controle.
+2091|Exibir a Tela de Informações
+2092|Usar Selo/Gesto
+2093|Mover para a Frente
+2094|Mover para Trás
+2095|Mover para a Esquerda
+2096|Mover para a Direita
+2097|Câmera para Cima
+2098|Câmera para Baixo
+2099|Câmera para a Esquerda
+2100|Câmera para a Direita
+2101|Usar Item 1
+2102|Usar Item 2
+2103|Usar Item 3
+2104|Usar Item 4
+2105|Ataque Normal
+2106|Ataque Forte
+2107|Fúria
+2108|Esquivar e Pular
+2109|Travar e Soltar Mira
+2110|Salvar o jogo?
+2111|Carregar o jogo?
+2112|Dados salvos não encontrados.
+2113|Não foi possível salvar o jogo. Não há espaço suficiente no disco. São necessários pelo menos mais %d KB para salvar seu progresso.
+2114|Conectar à loja?
+2115|Não foi possível abrir a janela de convite. Verifique se o Painel Steam está ativo.
+2116|O chat não pode ser usado por causa das restrições de chat da sua conta.
+2117|A conexão com o jogador foi perdida.
+2118|Conecte-se à rede.
+2119|Você está offline.\n\nÉ preciso estar conectado à internet para usar os recursos online.
+2120|Os serviços online não podem ser usados por causa do Modo Família da sua conta.
+2121|Não é possível conectar porque o Steam está no Modo Offline.
+2122|Conta de Usuário
+2123|Clique Esquerdo
+2124|Clique Direito
+2125|Clique da Roda do Mouse
+2126|Trocar Parte do Corpo
+2127|Rolar para Cima
+2128|Rolar para Baixo
+2129|Trocar Mapa
+2130|Método de Entrada Preferido
+2131|Teclado e Mouse
+2132|Equipamento de Duelo
+2133|Arredores da Muralha Rose
+2134|Planícies da Muralha Maria
+2135|Bosques da Muralha Maria
+2136|Montanhas da Muralha Maria
+2137|Área Sul da Muralha Maria
+2138|Terra Devastada
+2139|Campos Verdejantes
+2140|Ruínas
+2141|Pântano Estagnado
+2142|Floresta Infestada de Titãs
+2143|Território Inexplorado
+2144|Distrito Residencial Nv. %d
+2145|Campo de Treino Nv. %d
+2146|Sala de Guerra Nv. %d
+2147|Praça Nv. %d
+2148|Aumenta o número de soldados que a tropa pode admitir.
+2149|Aumenta o dano que os soldados do seu grupo causam.
+2150|Aumenta o número de soldados que cada esquadrão da tropa pode mobilizar.
+2151|Aumenta os turnos disponíveis no início de uma missão de exploração externa.

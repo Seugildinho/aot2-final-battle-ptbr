@@ -1,0 +1,326 @@
+15201|Só para quem precisa saber, é? Hmph... Já fizeram de você um deles, pelo visto.
+15202|Está mentindo para mim! Está escrito na sua cara!
+15203|Trazer aquelas coisas para dentro das sagradas Muralhas é uma loucura extrema! É só questão de tempo até acontecer um desastre.
+15204|Parece que não te dão sossego ultimamente, [0:HERO_FRND]. Trate de não desmaiar de exaustão, tá?
+15205|A Exploração anda pegando Titãs agora? Uau, que coragem, hein? O salário compensa esse tipo de coisa?
+15206|Então conseguiram capturar uns Titãs. Espero que isso acabe dando vantagem à humanidade. De algum jeito...
+15207|(Os dois Titãs capturados foram mortos... Mas quem poderia ter...?)
+15208|Falta pouco para começar meu experimento de transformação em Titã. Seria bom se alguém me dissesse o que exatamente pretendem fazer...
+15209|Dê tudo de si!
+15210|Você não acha que vão te cortar em pedacinhos, acha...?
+15211|Estou torcendo por você!
+15212|Essa é a ideia. Preciso achar um jeito de controlar pelo menos quando me transformo...
+15213|Espera, o quê? Não vão chegar a esse ponto, vão? Ah, deixa. Não adianta ficar me assustando agora.
+15214|Valeu. Se eu não achar um jeito de controlar essa habilidade, temos um longo caminho pela frente...
+15215|Vou fazer esse experimento dar certo, droga. Espera só para ver.
+15216|Mataram os Titãs de teste? Ah, não...
+15217|Soube o que aconteceu com os Titãs de teste... Quem faria uma coisa dessas?
+15218|A Annie me disse que queria entrar para a Polícia Militar para não ser devorada por aquelas coisas... Mas acho que há outro motivo também.
+15219|Tanto trabalho para trazê-los vivos, e alguém vai lá e mata?
+15220|Aqueles Titãs eram para a nossa pesquisa... Quem diabos acabaria com eles assim?
+15221|Pegar o culpado é trabalho da Polícia Militar... Não temos nada a ver com isso.
+15222|Você vai para a Exploração, né, [0:HERO_FRND]? Igual ao Armin... Em que tropa será que o Conny está de olho?
+15223|Provavelmente a Exploração.
+15224|A Polícia Militar, eu diria.
+15225|Ele me parece do tipo Estacionária.
+15226|Algo me diz que ele não sabe no que está se metendo. Acho que seria melhor ele repensar...
+15227|Tomara. Acho que combinaria com ele. Não que eu vá dizer isso na cara dele, claro.
+15228|Estacionária, hein... É, dá para imaginar.
+15229|Mesmo assim, a decisão é dele, né? É melhor não tentar influenciar para lado nenhum.
+15230|Por que diabos alguém mataria uma cobaia, pelo amor de Deus... Por vingança? Se for, é a coisa mais idiota que já ouvi.
+15231|Quem matou aqueles Titãs devia odiá-los muito... Deve ter sido raiva cega, na minha opinião. Odeio dizer isto, mas até entendo.
+15232|O que você acha, [0:HERO_FRND]? Seria melhor eu ir para a Polícia Militar?
+15233|Acho que sim.
+15234|Não necessariamente.
+15235|Só você pode decidir isso.
+15236|Acha, é... Mas isso não é meio que escolher o caminho fácil? Sabe, pôr minha segurança acima da dos outros?
+15237|Sei lá... O que diabos eu poderia oferecer à Exploração? Eu seria inútil contra aquelas coisas.
+15238|Ah, nossa, você também vai vir com essa? Quer dizer, óbvio que eu sei disso...
+15239|Argh! Não consigo decidir o que fazer!
+15240|Como se escolher uma tropa já não bastasse... Agora tem um idiota por aí matando nossas cobaias também?
+15241|Dizem que quem matou aqueles Titãs fugiu usando um DMT... Se for verdade, o culpado seria um soldado...
+15242|Ai, que dó, mais uns Titãs mortos. Não vale a pena fazer tanto alarde, né?
+15243|Desde que mataram as preciosas cobaias dela, a Hange está surtando. Se não sossegar logo, quem vai enlouquecer sou eu...
+15244|Parece que o Erwin finalmente liberou a Hange para fazer o experimento de transformação do Eren.
+15245|Se o Erwin já decidiu, não há o que fazer. Está pronto? Se sim, vamos para lá agora.
+15246|Vá na frente.
+15247|Preciso de mais um tempinho.
+15248|Hange deve estar esperando. Vamos andando.
+15249|Tem coisa melhor para fazer? Hmph... Então ande logo com isso. Vou esperar.
+15250|Sawney... Beane! Por quê...?
+15251|Depois de todo o trabalho para trazê-los aqui... Eu mal tinha começado meus experimentos...
+15252|Sinto muito pela sua perda.
+15253|Vamos capturar outros e fazer os experimentos com eles.
+15254|Droga, DROGA! ... Todos os preparativos do experimento, arruinados...
+15255|Espera... Experimento? Isso me lembra! Tenho que cuidar do experimento de transformação do Eren!
+15256|Não adianta ficar emburrada, tenho modelos científicos para preparar! Você também quer me ajudar, né, [0:HERO_FRND]? Vamos, sem vergonha.
+15257|Está decidido, você vem comigo! Rápido! Há muita coisa a arranjar!
+15258|Falando nisso... Você vai nos dar permissão para fazer um experimento além da Muralha, não vai, Erwin? Por favorzinho?
+15259|...Faça como quiser. Não me agrada pôr o Eren em perigo, mas não temos muita escolha.
+15260|Muito bem! Temos o OK oficial, então é hora de começar o espetáculo! Quando estiver pronto, apareça você-sabe-onde com o Levi.
+15261|Se ao menos soubéssemos o motivo do culpado... Ah, mas de que adianta especular?
+15262|Por que alguém faria uma coisa dessas?
+15263|Depois de todo o esforço para pegar aquelas coisas... Grr, meu sangue ferve!
+15264|Devíamos deixar a Polícia Militar assumir o caso daqui.
+15265|Dói dizer isto, mas caçar criminosos não é nossa função.
+15266|Como está a Hange?
+15267|Ainda nenhuma pista de quem está por trás das mortes dos Titãs, hein? O que você acha disso tudo, [0:HERO_FRND]?
+15268|Estou com muita raiva.
+15269|Tenho pena da Hange.
+15270|Não entendo por que alguém faria uma coisa dessas.
+15271|Sei como é... Não quero parecer a Hange, mas perder aquelas cobaias é um golpe para toda a humanidade.
+15272|Ela parecia bem abalada mesmo... Mas chorar não vai resolver nada.
+15273|Somos dois... O que será que o Erwin acha disso tudo?
+15274|Mesmo assim, agora está nas mãos da Polícia Militar. Não cabe a nós meter o bedelho.
+15275|A comandante gostava muito daqueles dois Titãs. Tenho medo de que ela não se recupere...
+15276|Parece que a comandante voltou ao normal. Pelo menos é uma preocupação a menos.
+15277|Ainda não acredito que algo assim pudesse acontecer... Talvez devêssemos dar uma olhada rápida na cena do crime, por via das dúvidas?
+15278|Pelo que ouvi, a Hange está inconsolável. Pode dar uma olhada nela mais tarde?
+15279|Por mais que eu tente, não consigo entender o que se passa na cabeça do culpado. Mas ouvi dizer que o comandante talvez tenha uma ideia...
+15280|Acha que ele tem algum suspeito em mente?
+15281|Acha que ele já traçou um perfil do criminoso?
+15282|Acha que a Exploração pode ter alguma ligação?
+15283|Duvido que até o comandante já tenha reduzido a uma pessoa. Mas talvez ele tenha uma ideia do tipo de pessoa que devemos procurar.
+15284|Eu não duvidaria... Nada é estranho demais para o comandante, nem um quebra-cabeça desses.
+15285|Foi a Exploração que pegou os Titãs, né? Então como NÃO teria ligação?
+15286|Mesmo assim, não cabe a gente comum como nós tentar adivinhar o que o comandante Erwin pensa... Devíamos só seguir ordens.
+15287|É estranho chamar de criminoso alguém que matou Titãs. Mas esses Titãs eram cobaias de importância vital.
+15288|Matar dois Titãs e fugir com um DMT... É impressão minha ou parece demais para um soldado sozinho?
+15289|Essas mortes foram obra de um soldado, isso é certo. A única questão agora é o quanto o culpado foi esperto...
+15290|Todo mundo está falando dos Titãs de teste assassinados. O nível de estupidez a que as pessoas chegam nunca deixa de me espantar...
+15291|Não se engane, o culpado merece punição... Mas isso não muda o fato de que trazer Titãs vivos para dentro das Muralhas já foi uma ideia de jerico.
+15292|Toda essa especulação e alvoroço só deixa as pessoas em pânico. Devíamos deixar a Polícia Militar trabalhar.
+15293|Pelo visto, ninguém me informou de nada... Que tipo de experimento a Exploração estava fazendo com esses Titãs, afinal?
+15294|Experimentos de comunicação.
+15295|Procurando outros pontos fracos.
+15296|Uma ideia interessante, embora sem dúvida inútil. Titãs não têm inteligência, então não vai dar em nada.
+15297|Ah... Testando a hipótese de que são "mais fracos à noite", hein? Parece um experimento que vale a pena.
+15298|Além da nuca, você diz? Hum... Em todos os relatórios de batalha que recebi, nunca ouvi falar de nenhum outro.
+15299|A pesquisa de Titãs é uma das principais razões de existir da Tropa de Exploração. Se isso foi por água abaixo, vocês terão que buscar outro objetivo.
+15300|Trazer Titãs para dentro das sagradas Muralhas já foi um grave erro desde o início!
+15301|Então apagaram aqueles Titãs de teste, hein? ... Para ser sincero, estou até um pouco aliviado.
+15302|É um golpe enorme na nossa pesquisa.
+15303|Acho que entendo o seu lado.
+15304|Espera... Foi você que os matou?
+15305|Bom, claro. Mas vocês não deviam fazer isso FORA das muralhas? O que diabos a gente faria se uma daquelas coisas escapasse?
+15306|Só de imaginar quanto tempo levaria para uma daquelas coisas fugir, eu já estava enlouquecendo...
+15307|O-O quê, está maluco?! Tenho medo demais daquelas coisas até para chegar perto!
+15308|Enfim, o que quero dizer é que não preciso mais viver assustado. Seja quem for o culpado, eu queria agradecer.
+15309|Por que essas caras aflitas entre os soldados ultimamente? Aconteceu alguma coisa que eu deva saber?
+15310|Seja o que for, é bom que não atrapalhe meus negócios. A gente precisa comer, sabia?
+15311|A morte dos Titãs? Ouvi falar, mas não é assunto da Estacionária. Claro que também estou curioso para saber quem foi o culpado...
+15312|(O experimento não foi exatamente um sucesso, mas pelo menos Eren e o Esquadrão Levi parecem ter criado um laço de confiança...)
+15313|Não vou desistir, demore o que demorar... Vou aprender a controlar minha transformação em Titã nem que seja a última coisa que eu faça.
+15314|As designações para as tropas já devem estar decididas, né? Quantas pessoas será que vão para a Exploração?
+15315|Não tenho me esforçado o bastante... Preciso me esforçar ainda mais do que até agora!
+15316|Espero ser designada logo para a Exploração. Fico doente de preocupação longe do Eren assim...
+15317|Agora finalmente vou poder ficar perto do Eren de novo... Só eu posso mantê-lo seguro de verdade.
+15318|Já decidi para que tropa vou. Não tem como voltar atrás agora.
+15319|Achei que já tivesse decidido de vez, mas, depois de falar com o comandante Erwin, fiquei em dúvida de novo...
+15320|A escolha da tropa muda sua vida inteira. Vamos escolher com sabedoria. Sem arrependimentos!
+15321|Soube que você também vai para a Exploração, [0:HERO_FRND]. Vai ser bom trabalhar com você.
+15322|Conto com você lá fora.
+15323|Aconteça o que acontecer, eu te cubro.
+15324|Sem ressentimentos se me promoverem antes de você, tá?
+15325|Não se preocupe. Qualquer problema, qualquer coisa mesmo, conte comigo.
+15326|Heh, isso é bom de saber. O Bertholdt podia aprender uma coisa ou outra com você.
+15327|Ora, de onde veio essa confiança toda? Tem certeza de que não quis dizer "rebaixarem"?
+15328|Vamos só garantir que a gente não morra lá fora, que tal?
+15329|Você já sabe para que tropa vai, né, [0:HERO_FRND]? Hum? É, eu também já decidi...
+15330|Mas não sei... Você consegue mesmo imaginar alguém como eu na Exploração?
+15331|Sempre quis ir para a Polícia Militar. Acho que isso quer dizer que não vamos nos ver muito, né.
+15332|Já decidiu para que tropa vai?
+15333|Pode apostar.
+15334|Ainda estou em dúvida.
+15335|Escolher é um luxo que não tenho.
+15336|Ah, é? Eu também.
+15337|Sério? Eu já estou decidido.
+15338|Você pensa igual ao Eren, hein?
+15339|Talvez eu já tenha te dito, mas vou para a Exploração. Olhei bem fundo dentro de mim, pensei muito... Aí eu simplesmente soube.
+15340|Arrgh... Que ideia idiota... Eu, na Exploração? O que eu tinha na cabeça?
+15341|Saí da minha vila justamente para entrar para a Polícia Militar. Cara, minha mãe vai ficar tão feliz. Espera só meus amigos lá de casa saberem...
+15342|(suspiro) ... Pronto, chega. Já não ligo mais mesmo.
+15343|Não consigo parar de pensar no que o Eren disse no dia da nossa formatura...
+15344|Urgh... Não, não, não, não, não... Estou com medo... Só quero ir para casa...
+15345|Hum? Ah, é... Já decidi.
+15346|Vou mostrar a todos... Vou mostrar que eu presto para alguma coisa...
+15347|Ei, [0:HERO_FRND]. Quer saber que tropa eu escolhi?
+15348|Christa... Por que ela não podia escolher a Polícia Militar também?
+15349|Com as transformações do Eren e tudo, a Exploração já está a mil faz tempo. (suspiro) Que maravilha, uma vida a serviço daquele fracassado. Enquanto durar...
+15350|Então é isso, [0:HERO_FRND]. Você finalmente foi designado oficialmente para a Tropa de Exploração.
+15351|Às suas ordens, capitão.
+15352|Não vou morrer, capitão.
+15353|Aqueles Titãs nem vão saber o que os atingiu.
+15354|Ora, vejam só. Você quase parece confiante.
+15355|Bom ouvir isso. Trate de cumprir.
+15356|Pois é. Vamos torcer para que não.
+15357|Agora que você é um Explorador de verdade, vamos te pôr à prova. Para o seu bem, espero que saiba no que se meteu.
+15358|São necessários mais experimentos até o Eren aprender a controlar totalmente a transformação em Titã.
+15359|Continue firme.
+15360|É só chamar que eu vou.
+15361|Só não exija demais dele, tá?
+15362|É ao Eren que você devia dizer isso, não a mim. Mas farei tudo ao meu alcance para ajudá-lo!
+15363|Anotado! Afinal, é do futuro da humanidade que estamos falando!
+15364|Relaxa. Não vou fazer nada que ponha a vida dele em perigo.
+15365|Você vai nos ajudar de novo, né? É tranquilizador ter uma ajuda tão talentosa por perto!
+15366|Boas-vindas à Exploração... hã, de novo! Vai ser ótimo trabalhar com você, [0:HERO_FRND]!
+15367|...Desculpe, agora não. Fale comigo de novo mais tarde.
+15368|Como novos membros da Exploração, sua primeira tarefa oficial será participar da próxima expedição, a 57ª além das Muralhas.
+15369|Não vou mentir: o treinamento não será fácil. Está pronto para dar o seu melhor?
+15370|Acho que preciso de mais um tempo...
+15371|Começar o treinamento significa deixar para trás, por um tempo, o dia a dia que você conhece. Tem certeza de que está pronto?
+15372|Muito bem. Tenho confiança em você, soldado. Agora vá lá e me deixe orgulhoso.
+15373|Leve o tempo que precisar. Estarei aqui quando estiver pronto.
+15374|O experimento não foi exatamente um sucesso, mas pelo menos me sinto um pouco mais próxima do Eren agora.
+15375|Quer dizer que não confiava nele antes?
+15376|Então não tem mais medo dele?
+15377|E os outros?
+15378|É alguma surpresa? Quer dizer, eu nem o conhecia direito...
+15379|Como Titã, quando sai destruindo tudo? Eu ficaria apavorada. Mas, como pessoa, confio nele.
+15380|Sabe, tenho quase certeza de que eles sentem o mesmo que eu.
+15381|Não se preocupe. Vou continuar fazendo tudo o que posso para manter o Eren a salvo.
+15382|Parabéns pela designação! Vai ser ótimo trabalhar com você, [0:HERO_FRND].
+15383|Já não falta muito para a próxima expedição... Seria muito útil se o Eren conseguisse controlar o poder até lá.
+15384|Então, soube que você agora é oficialmente da Exploração, [0:HERO_FRND]. Por que quis entrar?
+15385|Tudo para ser mais como você.
+15386|Pela ideia de trabalhar com o capitão.
+15387|Digamos que tenho meus próprios objetivos.
+15388|Não posso dizer que me surpreende... Quer dizer, eu já imaginava, mas resolvi perguntar mesmo assim.
+15389|Odeio ter que te dizer isto, mas você sabe que não é nada fácil entrar no Esquadrão de Operações Especiais, né?
+15390|E esses seus "objetivos"... Não dá para alcançá-los fora da Exploração?
+15391|Enfim, continue se esforçando e não desanime. Quem sabe um dia você não seja digno de engraxar minhas botas.
+15392|Pensando bem, já não deve faltar muito para os novos cadetes escolherem suas tropas...
+15393|Sempre desconfiei que você escolheria a Exploração, [0:HERO_FRND]. Boas-vindas.
+15394|Falta pouco para você decidir sua tropa oficial, hein? Imagino que vá ficar conosco, claro.
+15395|Você finalmente conseguiu: é um soldado de verdade. Boas-vindas ao clube.
+15396|...O que foi? Se eu fosse você, descansaria enquanto pode.
+15397|Então você escolheu a Exploração, hein, [0:HERO_FRND]? Com certeza a Hange vai ficar muito feliz com isso.
+15398|Com tudo o que aconteceu no Distrito de Trost, não me surpreenderia se houvesse menos novatos este ano...
+15399|Que ótimo ter você na Exploração, [0:HERO_FRND]! Imagino que vá continuar ajudando a comandante com a pesquisa também?
+15400|Já escolheu sua tropa?
+15401|Você escolheu a tropa certa! Boas-vindas à família.
+15402|Assim que os novatos entrarem para a Tropa, a primeira tarefa será treiná-los a tempo da próxima expedição.
+15403|Soube que você também se juntou a nós! Logo vamos te deixar em plena forma para o combate, então espero que esteja pronto para suar!
+15404|Não preciso lhe dizer, mas é hoje que vocês, cadetes, finalmente escolhem a tropa que será sua casa daqui em diante.
+15405|Dependendo da tropa que escolher, pode demorar muito até rever alguns dos seus colegas. Ainda mais os que vão ficar no interior.
+15406|Se quer se despedir de alguém, a hora é esta. Lembre-se, soldado: esses são os únicos colegas de turma que terá na vida, então dê valor a eles.
+15407|Já falou com todos com quem queria?
+15408|Ainda não, não...
+15409|Vai demorar muito até rever os que vão para a Polícia Militar. Tem certeza absoluta?
+15410|Na verdade, ainda não...
+15411|Muito bem. A cerimônia de ingresso dos novos recrutas já vai começar. Vá para lá o mais rápido que puder.
+15412|Ainda há um pouco de tempo. Vá se despedir enquanto pode.
+15413|Me diga, [0:HERO_FRND]. Você acha que a Exploração é mesmo o seu lugar?
+15414|Eu não estaria aqui se não achasse.
+15415|Não, na verdade não...
+15416|Não acredito nessa história de "ter um lugar".
+15417|Respeito um soldado que sabe o que quer. Você ainda pode ser um excelente Explorador.
+15418|Já vi como seu verdadeiro potencial desperta no campo de batalha. Como em todo Explorador que se preze.
+15419|Palavras ditas com verdadeira integridade. Para mim, isso já prova que aqui é o seu lugar, soldado.
+15420|Fique atento e talvez sobreviva à próxima expedição. Espero que me dê razão.
+15421|Oi, [0:HERO_FRND]. Falta pouco para você escolher uma tropa, hein? Mas, pela sua cara, parece que já decidiu.
+15422|Tem razão, já decidi.
+15423|Qual você recomenda?
+15424|Dá para saber tudo isso só pela minha cara?
+15425|Bom saber. Nesse caso, acho que não tenho em que ajudar.
+15426|Por que está me perguntando? A única pessoa capaz de decidir seu caminho é você, e só você.
+15427|Posso parecer jovem, mas já vivi mais tempo que você.
+15428|Se já decidiu, não perca tempo jogando conversa fora comigo. Por que não vai falar com seus colegas enquanto ainda pode?
+15429|Exploração, hein? Faz sentido... Igual à Mikasa e ao Armin, se bem me lembro? Você ainda está longe da morte. Trate de continuar assim.
+15430|Se dependesse só deles, a maioria dos novatos acabaria na Estacionária. Imagino que seja esse o seu caminho também?
+15431|Na verdade, não.
+15432|Às vezes também me pergunto isso.
+15433|Essa informação é confidencial.
+15434|Espera, sério? Então, nesse caso...
+15435|O que quer dizer com isso? Se ainda está em dúvida, vá logo para a Estacionária.
+15436|Não precisa ser tão grosso. Só perguntei por educação.
+15437|O dever de um soldado é servir à humanidade, seja qual for sua tropa. Lembre-se disso, e vai dar tudo certo.
+15438|Parece que foi ontem que recebi a última leva de novos recrutas... Como o tempo voa.
+15439|Se a próxima expedição não trouxer resultados concretos, o futuro da Exploração pode ficar em risco...
+15440|Por que está me olhando de boca aberta? Se não tem nada melhor para fazer, que tal rezar para as Muralhas, ingrato?
+15441|Claro, DIZEM que a gente pode escolher a tropa, mas alguns de nós não têm esse luxo. Sem boas notas, a Polícia Militar nem olha para você.
+15442|Acabei me inscrevendo na Estacionária... Não preciso ver meus amigos sendo devorados por Titãs, muito obrigado.
+15443|Esse papo de que a Estacionária é moleza e pacata já era. Se tudo estourar quando a Exploração não está por perto, quem você acha que corre para salvar? Nós!
+15444|O que foi, recruta? Estou ocupado, então seja breve.
+15445|Como vão os negócios? Prosperando de novo, espero?
+15446|O senhor não parece muito ocupado.
+15447|Desculpe. Não quis incomodar.
+15448|Depois de todo o estrago daqueles Titãs? Negócios não se recuperam por mágica da noite para o dia, seu tolo.
+15449|Dobre essa língua ou vai ficar sem ela, pirralho. Se visse como minha cabeça está ocupada agora, cairia de enjoo.
+15450|Finalmente alguém com educação por aqui. Pelo visto, você sabe reconhecer um homem de posição.
+15451|Se souber de um bom jeito de ganhar dinheiro neste fim de mundo, me procure. Traga assunto de negócios, e podemos conversar até você ficar rouco.
+15452|(Aqui deve ser o fundo do batalhão... Hora de assumir meu lugar na formação.)
+15453|Não consigo deixar de me preocupar com o Eren quando ele não está aqui... Acha que ele está bem?
+15454|Ele parecia bem agora há pouco.
+15455|Você se preocupa demais.
+15456|Você acha que ele não vai conseguir?
+15457|Já é alguma coisa... Na verdade, ouvir isso de você me tranquiliza um pouco.
+15458|Mas, se alguma coisa acontecesse com ele, eu...
+15459|Claro que vai. Mas isso não quer dizer que eu não me preocupe de vez em quando.
+15460|Tem sempre uma primeira vez, hein? Há coisas desconhecidas demais para o meu gosto... Vamos dar orgulho, [0:HERO_FRND].
+15461|Se ainda tem alguma dúvida sobre a exploração a longa distância, a hora de se informar é esta.
+15462|Ao contrário das áreas construídas, aqui fora os ganchos do DMT não têm onde se prender... Lutar em campo aberto nos deixa em clara desvantagem.
+15463|Não vai ser fácil, mas temos um trabalho a fazer. Como soldados, vamos cumpri-lo.
+15464|A Annie acabou indo para a Polícia Militar... O que será que ela anda fazendo?
+15465|Pergunta "como amigo"? Ou...
+15466|No começo, você também pensava na Polícia Militar, né?
+15467|Deve estar patrulhando a cidade, esse tipo de coisa.
+15468|Hã? Não, não, nada disso... É só que eu também planejava entrar para a Polícia Militar, sabe.
+15469|Ah... É, pensava. Acho que é por isso que ainda penso nisso de vez em quando.
+15470|Patrulha na cidade, hein... Não sei por quê, mas não consigo imaginar. E olha que eu mesmo pensava em entrar para a Polícia Militar...
+15471|Sei que a gente só vai até lá e volta, mas... Mesmo assim, nervosismo é nervosismo, sabe?
+15472|Não vai demorar até estarmos todos em formação. A gente se vê do outro lado, né, [0:HERO_FRND]? De preferência, com vida.
+15473|Onde é a sua posição? A minha deve ser por aqui, eu... Espera, onde é mesmo que eu devia estar?
+15474|Ufa... O nervosismo está começando a me dominar. Talvez eu dê mais uma olhada rápida no memorando de estratégia...
+15475|Vamos voltar sãos e salvos, né, [0:HERO_FRND]? Na pior das hipóteses, os Exploradores mais velhos cuidam da gente. Vai dar tudo certo!
+15476|Nossa primeira expedição... Estou mais nervosa do que esperava. Só espero que todos consigam voltar inteiros...
+15477|Vão conseguir. Não se preocupe.
+15478|A gente consegue.
+15479|Quero ir para casa!
+15480|É, tem razão. Faz tempo que treinamos para este dia. Não sei o que me deu.
+15481|Tem razão. Vamos fazer de tudo para que todos voltem em segurança.
+15482|Já?! Mas a gente nem começou! Foi para isto que treinamos esse tempo todo, lembra? Vai dar tudo certo!
+15483|Até fora das Muralhas, a Christa só se preocupa com os outros... Para mim, existe isso de ser boa DEMAIS.
+15484|É hora de nos juntarmos ao batalhão principal e entrar em formação. Pronto para partir?
+15485|Ainda não...
+15486|Bom ouvir isso. Então vamos andando.
+15487|O menor erro fora das Muralhas pode ser a diferença entre a vida e a morte. Confira bem seu equipamento.
+15488|Está quase na hora de entrar em formação, né. Promete que vai se cuidar lá fora?
+15489|Desculpa, esquece o que eu disse antes. Nossa primeira expedição não é hora nem lugar para esse tipo de conversa.
+15490|Me recuso a ser um peso para alguém! Sei me cuidar!
+15491|(É impressão minha ou aquele Titã começou a ir atrás do Eren...?)
+15492|Aquele Titã... Por que mudou de direção assim de repente? Será que está atrás de alguma coisa...?
+15493|Pelo menos escapamos com vida... Mas, sem os cavalos, somos alvos ambulantes.
+15494|Pronto para ir, [0:HERO_FRND]? Vamos tentar assobiar para chamar os cavalos de volta.
+15495|Acho que vale a tentativa.
+15496|Espera um momento, tá?
+15497|Sem transporte, estamos completamente ilhados. Promete que vai voltar para nos buscar, né?
+15498|Quanto mais ficarmos aqui, mais seremos alvos fáceis. Seja lá o que for fazer, seja rápido.
+15499|(Finalmente a capturamos...)
+15500|Obrigado por ajudar a me proteger, [0:HERO_FRND]! A Exploração é inacreditável...!
+15501|Agradeço o apoio lá atrás. No fim, você é ainda mais capaz do que eu pensava.
+15502|O capitão e eu daríamos conta muito bem sem reforços. Mesmo assim, novatos como você têm que praticar em algum lugar, né?
+15503|Vi como você se saiu lá atrás e, preciso dizer, fiquei impressionado. Com essa habilidade, você não faria feio no Esquadrão Levi.
+15504|Agora é só examinar aquela Titã Fêmea... Quanto a você, soldado, quero que vigie a entrada da floresta, pronto para nos avisar se outros Titãs se aproximarem.
+15505|Pode esperar um pouquinho?
+15506|Mexa-se, soldado.
+15507|Não é hora de moleza! Seja lá o que precise fazer, faça rápido!
+15508|(E lá se foi a chance de uma primeira missão bem-sucedida...)
+15509|Não acredito que a perdemos assim... Se voltarmos à cidade de mãos vazias, tenho medo do que vai acontecer com o Eren...
+15510|Vamos mandá-lo fugir.
+15511|Todos aqueles soldados mortos, e para quê...?
+15512|Não podemos deixar que nada de mal aconteça a ele.
+15513|Não podemos. Sem o Eren para eu continuar a pesquisa, o destino da humanidade está selado. Droga, por que tem que ser tão difícil?
+15514|...Eu sei. Eles deram a vida pela causa, e nós nem conseguimos...
+15515|Nisso concordamos. Ele não é só a maior esperança de sobrevivência da humanidade, é também nosso amigo e companheiro.
+15516|Ficar de papo aqui não vai mudar nada. Devíamos começar a nos preparar para partir.
+15517|Você aí, recruta... Já reabasteceu os suprimentos, espero?
+15518|Ainda não, senhor.
+15519|Acha mesmo que vou precisar?
+15520|Ótimo. Só estava conferindo.
+15521|Lerdo... O que está esperando?
+15522|Se tem tempo para conversar, tem tempo para fazer seu trabalho.
+15523|Vou me juntar ao resto da equipe. Espero que a gente a encontre logo.
+15524|O vapor do corpo da Titã Fêmea dificultou enxergar. Não podia ter sido pior.
+15525|Aquilo foi aterrorizante...
+15526|Devemos continuar em alerta?

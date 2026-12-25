@@ -1,0 +1,380 @@
+23261|Não tem jeito...! Desse jeito, ela vai escapar!
+23262|Parece que ainda está se movendo... Montem logo a próxima base!
+23263|A Titã Fêmea logo vai chegar perto da Muralha... Temos que derrubá-la agora!
+23264|Ela caiu em uma armadilha! Se é para atacar, tem que ser agora...!
+23265|Vamos acabar com isto na próxima batalha! Todos, tragam-na até mim!
+23266|Ela está quase na Hange... Aí, finalmente, isto vai acabar!
+23267|Meu fracasso nos custou a força principal da tropa. A responsabilidade é minha, e só minha...
+23268|Ela não deve conseguir fugir mais. Preparem-se para capturá-la!
+23269|YAAGGGHHHH!
+23270|Não achei que ela ainda tivesse tanta força! Droga, o que a gente faz agora...?!
+23271|De jeito nenhum podemos deixar a Titã Fêmea escapar! NÃO deixem que saia desta área!
+23272|As lâminas não adiantam... Vou ter que esperar o momento certo...
+23273|Vamos pará-la! Atraiam-na para cá!
+23274|Muito bem! Agora toma isto, Titã Fêmea!
+23275|Chegamos tarde demais... Mas ainda há uma chance! Não desistam!
+23276|Pusemos uma armadilha aqui também! Usem com sabedoria!
+23277|Pegamos! É a nossa chance!
+23278|Falhamos... Tomara que o próximo esquadrão tenha mais sorte!
+23279|A Titã Fêmea vai chegar a qualquer momento... Aí podemos emboscá-la com esta armadilha!
+23280|Funcionou! Ataquem, todos!
+23281|Falhamos... O resto é com a comandante Hange!
+23282|Só mais um pouco! Continuem trazendo a Titã Fêmea até mim!
+23283|Vocês a trouxeram bem para onde precisávamos! Agora, vamos acabar com isto de vez...!
+23284|Ah, não! Se ela passar por nós agora, não teremos como pará-la!
+23285|O Eren finalmente voltou!
+23286|A esta altura, a Annie deve estar bem enfraquecida pelos ataques. Hora de terminar o serviço!
+23287|A Annie deve estar cansada, então continuem lutando sem se segurar!
+23288|Não conseguimos cansá-la muito... Cuidado!
+23289|(Annie... Você sempre olhou para todos como se fossem idiotas inúteis...)
+23290|(Você parecia tão... entediada o tempo todo.)
+23291|(Mas havia uma hora em que você parecia empolgada: quando lutava.)
+23292|(Você desconversava, como se não houvesse motivo para isso...)
+23293|(...Mas dava para ver que nem você acreditava no que dizia.)
+23294|(Lembro de pensar que você mentia muito mal.)
+23295|(Annie... Por que está fazendo isto? Que causa vale matar pessoas...?)
+23296|Annie... Você vai cair!
+23297|Rápido, Eren!
+23298|Nós a encurralamos! É a nossa chance, Eren!
+23299|O que diabos é aquilo...?!
+23300|Não podemos deixar esta coisa estragar o plano! Temos que derrubá-la antes de qualquer outra coisa!
+23301|O Eren tem a Annie sob controle. Temos que vencer logo este Titã!
+23302|Aquele Titã já era... Eren, estamos indo...!
+23303|O... O que um Titã faz aqui?!
+23304|Um Titã no interior...? Não pode ser!
+23305|AAAHHHH! S-Socorro!
+23306|Achei que aqui seria seguro...!
+23307|Grrrraaahh... Ahhh...!
+23308|YAAGHHHH!
+23309|...Peço desculpas ao Corpo de Cadetes. Foi por nossa culpa que caíram nesta situação sem nenhuma defesa.
+23310|É... Odeio estar nesta posição.
+23311|Enfim... Antes de tudo, devemos matar todos os Titãs próximos.
+23312|Rápido! Se demorarem, os Titãs vão cercar vocês.
+23313|O Corpo de Cadetes deve se espalhar e ajudar a evacuar as comunidades da área.
+23314|Hmph... Saiam da frente, Titãs!
+23315|A coisa não está boa... Temos que vencer logo estes Titãs e tirar os cadetes daqui.
+23316|Há um Titã perto daquela vila! E parece que não terminaram de evacuar...!
+23317|Iih! Alguém ajuda!
+23318|Obrigado, soldado! Você me salvou.
+23319|Achei isto antes... Pode ficar, se quiser.
+23320|Droga, não conseguimos ajudar... Desculpe!
+23321|Eu distraio os Titãs, vocês protegem os cadetes!
+23322|O comandante Miche está servindo de isca?! Mas sozinho ele não vai conseguir!
+23323|Confie nele! É o segundo mais forte, atrás do Levi!
+23324|Gelgar, pode montar uma base? Quero ver se há Titãs na área.
+23325|Claro, deixa comigo!
+23326|...Titã avistado! A toda velocidade, evitem qualquer luta!
+23327|É isso... Vamos continuar evitando os Titãs, se possível.
+23328|Estou com um mau pressentimento... como se houvesse Titãs por perto...
+23329|Você acha? Queria montar uma base, se tivermos equipamento sobrando...
+23330|Titã avistado! Está vindo para cá!
+23331|A Sasha tinha razão. Vamos mudar o caminho.
+23332|Agh! Há um Titã na direção em que vamos!
+23333|Droga, vamos ter que mudar o caminho!
+23334|Titã avistado! Evitem o inimigo e vão a toda velocidade!
+23335|Merda! Um Titã bem na nossa frente...! E agora, para onde vamos?!
+23336|Iih, um Titã! Temos que passar por ele de algum jeito!
+23337|Ahh! ...Titã, bem à frente! Não dá para continuar!
+23338|Mais um...? Malditos Titãs idiotas!
+23339|É a nossa chance! Espalhem-se, todos!
+23340|[0:HERO_FRND], já que você tem equipamento, queria que fosse ver como está o Miche...
+23341|Talvez alguns moradores ainda estejam tentando fugir... Vai precisar de ajuda. Eu vou com você.
+23342|Comandante Miche, os cadetes se dispersaram! Deixe-nos ajudar!
+23343|Vocês...? Certo, então me ajudem a matar os Titãs daqui...
+23344|Temos que pará-los aqui a todo custo.
+23345|Certo, vamos lá!
+23346|Estes Titãs idiotas... Vou matar cada um deles!
+23347|Os Titãs estão indo na direção em que os esquadrões foram ao se separar... Sinto o cheiro.
+23348|[0:HERO_FRND], acabe com os Titãs que foram atrás dos esquadrões e recue com os outros.
+23349|Eu fico aqui para ganhar mais tempo...!
+23350|Nós também vamos nos espalhar! Por favor, cuide-se, comandante!
+23351|Deu certo... Agora devo sair daqui e me juntar aos esquadrões dispersos.
+23352|Sinto cheiro de gente naquela vila... Talvez ainda haja quem ficou para trás.
+23353|Ei, uma vila! Talvez haja moradores que ainda não fugiram!
+23354|AAHHHH! Socorro! Alguém!
+23355|Ah, muito obrigado! Você me salvou!
+23356|AHH, Titãs! Alguém, venha rápido!
+23357|Obrigado. Também vou rezar para que você fique bem.
+23358|Tem uma vila ali também...? Talvez ainda haja moradores.
+23359|Não sabia que havia vilas por aqui... Pode ainda ter gente lá!
+23360|Droga... Não consegui fazer nada para ajudar...
+23361|Não desista! Vou te ajudar!
+23362|Não! Não chegamos a tempo...!
+23363|O que há com aquele Anormal? É meio estranho... Vamos derrubá-lo antes que fira alguém do esquadrão.
+23364|Me dá uma mão, [0:HERO_FRND]! Temos que matar esta coisa aqui e agora!
+23365|Ufa... Foi difícil, mas de algum jeito conseguimos.
+23366|Saia daqui, [0:HERO_FRND], o mais rápido que puder!
+23367|Vou servir de isca de novo! Vão na frente!
+23368|N-Não... O Miche não pode ter...
+23369|...AAHHHH! PARA! NÃÃÃÃO!
+23370|Miche! ...Droga! Como esses Titãs se atrevem...!
+23371|Ei, viemos dar apoio! ...Só você sobreviveu?
+23372|Esta área parece tranquila... Vamos nos dispersar também!
+23373|Argh! Mataram cadetes... e a culpa é minha. Desculpem...
+23374|Esse cheiro... Um inimigo forte se aproxima.
+23375|Aquele sinal de fumaça quer dizer... Há um inimigo especialmente forte!
+23376|Um sinal de fumaça... Deve haver um Titã poderoso à solta.
+23377|Hmph...! Não importa o quanto o Titã seja forte, eu mato!
+23378|Um Titã, e dos fortes... Será que vamos conseguir vencê-lo?
+23379|...Um inimigo forte, é? Com certeza ainda podemos vencê-lo.
+23380|Isso, conseguimos!
+23381|Muito bem, [0:HERO_FRND]! Eu sabia que você conseguiria!
+23382|Pronto... Boa, [0:HERO_FRND].
+23383|[0:HERO_FRND]! O que está fazendo aqui?! E, mais importante, viu uma criancinha?
+23384|Temos que parar os Titãs aqui para aquela criança escapar!
+23385|Eu distraio o Titã enquanto você ataca!
+23386|Aquela criança não deve ter ido longe. Temos que garantir que nada de ruim aconteça...!
+23387|Vou ajudar com meu arco! Acertar nos olhos vai desequilibrá-lo!
+23388|Fique aqui... Nosso alvo é grande e lento.
+23389|Se morrermos agora, aquela criança não vai conseguir escapar...
+23390|Vou atrás da criança! Veja se não ficou ninguém para trás!
+23391|Ugh... ahh...!
+23392|Não...! Os Titãs estão cercando a criança!
+23393|Temos que derrubar os Titãs e abrir um caminho seguro antes que cerquem a criança!
+23394|Todos os outros da cidade já fugiram. Não havia ninguém para me ajudar...
+23395|Está tudo bem... Prometo.
+23396|Por que lembro logo agora... de dias bobos e sem sentido do passado?
+23397|É só nisso... que consigo pensar.
+23398|Se não corrermos, os Titãs vão cercar aquela criança!
+23399|Não temos tempo! Aquela criança não vai ter chance se não pararmos os Titãs...!
+23400|AHH! Alguém venha rápido!
+23401|O-Obrigado, você me salvou! Vou chamar ajuda!
+23402|NÃÃÃO! Alguém, SOCORRO!
+23403|Você é meu salvador, obrigado! Certo, vou buscar ajuda!
+23404|Vim ver que confusão era essa... mas são Titãs demais! Preciso de ajuda!
+23405|O-Obrigado! Vou providenciar para que a luta fique mais fácil!
+23406|Me chamaram para ajudar... mas agora sou eu que preciso de ajuda! Pode me dar uma mão?
+23407|Obrigado! Mas a situação ainda não é boa... Vou fazer uns preparativos.
+23408|Parece que vamos conseguir, afinal...!
+23409|Você está... me ajudando? Tenho que sair daqui...
+23410|Há Titãs na ponte?! Sem a ponte, ninguém consegue escapar...!
+23411|Sasha?! [0:HERO_FRND]?! O que estão fazendo aqui?!
+23412|Deixa o reencontro emocionante para depois, Daz! Temos que nos concentrar no dever e ajudar os moradores a fugir!
+23413|Se não corrermos, aquela criança não vai conseguir fugir!
+23414|Sasha! P-Por que está desarmada?! V-Você vai ser...!
+23415|Tudo bem, eu dou um jeito! Continuem ajudando!
+23416|Não lutava desde Trost... Ugh... Não achei que voltaria à linha de frente...!
+23417|Rápido! Temos que matar aquela coisa o quanto antes!
+23418|Não aguento mais! Mata logo aquele Titã!
+23419|Não conseguimos sozinhos...! Alguém nos dê cobertura!
+23420|Obrigado! Vou montar uma base agora!
+23421|Ufa, a ponte pode ser usada de novo!
+23422|Que alívio...!
+23423|Devo ir ver as outras vilas...! Ei, Explorador, dá conta de tudo aqui?
+23424|...Outras vilas?! Quer dizer que ainda não acabou?!
+23425|Estamos quase acabando! Só temos que sair da área dos Titãs...
+23426|Urgh! Não é uma boa hora para um Titã enorme desses...!
+23427|Mas vamos ter que encarar...!
+23428|Não acredito que conseguimos! Muito obrigada, [0:HERO_FRND]!
+23429|Não acredito...! Só pode ser brincadeira...
+23430|Logo isto, em uma hora destas...!
+23431|Não, agora não...!
+23432|Grr...! Aquela coisa está enlouquecida! Cuidado!
+23433|Este vai dar uma boa luta. Fique alerta.
+23434|Conseguimos! Sabe, [0:HERO_FRND], você daria um caçador lendário!
+23435|Um feito notável.
+23436|Reforcem as defesas, e rápido! O avanço dos Titãs tem que parar aqui!
+23437|Certo, [0:HERO_FRND]! Primeiro ajude a reforçar as defesas, tá?
+23438|Vou matar os Titãs daqui para ganhar tempo até as defesas ficarem prontas... Lá vou eu!
+23439|Se a base principal cair, é o fim da humanidade...!
+23440|[0:HERO_FRND], você melhorou muito desde Trost.
+23441|As defesas estão quase prontas! Continue protegendo os companheiros!
+23442|A base está pronta! Agora as defesas estão completas.
+23443|Não podemos deixar nenhum Titã passar da linha de defesa!
+23444|Use a base com eficiência para derrubar os Titãs.
+23445|Os companheiros que montam a linha de defesa estão sob ataque! Protejam-nos!
+23446|Os companheiros da linha de defesa caíram... A missão fracassou...
+23447|Temos que proteger a base principal... custe o que custar!
+23448|Protejam a base principal! Se cair, acabou tudo!
+23449|A base principal está à beira da destruição! Rápido, é hora de caçar Titãs!
+23450|Droga, não dá para reforçar a base com estes Titãs no caminho! Alguém ajuda!
+23451|Obrigado. Vou reforçar a base agora mesmo.
+23452|Tenho que reforçar a base, mas agora... vou ser devorado!
+23453|Desculpe por isso. Agora posso reforçar a base.
+23454|O que está fazendo aqui, [0:HERO_FRND]...? Ah, mas não é hora de papo.
+23455|Fomos designados para as partes destruídas da Muralha... Mas os Titãs estão atrapalhando.
+23456|Desculpa, [0:HERO_FRND], pode nos ajudar?
+23457|Hannes! Os Titãs estão se aproximando!
+23458|Droga, por que tantos Titãs tinham que aparecer de repente...?!
+23459|Parece que vamos ficar bem agora, mas não dá para simplesmente dar as costas a isto...
+23460|Precisamos reforçar a linha de frente! Usem bem a base, não podemos perder tempo!
+23461|Entendido! Vou garantir um local para a base!
+23462|Nossa missão não pode continuar...
+23463|Vamos recuar por enquanto!
+23464|Queria criar uma distração, mas nesta situação é meio difícil...!
+23465|Obrigado! Agora, criar a distração.
+23466|Me mandaram criar uma distração, mas não dá nestas circunstâncias...!
+23467|Obrigado! Agora posso criar a distração!
+23468|Hora de dar apoio! Primeiro precisamos fortalecer a linha de frente!
+23469|Certo, hora de montar uma base e apoiar a linha de frente!
+23470|Bem melhor agora...
+23471|Alerta! Vários Titãs grandes vindo para cá!
+23472|Agora não vamos recuar...! Todos os soldados, avançar! Eu também vou!
+23473|C-Capitão...!
+23474|Ergh... RAHHHH!
+23475|Nunca pensei que veria o capitão Woermann com tanta coragem...
+23476|Impressionante!
+23477|Conseguimos conter o avanço deles. Mas ainda não acabou...
+23478|Nossa base principal está em ruínas. A missão acabou...
+23479|Destruíram a base principal... A missão fracassou, e a humanidade... está...
+23480|Tudo acaba quando a base principal cai. Então quer dizer que... é o nosso fim...
+23481|M-Mas o que...?!
+23482|M-Matem aquela coisa! AGORA!
+23483|Não consigo mais lutar... Dá conta do resto?
+23484|Desculpa... É tudo o que posso fazer.
+23485|Tenho que voltar para a retaguarda. O resto é com você.
+23486|Vamos começar pelos Titãs em volta da torre. Desculpa te pôr nesta situação, [0:HERO_FRND], mas conto com você!
+23487|Malditas coisas...! Vamos acabar logo com isto!
+23488|Há cadetes indefesos na torre... Se vamos proteger alguma coisa, tem que ser a torre!
+23489|Não vão encostar um dedo em ninguém, seus gigantes burros!
+23490|Isso foi perigoso, Gelgar...
+23491|Bom, é assim que eu faço... Tente contar quantos eu derrubo, eu te desafio!
+23492|Que coragem... Não vou me esquecer disto tão cedo.
+23493|Isso não é bom... Eles não têm fim.
+23494|Deu tudo certo, graças a você. Agora também vou entrar na luta!
+23495|Droga... Agora só nos resta esperar aqui...
+23496|Não aguento ficar só olhando... Também quero lutar...
+23497|Que sorte... Agora só nos resta esperar o pior...
+23498|Queria poder fazer alguma coisa... Sou um soldado, droga!
+23499|Então só podemos ficar em silêncio vendo a torre ser destruída...?
+23500|Esses devem ser todos os Titãs em volta da torre.
+23501|Os Exploradores são mesmo de outro nível.
+23502|Ali...! Outro grupo de Titãs vem por trás!
+23503|Não dá nem para recuperar o fôlego?!
+23504|Não sei se vou sobreviver a isto, mas, enquanto estiver vivo, continuo lutando...!
+23505|Ugh... Titãs idiotas, atrapalhando! Desse jeito não consigo defender a torre!
+23506|Obrigado... Agora posso me concentrar em proteger a torre.
+23507|Já cuidamos da maioria dos grandes...
+23508|É graças à torre... Raramente lutamos em condições tão favoráveis.
+23509|É... Acho que vamos conseguir.
+23510|...Hã? O que é aquilo...?
+23511|O quê...! Há pedras voando em nós da direção da Muralha?!
+23512|É perigoso ficarmos juntos... Espalhem-se e protejam a torre por conta própria!
+23513|[0:HERO_FRND], pode montar uma base em volta da torre para interceptá-los? Deixo com você!
+23514|Estas pedras... Será que é o Titã Bestial que está jogando?! Ele foi mesmo na direção da Muralha...
+23515|Uau...! Vários Titãs se aproximando! Droga, são muitos...!
+23516|É quase como se os Titãs tivessem uma estratégia...
+23517|Sinto que só estão brincando com a gente...
+23518|Anda logo com essa base! Se demorar, vai ser tarde demais!
+23519|Monte a base rápido! A torre não aguenta muito mais!
+23520|Acho que damos conta dos Titãs que restam. Mas temos que fazer algo quanto às pedras...!
+23521|Isso é mau... A torre não vai aguentar!
+23522|Droga, estou sem gás...!
+23523|Droga... Não dá para lutar sem gás. Deve haver um jeito!
+23524|...Ah, ainda não vou desistir! [0:HERO_FRND], ache um cavalo que ainda consiga andar!
+23525|Muito bem! Podemos usar este cavalo para chamar ajuda... Aguentem até lá!
+23526|Desculpem deixar vocês presos aqui... mas não vou demorar!
+23527|Aquele Titã Bestial está vindo para cá! Isso NÃO é bom!
+23528|Na verdade... é uma boa oportunidade. Se matarmos aquela coisa agora, acabam as pedras!
+23529|Minhas lâminas e meu gás acabaram... As suas lâminas também devem estar bem gastas, né?
+23530|Sim... Mas não podemos desistir até tudo acabar.
+23531|Diz, quantos você acha que nós dois já matamos...?
+23532|Não sei... Não tive tempo de contar.
+23533|O Titã Bestial está fugindo...? Então acabou, né...?
+23534|Não. Aqui ainda está cheio de Titãs... Malditos monstros...
+23535|Argh... a coisa não está boa! Tudo acaba se a torre cair...
+23536|Ergh...! Vão destruir a torre!
+23537|Parece que temos mais problemas...!
+23538|O jeito como se move é incomum... Cuidado, [0:HERO_FRND]!
+23539|Incrível, [0:HERO_FRND]! Que bom que você estava aqui para ajudar...
+23540|Ergh... Me recuso a desistir...!
+23541|Droga, não posso morrer aqui... agora não!
+23542|Ei... Aquela coisa está indo atrás da Ymir!
+23543|Não... A Ymir também é um Titã...?
+23544|...Você soube, Christa? A Ymir... consegue virar Titã...
+23545|Eu não fazia ideia. Sempre fui tão próxima dela... mas nunca...
+23546|Ela sempre soube que era um Titã. Então de que lado ela está de verdade...?
+23547|Que lado...? Quer dizer que ela pode ser inimiga da humanidade?
+23548|Ela sempre teve esse poder, né? Quem sabe o que ela pensava...
+23549|(Eu... eu morri para que muitos outros pudessem ser felizes.)
+23550|(Mas jurei do fundo do coração que, se renascesse...)
+23551|(Da próxima vez viveria só para mim...)
+23552|Ela podia ter usado o poder de Titã para fugir e se salvar...
+23553|Mas agora... está arriscando a vida para nos proteger...
+23554|Vejam! Podemos reabastecer naquela base ali!
+23555|Aquela base ali pode ter suprimentos para nós!
+23556|Uma base...! Podemos reabastecer lá!
+23557|Aquela base deve ter suprimentos que podemos usar!
+23558|Ei! Achei uns suprimentos na torre que dá para usar!
+23559|Vejam! Há suprimentos na torre, e parecem utilizáveis!
+23560|Vejam isto! Ainda dá para usar estes suprimentos da torre!
+23561|Vejam, achei uns suprimentos na torre que devemos conseguir usar!
+23562|Agora espalhem-se e vigiem a área! Os demais, concentrem-se em derrotar os Titãs e ajudar os cadetes!
+23563|A maioria dos cadetes está sem equipamento! Temos que garantir logo a segurança deles!
+23564|Mas o que...? Aquele Titã está atacando outros Titãs...
+23565|Aquele Titã é a Ymir! Não a ataquem!
+23566|Quer dizer que a Ymir também consegue virar Titã?! Como o Eren?
+23567|...Não toquem naquele Titã! Acho que não vai nos incomodar!
+23568|Você fez um ótimo trabalho, [0:HERO_FRND], dadas as condições.
+23569|Desculpem, meus queridos amigos Titãs... Hoje não tenho tempo para brincar com vocês. 
+23570|A Hange tem razão. Aquele Titã não tem interesse em nos atacar.
+23571|Aquele Titã é mesmo um humano transformado, como o Eren...?
+23572|Eu também vou entrar nessa...!
+23573|Espera, você não precisa lutar!
+23574|Tenho que ajudar todo mundo o mais rápido possível...!
+23575|Contamos com você, Mikasa!
+23576|De onde vieram todos estes Titãs, afinal...?
+23577|Pensamos nisso depois, Armin. Agora temos que nos concentrar em derrotá-los!
+23578|Comandante! Garantimos a segurança de todos do 104º Corpo de Cadetes!
+23579|Que bom! Agora podemos nos concentrar nos Titãs que restam!
+23580|Vêm reforços inimigos de todas as direções! Estão nos cercando!
+23581|Preparem-se para atacar! Vêm reforços inimigos para cá!
+23582|Um novo grupo de Titãs avança sobre o Castelo Utgard!
+23583|Poupe suas forças, Eren. Eu luto por você...
+23584|Não se preocupe tanto, Mikasa! Sei me virar muito bem!
+23585|Hmph! Mal derroto um Titã, já aparece outro!
+23586|Eles não têm fim! De onde diabos estão vindo...?!
+23587|Pensar nisso não vai ajudar. Agora só temos que dar conta deles!
+23588|Outro grupo de Titãs se aproxima!
+23589|Ergh... Preparem-se! É aqui que mostramos do que a humanidade é feita!
+23590|Estou pronto para lutar!
+23591|Vou mostrar a eles do que os cadetes são capazes!
+23592|Todos os Titãs em volta do castelo foram abatidos!
+23593|Ufa, catástrofe evitada... Agora, Christa, pode nos contar o que aconteceu aqui?
+23594|Conny! Vou te ajudar!
+23595|Já basta! Vamos sair enquanto podemos!
+23596|Valeu, Eren! Te devo uma mesmo!
+23597|Ugh, isso dói...! Droga, acha que vai me parar tão fácil?!
+23598|Não lute mais, Eren! Recue!
+23599|...Desculpem! O resto é com vocês!
+23600|Christa, estou indo te ajudar...
+23601|Vá logo, Christa... Eu cuido do resto.
+23602|Mikasa... Muito obrigada!
+23603|Ergh, n-não... Me feri...
+23604|Não exagere, Mikasa. Vá para a retaguarda e leve os cadetes com você!
+23605|...Entendido, Hange. Deixa comigo.
+23606|Reiner, deixa comigo!
+23607|Ufa... Deu certo. Aproveite para sair, Reiner.
+23608|Valeu, Armin, você me ajudou muito!
+23609|Não... Não aguento muito mais!
+23610|Armin! Controle-se e vá para a retaguarda!
+23611|...Entendido!
+23612|Eu te cubro!
+23613|Vai agora, rápido! Vai ficar tudo bem!
+23614|O-Obrigado. Achei que fosse o meu fim...
+23615|Ergh, eles são fortes...!
+23616|Moblit, não vá se machucar! Pegue os cadetes e saia daqui!
+23617|Certo, comandante... Entendido!
+23618|Isso não é bom. Vão destruir a torre...!
+23619|Ah, não, a torre não vai aguentar muito mais...! O que a gente faz agora?!
+23620|AAAHHHHH!
+23621|A coisa não está boa... Vão pegar a Ymir!
+23622|A Ymir está em perigo...! Alguém a proteja!
+23623|Agh... Eu ainda queria... contar... para a Ymir... 
+23624|Não... Não posso morrer... aqui não...
+23625|Ora, este aqui parece intrigante! Eu adoraria observá-lo com cuidado, se não estivéssemos com tanta pressa!
+23626|Este é interessante... mas não temos tempo para isso agora.
+23627|Este Titã me intriga, mas infelizmente temos que matá-lo.
+23628|A Ymir... foi devorada... pelo Titã Colossal?
+23629|Todas as unidades, ataquem o Titã Colossal e derrubem-no! Ele é o verdadeiro inimigo da humanidade!
+23630|Todos foram arremessados pelo vapor... Temos que chegar perto de algum jeito!
+23631|Esse vapor é tão forte... Não dá para chegar perto sem cuidado...
+23632|Acho que consigo me aproximar no instante em que o vapor enfraquece... Só tenho que achar a hora certa de atacar.
+23633|Ficar atrás dos escombros nos protege do vapor!
+23634|Não avance sem cuidado! Tenha paciência e espere a sua chance!
+23635|O Titã Blindado e o Titã Colossal... Eram mesmo o Reiner e o Bertholdt?
+23636|Escutem! Não dá mais para só capturá-los... Matem os dois, sem hesitar.
+23637|O vapor do Titã Colossal fica mais forte quanto mais perto se chega... Cuidado.
+23638|O vapor está lançando os escombros no ar! Avancem com cuidado!
+23639|Uau...! Está lançando os escombros de novo! Cuidado ao avançar!
+23640|Quando o vapor for empurrar você, esconda-se atrás dos escombros e espere passar!

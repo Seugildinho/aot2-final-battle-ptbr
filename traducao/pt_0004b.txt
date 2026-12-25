@@ -1,0 +1,279 @@
+1403|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Restaurar Padrão [$PAD_CANCEL]Voltar
+1404|[$PAD_CURSOR_ALL]Selecionar [$PAD_SELECT]Girar Mapa [$PAD_RL]Histórico de Batalhas [$PAD_RU]Avisos [$PAD_CANCEL]Voltar
+1405|[$PAD_CURSOR_ALL]Selecionar [$PAD_SELECT]Fixar Mapa [$PAD_RL]Histórico de Batalhas [$PAD_RU]Avisos [$PAD_CANCEL]Voltar
+1406|[$PAD_CURSOR_UD]Selecionar [$PAD_SELECT]Girar Mapa [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1407|[$PAD_CURSOR_UD]Selecionar [$PAD_SELECT]Fixar Mapa [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1408|[$PAD_CURSOR_UD]Selecionar [$PAD_SELECT]Girar Mapa [$PAD_CANCEL]Voltar
+1409|[$PAD_CURSOR_UD]Selecionar [$PAD_SELECT]Fixar Mapa [$PAD_CANCEL]Voltar
+1410|[$PAD_CURSOR_UD]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1411|[$PAD_CURSOR_UD]Selecionar [$PAD_CANCEL]Voltar
+1412|[$PAD_DECIDE]OK
+1413|[$PAD_CURSOR_UD]Selecionar [$PAD_SELECT]Girar Mapa [$PAD_CANCEL]Voltar [$PAD_DECIDE]Mover
+1414|[$PAD_CURSOR_UD]Selecionar [$PAD_SELECT]Fixar Mapa [$PAD_CANCEL]Voltar [$PAD_DECIDE]Mover
+1415|[$PAD_CURSOR_ALL]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1416|[$PAD_CURSOR_LR]Trocar Item [$PAD_CURSOR_UD]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]Pôr/Tirar Habilidade
+1417|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Ordenar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1418|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Ligar/Desligar Chat de Voz [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1419|[$PAD_CANCEL]Voltar [$PAD_DECIDE]Sair
+1420|[$PAD_CANCEL]Voltar [$PAD_DECIDE]Próxima Página
+1421|[$PAD_CANCEL]Página Anterior [$PAD_DECIDE]Próxima Página
+1422|[$PAD_CANCEL]Página Anterior [$PAD_DECIDE]Sair
+1423|[$PAD_DECIDE]Sair
+1424|[$PAD_DECIDE]Próxima Página
+1425|[$PAD_SELECT]Dicas e Truques
+1426|[$PAD_RU]Atirar [$PAD_L3][$PAD_R3]Mover Mira [$PAD_RR]Sair (Segurar)
+1427|[$PAD_RD]Correr [$PAD_RR]Sair (Segurar)
+1428|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1429|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_RL]Mudar Resolução
+1430|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_CURSOR_LR]Página Seguinte/Anterior [$PAD_RL]Fechar [$PAD_CANCEL]Voltar ao Início [$PAD_DECIDE]OK
+1431|[$PAD_DECIDE]Próxima Página
+1432|[$PAD_CURSOR_UD]Selecionar [$PAD_DECIDE]Próxima Página
+1433|[$PAD_CURSOR_ALL]Selecionar [$PAD_DECIDE]Próxima Página
+1434|[$PAD_DECIDE]Fechar
+1435|[$PAD_CURSOR_UD]Selecionar [$PAD_DECIDE]Fechar
+1436|[$PAD_CURSOR_ALL]Selecionar [$PAD_DECIDE]Fechar
+1437|[$PAD_CURSOR_UD]Selecionar [$PAD_L2][$PAD_R2]Rolar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1438|[$PAD_CURSOR_UD]Selecionar [$PAD_L2][$PAD_R2]Rolar [$PAD_CANCEL]Voltar [$PAD_DECIDE]Reproduzir
+1439|[$PAD_CURSOR_UD]Selecionar [$PAD_L2][$PAD_R2]Rolar [$PAD_CANCEL]Voltar [$PAD_DECIDE]Reproduzir [$PAD_RL]Pausar
+1440|[$PAD_CURSOR_UD]Selecionar [$PAD_L2][$PAD_R2]Rolar [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1441|[$PAD_CURSOR_UD]Selecionar [$PAD_L2][$PAD_R2]Rolar [$PAD_R3]Girar Modelo [$PAD_RU]Trocar Traje [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1442|[$PAD_CURSOR_UD]Selecionar [$PAD_L2][$PAD_R2]Rolar [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar [$PAD_DECIDE]Ouvir Voz
+1443|[$PAD_CURSOR_UD]Selecionar [$PAD_L2][$PAD_R2]Rolar [$PAD_RU]Trocar Detalhes [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar
+1444|[$PAD_CURSOR_UD]Selecionar [$PAD_L2][$PAD_R2]Rolar [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar
+1445|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Ligar/Desligar Chat de Voz [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1446|[$PAD_CURSOR_ALL]Selecionar [$PAD_CANCEL]Voltar
+1447|[$PAD_CURSOR_UD]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]Baixar
+1448|[$PAD_CURSOR_UD]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]Enviar
+1449|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1450|[$PAD_RL]Atacar [$PAD_RU]Ataque Forte [$PAD_RD]Esquivar/Pular [$PAD_RR]Fúria
+1451|[$PAD_R1]Correr [$PAD_START]Menu de Pausa
+1452|[$PAD_DECIDE]Conversar
+1453|[$PAD_DECIDE]Conversar [$PAD_RU]Convidar para Missão
+1454|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Sua Classificação [$PAD_CANCEL]Voltar [$PAD_DECIDE]Detalhes do Usuário
+1455|[$PAD_RU]Ligar/Desligar Chat de Voz [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1456|[$PAD_L1]Pedido de Socorro
+1457|[$PAD_CURSOR_UD]Selecionar [$PAD_DECIDE]Sair
+1458|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_UD]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1459|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_CANCEL]Voltar
+1460|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1461|[$PAD_DECIDE]Concluir
+1462|[$PAD_R2]Iniciar Reprodução Automática [$PAD_DECIDE]Próximo
+1463|[$PAD_R2]Parar Reprodução Automática [$PAD_DECIDE]Próximo
+1464|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1465|[$PAD_RU]Convidar [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1466|[$PAD_CANCEL]Voltar
+1467|[$PAD_CURSOR_ALL]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]Detalhes do Usuário
+1468|[$PAD_CURSOR_ALL]Selecionar [$PAD_CANCEL]Voltar [$PAD_RL]Gamercard [$PAD_DECIDE]Detalhes do Usuário
+1469|[$PAD_DECIDE]Conversar [$PAD_RL]Dar Presente
+1470|[$PAD_DECIDE]Conversar [$PAD_CANCEL]Trocar Traje
+1471|[$PAD_DECIDE]Conversar [$PAD_RU]Convidar para Missão [$PAD_RL]Dar Presente
+1472|[$PAD_DECIDE]Conversar [$PAD_RU]Convidar para Missão [$PAD_CANCEL]Trocar Traje
+1473|[$PAD_DECIDE]Conversar [$PAD_RL]Dar Presente [$PAD_CANCEL]Trocar Traje
+1474|[$PAD_DECIDE]Conversar [$PAD_RU]Convidar para Missão [$PAD_RL]Dar Presente [$PAD_CANCEL]Trocar Traje
+1475|[$PAD_CANCEL]Voltar [$PAD_DECIDE]Baixar
+1476|[$PAD_CANCEL]Voltar [$PAD_DECIDE]Enviar
+1477|[$PAD_CURSOR_LR]Próxima Página
+1478|[$PAD_CURSOR_LR]Próxima Página [$PAD_DECIDE]Próximo
+1479|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1480|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_UD]Selecionar [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1481|[$PAD_CURSOR_ALL]Selecionar [$PAD_RL]Cancelar [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1482|[$PAD_SELECT]Posição Padrão [$PAD_R3]Mover Câmera [$PAD_CURSOR_LR]Trocar Página [$PAD_RU]Aproximar [$PAD_RL]Afastar [$PAD_CANCEL]Voltar
+1483|[$PAD_CURSOR_UD]Selecionar [$PAD_R3]Girar Modelo [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar
+1484|[$PAD_CURSOR_UD]Selecionar [$PAD_L2][$PAD_R2]Rolar [$PAD_RU]Avisos [$PAD_CANCEL]Voltar
+1485|[$PAD_CURSOR_UD]Selecionar [$PAD_L2][$PAD_R2]Rolar [$PAD_DECIDE]Ouvir Voz [$PAD_RU]Avisos [$PAD_CANCEL]Voltar
+1486|[$PAD_R1]Correr [$PAD_START]Menu de Pausa [$PAD_RL]Diário de Exploração
+1487|[$PAD_L1]Pedido de Socorro [$PAD_R1]Correr [$PAD_START]Menu de Pausa [$PAD_RL]Diário de Exploração
+1488|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_RL]Fechar [$PAD_CANCEL]Voltar ao Início [$PAD_DECIDE]OK
+1489|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_CURSOR_R]Próxima Página [$PAD_RL]Fechar [$PAD_CANCEL]Voltar ao Início [$PAD_DECIDE]OK
+1490|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_CURSOR_L]Página Anterior [$PAD_RL]Fechar [$PAD_CANCEL]Voltar ao Início [$PAD_DECIDE]OK
+1491|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_L]Página Anterior [$PAD_RL]Fechar [$PAD_CANCEL]Voltar ao Índice
+1492|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_L]Página Anterior [$PAD_CURSOR_R]Próxima Página [$PAD_RL]Fechar [$PAD_CANCEL]Voltar ao Índice
+1493|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_L]Página Anterior [$PAD_CURSOR_R]Próxima Página [$PAD_RL]Fechar [$PAD_CANCEL]Voltar ao Início
+1494|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_R]Próxima Página [$PAD_RL]Fechar [$PAD_CANCEL]Voltar ao Início
+1495|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_L]Página Anterior [$PAD_RL]Fechar [$PAD_CANCEL]Voltar ao Início
+1496|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_RL]Fechar [$PAD_CANCEL]Voltar ao Início
+1497|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_CURSOR_R]Próxima Página [$PAD_RL]Fechar [$PAD_CANCEL]Voltar ao Início
+1498|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_CURSOR_L]Página Anterior [$PAD_RL]Fechar [$PAD_CANCEL]Voltar ao Início
+1499|[$PAD_RL]Histórico de Batalhas [$PAD_CANCEL]Voltar
+1500|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_CURSOR_L]Página Anterior [$PAD_CURSOR_R]Próxima Página [$PAD_RL]Fechar [$PAD_CANCEL]Voltar ao Início [$PAD_DECIDE]OK
+1501|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Sua Classificação [$PAD_CANCEL]Voltar [$PAD_RL]Gamercard [$PAD_DECIDE]Detalhes do Usuário
+1502|[$PAD_CURSOR_LR]Selecionar [$PAD_CANCEL]Voltar [$PAD_RL]Gamercard
+1503|[$PAD_CURSOR_UD]Selecionar [$PAD_CANCEL]Cancelar [$PAD_DECIDE]OK
+1504|[$PAD_CURSOR_LR]Selecionar [$PAD_DECIDE]OK
+1505|[$PAD_CURSOR_LR]Selecionar [$PAD_CANCEL]Abortar [$PAD_DECIDE]OK
+1506|[$PAD_CURSOR_LR]Selecionar [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1507|[$PAD_CURSOR_LR]Selecionar [$PAD_R3]Girar Modelo [$PAD_RU]Ouvir Voz [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1508|[$PAD_CURSOR_UD]Trocar Item [$PAD_R3]Girar Modelo [$PAD_CANCEL]Recomeçar [$PAD_DECIDE]Editar [$PAD_START]Concluir
+1509|[$PAD_CURSOR_UD]Trocar Item [$PAD_R3]Girar Modelo [$PAD_CANCEL]Abortar [$PAD_DECIDE]Editar [$PAD_START]Concluir
+1510|[$PAD_CURSOR_LR]Selecionar [$PAD_R3]Girar Modelo [$PAD_RL]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_START]Concluir
+1511|[$PAD_CURSOR_UD]Trocar Item [$PAD_CURSOR_LR]Selecionar [$PAD_R3]Girar Modelo [$PAD_RL]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_START]Concluir
+1512|[$PAD_CURSOR_LR]Ajustar [$PAD_R3]Girar Modelo [$PAD_RL]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_START]Concluir
+1513|[$PAD_CURSOR_UD]Trocar Item [$PAD_CURSOR_LR]Ajustar [$PAD_R3]Girar Modelo [$PAD_RL]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_START]Concluir
+1514|[$PAD_R3]Girar Modelo [$PAD_RL]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_DECIDE]Editar [$PAD_START]Concluir
+1515|[$PAD_CURSOR_UD]Trocar Item [$PAD_R3]Girar Modelo [$PAD_RL]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_DECIDE]Editar [$PAD_START]Concluir
+1516|[$PAD_CURSOR_LR]Selecionar [$PAD_R3]Girar Modelo [$PAD_RL]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK [$PAD_START]Concluir
+1517|[$PAD_CURSOR_ALL]Selecionar [$PAD_R3]Girar Modelo [$PAD_RL]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK [$PAD_START]Concluir
+1518|[$PAD_CURSOR_LR]Selecionar [$PAD_R3]Girar Modelo [$PAD_RL]Restaurar Padrão [$PAD_RU]Ouvir Voz [$PAD_CANCEL]Voltar [$PAD_START]Concluir
+1519|[$PAD_CURSOR_LR]Selecionar [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar ao Editor [$PAD_DECIDE]Editar [$PAD_START]Concluir
+1520|[$PAD_CURSOR_UD]Trocar Item [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar [$PAD_DECIDE]Editar [$PAD_START]Concluir
+1521|[$PAD_CURSOR_UD]Trocar Item [$PAD_R3]Girar Modelo [$PAD_RL]Voltar [$PAD_CANCEL]Abortar [$PAD_DECIDE]Editar [$PAD_START]Concluir
+1522|[$PAD_CURSOR_LR]Selecionar [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar [$PAD_START]Concluir
+1523|[$PAD_CURSOR_UD]Trocar Item [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar [$PAD_CURSOR_LR]Selecionar [$PAD_START]Concluir
+1524|[$PAD_CURSOR_UD]Trocar Item [$PAD_CURSOR_LR]Selecionar [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar [$PAD_START]Concluir
+1525|[$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar [$PAD_DECIDE]Editar [$PAD_START]Concluir
+1526|[$PAD_CURSOR_LR]Ajustar [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar [$PAD_START]Concluir
+1527|[$PAD_R3]Girar Modelo [$PAD_CURSOR_ALL]Selecionar [$PAD_DECIDE]OK [$PAD_CANCEL]Voltar [$PAD_START]Concluir
+1528|[$PAD_CURSOR_UD]Trocar Item [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar [$PAD_CURSOR_LR]Ajustar [$PAD_START]Concluir
+1529|[$PAD_CURSOR_UD]Trocar Item [$PAD_CURSOR_LR]Ajustar [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar [$PAD_START]Concluir
+1530|[$PAD_CURSOR_UD]Trocar Item [$PAD_R3]Girar Modelo [$PAD_CANCEL]Abortar [$PAD_CURSOR_LR]Selecionar [$PAD_START]Concluir
+1531|[$PAD_CURSOR_UD]Trocar Item [$PAD_R3]Girar Modelo [$PAD_CANCEL]Abortar [$PAD_CURSOR_LR]Ajustar [$PAD_START]Concluir
+1532|[$PAD_CURSOR_LR]Selecionar [$PAD_R3]Girar Modelo [$PAD_RL]Voltar ao Editor [$PAD_CANCEL]Abortar [$PAD_DECIDE]Editar [$PAD_START]Concluir
+1533|[$PAD_CURSOR_UD]Trocar Item [$PAD_CURSOR_LR]Ajustar [$PAD_R3]Girar Modelo [$PAD_RU]Ouvir Voz [$PAD_CANCEL]Voltar [$PAD_START]Concluir
+1534|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_SELECT]Editar Perfil
+1535|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK [$PAD_SELECT]Editar Perfil
+1536|[$PAD_CURSOR_UD]Selecionar [$PAD_L2][$PAD_R2]Rolar [$PAD_R3]Girar Modelo [$PAD_CANCEL]Voltar
+1537|[$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1538|[$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1539|[$PAD_CURSOR_UD]Selecionar [$PAD_R3]Girar Modelo [$PAD_RL]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK [$PAD_START]Concluir
+1540|[$PAD_DECIDE]Conversar [$PAD_RU]Remover do Grupo [$PAD_RL]Dar Presente
+1541|[$PAD_DECIDE]Conversar [$PAD_RU]Remover do Grupo [$PAD_CANCEL]Trocar Traje
+1542|[$PAD_DECIDE]Conversar [$PAD_RU]Remover do Grupo
+1543|[$PAD_DECIDE]Conversar [$PAD_RU]Remover do Grupo [$PAD_RL]Dar Presente [$PAD_CANCEL]Trocar Traje
+1544|[$PAD_RU]Remover do Grupo [$PAD_RL]Dar Presente
+1545|[$PAD_RU]Remover do Grupo [$PAD_CANCEL]Trocar Traje
+1546|[$PAD_RU]Remover do Grupo
+1547|[$PAD_RU]Remover do Grupo [$PAD_RL]Dar Presente [$PAD_CANCEL]Trocar Traje
+1548|[$PAD_CURSOR_LR]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1549|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Ver Habilidade Equipada [$PAD_CANCEL]Voltar [$PAD_DECIDE]Pôr/Tirar Habilidade
+1550|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Voltar [$PAD_DECIDE]Tirar Habilidade
+1551|[$PAD_DECIDE]Editor de Personagem
+1552|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]OK
+1553|[$PAD_L2][$PAD_R2]Rolar
+1554|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Ligar/Desligar Chat de Voz [$PAD_CANCEL]Voltar [$PAD_RL]Gamercard [$PAD_DECIDE]OK
+1555|[$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar
+1556|[$PAD_RU]Convidar [$PAD_L1]Partir [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1557|[$PAD_L1]Partir [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1558|[$PAD_RL]Pedir para Entrar na Equipe [$PAD_RU]Convidar [$PAD_L1]Partir [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1559|[$PAD_RL]Pedir para Entrar na Equipe [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1560|[$PAD_RL]Pedir para Entrar na Equipe [$PAD_L1]Partir [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1561|[$PAD_RL]Seleção de Titã [$PAD_RU]Convidar [$PAD_L1]Partir [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1562|[$PAD_RL]Seleção de Titã [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1563|[$PAD_RL]Seleção de Titã [$PAD_L1]Partir [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1564|[$PAD_RL]Informações da Missão [$PAD_RU]Convidar [$PAD_L1]Partir [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1565|[$PAD_RL]Informações da Missão [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1566|[$PAD_RL]Informações da Missão [$PAD_L1]Partir [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1567|[$PAD_RL]Pedir para Entrar na Equipe [$PAD_RU]Convidar [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1568|[$PAD_RL]Seleção de Titã [$PAD_RU]Convidar [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1569|[$PAD_RL]Informações da Missão [$PAD_RU]Convidar [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1570|[$PAD_RL]Devorar [$PAD_RU]Ataque Forte [$PAD_RD]Pular [$PAD_RR]Fúria [$PAD_R1]Correr
+1571|[$PAD_RL]Seleção de Habilidade [$PAD_RU]Convidar [$PAD_L1]Partir [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1572|[$PAD_RL]Seleção de Habilidade [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1573|[$PAD_RL]Seleção de Habilidade [$PAD_L1]Partir [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1574|[$PAD_RL]Seleção de Habilidade [$PAD_RU]Convidar [$PAD_L2]Detalhes do Usuário [$PAD_START]Sair
+1575|[$PAD_CURSOR_UD]Selecionar [$PAD_RL]Detalhes do Equipamento [$PAD_RU]Detalhes da Habilidade [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1576|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar
+1577|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_SELECT]Editar Perfil [$PAD_START]Suporte ao Cliente
+1578|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK [$PAD_SELECT]Editar Perfil [$PAD_START]Suporte ao Cliente
+1579|[$PAD_CURSOR_ALL]Selecionar [$PAD_RL]Cancelar Configurações [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1580|[$PAD_CURSOR_ALL]Selecionar [$PAD_RL]Definir Material [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1581|[$PAD_CURSOR_ALL]Selecionar [$PAD_RL]Seleção de Música [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1582|[$PAD_CURSOR_ALL]Selecionar [$PAD_RL]Reproduzir [$PAD_RU]Restaurar Música Padrão [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1583|[$PAD_R1]Correr [$PAD_START]Menu de Pausa [$PAD_RL]Diário de Exploração [$PAD_RU]Menu Online
+1584|[$PAD_R1]Correr [$PAD_START]Menu de Pausa [$PAD_RL]Diário de Exploração [$PAD_RU]Menu Online [$PAD_DECIDE]Conversar
+1585|[$PAD_DECIDE]Conversar [$PAD_L1]Fornecer Materiais
+1586|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1587|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Sua Classificação [$PAD_CANCEL]Voltar [$PAD_DECIDE]Detalhes do Usuário
+1588|[$PAD_CURSOR_UD]Selecionar [$PAD_RL]Ver Recompensa da Temporada [$PAD_RU]Sua Classificação [$PAD_CANCEL]Voltar [$PAD_DECIDE]Detalhes do Usuário
+1589|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Sua Classificação [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1590|[$PAD_CURSOR_LR]Selecionar [$PAD_CANCEL]Voltar
+1591|[$PAD_L2]Registrar Predefinição [$PAD_L1]Recuperar Predefinição [$PAD_START]Ver DLC [$PAD_CURSOR_UD]Selecionar [$PAD_RU]Definir ID da Sala [$PAD_RL]Criar Sala [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1592|[$PAD_CURSOR_UD]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]Salvar
+1593|[$PAD_CURSOR_UD]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]Carregar
+1594|[$PAD_L2]Registrar Predefinição [$PAD_L1]Recuperar Predefinição [$PAD_START]Ver DLC [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Buscar Sala [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1595|[$PAD_L2]Detalhes do Usuário [$PAD_L1][$PAD_R1]Trocar Exibição [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Atualizar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1596|[$PAD_R2]Concluir Preparativos [$PAD_START]Menu de Pausa [$PAD_RL]Ver Detalhes da Missão [$PAD_RU]Editar Sala
+1597|[$PAD_L2]Detalhes do Usuário [$PAD_CURSOR_UD]Selecionar [$PAD_RU]Convidar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1598|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Ligar/Desligar Chat de Voz [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1599|[$PAD_CURSOR_UD]Selecionar [$PAD_RL]Seleção de Música [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1600|[$PAD_RU]Ligar/Desligar Chat de Voz [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1601|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Ligar/Desligar Chat de Voz [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1602|[$PAD_L2]Registrar Predefinição [$PAD_L1]Recuperar Predefinição [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Partir [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1603|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1604|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Restaurar Padrão [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK [$PAD_SELECT]Editar Perfil [$PAD_START]Suporte ao Cliente
+1605|[$PAD_CURSOR_ALL]Selecionar [$PAD_RL]Pegar Tudo [$PAD_RU]Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1606|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Definir ID da Sala [$PAD_RL]Atualizar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1607|[$PAD_R2]Cancelar Preparativos [$PAD_RL]Ver Detalhes da Missão [$PAD_DECIDE]Partir
+1608|[$PAD_START]Menu de Pausa [$PAD_RL]Ver Detalhes da Missão [$PAD_RU]Ver Detalhes da Sala [$PAD_DECIDE]Entrar no Meio
+1609|[$PAD_CURSOR_UD]Selecionar [$PAD_CANCEL]Voltar [$PAD_RL]Gamercard [$PAD_DECIDE]OK
+1610|[$PAD_R2]Concluir Preparativos [$PAD_START]Menu de Pausa [$PAD_RL]Pedir para Entrar na Equipe [$PAD_RU]Editar Sala
+1611|[$PAD_R2]Cancelar Preparativos [$PAD_DECIDE]Partir
+1612|[$PAD_R2]Concluir Preparativos [$PAD_START]Menu de Pausa [$PAD_RL]Seleção de Titã [$PAD_RU]Ver Detalhes da Sala
+1613|[$PAD_R2]Concluir Preparativos [$PAD_START]Menu de Pausa [$PAD_RL]Seleção de Titã [$PAD_RU]Editar Sala
+1614|[$PAD_R2]Concluir Preparativos [$PAD_START]Menu de Pausa [$PAD_RL]Seleção de Habilidade [$PAD_RU]Ver Detalhes da Sala
+1615|[$PAD_R2]Concluir Preparativos [$PAD_START]Menu de Pausa [$PAD_RL]Seleção de Habilidade [$PAD_RU]Editar Sala
+1616|[$PAD_L2]Gamercard [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Seleção de Música [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1617|[$PAD_L2]Gamercard [$PAD_START]Ver Configurações de DLC [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Atualizar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1618|[$PAD_START]Ver Configurações de DLC [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Atualizar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1619|[$PAD_R2]Concluir Preparativos [$PAD_START]Menu de Pausa [$PAD_RL]Ver Detalhes da Missão [$PAD_RU]Ver Detalhes da Sala
+1620|[$PAD_R2]Concluir Preparativos [$PAD_START]Menu de Pausa [$PAD_RL]Pedir para Entrar na Equipe [$PAD_RU]Ver Detalhes da Sala
+1621|[$PAD_R2]Cancelar Preparativos [$PAD_RL]Ver Detalhes da Missão
+1622|[$PAD_R2]Cancelar Preparativos
+1623|[$PAD_START]Ver DLC [$PAD_CURSOR_UD]Selecionar [$PAD_RU]Definir ID da Sala [$PAD_RL]Criar Sala [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1624|[$PAD_CURSOR_UD]Selecionar [$PAD_RL]Partir [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1625|[$PAD_START]Ver DLC [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Buscar Sala [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1626|[$PAD_L3][$PAD_CURSOR_ALL]Mover Cursor [$PAD_START]Menu de Pausa [$PAD_R1]Movimento Rápido [$PAD_RL]Trocar Câmera [$PAD_DECIDE]OK
+1627|[$PAD_L3][$PAD_CURSOR_ALL]Mover Cursor [$PAD_START]Menu de Pausa [$PAD_L1]Pedido de Socorro [$PAD_R1]Movimento Rápido [$PAD_RL]Trocar Câmera [$PAD_DECIDE]OK
+1628|[$PAD_CURSOR_ALL]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK [$PAD_START]Menu de Pausa
+1629|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Registro de Atividades [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK [$PAD_START]Menu de Pausa
+1630|[$PAD_CURSOR_ALL]Selecionar [$PAD_CANCEL]Voltar [$PAD_START]Menu de Pausa
+1631|[$PAD_CURSOR_ALL]Selecionar [$PAD_L1]Pedido de Socorro [$PAD_RU]Trocar Equipamento/Habilidades [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1632|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Trocar Equipamento/Habilidades [$PAD_RL]Seleção de Música [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1633|[$PAD_CURSOR_ALL]Selecionar [$PAD_L1]Pedido de Socorro [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar
+1634|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Trocar Detalhes [$PAD_RL]Seleção de Música [$PAD_CANCEL]Voltar
+1635|[$PAD_L1][$PAD_R1]Trocar Seleção [$PAD_CURSOR_UD]Selecionar [$PAD_CURSOR_LR]Próxima Página [$PAD_CANCEL]Voltar
+1636|[$PAD_CURSOR_LR]Próxima Página [$PAD_CANCEL]Voltar
+1637|[$PAD_L2]Registrar Predefinição [$PAD_L1]Recuperar Predefinição [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Buscar Sala [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1638|[$PAD_CURSOR_UD]Selecionar [$PAD_RL]Buscar Sala [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1639|[$PAD_CURSOR_UD]Selecionar [$PAD_RL]Atualizar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1640|[$PAD_L2]Gamercard [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Atualizar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1641|[$PAD_L2]Registrar Predefinição [$PAD_L1]Recuperar Predefinição [$PAD_CURSOR_UD]Selecionar [$PAD_RU]Definir ID da Sala [$PAD_RL]Criar Sala [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1642|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Definir ID da Sala [$PAD_RL]Criar Sala [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1643|[$PAD_START]Menu de Pausa [$PAD_RL]Seleção de Habilidade [$PAD_RU]Editar Sala
+1644|[$PAD_START]Menu de Pausa [$PAD_RL]Seleção de Titã [$PAD_RU]Editar Sala
+1645|[$PAD_START]Menu de Pausa [$PAD_RL]Pedir para Entrar na Equipe [$PAD_RU]Editar Sala
+1646|[$PAD_CURSOR_UD]Selecionar [$PAD_RL]Seleção de Música [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1647|[$PAD_CURSOR_UD]Selecionar [$PAD_R2]Ordenar [$PAD_RU]Trocar Detalhes [$PAD_RL]Remover Membro [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1648|[$PAD_CURSOR_UD]Selecionar [$PAD_R2]Ordenar [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1649|[$PAD_CURSOR_UD]Selecionar [$PAD_R2]Ordenar [$PAD_RL]Remover Membro [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1650|[$PAD_CURSOR_UD]Selecionar [$PAD_R2]Ordenar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1651|[$PAD_CURSOR_UD]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]Pôr/Tirar Item
+1652|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Trocar Detalhes [$PAD_RL]Predefinição [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1653|[$PAD_CURSOR_ALL]Selecionar [$PAD_R3]Girar Modelo [$PAD_RU]Trocar Detalhes [$PAD_RL]Renomear Predefinição [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1654|[$PAD_CURSOR_ALL]Selecionar [$PAD_RU]Trocar Detalhes [$PAD_RL]Remover [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1655|[$PAD_CURSOR_UD]Selecionar [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1656|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_R2]Ordenar [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar
+1657|[$PAD_CANCEL]Voltar [$PAD_DECIDE]Editar [$PAD_START]Concluir
+1658|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_R2]Ordenar [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1659|[$PAD_CURSOR_ALL]Selecionar [$PAD_R3]Girar Modelo [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1660|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_UD]Selecionar [$PAD_START]Definir Tipo de Equipamento [$PAD_RL]Predefinição [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1661|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_UD]Selecionar [$PAD_START]Definir Tipo de Equipamento [$PAD_RL]Predefinição [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1662|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Predefinição [$PAD_RU]Ver Habilidade Equipada [$PAD_CANCEL]Voltar [$PAD_DECIDE]Pôr/Tirar Habilidade
+1663|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_UD]Selecionar [$PAD_RU]Voltar [$PAD_DECIDE]Tirar Habilidade
+1664|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_UD]Selecionar [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar
+1665|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_UD]Selecionar [$PAD_CANCEL]Voltar
+1666|[$PAD_L1][$PAD_R1]Trocar Item [$PAD_CURSOR_ALL]Selecionar [$PAD_START]Definir Tipo de Equipamento [$PAD_RL]Predefinição [$PAD_RU]Trocar Detalhes [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1667|[$PAD_L1][$PAD_R1]Mover [$PAD_CURSOR_LR]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1668|[$PAD_RR]Atirar
+1669|[$PAD_CURSOR_LR]Selecionar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK [$PAD_SELECT]Editar Perfil [$PAD_START]Suporte ao Cliente
+1670|[$PAD_CURSOR_UD]Selecionar [$PAD_DECIDE]OK
+1671|[$PAD_L2]Registrar Predefinição [$PAD_L1]Recuperar Predefinição [$PAD_START]Ver Complementos [$PAD_CURSOR_UD]Selecionar [$PAD_RU]Definir ID da Sala [$PAD_RL]Criar Sala [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1672|[$PAD_L2]Registrar Predefinição [$PAD_L1]Recuperar Predefinição [$PAD_START]Ver Complementos [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Buscar Sala [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1673|[$PAD_L2]Gamercard [$PAD_START]Ver Configurações de Complementos [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Atualizar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1674|[$PAD_START]Ver Configurações de Complementos [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Atualizar [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1675|[$PAD_START]Ver Complementos [$PAD_CURSOR_UD]Selecionar [$PAD_RU]Definir ID da Sala [$PAD_RL]Criar Sala [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1676|[$PAD_START]Ver Complementos [$PAD_CURSOR_UD]Selecionar [$PAD_RL]Buscar Sala [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+1677|[$PAD_RL]Trocar Câmera
+1678|[$PAD_SELECT]Editar Perfil
+1679|[$PAD_CURSOR_LR]Selecionar [$PAD_DECIDE]OK [$PAD_SELECT]Editar Perfil
+1680|[$PAD_CURSOR_ALL]Selecionar [$PAD_R2]Ordenar [$PAD_RU]Trocar Detalhes [$PAD_RL]Remover Membro [$PAD_CANCEL]Voltar [$PAD_DECIDE]OK
+7314|[$PAD_CANCEL]Voltar [$PAD_RL]Gamercard

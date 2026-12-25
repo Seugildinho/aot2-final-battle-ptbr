@@ -1,0 +1,6 @@
+30795|Eu acreditava que, se massacrássemos todos os Titãs, seríamos livres de novo. Mas agora...
+30796|Eu arriscaria a minha própria vida sem pestanejar, mas, não... Não estou pronto para sacrificar os outros.
+30797|Ainda não entendemos nada sobre este mundo! Absolutamente nada!
+30798|Elimine os [r][0:PARTY][/]!
+30799|Elimine o grupo inimigo: [0:CHARA_G]!
+30800|Elimine [1:CHARA_G] com [0:CHARA_G] e companhia!

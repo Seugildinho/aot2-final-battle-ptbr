@@ -1,0 +1,480 @@
+26401|Desculpa a demora!
+26402|Parece que vocês ainda não terminaram. Dou uma mão!
+26403|Certo, que comece a batalha!
+26404|Às vezes é preciso ir com calma.
+26405|É cedo para perder a esperança. Vamos voltar vivos para casa.
+26406|Vamos salvá-los!
+26407|Não podemos deixar que escapem! Rápido!
+26408|Não os deixem passar. Se passarem, será uma catástrofe.
+26409|Corram pela vida! Se nos pegarem, já era!
+26410|Vamos acabar com isto de uma vez por todas!
+26411|O tempo é curto! Sejam ágeis!
+26412|Isso, vencemos!
+26413|Paramos o avanço dos Titãs!
+26414|Foi por pouco, mas conseguimos.
+26415|Então... acho que vencemos.
+26416|É, conseguimos! Talvez agora eu possa ir para casa.
+26417|Parece que fracassamos. É melhor recuar.
+26418|É o meu fim?
+26419|Estamos em vantagem. Talvez dê para vencer agora.
+26420|Eles estão em vantagem. A coisa pode ficar feia...
+26421|Vamos começar a missão.
+26422|Avançando!
+26423|Vou dar apoio a eles!
+26424|Vou salvá-los!
+26425|Vou defender este lugar até o último suspiro!
+26426|Todos, para a frente!
+26427|Nossos amigos precisam de ajuda! Vão!
+26428|Vamos! Vamos tirar nosso pessoal de lá!
+26429|Posições de defesa, pessoal!
+26430|Ótimo, missão cumprida!
+26431|Urgh... Missão fracassada.
+26432|Não adianta... Abortar missão.
+26433|Não vou deixar meus companheiros morrerem!
+26434|É impossível... Não dá para vencer.
+26435|Estou... longe de ser livre. Sinceramente, tenho inveja de todos.
+26436|Vou voltar para minha terra natal.
+26437|Alguém tem que fazer isto...
+26438|Só quero acabar com tudo isto o quanto antes.
+26439|Talvez um dia eu ache algo mais importante que a minha própria vida.
+26440|Obrigado... Quase morri ali.
+26441|Não podemos ser derrotados antes de cumprir nosso objetivo.
+26442|Que habilidade incrível, comandante. Acho que nunca vou chegar ao seu nível.
+26443|Alguém com essa habilidade não é alguém que se queira como inimigo.
+26444|O que parece calma por fora esconde uma determinação ardente por dentro...
+26445|Já chega? Fiz a minha parte.
+26446|Pôr uma garota indefesa contra essas monstruosidades... O que eles têm na cabeça?
+26447|Você veio com tudo; só respondi à altura.
+26448|Este parece muito feroz.
+26449|É um Anormal.
+26450|Devíamos ir ajudar.
+26451|Eles estão mal. Será que dá tempo?
+26452|Veio salvar a donzela em perigo? Fico lisonjeada, [0:HERO_FAMN].
+26453|Para um ser humano, [0:HERO_FSTN], até que você é legal.
+26454|Você aqui, [0:HERO_FSTN]? Então estou salva.
+26455|Não foi nada.
+26456|Obrigada, Reiner. Te devo uma.
+26457|Em boa hora, Bertholdt. Eu podia ter virado uma mancha no chão se você não viesse.
+26458|Obrigada, Armin. Você se vira muito bem... para um fraco.
+26459|Hum. Hoje o dia está cheio de surpresas.
+26460|Obrigada, Eren. Um dia desses eu retribuo.
+26461|Pare de me dar tanto trabalho, Reiner.
+26462|Está olhando o quê? Isto é guerra. Lute logo!
+26463|"Me importar" é meio forte.
+26464|Por favor. É o meu trabalho.
+26465|Não estou com raiva. Só meio irritada por ter que te salvar.
+26466|É isso que te diferencia dos novatos.
+26467|Você tem garra, [0:HERO_FAMN].
+26468|Impressionante, [0:HERO_FSTN]. Parece ter nascido para isso.
+26469|Eu te subestimei, [0:HERO_FSTN]. Você tem coragem. Gosto disso.
+26470|Boa manobra, Reiner. Andou treinando?
+26471|Você está animado hoje, Bertholdt. Aconteceu algo especial?
+26472|Você é uma fera, Mikasa... mais que as da floresta.
+26473|Ótimo trabalho, Armin. Quer dizer, para você.
+26474|Você luta muito bem, para quem faz tanto corpo mole.
+26475|Você venceu aquela coisa? ...Nada mau.
+26476|Coisa de veterano mesmo.
+26477|Boa, [0:HERO_FAMN]. Você derrubou aquela coisa com força.
+26478|Nada mau, [0:HERO_FSTN]. Sua habilidade é para valer.
+26479|Você fez parecer um passeio no parque, [0:HERO_FSTN].
+26480|Estão acabando comigo. Socorro, por favor.
+26481|Está ficando perigoso... Preciso de reforços.
+26482|Dou uma mão.
+26483|Estou indo.
+26484|Tsc. Encurralada como um rato...
+26485|Não tenho a menor chance. Preciso de reforços.
+26486|Parece que alguém precisa de ajuda já.
+26487|Estou indo. Só aguente.
+26488|Vejo que ainda está vivo.
+26489|Você está bem? Vou com você.
+26490|Parece que você está bem.
+26491|Vou sobreviver.
+26492|Acho que eu errei.
+26493|Para mim chega. Estou fora.
+26494|Vim dar apoio.
+26495|Parece que cheguei bem na hora.
+26496|Lá vou eu.
+26497|Talvez seja bom ter uma distração de vez em quando.
+26498|Não quero morrer em um lugar destes.
+26499|Temos que ajudar.
+26500|Será que dá para alcançá-los?
+26501|Vou fazer tudo o que puder para defender este lugar.
+26502|Precisamos ir logo.
+26503|Acho que preciso dar tudo de mim.
+26504|Não há tempo para hesitar.
+26505|Está satisfeito agora?
+26506|Escapamos.
+26507|Vencemos. Mesmo assim...
+26508|Acho que é uma boa notícia.
+26509|Fracassamos.
+26510|Eu não tinha o que era preciso.
+26511|Esta está no papo.
+26512|Os Titãs vão nos dominar.
+26513|Certo, vamos começar.
+26514|Certo, vamos avançar?
+26515|Acho que devia ir ajudar.
+26516|Parece que ficamos na defesa.
+26517|Vou com vocês.
+26518|Certo, avancem!
+26519|Deem apoio.
+26520|Ajudem eles.
+26521|Defendam até o último suspiro.
+26522|Deu certo.
+26523|Fracassamos.
+26524|Abortar a missão.
+26525|Hora de levar a sério.
+26526|Nunca pensei que acabaríamos em uma situação tão desesperadora.
+26527|Aprender combate corpo a corpo não serve para nada contra um Titã.
+26528|Talvez ser levado pela correnteza faça parte de ser comum.
+26529|O Eren tem a ideia errada de mim. Sou só uma garota frágil e delicada.
+26530|Cansei de brincar de soldado neste mundo quebrado. Isso é coisa de idiota.
+26531|Quero sobreviver. Só obedeço a esse impulso.
+26532|Obrigada. Agora posso voltar à luta.
+26533|Sério? Eu?
+26534|Muito engraçado. Mas prefiro morrer a ser sua parente!
+26535|Uma força dessas do nosso lado seria muito útil.
+26536|Nenhuma surpresa. Era mais ou menos o que eu esperava dele.
+26537|E eu achando que você era só um covarde! Mas você sabe lutar. Quem diria?
+26538|Quem é o CARA?!
+26539|Vejam como eu sou forte!
+26540|Este trabalho nunca é fácil!
+26541|Madeira! Você nunca teve chance contra mim!
+26542|Aquele não é um Titã qualquer!
+26543|Parece um Anormal!
+26544|Aquele sinal de fumaça... Precisam de ajuda!
+26545|Temos que ajudá-los! Rápido!
+26546|Valeu pela ajuda, [0:HERO_FAMN]!
+26547|Bom te ver, [0:HERO_FSTN]. Isso, sim, é chegar na hora!
+26548|Valeu, [0:HERO_FSTN]. Sei que você me cobre!
+26549|Quem diria que o maníaco suicida salvaria a MINHA pele?
+26550|O-Oi, Mikasa. Obrigado pela mãozinha.
+26551|Valeu pela ajuda, Marco! Venho correndo da próxima vez que você precisar!
+26552|Reiner, que bom te ver! Valeu.
+26553|A senhora salvou minha pele. Agradeço muito!
+26554|Gratidão era a ÚLTIMA coisa que eu esperava de você. Enfim, não morra.
+26555|Foi por pouco! Tome cuidado, Mikasa.
+26556|Toma cuidado, tá? Ou, se for morrer, que pelo menos seja em grande estilo!
+26557|Então vou esperar ansioso!
+26558|Pega mais leve, Thomas! Só se vive uma vez, sabia?
+26559|Uau, impressionante!
+26560|Uau, a experiência faz mesmo toda a diferença.
+26561|Demais, [0:HERO_FAMN]!
+26562|Você está acabando com eles, [0:HERO_FSTN]. Deixa uns para mim!
+26563|Você só fica mais forte, [0:HERO_FSTN]. Respeito!
+26564|Lá vai o maníaco suicida. Não posso deixar toda a atenção para ele!
+26565|Trabalho de primeira, Mikasa. Fiquei de queixo caído.
+26566|Você está acima dos outros, Marco!
+26567|Confiável como sempre, Reiner! Que bom ter você conosco.
+26568|Você sempre dá um jeito, Armin!
+26569|Você matou... Demais.
+26570|Você está em outro nível! Como eu faço para ficar assim?
+26571|Caram... [0:HERO_FAMN], você tem que me ensinar isso!
+26572|Belo trabalho, [0:HERO_FSTN]! Me dá umas dicas depois?
+26573|O que É você, [0:HERO_FSTN]? A maioria estaria se borrando!
+26574|Desculpa pedir, mas dá uma mão?!
+26575|Preciso de apoio aqui!
+26576|Aguenta! Estou indo ajudar!
+26577|Estou indo! Só aguenta mais um pouco!
+26578|Gente? Estou a segundos da morte aqui!
+26579|Socorro, por favor! Estou encrencado!
+26580|Droga! Preciso correr ou eles já eram!
+26581|Tenho que correr! Não há tempo a perder!
+26582|Ei, você está bem?!
+26583|Que bom te ver inteiro.
+26584|Hehe, deu tudo certo.
+26585|Por hoje chega. Para mim acabou.
+26586|Titãs nojentos, agora é comigo!
+26587|Parece que minha ajuda cairia bem!
+26588|Façam todos em tirinhas!
+26589|Não vou ser superado por um maníaco suicida!
+26590|Não posso morrer em um lugar destes!
+26591|Tomara que a gente chegue a tempo!
+26592|Vou alcançá-los e fazer em pedaços!
+26593|Não deixem passar nenhum!
+26594|Hã? Então agora temos que fugir para vencer?
+26595|Foi para isto que me alistei!
+26596|Não temos tempo para ficar pensando!
+26597|Jean Kirschtein, pronto para a ação!
+26598|Da próxima vez, vou com tudo!
+26599|Conseguimos. Que alívio!
+26600|Parece que conseguimos escapar.
+26601|Acabou? Nós vencemos?
+26602|Conseguimos... Só fico feliz que tenha acabado!
+26603|Ah, vá! Não acredito que fracassamos!
+26604|Quando é que eu vou aprender?!
+26605|Estamos quase acabando com eles!
+26606|Já era para nós!
+26607|Certo, vamos começar!
+26608|Eles precisam do meu apoio!
+26609|Tenho que ajudar!
+26610|Nada vai passar por mim!
+26611|Vamos, pessoal! Acabem com eles!
+26612|Reforços!
+26613|Tenho que ajudar. Me dá uma mão!
+26614|Defendam com tudo!
+26615|Missão cumprida! É!
+26616|Estragamos a missão de vez!
+26617|É melhor abortar a missão.
+26618|Hora de mostrar serviço!
+26619|Acho que é hora de encarar a realidade.
+26620|Sei que temos que lutar. É assim que é.
+26621|É o trabalho que escolhemos, e temos que ir até o fim.
+26622|O Eren e eu... parecidos? É piada? Eu é que não vou rir.
+26623|Dei um impulso forte com o DMT por só um segundo e usei a inércia para poupar gás.
+26624|Sou sincero até demais, mas é melhor que ser desses que se fazem de durões e morrem de medo.
+26625|Desculpa, Floch. Não queria te fazer passar por essa merda.
+26626|Certo, com você aqui, devemos conseguir virar o jogo!
+26627|É, já lutamos muito. A experiência conta bastante, sabia?
+26628|Nossa, me faz um favor e para de ser tão suicida, tá?
+26629|Alguém andou observando e aprendendo, hein? Continue assim, Floch!
+26630|Boa, Armi... Ah, é você, Nifa! Isso explica muita coisa.
+26631|Acho que é a diferença que a experiência faz, né? Mas que tipo de experiência esse cara teve?!
+26632|Aquele maníaco suicida não vai levar a melhor sobre mim. Nunca!
+26633|Tchauzinho, monte de carne!
+26634|Vocês, Titãs, podem ser grandes, mas é só isso que têm!
+26635|Vocês viram isso? Devo ser invencível!
+26636|Devia me orgulhar de ter matado esse!
+26637|Estou com um mau pressentimento sobre este!
+26638|Parece um Anormal!
+26639|Olha aquele sinal de fumaça. Tem algo errado!
+26640|Está vendo aquele sinal? É uma situação crítica!
+26641|[0:HERO_FAMN], você veio! Valeu!
+26642|Você sempre cuida de mim, [0:HERO_FSTN]!
+26643|Salvou minha pele de novo, [0:HERO_FSTN], como eu sabia que ia fazer!
+26644|Não esquenta!
+26645|Hehe, nada mau, né?
+26646|Valeu, Reiner! Com você aqui, já ganhamos!
+26647|E aí, Marco! Ainda bem que somos amigos!
+26648|Muito obrigado, Jean. Um dia eu retribuo!
+26649|Salvo pela garota da batata...? Agradeço, mas não vou te dar minha ração!
+26650|Ih. Foi a Sardenta que me salvou. Do jeito que ela é, vai querer algo depois...
+26651|Conheço bem o campo de batalha!
+26652|Nossa, dá para ser mais imprudente? Enfim, que bom que cheguei a tempo.
+26653|Você me deve uma, Ymir! Entendeu?
+26654|Ah. Não há de quê? ...Senhor!
+26655|E aí, senhor? Não sou nada mau, né?
+26656|Uau... Será que consigo fazer isso?
+26657|Você é muito bom, [0:HERO_FAMN]! Não tanto quanto eu, claro.
+26658|Boa, [0:HERO_FSTN]! Eu diria que você já está no meu nível.
+26659|Nossa, [0:HERO_FSTN]! Você é mais fera que os Titãs!
+26660|Mandou bem, Sasha! É melhor eu me esforçar também!
+26661|Gostei do seu estilo, Christa! Continue acabando com eles!
+26662|Que bom ter você aqui, Reiner! Nunca decepciona!
+26663|Fenomenal, Jean! Agora vamos ver quem derruba mais Titãs!
+26664|Como você fica tão calma lutando contra essas coisas, Annie?
+26665|Uau, você matou mesmo!
+26666|Podia ser forte, mas não foi páreo para você.
+26667|Você venceu aquela coisa, [0:HERO_FAMN]?! ...De outro mundo.
+26668|Você deu uma aula àquela aberração, [0:HERO_FSTN]! Mandou bem!
+26669|Boaaa, [0:HERO_FSTN]. Para você, é só mais um dia comum.
+26670|Claro, estou indo!
+26671|Já era para mim... Socorro!
+26672|Não... Por favor, socorro!
+26673|Estou indo! Não morre, hein!
+26674|Tenho que ajudar antes que seja tarde!
+26675|Ei, ainda está inteiro?
+26676|Parece que nós dois estamos bem!
+26677|Parece que deu tudo certo.
+26678|Acho que já lutei o bastante por hoje.
+26679|Vim para lutar!
+26680|Parece que cheguei na hora!
+26681|Fique de olho em mim; pode aprender uma coisa ou outra!
+26682|Deus ajuda quem cedo madruga!
+26683|De jeito nenhum vou morrer aqui!
+26684|Temos que ajudá-los!
+26685|Você não vai escapar de mim!
+26686|Nada vai passar por mim!
+26687|Não vão me pegar!
+26688|Tudo se resume a isto!
+26689|Tempo é um luxo que não temos.
+26690|Vou mostrar do que sou capaz!
+26691|Estou bem aqui com você!
+26692|É, conseguimos!
+26693|Aguentamos! Ótimo trabalho!
+26694|Ainda bem que saímos dessa!
+26695|Vencemos mesmo?
+26696|Acabou! Já posso ir para casa?
+26697|Droga, fracassamos.
+26698|É assim que acaba para mim?
+26699|Boa! Não parem!
+26700|Droga. Estamos perdendo terreno!
+26701|Não posso estragar esta missão!
+26702|Pode avançar?
+26703|Nosso pessoal precisa de ajuda!
+26704|De jeito nenhum algo vai passar por mim!
+26705|Vou me juntar!
+26706|Deem apoio a eles!
+26707|Vão ajudar eles!
+26708|Não deixem nada passar!
+26709|Parece que conseguimos!
+26710|Droga... Fracassamos.
+26711|Talvez seja hora de jogar a toalha.
+26712|Deixa eles comigo!
+26713|Os Titãs estão acabando com a gente.
+26714|Arriscar a vida por alguém sem pensar duas vezes: isso, sim, é heroico.
+26715|O que será que a mamãe diria se me visse agora?
+26716|Sou profissional no campo de batalha. Sobrevivo a qualquer missão que mandarem!
+26717|Agora que me formei entre os dez primeiros, posso voltar à vila de cabeça erguida!
+26718|Lá em casa, todos diziam que um baixinho como eu nunca viraria soldado.
+26719|Valeu, Nifa! Você salvou minha pele!
+26720|Valeu, Floch! Você sabe mesmo se virar, hein?
+26721|Uau, impressionante. Mas tem algo suspeito nele...
+26722|A Polícia do Interior não tem experiência com Titãs, né? Considerando isso, que nível impressionante.
+26723|Uau. O gênio Conny aqui vai ter que se esforçar, ou você me passa, Floch!
+26724|Hoje não vão fazer lanche de mim, Titãs!
+26725|Se fossem animais, eu teria carne para a vida inteira.
+26726|Foi por pouco... Achei que nunca mais comeria nada!
+26727|Depois de cuidar de uma coisa dessas, acho que merecemos uma recompensa!
+26728|Aquele Titã... Estou com um péssimo pressentimento.
+26729|É um Anormal. Por favor, cuidado!
+26730|Tenho que correr. Tomara que dê tempo!
+26731|Fico muitíssimo grata!
+26732|Você é meu herói, [0:HERO_FAMN].
+26733|Você me salvou de novo. Você é... é um deus disfarçado, [0:HERO_FSTN]?!
+26734|Vou viver para comer de novo! Obrigada, [0:HERO_FSTN]!
+26735|Se pensa em me recompensar, algo da despensa dos oficiais seria bom!
+26736|Mikasaaaa! Obrigadaaaa!
+26737|Valeu, Conny! Eu sentia que você viria!
+26738|Vou retribuir o favor! ...Bom, vou tentar.
+26739|Você é um anjo...? De qualquer jeito, obrigada!
+26740|Valeu, Marco! Que bom estar no seu esquadrão!
+26741|Sério?! ...Sem nada em troca?
+26742|Ei, valeu! Pão, batata, carne... não sou exigente!
+26743|Que bom que está sã e salva, Christa. Agora vamos terminar isto!
+26744|Pode deixar!
+26745|Ah, a vida e suas escolhas... Acho que vou querer o pão.
+26746|Bom trabalho!
+26747|Eu nunca conseguiria lutar assim!
+26748|Trabalho matador, [0:HERO_FAMN]!
+26749|Você está com tudo, [0:HERO_FSTN]! Mas eu também sei fazer bonito!
+26750|Que classe, [0:HERO_FSTN]! Você podia correr com nós, caçadores!
+26751|Meus parabéns, Ymir!
+26752|Uau, você É profissional nisso, Conny!
+26753|Ótimo trabalho, Mina! ...Mudando de assunto, sinto que o jantar vai ser espetacular.
+26754|A Polícia Militar manda mesmo bem! ...Vocês não comem melhor que a gente, comem?
+26755|Você é uma fera, Mikasa. Uma mulher-fera selvagem e voadora!
+26756|Você desmontou aquela coisa sem nem piscar!
+26757|Eu sabia que você tinha o que é preciso para caçar uma presa tão formidável.
+26758|Você acabou com aquele Titã, [0:HERO_FAMN]! Boa!
+26759|Incrível! Você deixou aquele gigante em pedaços, [0:HERO_FSTN]!
+26760|Uhu! Olha só você, [0:HERO_FSTN]! Daria um ótimo caçador, sabia?
+26761|Alguém me dá uma mão!
+26762|Por favor, preciso de apoio!
+26763|Por favor, aguenta! Já chego aí!
+26764|Já era para mim! Me ajuda, por favor!
+26765|É o meu fim. Socorro!
+26766|Tenho que ajudar antes que seja tarde demais!
+26767|É melhor eu ir para lá, e rápido!
+26768|Como está a situação aqui?
+26769|Você também parece bem!
+26770|Estou bem. Vamos!
+26771|Dei um passo maior que a perna. Preciso recuar.
+26772|Cheguei a tempo! Certo, lá vou eu!
+26773|Sasha Braus ao resgate!
+26774|Vamos, pessoal! Rápido!
+26775|Este cheiro... A caçada começou! Vou comer minha presa!
+26776|Vou mostrar como um animal acuado pode dar medo.
+26777|Por favor, que eles estejam bem!
+26778|Tenham cem vezes mais cuidado que o normal! Nada é mais perigoso que um animal acuado!
+26779|Não deem nem um centímetro!
+26780|É vital que a gente escape e sobreviva!
+26781|Sei que podemos vencer isto, juntos.
+26782|Temos que ir logo, ou não vai dar tempo!
+26783|Rumo à glória!
+26784|Entendido. Vamos!
+26785|Agora, o banquete da vitória, hehehe.
+26786|Eles não passaram!
+26787|Que alívio que não nos pegaram.
+26788|Vamos só ficar felizes por ter sobrevivido.
+26789|Se continuarmos retomando terra assim, não vamos mais nos preocupar com comida!
+26790|Esta missão está um desastre. Vamos recuar.
+26791|Como isto pôde acontecer?
+26792|Ótimo! Não tem como perder!
+26793|Não pode ser. Estão acabando com a gente!
+26794|Vamos dar tudo de nós nesta missão!
+26795|Certo, avançando!
+26796|Precisamos dar apoio a eles!
+26797|Salvá-los é a prioridade número um!
+26798|Deixem a defesa tão forte quanto a Muralha!
+26799|Hora do reencontro!
+26800|Deem apoio!
+26801|Temos que ajudá-los! Me dá uma mão!
+26802|Mantenham a posição, pessoal!
+26803|Isso! Missão cumprida!
+26804|Parece que fracassamos!
+26805|Abortar missão!
+26806|Estou com um bom pressentimento hoje!
+26807|Que medo. Quero voltar para minha vila.
+26808|Vamos retomar nossa terra e fazer um banquete! Tragam a CARNE, bwahaha!
+26809|Já contribuí bastante para a luta da humanidade. Acho que está na hora de me formar do título de "garota da batata".
+26810|Não existe etiqueta na hora de abater a presa.
+26811|Quem subestima a floresta morre! Acho que só quem cresceu caçando entende isso.
+26812|Achei que provaria todo tipo de comida gostosa ao sair da vila, mas foi meio decepcionante.
+26813|Comandante Sadies! D-Desculpe, senhor! Por favor, não tire minha ração, senhor!
+26814|Heh heh. Quer saber o segredo para sobreviver na Exploração? Me dá sua ração que eu conto!
+26815|Mikasa. Preciso perguntar. Você É humana, né? Não é uma fera ou algo assim?
+26816|Ei, Floch, agora você parece bem à vontade com esse equipamento!
+26817|Uau! Só uma coisa explica tanta habilidade... Comida boa! Que inveja!
+26818|Isso! Nesse ritmo, estamos praticamente a salvo!
+26819|Que bom que meu esforço valeu a pena, mas talvez eu tenha sido um pouco imprudente.
+26820|E-Ei! Peguei um! Peguei um mesmo!
+26821|Aquele era grande. Com certeza vai me render elogios depois.
+26822|Aquele Titã... É horripilante!
+26823|Aquele parece um Anormal.
+26824|Aquela cor... Temos que ajudar!
+26825|Sinal de fumaça! Por favor, que dê tempo!
+26826|Desculpa o trabalho, [0:HERO_FAMN]. Te devo uma.
+26827|Obrigada, [0:HERO_FSTN]. Que bom que você veio.
+26828|Não queria te meter nisto, [0:HERO_FSTN]. Daqui em diante vou ficar atenta!
+26829|Afinal, somos companheiros!
+26830|Que bom que fui útil!
+26831|Eu sabia que você viria por mim, Ymir. Obrigada.
+26832|Você me salvou, Sasha! Fico grata.
+26833|Obrigada, Reiner. Desculpa te meter nisto.
+26834|Achei que fosse o meu fim! Obrigada, Conny.
+26835|Mikasa?! Você me salvou. Obrigada.
+26836|Pare de brincar, Ymir. Fiquei muito preocupada com você!
+26837|O que foi, Reiner? Desculpa, não ouvi!
+26838|Na verdade, sou só uma garota comum. E não foi nada. Não há de quê.
+26839|Que bom que cheguei a tempo. Vamos passar por isto juntas, Mina!
+26840|Se você diz. Mas que bom que está bem!
+26841|Incrível. Você não tem medo?
+26842|Te ver me lembra do quanto ainda tenho a aprender!
+26843|Incrível, [0:HERO_FAMN]. Você não sente nem um pouquinho de medo?
+26844|Você tem um dom, [0:HERO_FSTN]. Não é como eu...
+26845|Te ver é... estranhamente inspirador, [0:HERO_FSTN]. Agora tenho em que me espelhar!
+26846|Você é forte, Ymir. Muito mais do que eu.
+26847|Boa, Sasha! Isso é que é rapidez!
+26848|Você é uma lenda, Mikasa. Eu nunca conseguiria imitar isso.
+26849|Bom trabalho, Daz! Lembro que antes você estava petrificado.
+26850|Uau! Como você derrotou um Titã tão formidável?
+26851|Você o matou tão rápido. Não faço ideia de como fez isso.
+26852|Você enfrentou aquilo... e venceu? Estou sem palavras, [0:HERO_FAMN]!
+26853|Se eu tivesse a sua força, [0:HERO_FSTN]...
+26854|Eu sabia que você venceria, [0:HERO_FSTN]. É hora de eu fazer a minha parte também!
+26855|Me dá uma mão, por favor!
+26856|Aguenta. Estou indo!
+26857|Estou indo. Não solte!
+26858|Alguém, por favor, socorro!
+26859|A coisa está feia. Preciso de ajuda!
+26860|Tenho que chegar a tempo!
+26861|Ufa, parece que você está bem.
+26862|Que bom que você está bem!
+26863|Não consigo mais lutar. Vou recuar.
+26864|Acho que é hora de sair daqui.
+26865|Cheguei a tempo. Pronta para lutar!
+26866|Todos estão bem? Vim ajudar!
+26867|Vamos! Não vou deixar nenhum de vocês morrer!
+26868|Eu posso contribuir. Só preciso tentar!
+26869|Pode ser perigoso, mas vou lutar até o fim!
+26870|Vamos te salvar! Só aguenta!
+26871|Se não formos atrás deles agora, vão contra-atacar!
+26872|Não vou deixar que passem!
+26873|Fujam! Não vão morrer, nenhum de vocês!
+26874|Agora é a hora de dar tudo de nós!
+26875|Rápido, ou não vai dar tempo!
+26876|Nós vamos vencer!
+26877|Christa Lenz, pronta para a batalha!
+26878|Vencemos os Titãs!
+26879|Escapamos por um triz.
+26880|Podia ter sido muito pior.

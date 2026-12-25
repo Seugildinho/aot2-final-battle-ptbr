@@ -1,0 +1,484 @@
+30311|Vamos resolver isto na luta, então. Claro que o vencedor já está decidido.
+30312|Preciso fazer algo ou serei derrotado.
+30313|A prioridade agora é tirar os companheiros do apuro.
+30314|Não podemos deixar o inimigo escapar agora. Teremos que persegui-lo.
+30315|Com certeza esta defesa não é demais para vocês, é?
+30316|Teremos que retomar esta batalha depois. Por ora, recuamos.
+30317|Guerreiros, é agora! Vamos acabar com isto e cumprir nossa missão.
+30318|Não temos muito tempo. Vamos ser rápidos.
+30319|Vamos começar a batalha.
+30320|Ha ha! Fim de jogo!
+30321|O quê? Sem mais ataques? Parece que vencemos, então.
+30322|Finalmente os despistamos. Ufa! Foi exaustivo.
+30323|Vamos chamar de empate. É a melhor oferta que estou disposto a fazer.
+30324|Pronto. Cumprimos nosso objetivo. Então vamos voltar. Para a nossa terra natal...
+30325|Nossa estratégia fracassou? Isso é um problema...
+30326|Subestimei demais o adversário...
+30327|Estamos dominando esta batalha, como esperado.
+30328|A vitória... pode estar fora do nosso alcance agora...
+30329|Certo, hora de começar a operação!
+30330|Vou dar apoio aos nossos aliados.
+30331|Se pudermos resgatá-los, é a melhor opção.
+30332|Vamos pôr tudo o que temos na defesa deste lugar!
+30333|Devíamos juntar forças com nossos aliados.
+30334|Mexam-se! Avancem agora!
+30335|Priorizem o resgate dos companheiros!
+30336|Segurem o inimigo ali!
+30337|A estratégia foi um sucesso. Ótimo.
+30338|Então fracassamos... Não que eu tivesse muita esperança.
+30339|É... Hora de abandonar esta estratégia.
+30340|É hora de mostrar o que realmente sabemos fazer!
+30341|Talvez eu não tenha dado crédito suficiente ao inimigo...
+30342|Com a nossa habilidade, conseguimos quase tudo sem sofrer nem um arranhão.
+30343|Temos um único objetivo. Todo o resto é só um meio para esse fim.
+30344|Não quero que isto se arraste para sempre.
+30345|Eu não sou o meu pai...
+30346|Tem mais alguém para matar por aqui?
+30347|Não quero escorregar pela goela de nenhum Titã feioso!
+30348|Uhul! Sou ou não sou o maioral, derrubando uma coisa desse tamanho?
+30349|Cortar a nuca desses desgraçados é moleza. Está falando com Kenny, o Estripador, lembra?
+30350|Ei, estou sentindo o fedor de um maldito monstro entre nós!
+30351|Olha, isso parece que vai ser interessante. É um Anormal, né?
+30352|Ora, vejam só! Um pedido de socorro.
+30353|E aí? Se meteu na merda, foi?
+30354|Bom, valeu.
+30355|Muito agradecido, claro.
+30356|Caramba, chegou a este ponto? Agora é você que me salva, [0:HERO_FAMN]?
+30357|Valeu, [0:HERO_FSTN]. Eu estava prestes a descobrir como é a tripa de um Titã... por dentro.
+30358|Então ainda não se encheu de mim, [0:HERO_FSTN]? Ainda quer salvar a minha pele, é?
+30359|Eu só estava passando. Não conte comigo da próxima vez.
+30360|É, bom, eu não queria te ver a sete palmos ainda.
+30361|Fico feliz da vida em saber que tenho aliados confiáveis por perto.
+30362|A que devo a honra, Levi?
+30363|Olha, que gentileza a sua, cuidar de um velho brigão como eu.
+30364|Veio me ajudar, é? Não sou um sortudo, com uma filha tão boazinha cuidando de mim?
+30365|Acho que é isso que vocês lá de cima têm que fazer, né? O superior cuida dos subordinados, certo?
+30366|Ha ha. Você também quer uma fatia quando eu conseguir o que venho sonhando, né?
+30367|Cai na real, nanico! O quê? Acha que sou tão frio que ficaria olhando você ser trucidado?
+30368|Mil perdões, princesa. Não percebi que estava atrapalhando. Acho que você sairia dessa sozinha.
+30369|Caramba, Eren, se você morrer agora, acabou o show! E aí não teria graça para ninguém.
+30370|Olha a língua! A Polícia do Interior não me ensinou merda nenhuma! O que sei, aprendi sozinho, na marra.
+30371|É isso aí! Esse é o seu veneno!
+30372|Se luta assim, você não vai precisar de guarda-costas!
+30373|Até que você é bem útil, hein, [0:HERO_FAMN]?
+30374|Parece que não sou o único estripador por aqui, [0:HERO_FSTN]!
+30375|Se tem alguém que eu não queria encontrar num beco escuro, é você, [0:HERO_FSTN].
+30376|Parece que você virou homem, nanico. Acho que não devia me surpreender, já que fui eu que te criei.
+30377|Você luta pra caramba, Caven. Acho que é o que dá subir de patente do jeito certo.
+30378|Caramba, você é bom. Talvez até melhor que o Levi, hein?
+30379|Então você quer mesmo ir para a linha de frente? Achei que vocês, do alto escalão, queriam vida mansa.
+30380|Ora, ora. Parece que você tem um talento escondido aí. Me lembra o Uri, sabia?
+30381|Nada mau, considerando o maldito monstro que você enfrentou.
+30382|Ei, você sabe lutar! Talvez eu tenha te julgado mal.
+30383|Você é um moleque de sorte por sair vivo dessa, [0:HERO_FAMN].
+30384|Olha, por essa eu não esperava. Você sabe se virar, hein, [0:HERO_FSTN]?
+30385|Derrubar um monstro desses, [0:HERO_FSTN], só pode querer dizer uma coisa: você é um monstro maior ainda.
+30386|Merda! Alguém venha me dar uma mão aqui!
+30387|Ei, vai me ajudar ou não vai?
+30388|Tsc. Cala a boca e espera aí!
+30389|Droga. Vocês dão muito trabalho.
+30390|Como fui parar nesta encrenca?
+30391|Ei, você não vai me dar as costas, vai?
+30392|Não vou só ficar vendo você ser trucidado, sabia?
+30393|Uma mão lava a outra. Um dia você retribui, certo?
+30394|O quê? Ainda não morreu?
+30395|Ainda não bateu as botas, é?
+30396|Não é hora nem lugar para morrer. Vamos.
+30397|Olha só em volta. Vamos. Bora continuar.
+30398|Caramba, isto está uma zona! Temos que cair fora enquanto dá.
+30399|Não tenho mais tempo para brincadeira. Vou dar o fora.
+30400|Kenny chegou para salvar o dia! Bang! Bang!
+30401|Precisam de uma mãozinha para matar por aqui?
+30402|Certo, estou entrando!
+30403|Certo, seu filho da mãe, vou fazer seus miolos saírem pelo traseiro!
+30404|Às vezes parece que a água já está no pescoço, mas ainda dá para virar. Ainda não morri.
+30405|Certo, vamos fazer o resgate e dar o fora daqui!
+30406|Vão! Atrás dele! Quero ver aquele filho da mãe cair!
+30407|Não podemos deixar nada passar por aqui. Mantenham a posição!
+30408|Recuar! Pernas para que te quero, despistem o inimigo!
+30409|Finalmente estou perto de realizar meu sonho. Vou virar este maldito mundo de cabeça para baixo!
+30410|Não tenho tempo para brincadeira. Vamos terminar o serviço.
+30411|Parece que vencemos.
+30412|Parece que conseguimos, de algum jeito...
+30413|Finalmente os despistamos? Merda, foi por pouco.
+30414|Vamos encerrar por aqui. Fizemos um estrago. Já serve.
+30415|Uhul! Acabo de dar um grande passo rumo ao meu sonho...
+30416|Bom, não podia ter sido muito pior. Vamos voltar.
+30417|É só isso...? Caramba, que jeito ruim de sair de cena...
+30418|Estamos dando a eles algo em que pensar, hein?
+30419|Droga. Estão nos fazendo de bobos!
+30420|Rapaziada! Vamos começar!
+30421|Vamos avançar, tá?
+30422|Tsc. Acho que vou ter que ajudar.
+30423|Que saco... Mas acho melhor ajudar.
+30424|Temos que fazer de tudo para impedir o inimigo de passar por aqui.
+30425|Temos que nos juntar aos outros, e rápido.
+30426|Em frente! Vamos!
+30427|Vocês, vão dar apoio aos companheiros!
+30428|Vão tirar nossos companheiros de lá, rápido!
+30429|Não deixem nada passar aí!
+30430|Beleza. Parece que a estratégia funcionou.
+30431|Droga. Não saiu como eu esperava.
+30432|Não vamos conseguir. Cancelem a operação!
+30433|Vou é matar bastante!
+30434|Merda. Por que isso foi acontecer?
+30435|Para alcançar meu grande objetivo, mato quantos ficarem no meu caminho.
+30436|Nunca gostei mesmo de ser chamado de "Kenny, o Estripador". Nem sei que idiota inventou esse nome...
+30437|Nunca imaginei que encontraria um homem capaz de me vencer.
+30438|Para mim, só a força conta. Só os mais fortes sobrevivem, certo?
+30439|Continuem. Derrubem o máximo de inimigos que puderem!
+30440|Estamos ganhando, mas é uma luta dura.
+30441|Eu passaria bem sem mais inimigos assim.
+30442|Ninguém aqui quer morrer por nada. Por isso, deem tudo de si.
+30443|Pode ser uma batalha complicada. Tomara que a gente vença.
+30444|É um Anormal!
+30445|Um sinal de fumaça... Alguém está em apuros.
+30446|É melhor correr. Aquele sinal quer dizer que alguém está em apuros.
+30447|Obrigada. Ajudou muito.
+30448|Obrigada, [0:HERO_FAMN]. Agradeço mesmo.
+30449|Obrigada, [0:HERO_FSTN]. Parece que você vive me salvando.
+30450|Eu sabia que você não me deixaria na mão, [0:HERO_FSTN].
+30451|Bom, pelo menos ainda não morremos, então... de volta à missão.
+30452|Só estou fazendo o meu trabalho.
+30453|Não esperava que o senhor viesse me salvar, capitão.
+30454|Obrigada pela ajuda, mas essa imprudência em combate vai acabar te matando.
+30455|Obrigada. Mas que tal cuidar da sua própria missão em vez de tentar ganhar pontos?
+30456|Obrigada pela ajuda. Com essa habilidade, você seria útil na PM.
+30457|Obrigada... Não esperava que o próprio comandante viesse me salvar!
+30458|Que tal voltarmos à luta, capitão, e deixar a conversa para depois?
+30459|Só estou usando a habilidade que precisei aprender para chegar ao topo.
+30460|Só fiz o meu trabalho. Você não me deve nada, então esqueça.
+30461|Claro, talvez um dia, quando eu perder todo o senso de propósito.
+30462|Isso foi sarcasmo... senhor? ...Desculpe.
+30463|Boa. Continue assim.
+30464|Você se vira muito bem, [0:HERO_FAMN]. Se ao menos seus companheiros acompanhassem.
+30465|Muito bem, [0:HERO_FSTN]. Continue assim.
+30466|Um desempenho impressionante, [0:HERO_FSTN]. Com essa força, você pode vencer esta batalha para nós.
+30467|Formidável como sempre, capitão.
+30468|Você parece um monstro. Ver você lutar é como ver o capitão.
+30469|Você é perigoso, mas tem coragem.
+30470|Impressionante. É isso que a experiência na linha de frente faz?
+30471|Nada mau. Quase dá orgulho de ser ligada à Polícia Militar.
+30472|Você derrubou aquela coisa? ...Boa.
+30473|Impressionante. É só o que posso dizer.
+30474|Você superou minhas expectativas, [0:HERO_FAMN]. Obrigada pela ajuda.
+30475|Não acredito que você conseguiu derrotar aquela coisa, [0:HERO_FSTN]...
+30476|É mesmo impressionante, [0:HERO_FSTN]. Como aprendeu a lutar assim?
+30477|Me deem uma mão aqui! Por favor!
+30478|Entendido! Tente aguentar mais um pouco!
+30479|Entendido. Estou a caminho!
+30480|Isso é ruim...
+30481|Precisam de ajuda imediata. Senão, vai ser...
+30482|Droga. Se não formos rápidos, será tarde demais!
+30483|Droga! Temos que fazer algo para ajudar, e rápido!
+30484|Você está bem?
+30485|Tudo bem. Vamos continuar a missão.
+30486|Tudo bem. Vamos em frente.
+30487|Ugh... Recuar é a nossa única opção.
+30488|É até aqui que vamos com a missão. Hora de recuar.
+30489|Chegamos a tempo, então. Certo, todos no apoio!
+30490|Não temos escolha a não ser entrar na luta.
+30491|Acho isto uma perda de tempo, mas agora não vamos voltar atrás.
+30492|A situação é ruim. Não temos escolha.
+30493|Rápido. Temos que ajudar nossos companheiros.
+30494|Todas as unidades, em perseguição! Não deixem o alvo escapar!
+30495|Temos que defender este lugar! Até a morte!
+30496|Todas as unidades, recuar! Vamos ter que correr mais que o inimigo!
+30497|Se conseguirmos vencer esta batalha... Temos que acreditar que tudo vai valer a pena!
+30498|Droga. O tempo está acabando! Rápido!
+30499|Conseguimos? ...É, vencemos!
+30500|Certo, conseguimos manter a posição.
+30501|Certo, saímos da zona de perigo. Foi por pouco.
+30502|Não dá para dizer que foi perfeito, mas não foi um desastre total.
+30503|Talvez isso dê um pouco de sentido a esta existência inútil...
+30504|É o sinal de retirada. Parece que a tática falhou.
+30505|Então foi tudo em vão...
+30506|Parece que estamos em vantagem.
+30507|Vamos ter que levar esta batalha a sério...
+30508|Vamos começar a operação.
+30509|Vamos avançar!
+30510|Vou dar apoio.
+30511|Vamos ajudar os companheiros.
+30512|Eu defendo a posição aqui.
+30513|Precisamos nos juntar aos companheiros, rápido.
+30514|Vão dar reforço aos companheiros!
+30515|Tirem nosso pessoal de lá, agora!
+30516|Reforcem a defesa aqui!
+30517|Parece que nossa tática valeu a pena...
+30518|Parece que nossa tática não funcionou...
+30519|Não temos mais opções. Temos que abandonar a operação.
+30520|Não adianta... Não consigo...
+30521|Enquanto estivermos dentro destas Muralhas, não faz diferença o que fazemos ou para onde vamos.
+30522|Virar este mundo de cabeça para baixo...? Sei que parece ridículo, mas ainda queria ver acontecer.
+30523|Tenho que acreditar que, se passarmos por todas as batalhas, no fim terá havido um sentido.
+30524|Segui as regras dentro destas Muralhas e subi até o topo.
+30525|Só para dar algum propósito à nossa existência neste mundo sem sentido...
+30526|Ha ha. Até um novato como eu derruba esses desgraçados!
+30527|N-Não acredito... Eu fiz mesmo isso?
+30528|Está brincando! Vencemos? Não estou sonhando, estou?
+30529|De jeito nenhum consigo derrotar algo assim!
+30530|Droga! É um Anormal! T-Temos que fazer alguma coisa!
+30531|É um pedido de socorro. A-Acho que não dá para ignorar...
+30532|Devem estar em apuros. Acho que vou ter que ir dar uma olhada.
+30533|Valeu! Vou ser sincero: não esperava que viesse alguém!
+30534|Valeu, [0:HERO_FAMN]. Você salvou a minha pele. De verdade!
+30535|Muito obrigado, [0:HERO_FSTN]. Parece que te devo uma... de novo!
+30536|Valeu, [0:HERO_FSTN]. Eu tinha quase certeza de que você viria ajudar.
+30537|Você não quer morrer, né?
+30538|Não podemos te perder.
+30539|Valeu, Marlo. Você sempre me tira do sufoco, hein?
+30540|Difícil acreditar que somos todos da 104ª, né? Vocês são muito mais fortes que eu.
+30541|Comandante Erwin? N-Nunca imaginei que o senhor viria...
+30542|Valeu! Uau, que bom ter um soldado como você do nosso lado!
+30543|Valeu, Daz. Vamos mostrar que a gente sabe lutar, né?
+30544|Nossa, Marlo, se você morresse, quem ia manter a gente na linha?
+30545|Viu, até um ex-Estacionário como eu pode ser útil, né?
+30546|Comandante Erwin, precisamos do senhor. Todos precisamos.
+30547|É, pode apostar. Então aguenta, cara. Nada de desertar!
+30548|Ei, não entrei nisto atrás de moleza!
+30549|Demais! Você é um ótimo soldado.
+30550|Uau, isso é combate em outro nível.
+30551|Boa, [0:HERO_FAMN]. Tenho que correr atrás, já que nos formamos juntos!
+30552|Mandou bem, [0:HERO_FSTN]. Eu nem sonharia em conseguir algo assim.
+30553|Com você do nosso lado, [0:HERO_FSTN], até sinto que posso voltar vivo!
+30554|Tá, esses caras são veteranos mesmo, hein?
+30555|Cara, ele nem pisca quando encara um Titã. É, o Marlo é feito de material forte.
+30556|Eu não fazia ideia de que o comandante Pyxis lutava assim.
+30557|O jeito como o capitão luta. É... Eu nunca conseguiria imitar aquilo.
+30558|Que habilidade em combate... Não há dúvida: ali está a maior esperança da humanidade.
+30559|Está brincando?! Você derrubou aquela coisa?
+30560|É isso que a experiência faz com a habilidade? Sério?
+30561|Deve ser ótimo ter a sua habilidade, [0:HERO_FAMN].
+30562|Acho que você já viu muito mais ação que a gente. Né, [0:HERO_FSTN]?
+30563|É, preciso melhorar para lutar como você, [0:HERO_FSTN].
+30564|Nada do que eu faço adianta! Alguém, me dá apoio aqui!
+30565|Estou em dificuldade! Me dá uma mão!
+30566|Acho que não tenho escolha a não ser sujar as mãos...
+30567|Hã? N-Não sei se vou ajudar muito...
+30568|Eu sabia que não ia conseguir vencer esta batalha! Alguém me ajuda!
+30569|Alguém! Socorro! Eu... Vou ser devorado!
+30570|Merda! Não posso ignorar meus semelhantes!
+30571|Droga! Não posso ficar só olhando!
+30572|Está vivo, é? Bom, que alívio!
+30573|Não sei como, mas estou praticamente ileso.
+30574|Não quero morrer aqui! Vou recuar!
+30575|Lutamos bem. Ninguém vai nos culpar por recuar agora.
+30576|Agora que estou no campo de batalha, não dá para NÃO lutar.
+30577|Não sei se consigo... Não! Eu tenho que conseguir!
+30578|Certo, então... Lá vamos nós!
+30579|É hora de mostrar a todos do que sou capaz!
+30580|Isto é basicamente uma missão suicida para mim?
+30581|Se eu não for ajudar, eles vão estar em sérios apuros.
+30582|Não posso deixar o inimigo escapar assim!
+30583|E-Eu só tenho que conter o inimigo, né?
+30584|Estão bem em cima de nós! Temos que sair daqui, agora!
+30585|Droga... Só resta cerrar os dentes e lutar!
+30586|O tempo está acabando! Rápido!
+30587|Certo, entendi!
+30588|Sim, senhor! Farei o meu melhor!
+30589|Ha! Ha ha! Estamos ganhando mesmo!
+30590|Ufa, de algum jeito conseguimos repeli-los.
+30591|Conseguimos? Escapamos? E ainda estou vivo...?
+30592|Agora não há nada que possamos fazer...
+30593|Conseguimos! Finalmente vencemos os Titãs!
+30594|Vamos recuar? Então perdemos?
+30595|Merda... Por que fui vir para este maldito campo de batalha...?
+30596|Agora pegamos eles! Continuem e a gente vence!
+30597|Estão nos dominando. Não sei se dá para vencer esta batalha...
+30598|Hora de começar a missão!
+30599|Vou dar apoio!
+30600|Tenho que ir ajudá-los!
+30601|Vou assumir a defesa aqui.
+30602|Hora de me juntar aos outros...
+30603|Vamos! Avancem!
+30604|Desculpem, mas podem ir dar apoio aos nossos aliados ali?
+30605|Por favor, vão tirar os companheiros do apuro!
+30606|Vocês seguram a linha de defesa aqui, tá?
+30607|Parece que conseguimos. A tática funcionou!
+30608|A tática fracassou... O que a gente faz agora?
+30609|Não adianta continuar com esta tática. É perda de tempo.
+30610|É nessa hora que se precisa de gente disposta a se sacrificar.
+30611|Toda a minha luta foi em vão?
+30612|Só um demônio pode fazer o que é preciso e acabar com os Titãs!
+30613|Se a humanidade ficar confinada às Muralhas, cedo ou tarde os Titãs vão entrar e acabar com todos nós.
+30614|Nem todo mundo consegue morrer por outra pessoa. Eu sempre soube disso...
+30615|Até um zé-ninguém descartável tem direito a uma opinião.
+30616|Se eu soubesse o inferno que ia enfrentar, não sei se teria me alistado...
+30617|Isso é o que se chama de resultado, entendeu?
+30618|Não basta! Quero mais vitórias! Mais resultados!
+30619|Entenderam agora, Titãs desgraçados?
+30620|Com uma vitória dessas no currículo...
+30621|Você vai ser a minha próxima grande história de batalha!
+30622|Temos um Anormal! Quero todos em alerta máximo!
+30623|Estão com dificuldade ali. Vou ter que ir ajudar.
+30624|A situação não parece boa. Precisamos lançar uma operação de apoio imediatamente!
+30625|Desculpe ter que chamar você assim. Agora volte à sua missão.
+30626|Obrigado pela ajuda.
+30627|Ah, é você, [0:HERO_FAMN]. Obrigado. Agradeço mesmo.
+30628|Na hora perfeita, soldado! Obrigado pela ajuda.
+30629|Obrigado, [0:HERO_FSTN]. Vou precisar de todo o seu apoio aqui.
+30630|Pare de perder tempo com gentilezas e volte ao trabalho!
+30631|Faz parte do dever!
+30632|Notou que eu enfrentava um inimigo forte, hein? Ótimo senso de observação, soldado!
+30633|Obrigado, Hannes. Nunca pensei que me meteria em uma encrenca a ponto de você ter que me salvar.
+30634|Ótimo. Você está aqui. Preciso de alguém com a sua habilidade.
+30635|É uma vergonha eu ter me deixado cair nesta encrenca! ...Desculpe.
+30636|Você é o reforço? Ótimo! É fácil ver por que o Erwin te convidou pessoalmente...
+30637|Não foi nada. Eu não podia perder alguém com a sua habilidade, Erwin.
+30638|Se quer estudar Titãs, Hange, fique à vontade. Só tome cuidado enquanto faz isso, entendeu?
+30639|Hannes, fique alerta! Só porque estou aqui, não quer dizer que você está fora de perigo!
+30640|É dever do comandante proteger suas tropas.
+30641|Pare de perder tempo com desculpas e volte aos seus deveres!
+30642|Ótimo trabalho! Faça bom uso dessa habilidade, soldado!
+30643|Ótimo trabalho! Eu podia aprender uma coisa ou outra com você.
+30644|Bem, [0:HERO_FAMN], você tem muito talento.
+30645|Ótimo julgamento, [0:HERO_FSTN]. Isso vai ser muito útil para você... e para mim.
+30646|Parece que talvez você também seja um dos escolhidos, [0:HERO_FSTN].
+30647|Bom trabalho, Erwin! Sua lâmina é tão afiada quanto o seu cérebro.
+30648|Não achei que você estivesse à altura, Hannes, mas fez um belo trabalho.
+30649|Trabalho fantástico. O Erwin tinha razão sobre você.
+30650|Sua habilidade em combate nunca decepciona. Pena que às vezes perde a cabeça, mas, mesmo assim...
+30651|Sua coragem é o que te diferencia. Espero que continue a trazer grandes coisas para a tropa.
+30652|Bom trabalho. Foi um abate impressionante.
+30653|Então você venceu essa batalha. Veja como ficou habilidoso...
+30654|Você o derrotou, foi, [0:HERO_FAMN]? Muito bem, mas não deixe subir à cabeça.
+30655|Continua sereno mesmo depois de enfrentar aquilo, hein? Você claramente tem futuro, [0:HERO_FSTN].
+30656|Preciso de soldados com a sua habilidade na minha tropa, [0:HERO_FSTN].
+30657|Droga! Tragam reforço aqui, agora!
+30658|Ajuda! Preciso de ajuda aqui!
+30659|Entendido. Chego assim que puder.
+30660|É... É o fim da linha?
+30661|Ninguém viu o pedido de socorro? Vamos. Preciso de reforço aqui!
+30662|Droga. Não há tempo!
+30663|Aguente só mais um pouco!
+30664|Parece que você não se feriu.
+30665|Está se sentindo bem?
+30666|Estou bem! Quem você pensa que eu sou, hein?
+30667|Nada que me impeça de lutar.
+30668|Droga. Se tivéssemos mais recursos! Vamos ter que recuar.
+30669|Minha tarefa aqui está concluída. Agora é com vocês.
+30670|Vamos conseguir resultados aqui!
+30671|Parece que não é tarde. Vou assumir o papel normal de apoio.
+30672|Acho que pausas assim são necessárias, de certa forma...
+30673|Não vacilem! Atacar! Precisamos abrir caminho!
+30674|Lembrem-se do objetivo, soldados! Resgatar os companheiros!
+30675|Não deixem que escapem! Quero essa vitória!
+30676|Cabe a nós defender esta área. Entendido?
+30677|Não temos mais opções. Retirada total, em passo acelerado!
+30678|É agora, enfim. Hora de completar meu histórico de batalhas!
+30679|O tempo está acabando. Rápido, cumpram a missão!
+30680|Ótimo trabalho! A vitória é nossa!
+30681|Defendemos nosso posto com sucesso. É um resultado de dar orgulho!
+30682|Parece que saímos do perigo. Muito bem, pessoal.
+30683|Droga! Foi por tão pouco! Quando vou conseguir os resultados de que tanto preciso?!
+30684|Acabou... Agora, enfim, com certeza eu vou...
+30685|A estratégia fracassou... Droga! Só me resta admitir a derrota.
+30686|Será que eu... Será que realizei alguma coisa... no fim...?
+30687|A batalha está virando a nosso favor. Só precisamos continuar!
+30688|Estamos levando uma surra. Tem que haver um jeito de virar isto...
+30689|Vamos começar a missão!
+30690|Partam para cima do inimigo!
+30691|Vou dar apoio a eles!
+30692|Vou tirá-los de lá!
+30693|Deixem a defesa aqui comigo.
+30694|Vou me juntar aos companheiros agora.
+30695|Ataquem o inimigo com tudo!
+30696|Vão! Resgatem nosso pessoal!
+30697|Cuidem da defesa aqui.
+30698|Certo, já fizemos o bastante.
+30699|Parece que interpretei mal a situação...
+30700|Droga! Vamos abandonar a estratégia!
+30701|O mundo dentro das Muralhas não basta para mim!
+30702|Não, não era para ser assim! Por que não consigo resultados?!
+30703|Não vou ser comum! Eu vou conseguir resultados!
+30704|Nunca me senti em casa dentro das Muralhas. É porque não sou como vocês!
+30705|Sou um dos escolhidos! O orgulho da humanidade!
+30706|O Grisha é um homem estranho. As palavras dele... têm tanto impacto.
+30707|Talvez no fundo sejamos todos iguais, mas ainda temos que acabar com os Titãs.
+30708|Qualquer Titã que ficar no meu caminho vai morrer!
+30709|Agora você caiu... e vai ficar no chão!
+30710|Esse resistiu bastante, mas nada que eu não resolva.
+30711|Não vai ser fácil derrubar este.
+30712|Um Anormal... É melhor cuidar dele rápido.
+30713|Alguém está em apuros! Tenho que correr.
+30714|Aquele sinal de fumaça... Não há tempo a perder!
+30715|Valeu. Você me tirou do buraco.
+30716|Valeu. Agora devo conseguir me virar.
+30717|Valeu, [0:HERO_FAMN]. Não vou mais te atrapalhar.
+30718|Desculpa, [0:HERO_FSTN]. Você teve que me salvar de novo.
+30719|Valeu de novo, [0:HERO_FSTN]. Você sempre me dá força para continuar.
+30720|Ei, sem problema. Agora dá para sair daqui, né?
+30721|Tudo bem. Enfim, agora dá para sair daqui, né?
+30722|Obrigado, Mikasa. Desculpa por você sempre ter que me ajudar.
+30723|Obrigado, Armin. Mas não se arrisque por minha causa, tá?
+30724|Desculpa, Jean. Eu devia saber me cuidar, né?
+30725|Desculpe por isso, capitão! Obrigado pela ajuda.
+30726|Tenho tanta coisa para dizer, mas, por ora, só vou dizer "obrigado".
+30727|Não foi nada, tá? Sério! Foi fácil.
+30728|Não se preocupa, Armin. Afinal, quantas vezes você já me ajudou, né?
+30729|Claro, pode deixar, comandante. É hora de revidar!
+30730|Ei, se não fosse o senhor, sr. Hannes, eu nem estaria aqui agora.
+30731|A batalha ainda não acabou, Jean. Preciso que você mantenha o foco.
+30732|Muito bem. Conto com você.
+30733|Uau... Queria me mover assim!
+30734|Boa, [0:HERO_FAMN]! É isso que a gente quer!
+30735|É isso aí, [0:HERO_FSTN]! Pode me ensinar alguns desses golpes!
+30736|Luta incrível, [0:HERO_FSTN]! Sinto que não dá para perder com você do nosso lado.
+30737|Nossa, Mikasa, olha só você! ...Mas, enfim, eu devia me concentrar no meu papel na missão.
+30738|Armin, você é muito corajoso. Acredite. Sei disso melhor do que ninguém.
+30739|Mandou bem, Jean. Agora você impõe respeito, hein?
+30740|O soldado mais forte da humanidade... Sem dúvida! Só chegamos até aqui graças ao senhor, capitão.
+30741|Sério? Você derrubou mesmo aquela coisa?
+30742|Vocês, veteranos, são o máximo! Quero ser bom assim, e quero agora!
+30743|Uau, você derrotou mesmo aquela coisa, [0:HERO_FAMN]?
+30744|Você é de outro mundo, [0:HERO_FSTN]! Sei que podemos contar com a sua habilidade!
+30745|Você tem a habilidade de que vamos precisar para retomar a nossa liberdade, [0:HERO_FSTN].
+30746|Alguém... me dá apoio aqui!
+30747|Preciso de reforço aqui, pessoal!
+30748|Não posso morrer aqui... Não! Vamos. Alguém me dá apoio logo!
+30749|Não sou forte o bastante... Alguém me ajuda aqui!
+30750|Aguenta! Chego o mais rápido que puder!
+30751|Ih. Não posso perder tempo aqui...
+30752|Ei, você se feriu?
+30753|Claro, estou bem.
+30754|Estou totalmente bem!
+30755|Não quero morrer aqui. Não. Vou recuar por ora.
+30756|Fizemos o que viemos fazer. Vou dar o fora.
+30757|Todos bem? Não se preocupem. Agora estou aqui.
+30758|Me deixa ajudar.
+30759|Certo, então! À batalha!
+30760|Não é uma ideia tão ruim, de vez em quando.
+30761|Temos que fazer algo para abrir uma brecha.
+30762|Não vou dar as costas aos meus amigos. Tenho que correr!
+30763|Não podemos deixar o inimigo escapar!
+30764|Farei o que for preciso para defender este lugar!
+30765|Agora, fugir é a única opção.
+30766|Esta é uma batalha pela nossa liberdade!
+30767|Droga. O tempo está acabando. Temos que decidir esta batalha!
+30768|É, eu também vou!
+30769|Entendi! Também vou fazer o que puder!
+30770|Isso! Conseguimos! Mantivemos a posição!
+30771|Parece que escapamos... de algum jeito.
+30772|Droga... Eu disse para não perderem tempo com isto...
+30773|Então agora temos que atravessar o oceano...
+30774|Então a tática fracassou... É o fim.
+30775|Por quê...? Por que a nossa liberdade... foi tirada... de nós...?
+30776|Estamos ganhando! É só continuar!
+30777|Droga. Estamos perdendo. Temos que virar esta situação de algum jeito...
+30778|Certo, vamos começar a operação.
+30779|Vou avançar!
+30780|Vou dar reforço aos nossos aliados!
+30781|Tenho que ir ajudar nossos amigos!
+30782|Eu cuido da defesa aqui.
+30783|Vou me juntar aos outros.
+30784|Agora avancem vocês.
+30785|Vão dar apoio!
+30786|Vocês têm que ir resgatá-los!
+30787|Vocês são responsáveis por segurar a linha aqui, tá?
+30788|Certo, está tudo indo conforme o plano.
+30789|Droga. Não vai dar certo...
+30790|Mesmo que a gente continue, a situação não vai melhorar.
+30791|Por mais forte que seja o adversário, é preciso continuar lutando!
+30792|Nós... Nós não vamos conseguir...?
+30793|O outro lado do oceano... Eu nunca conseguia imaginar como era.
+30794|Se matarmos todos eles... Se matarmos todos os nossos inimigos... seremos livres?

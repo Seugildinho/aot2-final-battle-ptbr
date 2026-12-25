@@ -1,0 +1,430 @@
+25561|Mais [r][0:PARTY][/] apareceram em volta de [0:CHARA_G] e companhia!
+25562|As pedras de [1:CHARA_G] causaram baixas em [0:CHARA_G]!
+25563|As pedras de [1:CHARA_G] causaram ainda mais baixas em [0:CHARA_G]!
+25564|Elimine os [r][0:PARTY][/] enquanto se aproxima de [0:CHARA_G]!
+25565|[0:CHARA_G] e companhia avançam contra [1:CHARA_G]!
+25566|Repila a investida de [0:CHARA_G] e companhia!
+25567|[0:CHARA_G] entregou suprimentos e recuou para o alto da Muralha!
+25568|Sinal de fumaça avistado!
+25569|Vá até o sinal de fumaça!
+25570|[0:CHARA_G] à vista, servindo de isca para os [r][0:PARTY][/]!
+25571|[0:CHARA_G] avistou um sinal de fumaça!
+25572|[1:CHARA_G] à vista, resgatando [0:CHARA_G]!
+25573|[1:CHARA_G] à vista, resgatando [0:CHARA_G] e companhia!
+25574|[0:CHARA_G] partiu de novo para a [g]área-alvo[/]!
+25575|Vá para a [g]área-alvo[/] com [0:CHARA_G]!
+25576|Vá para a [g]área-alvo[/] com [0:CHARA_G] e companhia!
+25577|[0:CHARA_G] e [1:CHARA_G] partiram para o [g]local da base[/]!
+25578|Elimine os [r][0:PARTY][/] que bloqueiam o caminho!
+25579|Elimine os [r][0:PARTY][/] que bloqueiam o caminho de [0:CHARA_G]!
+25580|Elimine os [r][0:PARTY][/] que se aproximam da força principal!
+25581|Elimine os [r][0:PARTY][/] que bloqueiam o pelotão principal!
+25582|O pelotão principal chegou à [g]área-alvo[/]!
+25583|[0:CHARA_G] e [1:CHARA_G] concluíram uma construção: [0:FACILITY_BF]!
+25584|[r][0:PARTY][/] apareceram ao longe!
+25585|[0:CHARA_G] parou!
+25586|[0:CHARA_G] partiu de novo!
+25587|[0:CHARA_G] e companhia partiram de novo para montar mais [g]bases[/]!
+25588|[0:CHARA_G] e companhia partiram para o [g]local da base[/]!
+25589|[0:CHARA_G] e companhia concluíram uma construção: [0:FACILITY_BF]!
+25590|Encontre a [g]carroça[/] que leva [b]Eren[/] e [b]Historia[/]!
+25591|Lute ao lado de [0:CHARA_G] e companhia para derrotar o [r]Esquadrão de Controle Antipessoal[/]!
+25592|Chegue ao sinal de fumaça!
+25593|[0:CHARA_G] largou os [g]suprimentos[/] e recuou!
+25594|Derrote o [r]Esquadrão de Controle Antipessoal[/] e resgate [0:CHARA_G] e companhia!
+25595|[0:CHARA_G] e companhia à vista, em combate com o [r]Esquadrão de Controle Antipessoal[/]!
+25596|Pedido de apoio avistado!
+25597|[0:CHARA_G] sofreu ferimentos em batalha!
+25598|A [g]carroça[/] que levava [b]Eren[/] e [b]Christa[/] explodiu!
+25599|Entre na [g]Floresta das Árvores Gigantes[/] e monte uma [g]base[/]!
+25600|Uma [g]base[/] foi montada na [g]Floresta das Árvores Gigantes[/]!
+25601|[0:CHARA_G] à vista, em missão!
+25602|[0:CHARA_G] teve que recuar por ferimentos!
+25603|Os ataques dos [r][0:PARTY][/] causaram muitos danos! Atingidos: [b][1:PARTY][/]!
+25604|Os ataques dos [r][0:PARTY][/] causaram ainda mais danos! Atingidos: [b][1:PARTY][/]!
+25605|[0:CHARA_G] e companhia apareceram na rota de fuga: [b][0:PARTY][/]!
+25606|Escape da [g]Floresta das Árvores Gigantes[/] e recue para a planície!
+25607|Mais [r][0:PARTY][/] apareceram na [g]planície[/]!
+25608|Combata os [r][0:PARTY][/] e defenda sua [g]base[/] na [g]Floresta das Árvores Gigantes[/]!
+25609|A [g]base[/] que você montou foi destruída!
+25610|Não deixe que destruam todas as [g]bases[/] que você montou!
+25611|Mais baixas: [0:CHARA_G]!
+25612|Todas as [g]bases[/] que você montou foram destruídas!
+25613|Não deixe [0:CHARA_G] morrer!
+25614|[0:CHARA_G] começou a construir a [g]guilhotina de Titãs[/]!
+25615|Elimine os [r][0:PARTY][/] que atrapalham a construção da [g]guilhotina de Titãs[/]!
+25616|Os [r][0:PARTY][/] feriram [0:CHARA_G]!
+25617|Os [r][0:PARTY][/] feriram [0:CHARA_G] ainda mais!
+25618|Os [r][0:PARTY][/] se aproximam da [g]Muralha[/]!
+25619|Elimine [1:CHARA_G] e companhia, que se aproximam de [0:CHARA_G]!
+25620|Elimine todo o grupo de [1:CHARA_G] e companhia, que se aproxima de [0:CHARA_G]!
+25621|Elimine os [r][0:PARTY][/] que tentam se aproximar da [g]Muralha[/]!
+25622|[0:CHARA_G] e companhia à vista, detendo os [r][0:PARTY][/]!
+25623|Volte para a [g]Muralha[/]!
+25624|Todas as [g]bases[/] foram montadas!
+25625|Elimine os [r][0:PARTY][/] e monte uma [g]base[/]!
+25626|Elimine [0:CHARA_G] e monte uma [g]base[/]!
+25627|Construção de [0:CHARA_G] e companhia destruída: [0:FACILITY_BF]!
+25628|[r][0:PARTY][/] vêm do norte!
+25629|[0:CHARA_G] e companhia à vista, detendo [r][0:PARTY][/]!
+25630|Começando a deixar o campo de batalha: [b][0:PARTY][/]!
+25631|Os [r][0:PARTY][/] chegam mais perto, vindo do norte!
+25632|[1:CHARA_G] à vista, sob ataque de [0:CHARA_G] e companhia!
+25633|Elimine [0:CHARA_G] antes que [0:CHARA_G] alcance [1:CHARA_G]!
+25634|Não deixe [0:CHARA_G] fugir!
+25635|[0:CHARA_G] e companhia começaram a conter [1:CHARA_G]!
+25636|[0:CHARA_G] começou a tentar deter [1:CHARA_G]!
+25637|[0:CHARA_G] encheu a área de vapor!
+25638|[0:CHARA_G] chegou ainda mais perto de [1:CHARA_G]!
+25639|Elimine [0:CHARA_G] antes que chegue mais perto de [1:CHARA_G]!
+25640|[0:CHARA_G] alcançou [1:CHARA_G]!
+25641|O [g]Distrito de Shiganshina[/] sofreu mais danos!
+25642|Você deteve [0:CHARA_G]!
+25643|Elimine os [r][0:PARTY][/] e dê apoio à montagem de uma [g]base[/]!
+25644|Todas as [g]bases[/] foram montadas!
+25645|Destruição: [0:FACILITY_BF]! Só restam [g]2[/]!
+25646|Destruição: [0:FACILITY_BF]! Só resta [g]1[/]!
+25647|Destruição da última construção: [0:FACILITY_BF]!
+25648|Não deixe que destruam todas: [0:FACILITY_BF]!
+25649|[0:CHARA_G] e companhia partiram para o [g]quartel-general[/]!
+25650|[0:CHARA_G] partiu para o [g]quartel-general[/]!
+25651|[0:CHARA_G] e [1:CHARA_G] partiram para o [g]quartel-general[/]!
+25652|Escolte [0:CHARA_G] até os [g]arredores do quartel-general[/]!
+25653|[0:CHARA_G] partiu de novo para o [g]quartel-general[/]!
+25654|Escolte [0:CHARA_G] e companhia até os [g]arredores do quartel-general[/]!
+25655|[0:CHARA_G] e companhia partiram de novo para o [g]quartel-general[/]!
+25656|Elimine os [r][0:PARTY][/] que bloqueiam o caminho de [0:CHARA_G] e companhia!
+25657|[r][0:PARTY][/] vêm de longe!
+25658|Mais [r][0:PARTY][/] vêm de longe!
+25659|Disparos iniciados contra os [r][1:PARTY][/]: [b][0:PARTY][/]!
+25660|[0:CHARA_G] à vista, tentando criar uma distração!
+25661|Você chegou ao local do sinal de fumaça!
+25662|Atraia [0:CHARA_G] para o alcance da artilharia da Muralha!
+25663|Você atraiu [0:CHARA_G]!
+25664|[0:CHARA_G] atraiu [1:CHARA_G]!
+25665|Elimine [r][0:PARTY][/] na área: [0:FACILITY_BF]!
+25666|[0:CHARA_G] concluiu uma construção e recuou: [0:FACILITY_BF]!
+25667|Todo o fogo concentrado em [0:CHARA_G]: [b][0:PARTY][/]!
+25668|[0:CHARA_G] à vista, ajudando a atrair os Titãs!
+25669|Dê apoio aos [b]soldados[/] em combate nas outras áreas!
+25670|Apoio à atração dos Titãs concluído!
+25671|[1:CHARA_G] à vista, tentando deter [0:CHARA_G]!
+25672|[0:CHARA_G] e companhia à vista, tentando criar uma distração!
+25673|Use um [g]item de cura[/]!
+25674|Pegue [g]suprimentos[/] na base!
+25675|Continue a dar apoio aos [b]soldados[/] em combate em todas as outras áreas!
+25676|[1:CHARA_G] à vista, detendo [0:CHARA_G] e companhia!
+25677|[0:CHARA_G] e companhia à vista, ajudando a atrair os Titãs!
+25678|Atraia os [r][0:PARTY][/] para o alcance da artilharia da Muralha!
+25679|Você atraiu os [r][0:PARTY][/]!
+25680|[0:CHARA_G] atraiu os [r][0:PARTY][/]!
+25681|Todo o fogo concentrado nos [r][0:PARTY][/]: [b][0:PARTY][/]!
+25682|[0:CHARA_G] avistou [1:CHARA_G]!
+25683|Reabasteça na [g]base[/] antes que os [r][0:PARTY][/] cheguem ao campo de batalha!
+25684|Cuidado com os movimentos dos [r][0:PARTY][/] e tente evitar o combate!
+25685|[0:CHARA_G] pegou suprimentos na [g]base[/]!
+25686|Volte ao [g]Distrito de Stohess[/]!
+25687|Vá para a [g]área-alvo[/] e volte ao [g]Distrito de Stohess[/]!
+25688|Cuidado para não passar do [g]tempo limite[/]!
+25689|O [g]tempo limite[/] acabou!
+25690|A [g]base[/] foi destruída, e não dá mais para reabastecer!
+25691|Encontre uma [g]base[/] e reabasteça mais [g]2[/] vezes!
+25692|Encontre uma [g]base[/] e reabasteça mais [g]1[/] vez!
+25693|Os [r][0:PARTY][/] destruíram uma [g]base[/]!
+25694|Os [r][0:PARTY][/] destruíram mais [g]bases[/]!
+25695|Elimine os [r][0:PARTY][/] próximos!
+25696|[0:CHARA_G] entregou suprimentos a [1:CHARA_G]!
+25697|Com [0:CHARA_G], encontre o que resta: [0:FACILITY_BF]!
+25698|Até [0:CHARA_G] achar suprimentos, defenda a todo custo: [0:FACILITY_BF]!
+25699|[0:CHARA_G] chegou ao destino: [0:FACILITY_BF]!
+25700|[0:CHARA_G] recuou temporariamente para achar suprimentos!
+25701|[0:CHARA_G] voltou da busca por suprimentos!
+25702|Com [0:CHARA_G], encontre de novo o que resta: [0:FACILITY_BF]!
+25703|Vá para a [g]área-alvo[/] com [0:CHARA_G] e companhia!
+25704|[0:CHARA_G] avança contra [1:CHARA_G] e companhia!
+25705|Elimine [0:CHARA_G] e companhia e saia com vida do campo de batalha!
+25706|Elimine os [r][0:PARTY][/] que se aproximam! Defenda a todo custo: [0:FACILITY_BF]!
+25707|[0:CHARA_G] virou Titã de novo!
+25708|[0:CHARA_G] está fora de combate!
+25709|[0:CHARA_G] está de pé de novo!
+25710|[0:CHARA_G] recuperou o ânimo!
+25711|[0:CHARA_G] e companhia partiram em direção aos [r][0:PARTY][/]!
+25712|[0:CHARA_G] e companhia partiram em direção a [1:CHARA_G] e companhia!
+25713|[0:CHARA_G] e companhia partiram de novo para a [g]área-alvo[/]!
+25714|[0:CHARA_G] eliminou [1:CHARA_G]!
+25715|Não deixe [0:CHARA_G] e [1:CHARA_G] morrerem!
+25716|Desabamento: [0:FACILITY_BF]!
+25717|[0:CHARA_G] encontrou: [0:FACILITY_BF]!
+25718|O ataque dos [r][0:PARTY][/] feriu [0:CHARA_G]!
+25719|O ataque dos [r][0:PARTY][/] feriu [0:CHARA_G] ainda mais!
+25720|[r][0:PARTY][/] avistaram [0:CHARA_G] e companhia!
+25721|[r][0:PARTY][/] apareceram atrás de [0:CHARA_G] e companhia!
+25722|[0:CHARA_G] avistou [0:PARTY] nos arredores: [0:FACILITY_BF]!
+25723|Mais [r][0:PARTY][/] apareceram atrás de [0:CHARA_G] e companhia!
+25724|Muitos [r][0:PARTY][/] avistados na [g]cidade abandonada[/]!
+25725|Elimine os [r][0:PARTY][/] sem deixar que destruam as [g]3[/] construções: [0:FACILITY_BF]!
+25726|Tudo destruído: [0:FACILITY_BF]! A batalha está perdida!
+25727|[r][1:PARTY][/] avistados durante a busca de inimigos: [b][0:PARTY][/].
+25728|Elimine os [r][0:PARTY][/] para garantir as rotas de expedição além da Muralha!
+25729|Elimine os [r][0:PARTY][/] na [g]planície[/]!
+25730|Chegaram reforços: [b][0:PARTY][/]!
+25731|[r][0:PARTY][/] apareceram [g]em volta do velho castelo[/]!
+25732|Monte uma [g]base[/] para atrair e eliminar os [r][1:PARTY][/]!
+25733|[1:CHARA_G] à vista, ajudando [0:CHARA_G] a recuar!
+25734|[0:CHARA_G] recuou!
+25735|[1:CHARA_G] e companhia apareceram, conforme o plano de [0:CHARA_G]!
+25736|Com a [g]base[/] montada, os [r][1:PARTY][/] começaram a se mover!
+25737|[0:CHARA_G] e companhia partiram para o [g]velho castelo[/]!
+25738|Os [r][0:PARTY][/] foram atraídos para a [g]caverna[/]!
+25739|Elimine os [r][0:PARTY][/] [g]dentro da caverna![/]
+25740|A caminho dos [r][1:PARTY][/]: [b][0:PARTY][/]!
+25741|Os [r][0:PARTY][/] partiram! Alvo: [b][1:PARTY][/]!
+25742|Operação de eliminação dos [r][1:PARTY][/] iniciada: [b][0:PARTY][/]!
+25743|Elimine os [r][0:PARTY][/] e garanta a segurança da [g]Muralha[/]!
+25744|Investigação dos [r][1:PARTY][/] na [g]Floresta das Árvores Gigantes[/] iniciada: [b][0:PARTY][/]!
+25745|Elimine os [r][1:PARTY][/] que rondam a [g]Floresta das Árvores Gigantes[/]!
+25746|Encontro com uma horda de [r][1:PARTY][/]: [b][0:PARTY][/]!
+25747|Elimine os [r][0:PARTY][/] próximos para garantir a segurança!
+25748|[r][0:PARTY][/] apareceram durante um resgate no interior da [g]Floresta das Árvores Gigantes[/]!
+25749|Elimine os [r][0:PARTY][/] enquanto defende os [g]3[/]: [0:CHARA_G]!
+25750|Baixa: [0:CHARA_G]! Só restam [g]2[/]!
+25751|Baixa: [0:CHARA_G]! Só resta [g]1[/]!
+25752|Extermínio total: [0:CHARA_G]! A batalha está perdida!
+25753|[0:CHARA_G] à vista, indo montar uma [g]base[/]!
+25754|Os rugidos de [0:CHARA_G] atraíram [r][0:PARTY][/]!
+25755|[r][0:PARTY][/] apareceram, atraídos pelo grito misterioso!
+25756|O [g]local da base[/] no interior da [g]mata[/] foi destruído pelos [r][0:PARTY][/]!
+25757|Elimine os [r][0:PARTY][/] enquanto conserta o [g]local da base[/]!
+25758|Junte forças com [0:CHARA_G] para resgatar [1:CHARA_G] e companhia!
+25759|[0:CHARA_G] consertou o [g]local da base[/]!
+25760|[0:CHARA_G] partiu para o [g]local de construção da base[/]!
+25761|[0:CHARA_G] e companhia partiram para o [g]local de construção da base[/]!
+25762|Os [r][0:PARTY][/] partiram para o [g]local de construção da base[/]!
+25763|[0:CHARA_G] e companhia consertaram o [g]local da base[/] e recuaram!
+25764|[r][0:PARTY][/] apareceram em volta da [g]cidade velha[/]!
+25765|Aproveite o fogo de apoio da artilharia da Muralha e elimine os [r][0:PARTY][/]!
+25766|[r][0:PARTY][/] avistados na [g]planície[/]!
+25767|Elimine os [r][0:PARTY][/] para garantir a segurança!
+25768|Elimine os [r][0:PARTY][/] para garantir novas rotas de expedição além da Muralha!
+25769|Muitos [r][0:PARTY][/] vêm de longe!
+25770|Elimine os [r][0:PARTY][/] sem deixar que os [g]5[/] morram: [0:CHARA_G][/]!
+25771|[0:CHARA_G] e companhia foram exterminados!
+25772|Baixa: [0:CHARA_G]! Só resta [g]1[/] pessoa!
+25773|Baixa: [0:CHARA_G]! Só restam [g]2[/] pessoas!
+25774|Baixa: [0:CHARA_G]! Só restam [g]3[/] pessoas!
+25775|Baixa: [0:CHARA_G]! Só restam [g]4[/] pessoas!
+25776|Não deixe que [0:CHARA_G] e companhia sejam exterminados!
+25777|[r][0:PARTY][/] chegam mais perto, vindo de longe!
+25778|Todos os [r][0:PARTY][/] que vinham entraram na área!
+25779|[r][0:PARTY][/] avistaram uma [g]cidade abandonada[/]!
+25780|Elimine os [r][0:PARTY][/] [g]em volta da vila rural[/]!
+25781|A sombra dos [r][0:PARTY][/] se aproxima da [g]vila rural[/]!
+25782|Elimine os [r][0:PARTY][/] sem deixar que destruam as [g]2[/] construções: [b][0:FACILITY_BF][/]!
+25783|Destruição: [b][0:FACILITY_BF][/]!
+25784|Destruição: [b][0:FACILITY_BF][/]! Só restam [g]2[/]!
+25785|Destruição: [b][0:FACILITY_BF][/]! Só resta [g]1[/] base!
+25786|Não deixe que destruam: [b][0:FACILITY_BF][/]!
+25787|Alguns [r][0:PARTY][/] partiram! Destino: [b][0:FACILITY_BF][/]!
+25788|Chegaram mais reforços: [b][0:PARTY][/]!
+25789|[r][0:PARTY][/] apareceram [g]em volta da vila rural[/]!
+25790|Encontro com [r][0:PARTY][/] durante a ronda [g]em volta das ruínas[/]! 
+25791|Elimine os [r][1:PARTY][/]!
+25792|[r][0:PARTY][/] apareceram durante a montagem de uma [g]base[/]!
+25793|Elimine os [r][1:PARTY][/] que atrapalham a construção da [g]base[/]!
+25794|[r][0:PARTY][/] apareceram por perto: [0:FACILITY_BF]!
+25795|Elimine os [r][1:PARTY][/] enquanto protege as [g]3[/] construções: [0:FACILITY_BF]!
+25796|Chovem escombros [g]em volta das ruínas[/]!
+25797|[0:CHARA_G] entrou em combate e parou de jogar escombros!
+25798|[0:CHARA_G] voltou a jogar escombros!
+25799|Os rugidos de [0:CHARA_G] atraíram [r][0:PARTY][/] para a área!
+25800|Os rugidos de [0:CHARA_G] atraíram mais [r][0:PARTY][/] para a área!
+25801|[0:CHARA_G] partiu para a defesa: [0:FACILITY_BF]!
+25802|[0:CHARA_G] e companhia partiram para a defesa: [0:FACILITY_BF]!
+25803|Os [r][0:PARTY][/] foram vistos rondando a [g]cidade abandonada[/]!
+25804|Muitos [r][0:PARTY][/] vistos no [g]velho castelo[/]!
+25805|Muitos [r][0:PARTY][/] avistados no [g]velho castelo[/]!
+25806|Junte forças para eliminar os [r][1:PARTY][/]! Aliados: [b][0:PARTY][/]!
+25807|[r][0:PARTY][/] partiram para a [g]área do velho castelo[/]!
+25808|Estão jogando pedras na direção de [0:CHARA_G]!
+25809|[0:CHARA_G] parou de lançar projéteis!
+25810|[0:CHARA_G] voltou a lançar projéteis!
+25811|Mais [r][0:PARTY][/] apareceram, atraídos pelo grito misterioso!
+25812|Operação de eliminação iniciada: [b][0:PARTY][/]!
+25813|Elimine os [r][0:PARTY][/] nos [g]arredores da Muralha[/]!
+25814|[r][1:PARTY][/] se aproximam, segundo relato: [b][0:PARTY][/]! Iniciar contra-ataque!
+25815|[r][0:PARTY][/] vistos nos [g]arredores da Muralha[/]!
+25816|Monte uma [g]base[/] e embosque os [r][0:PARTY][/]!
+25817|[r][0:PARTY][/] apareceram nos [g]arredores da Muralha[/]!
+25818|Elimine os [r][1:PARTY][/] para proteger a [g]Muralha[/]!
+25819|[r][0:PARTY][/] apareceram a caminho da [g]Floresta das Árvores Gigantes[/]!
+25820|Elimine os [r][1:PARTY][/] para avançar em segurança.
+25821|[r][0:PARTY][/] avistados a caminho da [g]Floresta das Árvores Gigantes[/]!
+25822|[r][0:PARTY][/] apareceram na saída da [g]Floresta das Árvores Gigantes[/]!
+25823|Passe pelos [r][1:PARTY][/] e escape da [g]Floresta das Árvores Gigantes[/]!
+25824|Elimine os [r][0:PARTY][/] sem deixar que destruam: [0:FACILITY_BF]!
+25825|Não deixe que destruam: [0:FACILITY_BF]!
+25826|Danos aumentando: [0:FACILITY_BF]!
+25827|Ainda mais danos: [0:FACILITY_BF]!
+25828|Destruição iminente: [0:FACILITY_BF]!
+25829|Os [r][0:PARTY][/] se aproximam! Alvo: [0:FACILITY_BF]!
+25830|[r][0:PARTY][/] distantes se aproximam do campo de batalha!
+25831|[r][0:PARTY][/] distantes chegam ainda mais perto do campo de batalha!
+25832|[r][0:PARTY][/] distantes chegaram ao campo de batalha!
+25833|Todos os [r][0:PARTY][/] distantes chegaram ao campo de batalha!
+25834|Destruição: [0:FACILITY_BF]! A batalha está perdida!
+25835|Muitos [r][0:PARTY][/] avistados na [g]planície[/]!
+25836|Apoie a operação dos companheiros! Disperse e elimine os [r][0:PARTY][/]!
+25837|[0:CHARA_G] à vista, montando uma [g]base[/] para distrair os [r][0:PARTY][/]!
+25838|Muitos [r][0:PARTY][/] avistados na travessia da [g]planície[/]!
+25839|Elimine os [r][0:PARTY][/] para garantir a segurança da área!
+25840|[0:CHARA_G] recebeu suprimentos de [1:CHARA_G]!
+25841|Os [r][0:PARTY][/] notaram o avanço: [b][1:PARTY][/]!
+25842|[r][0:PARTY][/] à vista na travessia da [g]planície[/]!
+25843|Elimine [r][1:PARTY][/]!
+25844|[0:CHARA_G] chegou aos [g]arredores da vila rural[/], em combate com [r][0:PARTY][/]!
+25845|Elimine os [r][0:PARTY][/] enquanto escolta [0:CHARA_G], com ferimentos de batalha!
+25846|[r][0:PARTY][/] vêm voando de longe de repente!
+25847|Mais [r][0:PARTY][/] vêm voando de longe!
+25848|[0:CHARA_G] entrou em combate e parou de jogar [r][0:PARTY][/]!
+25849|[0:CHARA_G] está jogando [r][0:PARTY][/]!
+25850|[0:CHARA_G] começou a jogar [r][0:PARTY][/]!
+25851|[0:CHARA_G] parou de jogar [r][0:PARTY][/]!
+25852|[0:CHARA_G] voltou a jogar [r][0:PARTY][/]!
+25853|Elimine os [r][0:PARTY][/] para garantir a segurança da [g]Muralha[/]!
+25854|Evite o extermínio de [0:CHARA_G][/]!
+25855|[r][0:PARTY][/] apareceram durante a inspeção da [g]mina de recursos[/]!
+25856|Embosque os [r][0:PARTY][/] enquanto defende os [g]2[/]: [0:CHARA_G]!
+25857|Os rugidos de [0:CHARA_G] atraíram os [r][0:PARTY][/]!
+25858|Os rugidos de [0:CHARA_G] atraíram ainda mais [r][0:PARTY][/]!
+25859|Encontro com [r][0:PARTY][/] na volta da investigação da [g]caverna[/]!
+25860|Derrote os [r][0:PARTY][/] que vêm e escape da [g]caverna[/]!
+25861|Chegaram reforços do fundo da [g]caverna[/]: [b][0:PARTY][/]!
+25862|[r][0:PARTY][/] apareceram em perseguição: [b][1:PARTY][/]!
+25863|Mais [r][0:PARTY][/] apareceram em perseguição: [b][1:PARTY][/]!
+25864|Monte uma [g]base[/] e repila o ataque dos [r][0:PARTY][/]!
+25865|Operação contra os [r][1:PARTY][/] no [g]antigo bairro residencial[/] iniciada: [b][0:PARTY][/]!
+25866|Avance fundo no [g]antigo bairro residencial[/] e elimine os [r][0:PARTY][/]!
+25867|Entre [g]na Muralha[/] pelo buraco!
+25868|Muitos [r][0:PARTY][/] avistados perto do [g]quebra-mar[/]!
+25869|Monte uma [g]base[/], disperse e elimine os [r][0:PARTY][/]!
+25870|Chovem escombros em volta de [0:CHARA_G]!
+25871|[0:CHARA_G] está jogando escombros!
+25872|[0:CHARA_G] à vista, indo criar uma distração para os Titãs!
+25873|Construção de [0:CHARA_G] em funcionamento: [0:FACILITY_BF]!
+25874|[0:CHARA_G] entrou em combate e parou!
+25875|[r][0:PARTY][/] à vista perto do [g]quebra-mar[/]!
+25876|Contra-ataque no meio da [g]planície[/] e extermine os [r][0:PARTY][/]!
+25877|[0:CHARA_G] está jogando [1:CHARA_G]!
+25878|[0:CHARA_G] está jogando ainda mais [1:CHARA_G]!
+25879|Construção concluída: [1:FACILITY_BF]! Por: [b][0:PARTY][/]!
+25880|[0:CHARA_G] e companhia partiram para o meio da [g]planície[/]!
+25881|[0:CHARA_G] partiu para o meio da [g]planície[/]!
+25882|A caminho do meio da [g]planície[/]: [b][0:PARTY][/]!
+25883|Os [r][0:PARTY][/] partiram para o meio da [g]planície[/]!
+25884|Muitos [r][0:PARTY][/] se aproximam! Alvo: [0:FACILITY_BF]!
+25885|Elimine os [r][0:PARTY][/] sem deixar que destruam as [g]4[/] construções: [0:FACILITY_BF]!
+25886|Tudo destruído: [0:FACILITY_BF]! A batalha está perdida!
+25887|A caminho da defesa: [b][0:PARTY][/]! Alvo: [0:FACILITY_BF]!
+25888|[0:CHARA_G] partiu para outro alvo: [0:FACILITY_BF]!
+25889|Destruição: [0:FACILITY_BF]! Só restam [g]3[/]!
+25890|Os rugidos de [0:CHARA_G] atraíram [r][0:PARTY][/] à área!
+25891|Encontro com [r][0:PARTY][/] durante o reconhecimento em volta do [g]quebra-mar[/]!
+25892|Não deixe que exterminem os [g]3[/] ([0:CHARA_G]) e elimine os [r][0:PARTY][/]!
+25893|Os [r][0:PARTY][/] partiram [g]em direção ao quebra-mar[/]!
+25894|Mais [r][0:PARTY][/] partiram [g]em direção ao quebra-mar[/]!
+25895|Isso mesmo. Vim aqui hoje descobrir exatamente de que cor é o seu cérebro!
+25896|Tsc! Certo, acho que preciso ir para a saída. E matar quem tentar me impedir.
+25897|Se eu for pela rua principal, serei um alvo fácil. É melhor achar outro caminho.
+25898|Se não sair da rua principal, não tenho chance. Vão me abater feito uma mosca.
+25899|Perdi muito tempo ali. Tenho que ir atrás daquela carroça!
+25900|Droga. Preciso usar as ruas de trás.
+25901|Parece que acabou...
+25902|O potencial da tropa foi seriamente comprometido. Sofremos baixas demais lutando contra aqueles Titãs de três a quatro metros.
+25903|Ngh... Não consigo mais lutar...
+25904|O que está esperando, Jean? Tem medo de lutar contra outros humanos?
+25905|Não consegui capturar o Eren. É melhor voltar a Stohess, rápido.
+25906|Não tenho gás nem lâminas para chegar lá. Vou ter que reabastecer antes.
+25907|Se um Titã me notar, vai ser difícil despistá-lo. É melhor evitá-los ao máximo.
+25908|Tenho que pensar bem antes de me mover. Senão, os Titãs vão me perceber com certeza.
+25909|Preciso ir rápido. Se ficar parada muito tempo, vão me cercar.
+25910|Preciso reabastecer rápido o gás e as lâminas e ir. Não posso me atrasar.
+25911|Eles me notaram! Droga. Eu não disse que não tenho gás nem lâminas para isto?!
+25912|Certo, por ora serve. Mas ainda não gosto das minhas chances. Preciso reabastecer gás e lâminas em algum lugar.
+25913|Certo, isso vai ajudar. Mas eu ficaria bem mais tranquila se achasse um pouco mais de gás e de lâminas.
+25914|Este lugar está destruído. Sem chance de reabastecer aqui. Preciso achar outra base.
+25915|Se continuarem destruindo as bases, não terei como reabastecer. Aí, sim, estarei ferrada.
+25916|Esta base não serve. Vou ter que achar outra para reabastecer gás e lâminas.
+25917|Se todas as bases de suprimentos forem destruídas, estarei em sérios apuros.
+25918|Certo, acho que tenho gás e lâminas suficientes. Preciso ir para Stohess.
+25919|Tenho que ir logo. Se descobrirem que estive aqui, não vou poder cumprir minha missão.
+25920|Um Anormal? Droga. Vou ter que derrubá-lo.
+25921|Sinceramente, estou no meu limite. Mas, se eu derrubar esta coisa, tudo isto acaba.
+25922|Preciso terminar aqui e voltar. Ninguém pode notar que eu saí.
+25923|Fumaça? Não é um Titã, é? Droga. Cheguei tão longe!
+25924|Foi por pouco demais para o meu gosto!
+25925|[0:CHARA_G] eliminou [g]%d[/] alvos!
+25926|[0:CHARA_G] conseguiu mais uma eliminação!
+25927|[0:CHARA_G] esmagou [1:CHARA_G]!
+25928|Sinal de socorro confirmado!
+25929|[0:CHARA_G] está em apuros!
+25930|Sinal de socorro urgente confirmado!
+25931|[0:CHARA_G] está prestes a fugir!
+25932|[0:CHARA_G] salvou [1:CHARA_G]!
+25933|[1:CHARA_G] derrubou [0:CHARA_G]!
+25934|[0:CHARA_G] caiu em combate!
+25935|[0:CHARA_G] e [1:CHARA_G] se juntaram!
+25936|[0:CHARA_G] começou a lutar com [1:CHARA_G]!
+25937|Vantagem sua! Dê o sinal de batalha!
+25938|Todas as forças reunidas para a batalha!
+25939|Vitória!
+25940|Derrota!
+25941|[0:CHARA_G] morreu! Batalha perdida!
+25942|O posto avançado foi destruído! Batalha perdida!
+25943|Tempo esgotado! A batalha está perdida!
+25944|As condições de vitória mudaram!
+25945|As condições de derrota mudaram!
+25946|O sinal de socorro desapareceu!
+25947|Um alvo de abate crítico apareceu!
+25948|Elimine o máximo de [r]Titãs[/] possível dentro do [g]tempo limite[/]!
+25949|Alerta: [0:CHARA_G]!
+25950|[0:CHARA_G] morreu. [g]Pontos[/] reduzidos!
+25951|[r]Titã[/] avistado no campo de batalha!
+25952|Ainda não... Vamos acabar com cada um deles!
+25953|A humanidade está revidando!
+25954|É a nossa vez de devorar ELES!
+25955|Viu isso?! É esta a força da humanidade!
+25956|Este parece que vai dar trabalho.
+25957|Anormal avistado! Cuidem dele!
+25958|É um pedido de socorro!
+25959|Sinal de fumaça! Será que chegamos a tempo?!
+25960|Valeu!
+25961|Valeu, [0:HERO_FAMN]. Foi por muito pouco.
+25962|Salvou minha pele de novo, [0:HERO_FSTN]. Te devo uma.
+25963|Eu sabia que você me cobria, [0:HERO_FSTN]! Somos uma dupla invencível!
+25964|Fique alerta! O perigo ainda não passou!
+25965|Aguente firme! Ainda não acabou!
+25966|Você me salvou mesmo, Mikasa... de novo.
+25967|Armin, juro que você cuida mais de mim do que de você! ...Valeu.
+25968|Uau, Jean. Você me salvou... Valeu.
+25969|Obrigado pela ajuda, capitão! Fico devendo.
+25970|Desculpe o trabalho, sr. Hannes. Ainda estou vivo graças ao senhor.
+25971|Ei, um dia eu tenho que retribuir, né?
+25972|Pelo contrário, Armin: é você que sempre ME ajuda.
+25973|Esse apelido combina mais com você hoje em dia. Agora vamos acabar com isto!
+25974|Boa, Reiner! Vamos acabar com essas aberrações!
+25975|Não foi nada. Há cinco anos, o senhor fez o mesmo por mim.
+25976|Nossa, assim você me deixa mal na foto!
+25977|Incrível. Parece um borrão humano!
+25978|Vejo que você manda bem, [0:HERO_FAMN]!
+25979|Boa, [0:HERO_FSTN]! Você sabe como derrubá-los!
+25980|Nossa, [0:HERO_FSTN]! Me lembre de não te irritar!
+25981|A Mikasa é rápida. Muito rápida. É melhor eu me esforçar também!
+25982|Uau, Armin! Continue assim! Conto com você, parceiro!
+25983|O Jean melhorou muito. É melhor eu acelerar também!
+25984|O capitão Levi está em um nível só dele.
+25985|Coisa de outro mundo! Será que, quanto mais esquisito, mais forte?
+25986|Ah! Você chegou antes de mim!
+25987|Que rápido... Não sei como você fez isso.
+25988|Boa, [0:HERO_FAMN]! Parece que nenhum Titã é alto demais para você!
+25989|Você é fora de série, [0:HERO_FSTN]. Aquele era dos brabos!
+25990|Bom trabalho, [0:HERO_FSTN], mas sei que você pode mais!

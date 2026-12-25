@@ -1,0 +1,400 @@
+25161|O que está fazendo aqui? Ah, eu também. Vamos trabalhar juntos!
+25162|Em boa hora. Pode me dar uma mão?
+25163|Não esperava te encontrar aqui. Vamos fazer isto juntos.
+25164|Bem na hora! Vamos passar por esta juntos!
+25165|Ótimo. Uma ajuda cairia bem! Hora de abrir caminho!
+25166|Ei, o que te traz aqui? Quer saber? Deixa. Só me ajuda!
+25167|Que bom que apareceu! Me dá uma mão aqui!
+25168|Que bom te ver! Posso ir com você?
+25169|Quanto mais gente, melhor! Vamos fazer isto juntos!
+25170|Me sinto muito melhor com você aqui! Vou fazer o possível para ajudar!
+25171|Que alegria te encontrar! Vou ajudar no que puder!
+25172|Ora, ora. Em boa hora. Me dá uma mão, por favor.
+25173|É você, é? Acho que serve. Luta comigo?
+25174|O que está fazendo aqui? Se precisa tanto de ajuda, que seja...
+25175|Você... Não, deixa. Vamos logo.
+25176|Deve ser meu dia de sorte! Vou com você!
+25177|Justo quem eu precisava! Me ajuda aqui!
+25178|Te encontrar aqui caiu do céu. Vamos juntar forças.
+25179|Chegou na hora perfeita. Está pronto para lutar ao meu lado?
+25180|Que bom te ver! Deixe-me ajudar!
+25181|Que bom achar alguém amigo aqui! Vamos trabalhar juntos!
+25182|Deve ser meu dia de sorte te achar aqui! Me deixa ir com você!
+25183|Ainda bem! Um rosto amigo! Me deixa entrar na sua luta!
+25184|Não esperava te ver aqui... Deixe-me ajudar!
+25185|Finalmente, ajuda! Ótimo! Vamos derrubá-los juntos!
+25186|Nunca esperei te ver aqui... Deixe-me ajudar.
+25187|O que está fazendo aqui? Devíamos nos juntar por ora.
+25188|O que está fazendo aqui...? Tanto faz. Só me dá uma mão!
+25189|Você! Me ajuda aqui. Mas não vá me atrapalhar!
+25190|Que bom te ver aqui. Deixe-me ajudar!
+25191|Que bom ver alguém amigo aqui. Me deixa ir com você!
+25192|A sorte está comigo hoje. Vou com você!
+25193|Ei! Vamos nos juntar! Quanto mais gente, melhor, né?
+25194|Eu ajudo, se precisar!
+25195|Justo a ajuda de que eu precisava! Vamos trabalhar juntos!
+25196|Nunca imaginei que te encontraria aqui! Me deixa ir com você!
+25197|Veio ajudar? Que boa notícia.
+25198|Não podia ter encontrado ninguém melhor. Juro lutar ao seu lado!
+25199|Bom te ver! Daqui em diante vou com você.
+25200|Você... Não, deixa. Vamos encarar isto juntos.
+25201|Finalmente, alguém para ajudar. Podemos abrir caminho juntos.
+25202|Bom te ver aqui. Vamos! Darei minha vida por esta luta!
+25203|Deve haver um motivo para nos encontrarmos. Vamos lutar lado a lado!
+25204|Ajuda no lugar mais inesperado... Vamos resolver isto o mais rápido possível!
+25205|Espere. Deixe-me ir junto. Vamos conseguir se trabalharmos juntos.
+25206|Você é... Deixe-me ajudar!
+25207|Ah, é você! Me deixa lutar com você!
+25208|Por que está aqui? De todo modo, acho melhor lutarmos juntos.
+25209|Espera. Vou te ajudar. Mais gente nunca é demais, né?
+25210|O quê? Você e eu? Lutando juntos? Com certeza!
+25211|Quer se juntar a mim? Olha só!
+25212|Bom, estou aqui para ajudar, se precisar.
+25213|Ora, ora, ora... Deixe-me ajudar.
+25214|Ora, nunca pensei que o encontraria. Estou aqui para ajudar, se precisar.
+25215|Ora, ora. Em ótima hora. Vamos enfrentar isto juntos!
+25216|V-Você! Aqui! Por favor, me deixa lutar ao seu lado!
+25217|Você aí! Em boa hora. Vou ajudá-lo a passar por isto.
+25218|Hum, ora, ora... Parece que a batalha me chama.
+25219|Hum, perfeito... Eu procurava mesmo uma ajuda.
+25220|Olha quem está aqui! Me deixa lutar ao seu lado.
+25221|Quanto mais aliados, melhor. Vamos lá?
+25222|Ei, em ótima hora! Vou com você!
+25223|Parece que te achei bem na hora certa. Então, vamos?
+25224|Ainda bem! Alguém do meu lado! Me leva com você!
+25225|Finalmente, alguém do meu lado! Me leva com você!
+25226|E pensar que te encontraria aqui... Deixe-me ajudar!
+25227|Que bom te achar aqui. Vamos enfrentá-los juntos!
+25228|Ora, ora. Quer tentar isto juntos?
+25229|Ora, que bom que apareceu. Quer tentar?
+25230|Olha só que hora boa para aparecer. Vem me dar uma mão, hein?
+25231|Ei, na hora perfeita, parceiro! Que tal causar uma confusão?
+25232|Justo quem eu precisava. Vamos trabalhar juntos. Um apoio nunca é demais.
+25233|Te achei bem na hora certa. Vamos trabalhar juntos.
+25234|A-Ainda bem que você está aqui! Me leva com você!
+25235|Finalmente, alguém para ajudar! Me leva com você!
+25236|Deve ser o destino que nos trouxe aqui. Vou te mostrar do que sou capaz!
+25237|O que é isso? Quer minha ajuda? Que seja! Só fique alerta.
+25238|Por que está aqui...? Na verdade, responda depois. Vamos logo!
+25239|Não achei que encontraria alguém lutando aqui. Eu ajudo, se precisar.
+25240|C-Conny, se você correr na frente de novo... eu vou... contar ao Keith...
+25241|De jeito nenhum podemos deixar a Titã Fêmea escapar! NÃO deixem que saia desta área!
+25242|=
+25243|Elimine os [r][0:PARTY][/]!
+25244|Elimine os [y][0:PARTY][/]!
+25245|Elimine [0:CHARA_G]!
+25246|Elimine [0:CHARA_G] rapidamente!
+25247|Elimine rapidamente os [r][0:PARTY][/]!
+25248|Elimine rapidamente os [y][0:PARTY][/]!
+25249|Elimine [0:CHARA_G] e [1:CHARA_G]!
+25250|Elimine rapidamente [0:CHARA_G] e [1:CHARA_G]!
+25251|Elimine [0:CHARA_G] e companhia!
+25252|Elimine rapidamente [0:CHARA_G] e companhia!
+25253|Junte forças com [0:CHARA_G] para eliminar [1:CHARA_G]!
+25254|Junte forças com [0:CHARA_G] para eliminar os [r][0:PARTY][/]!
+25255|Junte forças com [0:CHARA_G] para eliminar os [y][0:PARTY][/]!
+25256|Junte forças com [0:CHARA_G] para eliminar logo [1:CHARA_G]!
+25257|Junte forças com [0:CHARA_G] para eliminar logo os [r][0:PARTY][/]!
+25258|Junte forças com [0:CHARA_G] para eliminar logo os [y][0:PARTY][/]!
+25259|Junte forças com [0:CHARA_G] e companhia para eliminar [1:CHARA_G]!
+25260|Junte forças com [0:CHARA_G] e companhia para eliminar os [r][0:PARTY][/]!
+25261|Junte forças com [0:CHARA_G] para eliminar os [y][0:PARTY][/]!
+25262|Junte forças com [0:CHARA_G] e companhia para eliminar logo [1:CHARA_G]!
+25263|Junte forças com [0:CHARA_G] e companhia para eliminar logo os [r][0:PARTY][/]!
+25264|Junte forças com [0:CHARA_G] e companhia para eliminar logo os [y][0:PARTY][/]!
+25265|Coopere com [0:CHARA_G] para eliminar [g]n[/] [r][0:PARTY][/]!
+25266|Coopere com [0:CHARA_G] para eliminar [g]n[/] [y][0:PARTY][/]!
+25267|Coopere com [0:CHARA_G] e companhia para eliminar [g]n[/] [r][0:PARTY][/]!
+25268|Coopere com [0:CHARA_G] e companhia para eliminar [g]n[/] [y][0:PARTY][/]!
+25269|Coopere com [0:CHARA_G] para eliminar logo [g]n[/] [r][0:PARTY][/]!
+25270|Coopere com [0:CHARA_G] para eliminar logo [g]n[/] [y][0:PARTY][/]!
+25271|Coopere com [0:CHARA_G] e companhia para eliminar logo [g]n[/] [r][0:PARTY][/]!
+25272|Coopere com [0:CHARA_G] e companhia para eliminar logo [g]n[/] [y][0:PARTY][/]!
+25273|Elimine [g]n[/] [r][0:PARTY][/] em até [g]t[/] minutos!
+25274|Elimine [0:CHARA_G] e resgate [1:CHARA_G]!
+25275|Elimine os [r][0:PARTY][/] e resgate [0:CHARA_G]!
+25276|Elimine os [y][0:PARTY][/] e resgate [0:CHARA_G]!
+25277|Elimine rapidamente [0:CHARA_G] e resgate [1:CHARA_G]!
+25278|Elimine rapidamente os [r][0:PARTY][/] e resgate [0:CHARA_G]!
+25279|Elimine rapidamente os [y][0:PARTY][/] e resgate [0:CHARA_G]!
+25280|Elimine [0:CHARA_G] e resgate [1:CHARA_G] e companhia!
+25281|Elimine os [r][0:PARTY][/] e resgate [0:CHARA_G] e companhia!
+25282|Elimine os [y][0:PARTY][/] e resgate [0:CHARA_G] e companhia!
+25283|Elimine [0:CHARA_G] rapidamente e resgate [1:CHARA_G]!
+25284|Elimine rapidamente os [r][0:PARTY][/] e resgate [0:CHARA_G] e companhia!
+25285|Elimine rapidamente os [y][0:PARTY][/] e resgate [0:CHARA_G] e companhia!
+25286|Ajude a capturar [0:CHARA_G]!
+25287|Vá para a [g]área-alvo[/]!
+25288|Vá rapidamente para a [g]área-alvo[/]!
+25289|Vá até [0:CHARA_G]!
+25290|Vá rapidamente até [0:CHARA_G]!
+25291|Vá até [0:CHARA_G] e companhia!
+25292|Vá rapidamente até [0:CHARA_G] e companhia!
+25293|Escolte [0:CHARA_G] até a [g]área-alvo[/]!
+25294|Escolte rapidamente [0:CHARA_G] até a [g]área-alvo[/]!
+25295|Escolte [0:CHARA_G] e companhia até a [g]área-alvo[/]!
+25296|Escolte rapidamente [0:CHARA_G] e companhia até a [g]área-alvo[/]!
+25297|Impeça [0:CHARA_G] de chegar à [g]área-alvo[/]!
+25298|Impeça os [r][0:PARTY][/] de chegar à [g]área-alvo[/]!
+25299|Impeça os [y][0:PARTY][/] de chegar à [g]área-alvo[/]!
+25300|Rápido, impeça [0:CHARA_G] de chegar à [g]área-alvo[/]!
+25301|Rápido, impeça os [r][0:PARTY][/] de chegar à [g]área-alvo[/]!
+25302|Rápido, impeça os [y][0:PARTY][/] de chegar à [g]área-alvo[/]!
+25303|Escolte [1:CHARA_G] até [0:CHARA_G]!
+25304|Escolte [1:CHARA_G] até [0:CHARA_G] e companhia!
+25305|Alvo a defender: [0:FACILITY_BF]!
+25306|Alvo a defender com urgência: [0:FACILITY_BF]!
+25307|Alvos a defender: [0:FACILITY_BF] e [1:FACILITY_BF]!
+25308|Alvos a defender com urgência: [0:FACILITY_BF] e [1:FACILITY_BF]!
+25309|Alvo a defender até o fim do [g]tempo limite[/]: [0:FACILITY_BF]!
+25310|Elimine [0:CHARA_G]! Alvo a defender: [0:FACILITY_BF]!
+25311|Elimine rapidamente [0:CHARA_G]! Alvo a defender: [0:FACILITY_BF]!
+25312|Monte [g]uma base[/]!
+25313|Monte rapidamente uma [g]base[/]!
+25314|Monte uma [g]base[/] na [g]área-alvo[/]!
+25315|Monte rapidamente uma [g]base[/] na [g]área-alvo[/]!
+25316|Elimine os [r][0:PARTY][/]! Alvo a defender: [0:FACILITY_BF]!
+25317|Elimine rapidamente os [r][0:PARTY][/]! Alvo a defender: [0:FACILITY_BF]!
+25318|[0:CHARA_G] se juntou a [1:CHARA_G]!
+25319|[0:CHARA_G] se juntou a [1:CHARA_G] e companhia!
+25320|[0:CHARA_G] e companhia se juntaram a [1:CHARA_G]!
+25321|[0:CHARA_G] e companhia se juntaram a [1:CHARA_G] e companhia!
+25322|[0:CHARA_G] partiu em direção a [1:CHARA_G]!
+25323|Os [r][0:PARTY][/] partiram em direção a [0:CHARA_G]!
+25324|Os [y][0:PARTY][/] partiram em direção a [0:CHARA_G]!
+25325|[0:CHARA_G] partiu em direção a [1:CHARA_G] e companhia!
+25326|Os [r][0:PARTY][/] partiram em direção a [0:CHARA_G] e companhia!
+25327|Os [y][0:PARTY][/] partiram em direção a [0:CHARA_G] e companhia!
+25328|[0:CHARA_G] começa a avançar em direção a [1:CHARA_G]!
+25329|[0:CHARA_G] partiu! Destino: [0:FACILITY_BF]!
+25330|Os [r][0:PARTY][/] partiram! Destino: [0:FACILITY_BF]!
+25331|Os [y][0:PARTY][/] partiram! Destino: [0:FACILITY_BF]!
+25332|[0:CHARA_G] e [1:CHARA_G] partiram! Destino: [0:FACILITY_BF]!
+25333|[0:CHARA_G] e companhia partiram! Destino: [0:FACILITY_BF]!
+25334|[0:CHARA_G] partiu para a [g]área-alvo[/]!
+25335|Os [r][0:PARTY][/] partiram para a [g]área-alvo[/]!
+25336|Os [y][0:PARTY][/] partiram para a [g]área-alvo[/]!
+25337|[0:CHARA_G] e [1:CHARA_G] partiram para a [g]área-alvo[/]!
+25338|[0:CHARA_G] e companhia partiram para a [g]área-alvo[/]!
+25339|[0:CHARA_G] chegou à [g]área-alvo[/]!
+25340|Os [r][0:PARTY][/] chegaram à [g]área-alvo[/]!
+25341|Os [y][0:PARTY][/] chegaram à [g]área-alvo[/]!
+25342|[0:CHARA_G] e [1:CHARA_G] chegaram à [g]área-alvo[/]!
+25343|[0:CHARA_G] e companhia chegaram à [g]área-alvo[/]!
+25344|[0:CHARA_G] se aproxima de [1:CHARA_G]!
+25345|Os [r][0:PARTY][/] se aproximam de [0:CHARA_G]!
+25346|[y][0:PARTY][/] se aproximam de [0:CHARA_G]!
+25347|[0:CHARA_G] se aproxima de [1:CHARA_G] e companhia!
+25348|Os [r][0:PARTY][/] se aproximam de [0:CHARA_G] e companhia!
+25349|[y][0:PARTY][/] se aproximam de [0:CHARA_G] e companhia!
+25350|[0:CHARA_G] e companhia se aproximam de [1:CHARA_G]!
+25351|[0:CHARA_G] e companhia se aproximam de [1:CHARA_G] e companhia!
+25352|[0:CHARA_G] se aproxima da [g]área-alvo[/]!
+25353|[r][0:PARTY][/] se aproximam da [g]área-alvo[/]!
+25354|[y][0:PARTY][/] se aproximam da [g]área-alvo[/]!
+25355|[0:CHARA_G] e [1:CHARA_G] se aproximam da [g]área-alvo[/]!
+25356|[0:CHARA_G] e companhia se aproximam da [g]área-alvo[/]!
+25357|[0:CHARA_G] entrou em combate com [1:CHARA_G]!
+25358|[1:CHARA_G] à vista, escoltando [0:CHARA_G]!
+25359|[1:CHARA_G] à vista, escoltando [0:CHARA_G] e companhia!
+25360|[1:CHARA_G] e companhia à vista, escoltando [0:CHARA_G] e companhia!
+25361|[1:CHARA_G] à vista, em combate com [0:CHARA_G]!
+25362|[0:CHARA_G] à vista, em combate com os [r][0:PARTY][/]!
+25363|[0:CHARA_G] à vista, em combate com os [y][0:PARTY][/]!
+25364|[1:CHARA_G] e companhia à vista, em combate com [0:CHARA_G]!
+25365|[0:CHARA_G] e companhia à vista, em combate com os [r][0:PARTY][/]!
+25366|[0:CHARA_G] e companhia à vista, em combate com os [y][0:PARTY][/]!
+25367|[1:CHARA_G] à vista, sob ataque de [0:CHARA_G]!
+25368|[0:CHARA_G] à vista, sob ataque dos [r][0:PARTY][/]!
+25369|[0:CHARA_G] à vista, sob ataque dos [y][0:PARTY][/]!
+25370|[1:CHARA_G] e companhia à vista, sob ataque de [0:CHARA_G]!
+25371|[0:CHARA_G] e companhia à vista, sob ataque dos [r][0:PARTY][/]!
+25372|[0:CHARA_G] e companhia à vista, sob ataque dos [y][0:PARTY][/]!
+25373|[0:CHARA_G] à vista, indo para a [g]área-alvo[/]!
+25374|[0:CHARA_G] e companhia à vista, indo para a [g]área-alvo[/]!
+25375|[1:CHARA_G] à vista, indo até [0:CHARA_G]!
+25376|[1:CHARA_G] e companhia à vista, indo até [0:CHARA_G]!
+25377|[0:CHARA_G] à vista, montando uma [g]base[/]!
+25378|[0:CHARA_G] à vista, em construção: [0:FACILITY_BF].
+25379|[0:CHARA_G] e companhia à vista, montando uma [g]base[/]!
+25380|[0:CHARA_G] e companhia à vista, em construção: [0:FACILITY_BF].
+25381|[0:CHARA_G] à vista, eliminando os [r]Titãs[/]!
+25382|[0:CHARA_G] e companhia à vista, eliminando os [r]Titãs[/]!
+25383|[0:CHARA_G] à vista, exterminando os [r]Titãs[/]!
+25384|[0:CHARA_G] e companhia à vista, exterminando os [r]Titãs[/]!
+25385|[0:CHARA_G] à vista, defendendo a [g]base[/]!
+25386|[0:CHARA_G] e companhia à vista, defendendo a [g]base[/]!
+25387|[0:CHARA_G] à vista, em defesa: [0:FACILITY_BF]!
+25388|[0:CHARA_G] e companhia à vista, em defesa: [0:FACILITY_BF]!
+25389|[r][0:PARTY][/] apareceram!
+25390|[y][0:PARTY][/] apareceram!
+25391|[0:CHARA_G] apareceu!
+25392|[0:CHARA_G] e [1:CHARA_G] apareceram!
+25393|[0:CHARA_G] e companhia apareceram!
+25394|Chegada: [b][0:PARTY][/]!
+25395|Chegada: [b][0:PARTY][/] e [b][1:PARTY][/]!
+25396|[0:CHARA_G] reapareceu!
+25397|[0:CHARA_G] e [1:CHARA_G] reapareceram!
+25398|[0:CHARA_G] e companhia reapareceram!
+25399|De volta: [b][0:PARTY][/]!
+25400|[r][0:PARTY][/] reapareceram!
+25401|[y][0:PARTY][/] reapareceram!
+25402|De volta: [b][0:PARTY][/] e [b][1:PARTY][/]!
+25403|Alerta de novo: [0:CHARA_G]!
+25404|Mais [r][0:PARTY][/] apareceram!
+25405|O [r]Titã[/] capturado fugiu durante o transporte!
+25406|Alerta: [r]alvo de abate crítico[/]!
+25407|[0:CHARA_G] deixou o campo de batalha!
+25408|[0:CHARA_G] e [1:CHARA_G] deixaram o campo de batalha!
+25409|[0:CHARA_G] e companhia deixaram o campo de batalha!
+25410|Fora do campo de batalha: [b][0:PARTY][/]!
+25411|Fora do campo de batalha: [b][0:PARTY][/] e [b][1:PARTY][/]!
+25412|[0:CHARA_G] deixou temporariamente o campo de batalha!
+25413|[0:CHARA_G] e [1:CHARA_G] deixaram temporariamente o campo de batalha!
+25414|[0:CHARA_G] e companhia deixaram temporariamente o campo de batalha!
+25415|Temporariamente fora do campo de batalha: [b][0:PARTY][/]!
+25416|Temporariamente fora do campo de batalha: [b][0:PARTY][/] e [b][1:PARTY][/]!
+25417|Eliminação de [0:CHARA_G] concluída!
+25418|Eliminação dos [r][0:PARTY][/] concluída!
+25419|Eliminação dos [y][0:PARTY][/] concluída!
+25420|Eliminação de [0:CHARA_G] e [1:CHARA_G] concluída!
+25421|Eliminação de [0:CHARA_G] e companhia concluída!
+25422|Resgate de [0:CHARA_G] concluído!
+25423|Ajuda a [0:CHARA_G] e [1:CHARA_G] concluída!
+25424|Resgate de [0:CHARA_G] e companhia concluído!
+25425|Escolta de [0:CHARA_G] concluída!
+25426|Escolta de [0:CHARA_G] e [1:CHARA_G] concluída!
+25427|Escolta de [0:CHARA_G] e companhia concluída!
+25428|Defesa bem-sucedida: [0:FACILITY_BF]!
+25429|Defesa bem-sucedida: [0:FACILITY_BF] e [1:FACILITY_BF]!
+25430|Construção concluída: [0:FACILITY_BF]!
+25431|Construção concluída: [0:FACILITY_BF] e [1:FACILITY_BF]!
+25432|[0:CHARA_G] concluiu uma construção: [0:FACILITY_BF]!
+25433|[0:CHARA_G] capturou [1:CHARA_G]!
+25434|Falha ao eliminar [0:CHARA_G]!
+25435|Falha ao eliminar os [r][0:PARTY][/]!
+25436|Falha ao eliminar os [y][0:PARTY][/]!
+25437|Falha ao eliminar [0:CHARA_G] e [1:CHARA_G]!
+25438|Falha ao eliminar o grupo de [0:CHARA_G]!
+25439|Falha ao resgatar [0:CHARA_G]!
+25440|Falha ao ajudar [0:CHARA_G] e [1:CHARA_G]!
+25441|Falha ao resgatar [0:CHARA_G] e companhia!
+25442|Falha ao escoltar [0:CHARA_G]!
+25443|Falha ao escoltar [0:CHARA_G] e [1:CHARA_G]!
+25444|Falha na defesa: [0:FACILITY_BF]!
+25445|Falha na defesa: [0:FACILITY_BF] e [1:FACILITY_BF]!
+25446|Falha na construção: [0:FACILITY_BF]!
+25447|Falha na construção: [0:FACILITY_BF] e [1:FACILITY_BF]!
+25448|Tempo limite da missão esgotado!
+25449|Falha ao eliminar [g]n[/] [r][0:PARTY][/] dentro do tempo limite!
+25450|Falha ao eliminar [g]n[/] [y][0:PARTY][/] dentro do tempo limite!
+25451|Falha ao escoltar [0:CHARA_G] e companhia!
+25452|[0:CHARA_G] venceu a batalha!
+25453|[0:CHARA_G] e companhia venceram a batalha!
+25454|Vitória na batalha: [b][0:PARTY][/]!
+25455|[0:CHARA_G] caiu!
+25456|[0:CHARA_G] sofreu uma derrota em batalha!
+25457|[0:CHARA_G] e companhia sofreram uma derrota em batalha!
+25458|Derrota em batalha: [b][0:PARTY][/]!
+25459|[0:CHARA_G] morreu!
+25460|Extermínio total: [0:CHARA_G]!
+25461|Extermínio total: [b][0:PARTY][/]!
+25462|Evite o combate e vá para a [g]área-alvo[/]!
+25463|Use um [g]item de cura[/] para se recuperar!
+25464|Derrote [0:CHARA_G]!
+25465|[0:CHARA_G] recuou temporariamente!
+25466|Chegue à [g]área-alvo[/] sem ser visto pelo [r]Esquadrão de Controle Antipessoal[/]!
+25467|Derrote o [r]Esquadrão de Controle Antipessoal[/]!
+25468|Derrote [0:CHARA_G], que lidera o [r]Esquadrão de Controle Antipessoal[/]!
+25469|[r]Esquadrão de Controle Antipessoal[/] derrotado!
+25470|Vitória sobre [0:CHARA_G]!
+25471|[0:CHARA_G] e companhia recuaram temporariamente!
+25472|O [r]Esquadrão de Controle Antipessoal[/] estava de emboscada!
+25473|O [r]Esquadrão de Controle Antipessoal[/] apareceu!
+25474|Chegue ao [g]ponto de fuga[/] sem ser visto pelo [r]Esquadrão de Controle Antipessoal[/]!
+25475|O [r]Esquadrão de Controle Antipessoal[/] partiu em direção a [0:CHARA_G]!
+25476|Apareceram mais membros do [r]Esquadrão de Controle Antipessoal[/]!
+25477|Agora dá para reabastecer aqui: [0:FACILITY_BF]!
+25478|Chegue à área-alvo sem ser visto pelo [r]Esquadrão de Controle Antipessoal[/]!
+25479|[0:CHARA_G] recebeu [g]suprimentos[/] de [1:CHARA_G]!
+25480|Derrote [0:CHARA_G] e companhia!
+25481|Vitória sobre [0:CHARA_G] e companhia!
+25482|Derrote o [r]Esquadrão de Controle Antipessoal[/] dentro do [g]tempo limite[/]!
+25483|Falha ao derrotar o [r]Esquadrão de Controle Antipessoal[/]!
+25484|O [r]Esquadrão de Controle Antipessoal[/] se aproxima de [0:CHARA_G] e companhia!
+25485|Com o apoio de [0:CHARA_G], uma cortina de fumaça foi criada!
+25486|Aproveite a cortina de fumaça e derrote o [r]Esquadrão de Controle Antipessoal[/]!
+25487|Crie mais cortinas de fumaça!
+25488|[0:CHARA_G] à vista, em combate com o [r]Esquadrão de Controle Antipessoal[/]!
+25489|Lute ao lado de [0:CHARA_G] para derrotar o [r]Esquadrão de Controle Antipessoal[/]!
+25490|Com o apoio de [0:CHARA_G] e [1:CHARA_G], uma cortina de fumaça foi criada!
+25491|Todos os soldados do [r]Esquadrão de Controle Antipessoal[/] foram derrotados!
+25492|Derrote [0:CHARA_G] dentro do [g]tempo limite[/]!
+25493|Derrote [0:CHARA_G] e companhia dentro do [g]tempo limite[/]!
+25494|[0:CHARA_G] está a postos para disparar!
+25495|Faça as [g]bombas do DMT[/] acertarem os dois braços ao mesmo tempo que [0:CHARA_G]!
+25496|Mire no braço direito de [0:CHARA_G]!
+25497|Mire no braço esquerdo de [0:CHARA_G]!
+25498|Mire no tronco de [0:CHARA_G]!
+25499|Não acerte a parte do corpo visada de [0:CHARA_G]!
+25500|Mire a artilharia no braço direito de [0:CHARA_G]!
+25501|Mire a artilharia no braço esquerdo de [0:CHARA_G]!
+25502|Mire a artilharia no tronco de [0:CHARA_G]!
+25503|Mire a artilharia na parte do corpo visada de [0:CHARA_G]!
+25504|Corte os pedaços de carne de [0:CHARA_G] antes que caiam no chão!
+25505|Pedaços de carne de [0:CHARA_G] caíram no chão!
+25506|Ataque de artilharia contra [0:CHARA_G] bem-sucedido!
+25507|[0:CHARA_G] chegou à Muralha!
+25508|[0:CHARA_G] está chegando perto da Muralha!
+25509|[0:CHARA_G] está ainda mais perto da Muralha!
+25510|Sasha acertou o braço direito de [0:CHARA_G] antes!
+25511|Armin acertou o braço esquerdo de [0:CHARA_G] antes!
+25512|Os dois braços de [0:CHARA_G] atingidos ao mesmo tempo!
+25513|[0:CHARA_G] se recuperou e voltou!
+25514|Falha ao desequilibrar [0:CHARA_G]!
+25515|[0:CHARA_G] aumentou a pressão sobre a Muralha!
+25516|[0:CHARA_G] aumentou ainda mais a pressão sobre a Muralha!
+25517|Os pedaços de carne logo vão cair no chão!
+25518|[0:CHARA_G] recebeu [g]equipamento de duelo[/] de [1:CHARA_G]!
+25519|Equipe as [g]Lanças Relâmpago[/]!
+25520|Elimine [0:CHARA_G] com as [g]Lanças Relâmpago[/]!
+25521|[0:CHARA_G] à vista, com [g]DMT antipessoal[/], em combate com os [r][0:PARTY][/]!
+25522|Elimine os [r][0:PARTY][/] com as [g]Lanças Relâmpago[/]!
+25523|Vá à [g]base[/] e equipe o [g]DMT antipessoal[/]!
+25524|[0:CHARA_G] recebeu munição de [1:CHARA_G]!
+25525|Elimine os [r][0:PARTY][/] com o [g]DMT antipessoal[/]!
+25526|Elimine [0:CHARA_G] com o [g]DMT antipessoal[/]!
+25527|Aproxime-se dos [r][0:PARTY][/]!
+25528|Elimine os [r][0:PARTY][/] que se aproximam!
+25529|[g]DMT antipessoal[/] equipado!
+25530|Aproxime-se de [0:CHARA_G]!
+25531|Elimine os [r][0:PARTY][/] com [g]tiro de uma mão[/]!
+25532|Elimine os [r][0:PARTY][/] com [g]tiro de duas mãos[/]!
+25533|Elimine os [r][0:PARTY][/] com uma sequência de [g]tiros de duas mãos[/]!
+25534|Elimine [0:CHARA_G] com [g]tiro em giro rápido[/]!
+25535|Elimine os [r][0:PARTY][/] com [g]tiros de ruptura[/]!
+25536|Elimine os [r][0:PARTY][/] com [g]armas de fogo[/]!
+25537|Elimine [0:CHARA_G] com [g]armas de fogo[/]!
+25538|Use o carregador para recarregar [g]munição comum[/]!
+25539|Elimine [0:CHARA_G] com [g]tiro de uma mão[/]!
+25540|Elimine [0:CHARA_G] com [g]tiro de duas mãos[/]!
+25541|Elimine [0:CHARA_G] com uma sequência de [g]tiros de duas mãos[/]!
+25542|Elimine os [r][0:PARTY][/] com [g]tiro em giro rápido[/]!
+25543|Elimine [0:CHARA_G][/] com [g]tiros de ruptura[/]!
+25544|[0:CHARA_G] recebeu [g]gás[/] de [1:CHARA_G]!
+25545|Embosque os [r][0:PARTY][/] e escolte [0:CHARA_G] em segurança!
+25546|Os [r][0:PARTY][/] causaram baixas em [0:CHARA_G]!
+25547|Os [r][0:PARTY][/] causaram ainda mais baixas em [0:CHARA_G]!
+25548|Evite o extermínio de [0:CHARA_G]!
+25549|[0:CHARA_G] e companhia partiram para ajudar [1:CHARA_G] a escapar!
+25550|[0:CHARA_G] e companhia escaparam dos [r][0:PARTY][/] e chegaram à [g]área-alvo[/]!
+25551|[0:CHARA_G] e companhia partiram de novo para ajudar [1:CHARA_G] a escapar!
+25552|Os [r][0:PARTY][/] que observavam de longe começaram a se mover de repente!
+25553|Elimine os [r][0:PARTY][/] e dê cobertura a [0:CHARA_G]!
+25554|Elimine os [r][0:PARTY][/] e force [0:CHARA_G] de volta à Muralha!
+25555|[0:CHARA_G] morreu! A batalha está perdida!
+25556|[g]Suprimentos[/] recebidos de [0:CHARA_G]!
+25557|[0:CHARA_G] começou a jogar pedras! Alvo: [b][0:PARTY][/]!
+25558|[r][0:PARTY][/] apareceram em volta de [0:CHARA_G] e companhia!
+25559|[0:CHARA_G] e companhia pararam!
+25560|[0:CHARA_G] e companhia partiram de novo!

@@ -1,0 +1,509 @@
+20182|Fique bem.
+20183|Isto deve funcionar.
+20184|Tolos insolentes!
+20185|Que desastre.
+20186|S-Sério...?
+20187|O que será que todos andam fazendo?
+20188|Tenho um pedido a fazer, [0:HERO_FRND].
+20189|Capturamos mesmo...
+20190|Você é incrível.
+20191|Uau...
+20192|Uau, incrível...!
+20193|Demais!
+20194|Olá, [0:HERO_FRND]!
+20195|A gente consegue...!
+20196|Você também é um desastre.
+20197|Hehehe...!
+20198|Que tal essa, hein?
+20199|O capitão é incrível.
+20200|Ei, novato...
+20201|Que bom que a missão deu certo.
+20202|Na minha opinião, fomos muito bem...
+20203|Você está em uma enrascada...
+20204|Ótimo trabalho.
+20205|Ei, você está bem?!
+20206|Vocês capturaram um Titã?
+20207|Vejo que a Exploração vai bem.
+20208|Vocês conseguiram mesmo.
+20209|Isto é um ultraje!
+20210|Esse pessoal tem um gosto estranho.
+20211|É também por todos que sacrificaram a vida...
+20212|Um experimento de transformação em Titã...?
+20213|Parece que estão fazendo um alvoroço...
+20214|E logo depois de termos capturado um...
+20215|Foi tudo à toa!
+20216|Quem é que...?
+20217|Um matador de Titãs...
+20218|[0:HERO_FRND], você...
+20219|Não sei o que está acontecendo aqui.
+20220|Eu só estava pensando...
+20221|O que exatamente eu devo fazer?
+20222|Dá um tempo.
+20223|Quem matou o Titã foi...
+20224|Por que fazem tanto barulho?
+20225|Droga, Hange...
+20226|Pronto?
+20227|Agh... Sawney, Beane...!
+20228|Isto é demais...
+20229|Droga, mas que diabos...?
+20230|Não há nada que possamos fazer.
+20641|Eu sabia que você voltaria vivo.
+20642|Matou algum Titã?
+20643|Dependemos demais do Eren...
+20644|Não há nada que possamos fazer agora.
+20645|O que a expedição conseguiu?
+20646|Já foi muito termos sobrevivido.
+20647|Houve mortos e feridos demais.
+20648|Que medo que deu...
+20649|Quantos morreram naquela missão...?
+20650|Não podemos deixar que levem o Eren...
+20651|É verdade que o comandante se feriu?
+20652|Não suporto aqueles Titãs!
+20653|Não acredito que enfrentamos um Titã inteligente...
+20654|Você fez mesmo um ótimo trabalho.
+20655|É perigoso estar na Exploração...
+20656|Faltar ao treino não vai te ajudar.
+20657|O Jaeger já era...
+20658|Qual será a próxima missão?
+20659|Eu sabia que você viveria para ver mais um dia.
+20660|Não acredito em quantos morreram.
+20661|Quantos Exploradores morreram?
+20662|Tantos veteranos capazes... e todos se foram...
+20663|Não adianta apontar culpados.
+20664|Você ajudou muito.
+20665|Será que dá mesmo para vencer os Titãs...?
+20666|O que vocês queriam fora das Muralhas?
+20667|...Muito bem.
+20668|Meu filho ainda não voltou.
+20669|Parece que a expedição fracassou.
+20670|Que horror.
+20671|Vão acabar com a Exploração?
+20672|Então você voltou bem.
+20673|A Exploração só serve para matar gente.
+20674|Ir atrás de Titãs é a coisa mais idiota que já ouvi.
+20675|Vai continuar sendo soldado?
+20676|Expedições fora das Muralhas são inúteis...
+20677|Não adianta sair das Muralhas!
+20678|Você está bem!
+20679|Que bom que voltou bem.
+20680|É bom te ver de novo.
+20681|Aquela expedição foi terrível.
+20682|O que a Exploração está fazendo, afinal?
+20683|A Exploração já era se não conseguir nada.
+20684|Para que pagamos tantos impostos?
+20685|Será que vão destituir o comandante Erwin?
+20686|Devolvam minha filha...
+20687|Não quero meu filho na Exploração... Tudo menos isso.
+20688|Que alívio que você está bem.
+20689|A humanidade só pode ficar dentro destas Muralhas.
+20690|Ah, qual é a de vocês?
+20691|Não ligo se a Exploração inteira for destruída.
+20692|Espera que eu sobreviva sem uma bebida?
+20693|Tudo parece péssimo...
+20694|Pare logo de ser soldado.
+20695|Vocês só desperdiçam nosso dinheiro.
+20696|A sorte da Exploração finalmente acabou.
+20697|Não dá para continuar dependendo da Exploração.
+20698|Quero voltar para o interior...
+20699|O papai ainda não voltou.
+20700|Os soldados estavam todos machucados...
+20701|A Exploração é mesmo demais.
+20702|Ainda tínhamos chance de vencer os Titãs?
+20703|Não quero ser da Exploração.
+20704|Ei, soldado, você está bem?
+20705|Agora não ficamos sabendo de mais nada.
+20706|Não achei que lutaríamos contra Titãs no interior.
+20707|Viu aquilo dentro das Muralhas?
+20708|Lacrada em um cristal... Por essa eu não esperava!
+20709|Soube que até soldados da Polícia Militar morreram.
+20710|O que vai acontecer com o comandante?
+20711|Do que é feito aquele cristal, afinal?
+20712|O que vai ser da Exploração depois disto...?
+20713|Será verdade o que ouvi...?
+20714|Será que vão tratar o Jaeger de outro jeito agora?
+20715|Não acredito que a Titã Fêmea era um soldado.
+20716|Parece que você fez outro belo trabalho.
+20717|Os cidadãos estão em pânico.
+20718|É verdade que há um Titã no interior?
+20719|Que irritante.
+20720|O que diabos está acontecendo...?
+20721|Como vou explicar isto...?
+20722|Houve luta em Stohess.
+20723|Qual era a daquele Titã?
+20724|O povo da cidade deve ter ficado chocado.
+20725|Estão arruinando a vida dos civis!
+20726|O Jaeger foi mesmo útil.
+20727|A cidade sofreu muitos danos.
+20728|Dentro da Muralha...? Ah, não é nada. Esqueça.
+20729|Então nos vingamos agora...?
+20730|Qual será o próximo passo do comandante?
+20731|O que vai acontecer agora?
+20732|A missão foi um sucesso... né?
+20733|O comandante te pediu alguma coisa?
+20734|Agora faltam o Titã Colossal e o Blindado...
+20735|Aquele cristal era bem pesado...
+20736|Isso vai afetar a imagem da Exploração...
+20737|Maldita Titã Fêmea...
+20738|Como um Titã se escondeu entre os cadetes?
+20739|Achei que fosse o meu fim.
+20740|Você parece sempre tão ocupado.
+20741|O que foi aquele alvoroço em Stohess?
+20742|A Titã Fêmea foi mesmo capturada?
+20743|O que será que aconteceu?
+20744|Havia um Titã entre os soldados...?
+20745|Vai em outra missão?
+20746|Não acredito em tudo isto...
+20747|Ninguém podia prever isto...
+20748|As consequências desta missão não parecem boas...
+20749|Achei que aqui fosse seguro!
+20750|O pastor da Ordem das Muralhas estava furioso.
+20751|Por que vamos em uma missão tão idiota...?
+20752|Eu vi... dentro da Muralha...
+20753|O que foi todo aquele alvoroço?
+20754|Soube que você fez algo bem impressionante.
+20755|Então vai em missão?
+20756|É verdade que apareceu um Titã no interior...?
+20757|Soube que foi uma loucura.
+20758|Achei que o interior fosse seguro...
+20759|Como pode haver um Titã dentro da Muralha...?!
+20760|Aconteceu alguma coisa?
+20761|Você também deve estar passando por maus bocados.
+20762|Sabe de algo do que está acontecendo?
+20763|Nem no interior dá mais para ficar tranquilo.
+20764|O que andam dizendo no interior, soldado?
+20765|Perdi minha casa...
+20766|O que um Titã faz no interior...?
+20767|O que eu faço agora...?
+20768|Bom trabalho!
+20769|Você está bem.
+20770|É verdade que apareceu um Titã?
+20771|Soube que um Titã ficou à solta em Stohess.
+20772|Estou cansado de ter medo de Titãs.
+20773|Nunca se sabe o que vai acontecer...
+20774|Só fico feliz que você esteja bem.
+20775|É tudo tão assustador.
+20776|Mais um dia de trabalho duro.
+20777|O que está acontecendo aqui, soldado?
+20778|Épocas assim são boas para os negócios.
+20779|Foi a primeira vez que vi um Titã...
+20780|O que era aquele Titã...?!
+20781|Nunca sonhei que isto aconteceria...
+20782|Isto não tem nada a ver com a gente.
+20783|Quem morreu, morreu, e pronto.
+20784|Nada vai mudar mesmo que os nobres morram.
+20785|Ah, vá... O que raios está acontecendo?
+20786|Desde que a cidade esteja segura...
+20787|Mais treino hoje, é?
+20788|O que aconteceu em Stohess?
+20789|Não há trabalho nenhum...
+20790|Já não sei mais o que está acontecendo...
+20791|O que a Polícia Militar fez?
+20792|Que bom que você estava aqui.
+20793|Por que tinham que lutar nas nossas ruas?!
+20794|O que a Exploração pensa que está fazendo?!
+20795|Não encontro minha esposa nem minha filha...
+20796|O interior virou um campo de batalha!
+20797|Não há mais onde se esconder..
+20798|Por que um Titã tinha que vir aqui...?
+20799|Não podem lutar fora das Muralhas?
+20800|Achei que tivesse morrido...
+20801|Mas que...
+20802|É tudo tão perturbador...
+20803|Não há outro jeito?
+20804|Não acredito nisto...
+20805|Por que isto tinha que acontecer...?
+20806|Não podemos permitir isto.
+20807|Até a minha casa sofreu danos...
+20808|A Polícia Militar não nos protegeu.
+20809|Explique já o que está acontecendo.
+20810|O quê? Vai embora?
+20811|Ei, aconteceu algo no interior?
+20812|Soube que tinha um Titã!
+20813|Que medo...
+20814|Também quero treinar com você.
+20815|Os soldados parecem tão ocupados.
+20816|Quantos Titãs a Exploração já pegou?
+20817|Vi um Titã de verdade, vivo...
+20818|*ronco, ronco*
+20819|Qual é a situação atual?!
+20820|Destruíram mesmo a Muralha?!
+20821|O que aconteceu com a Muralha Rose?
+20822|Um esquadrão de vanguarda procura o buraco na Muralha.
+20823|Dá arrepio pensar que romperam a Muralha.
+20824|Por que está aqui...?
+20825|Não achamos o Titã.
+20826|Tem tempo para ficar parado assim?
+20827|Como estão as coisas na linha de frente?
+20828|Será que Nanaba e os outros estão bem?
+20829|Precisamos de mais informações.
+20830|O capitão Kitz é impressionante.
+20831|Romperam a Muralha Rose...
+20832|Espero que todos estejam bem...
+20833|Vamos ter que abandonar esta área também?
+20834|Soube que foi coisa séria.
+20835|De onde veio o Titã...?
+20836|Até a Polícia Militar teve que lutar.
+20837|A Muralha Rose caiu.
+20838|Me deixa em paz.
+20839|O que está acontecendo, afinal...?
+20840|Volte à sua missão.
+20841|Me avise se descobrir algo.
+20842|Todos estão bem?
+20843|Ainda não sabemos que partes da Muralha foram danificadas.
+20844|Por que aqui?
+20845|Há poucas testemunhas do Titã.
+20846|Será que acharam o buraco?
+20847|Temos que tapar logo o buraco na Muralha...
+20848|Vamos nos preparar para lutar.
+20849|Atacaram mesmo vilas dentro das Muralhas?
+20850|Soube o que você fez.
+20851|Será o fim da humanidade...?
+20852|Estou com um péssimo pressentimento...
+20853|Sinceramente, não faço ideia do que está acontecendo...
+20854|O capitão Hannes ainda não voltou?
+20855|Temos que tirar os civis daqui.
+20856|Ainda não acharam o buraco?
+20857|Como o Titã entrou aqui?
+20858|A líder Rico foi demais.
+20859|Os cadetes estão bem?
+20860|Por que logo aqui...?
+20861|Não dá mais para se sentir seguro aqui.
+20862|Os cidadãos estão bem...?
+20863|Não consigo relaxar sem mais informações.
+20864|Mandaram lutar, mas eu...
+20865|Esta cidade também está cheia de refugiados.
+20866|Está ficando feio...
+20867|Agora a-acabou tudo...
+20868|Então é tarde demais para Trost.
+20869|Temos que dar o fora daqui logo...
+20870|Não vai aparecer outro Titã...?
+20871|Como aquela coisa entrou aqui?!
+20872|Será que a gente devia fugir...?
+20873|O que vai ser de nós...?
+20874|Não aguento mais Titãs...
+20875|Eu imploro, soldado!
+20876|Acho que não dá mais para viver aqui.
+20877|Não temos espaço para refugiados.
+20878|Os Titãs vêm para cá também?
+20879|O que a gente faz?
+20880|Faça alguma coisa, soldado.
+20881|Você estava bem.
+20882|É verdade que destruíram a Muralha?
+20883|Meu Deus... Ai, meu Deus...
+20884|Será que vão nos aceitar no interior?
+20885|Não acredito que entrou outro Titã...
+20886|Pode ser o fim...
+20887|O que isto significa?
+20888|Temos que confiar nos soldados...
+20889|Para onde a gente foge?
+20890|Matem esses Titãs idiotas!
+20891|Me faz lembrar de cinco anos atrás.
+20892|São tantos Titãs!
+20893|A Muralha Sina está bem?
+20894|Quero voltar aos dias de paz...
+20895|Agora vamos todos morrer...
+20896|Se eu sair daqui, fico sem trabalho.
+20897|Faça seu trabalho direito.
+20898|Nossa, o que aconteceu?
+20899|Você vai nos proteger, né?
+20900|O que eu faço?
+20901|Por enquanto, temos que nos concentrar em fugir...
+20902|Não é hora de trabalhar...
+20903|O interior é seguro, né?
+20904|Está mais barulhento que o normal...
+20905|Tenho que terminar logo as compras.
+20906|Não deixe os Titãs chegarem perto de nós!
+20907|Esses refugiados imundos...
+20908|O que os soldados estão fazendo?!
+20909|Aqui deve ser seguro...
+20910|Romperam a Muralha...? Que loucura!
+20911|Será que meu amigo em Trost está bem?
+20912|Melhor ir logo para a capital...
+20913|Se é um soldado, nos proteja!
+20914|Esta área vai ficar segura, não vai?
+20915|Minha fé não bastou.
+20916|Você vai nos proteger da melhor forma possível, entendeu?
+20917|Se é mesmo um soldado, comece a me proteger.
+20918|Que pavor...
+20919|Romperam a Muralha de novo...?
+20920|O interior com certeza vai ser seguro.
+20921|Por favor, faça alguma coisa.
+20922|Não quero morrer...
+20923|Mate aquele Titã, rápido!
+20924|A Exploração vai nos salvar!
+20925|Hoje não é um dia como os outros...
+20926|Todos os soldados têm que ir lutar?
+20927|Odeio Titãs!
+20928|Não tenho medo de Titãs!
+20929|Todo mundo vai ser devorado?
+20930|É verdade que entraram Titãs...?
+20931|Os soldados vão cuidar de tudo, né?
+20932|É um milagre eu ter voltado vivo.
+20933|Não acredito que o Reiner e os outros eram...
+20934|Que luta difícil...
+20935|Espero que o comandante fique bem.
+20936|Capitão Hannes...
+20937|Tantos companheiros foram devorados...
+20938|O comandante está bem?
+20939|Você é muito forte.
+20940|Agora você é um dos nossos melhores combatentes.
+20941|Vamos descansar logo.
+20942|Que a próxima missão também seja um sucesso!
+20943|Não acredito que não morri.
+20944|A Muralha não foi mesmo destruída.
+20945|Vai treinar até hoje? Uau.
+20946|O problema do Titã no interior foi resolvido.
+20947|Vou deixar de ser soldado!
+20948|Ainda não sabemos a verdade.
+20949|...Titãs...
+20950|Soube que gente da Polícia Militar também morreu.
+20951|Está tudo fora de controle, juro.
+20952|E eu me esforcei tanto para entrar para a PM...
+20953|O que vai acontecer agora...?
+20954|Que bom que recuperamos o Jaeger.
+20955|Todos estão em mau estado...
+20956|Estou cansado de ver Titãs...
+20957|Foi incrível.
+20958|Soube que o comandante se feriu com gravidade.
+20959|Vamos relaxar, para variar.
+20960|Espero nunca mais enfrentar uma batalha tão difícil.
+20961|Só fico feliz por ter sobrevivido.
+20962|Você ficou muito bom.
+20963|É a hora certa para treinar mais!
+20964|Vou sobreviver à próxima batalha também, juro...
+20965|Deu m-medo...
+20966|O Titã que apareceu dentro das Muralhas sumiu de novo.
+20967|Qual será a nossa próxima missão...?
+20968|A Muralha Rose está bem?
+20969|Quero voltar para minha terra natal...
+20970|Até quando vamos lutar contra os Titãs...?
+20971|A Exploração é incrível...
+20972|Só nos resta dar o melhor.
+20973|Faltar só desta vez não faz mal.
+20974|Finalmente voltou tudo ao normal.
+20975|Você conseguiu.
+20976|O comandante vai ficar bem?
+20977|Que bom que a Muralha não foi destruída.
+20978|Agora posso finalmente voltar aos negócios.
+20979|O que era aquele Titã no interior?
+20980|De onde ele veio, afinal?
+20981|Quem sabe quando vai surgir outro Titã...
+20982|Não vi o comandante em lugar nenhum...
+20983|Vou ficar aqui, aconteça o que acontecer.
+20984|Se outro Titã aparecer de repente assim...
+20985|Não aguento mais essa história de Titãs.
+20986|Aqui com certeza vai ser seguro.
+20987|Nem vou me surpreender com onde surgir o próximo Titã.
+20988|O que eu faço para o jantar hoje?
+20989|Não se descuide demais.
+20990|É verdade que não destruíram a Muralha?
+20991|Então agora estamos seguros, né?
+20992|Acho que agora dá para relaxar...?
+20993|Estou com tanta ansiedade que nem durmo à noite.
+20994|Quero me mudar para o interior, onde é seguro.
+20995|Você parece um soldado de verdade.
+20996|Queria que todos os Titãs sumissem.
+20997|Espero que não aconteça mais nada.
+20998|Tem que descansar quando dá.
+20999|Meu Deus, nossa Muralha...
+21000|Espero nunca mais ver aquilo de novo.
+21001|Tenho que trabalhar para alimentar minha família.
+21002|Estamos torcendo por vocês.
+21003|Tenho que ganhar dinheiro se quiser beber.
+21004|Todos contamos com você.
+21005|Já agradeço por ter trabalho.
+21006|Há menos soldados na Estacionária.
+21007|Não dá para viver com a cidade sob ataque.
+21008|O interior ainda é seguro... né?
+21009|Acho que devia ficar feliz por ter trabalho.
+21010|Treinando até em uma hora destas?
+21011|Você deve proteger a monarquia dos Titãs.
+21012|Trate de fazer seu trabalho direito.
+21013|A tropa não é confiável.
+21014|O interior estava um caos total...
+21015|A tropa foi criada para nos proteger.
+21016|Era verdade que havia um Titã no interior?
+21017|Por que o mundo tem que ser assim?
+21018|Aconteça o que acontecer, proteja a capital com a vida.
+21019|Contamos com você.
+21020|Já está na hora de eu voltar para o interior.
+21021|O que a Estacionária estava fazendo?
+21022|Está tudo bem agora?
+21023|Agora finalmente podemos relaxar.
+21024|O comandante Erwin está bem?
+21025|Enquanto eu ficar aqui, é seguro...
+21026|Os soldados devem cumprir seu dever.
+21027|Parece que está trabalhando muito.
+21028|Bom trabalho.
+21029|Você deu uma surra naqueles Titãs?
+21030|Quero morar aqui para sempre.
+21031|Que medo que deu...
+21032|Os Titãs já foram embora?
+21033|Soldados são tããão legais!
+21034|Eu mesmo vou dar uma surra nos Titãs!
+21035|Quero ser igual a você quando crescer.
+21036|Vocês, soldados, são os mais legais.
+21037|Espero que continue assim.
+21038|A humanidade vai vencer um dia, eu sei!
+21039|Você consegue.
+21040|Até quando esta luta vai durar?
+21041|Com certeza vamos vencer aqueles Titãs.
+21042|Vamos bem na próxima missão também!
+21043|Não faça corpo mole no treino.
+21044|Acho que vou limpar o alojamento...
+21045|Quer treinar junto?
+21046|Você é nossa luz de esperança.
+21047|Vamos lá, pela humanidade.
+21048|Hã? Ainda está vivo?
+21049|Soube dos seus feitos.
+21050|Como um soldado trabalha com medo de Titãs?
+21051|Boa sorte no futuro.
+21052|Eu mesmo vou proteger esta cidade...!
+21053|Treinando, hein?
+21054|Vou descansar até a próxima missão.
+21055|Você é tão esforçado.
+21056|Temos que dar o melhor por todos.
+21057|Vamos nos conhecer melhor.
+21058|Somos nós que protegemos os cidadãos.
+21059|Eu podia aprender uma coisa ou outra com você.
+21060|Estou patrulhando, não fazendo corpo mole!
+21061|Vou vencer aqueles Titãs.
+21062|Não vou perder para os Titãs.
+21063|Se não desistirmos, vai dar tudo certo...!
+21064|Um dia vamos retomar nossa terra dos Titãs...!
+21065|Tenho que treinar bem hoje também.
+21066|Vamos vencer, tá?
+21067|Com tanta missão, não dá para descansar...
+21068|Que bom que você está do nosso lado.
+21069|Você fez um ótimo trabalho, como sempre.
+21070|Que dia ótimo para treinar!
+21071|Espera aí, você é aquele soldado que...
+21072|Hoje está tudo ótimo!
+21073|Temos que lutar com tudo para não ter arrependimentos!
+21074|Deixe a área dentro das Muralhas conosco.
+21075|Dizer que está com medo não ajuda.
+21076|Vamos vencer aqueles Titãs.
+21077|Não quero mais lutar contra Titãs...
+21078|A cidade já se recuperou bastante.
+21079|Amanhã esta cidade pode não ser segura.
+21080|Admito que mudei de opinião sobre a Exploração.
+21081|Trabalhar no interior não é mais seguro...
+21082|Acho que eu também devia treinar às vezes.
+21083|Espero que não apareçam mais Titãs.
+21084|Dê o seu melhor, por todos nós.
+21085|Estamos rezando por você.
+21086|Quando vão acabar com os Titãs de vez?
+21087|Você está se esforçando muito, né?
+21088|Tenho medo demais de Titãs para viver no sul.
+21089|Com a sua ajuda, sei que conseguimos...
+21090|Conto com você, Explorador!
+21091|Você me impressionou mesmo.
+21092|Quem sobrevive tem que se esforçar em dobro.
+21093|A cidade voltou a prosperar.
+21094|Não vá ser devorado.
+21095|Vamos dar o nosso melhor.
+21096|A humanidade tem chance?
+21097|Hum, o que fazer hoje...?
+21098|Sei que vocês vão vencer.
+21099|Você tem se esforçado tanto.
+21100|Está tudo em paz de novo.

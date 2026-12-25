@@ -1,0 +1,321 @@
+14828|Ah, precisa de mim para algo, [0:HERO_FRND]? Se não for urgente, prefiro conversar mais tarde.
+14829|Ahá! [0:HERO_FRND]! Por acaso, estou indo a uma reunião da Estacionária. Falamos de novo mais tarde.
+14830|[0:HERO_FRND], você está com cara de cansaço. Precisa de descanso e sossego, eu diria. Seja o que for, pode ficar para depois.
+14831|Se tem tempo para jogar conversa fora, [0:HERO_FRND], tem tempo para treinar mais! Não é verdade?
+14832|Nada de conversa em serviço, [0:HERO_FRND]! Se quer discutir alguma coisa, deixe para mais tarde.
+14833|[0:HERO_FRND], não é? Desculpe. Estou esperando alguém agora mesmo. Seja o que for, terá que esperar.
+14834|O que você quer, [0:HERO_FRND]? Estou meio na correria com a próxima missão. Vamos conversar mais tarde.
+14835|Oi, [0:HERO_FRND]! Eu estava indo molhar a garganta. Se você já tivesse idade para beber, eu te chamaria para vir junto.
+14836|Desculpa, [0:HERO_FRND]. Podemos conversar depois? Não estou me sentindo muito bem.
+14837|(Com a chegada do comandante Pyxis, Eren e os outros voltaram em segurança...)
+14838|O comandante perdeu o juízo? Como ele pretende tapar aquele buraco na Muralha, hein?
+14839|Vai ser uma luta difícil. É melhor rezar agora...
+14840|Qual é o plano do comandante? Ele acha mesmo que dá para tapar aquele buraco na Muralha?
+14841|Pyxis... O que ele tem na cabeça?
+14842|Mesmo assim, ele é o comandante. Temos que seguir ordens. ...Ei, você! Pronto para a ação, soldado?
+14843|Ainda não, senhor!
+14844|Então entre em formação! O comandante vai explicar a estratégia.
+14845|O quê? Mexa-se, soldado! AGORA!
+14846|Ai, meu Deus... A gente... A gente tem que voltar para o meio daquelas feras? Alguém me diz que é só um pesadelo...
+14847|Estão preparando outra operação?! ...Ai, cara, meu estômago NÃO aguenta isso!
+14848|Como raios vamos tapar a Muralha de novo? Não temos esse tipo de tecnologia, temos?
+14849|Deixe de ser tão fraco!
+14850|Eu mesmo acabo com aqueles Titãs!
+14851|Falar é fácil! Está infestado de Titãs lá fora! Ninguém vai se oferecer para entrar naquele vespeiro!
+14852|Viu? Até você está com medo! Imagina alguém como eu! Argh, droga!
+14853|Hã? Está falando sério? ...N-Não precisamos fazer tudo juntos, né? Quer dizer, você não precisa ficar comigo o tempo TODO!
+14854|Cara, o que eu vou fazer? E-eu só quero ir para casa ver meus pais!
+14855|Ah, [0:HERO_FRND]... Está na hora da oração. Não posso ser incomodado.
+14856|E aí, [0:HERO_FRND]? Estou muito ocupado com a loja agora, sabia? Não tenho tempo para papo, certo?
+14857|Ei, eu estava te esperando, [0:HERO_FRND]! Pena que nós dois não ficamos entre os dez primeiros...
+14858|Mesmo assim, todas aquelas reuniões de avaliação não foram à toa, né? Acho que somos soldados melhores agora.
+14859|Agora que nos formamos no Corpo de Cadetes, que tal revisar o que aprendemos antes de entrar oficialmente em uma tropa?
+14860|Não acredito que já se passaram três anos... Nunca imaginei que ainda faríamos essas reuniões depois de tanto tempo.
+14861|Oi, [0:HERO_FRND]! Eu estava te esperando. Pena que nós dois não ficamos entre os dez primeiros, né?
+14862|Mesmo assim, acho que somos soldados melhores agora. Ainda mais depois de todas aquelas reuniões de avaliação.
+14863|Agora que nos formamos no Corpo de Cadetes, que tal revisar tudo o que aprendemos antes de entrar oficialmente em uma tropa?
+14864|Vamos continuar com as reuniões de avaliação mesmo depois de entrarmos de vez para a tropa, tá?
+14865|(Eren, na forma de Titã, voltou a se mover!)
+14866|Se conseguirmos manter o Eren a salvo até chegar ao portão, nós vencemos! Pronto, [0:HERO_FRND]?
+14867|Nasci pronto!
+14868|Hã, ainda não...
+14869|Não podemos perder esta chance. Vamos! Faça tudo o que puder para proteger o Eren!
+14870|Precisamos estar bem preparados. Com certeza vamos ter que lutar contra Titãs lá fora.
+14871|O Jaeger está de pé de novo... Vamos torcer para que desta vez dê mais certo...
+14872|Chegamos até aqui. Tem que dar certo! Temos que mantê-lo a salvo mesmo que custe nossas vidas!
+14873|(Com o Distrito de Trost de volta às nossas mãos, a vida normal finalmente parece retornar...)
+14874|O Levi ter chutado o Eren no tribunal foi necessário, isso eu entendo. Se não tivessem acreditado em nós...
+14875|Mas ele precisava mesmo ir tão longe? O Eren perdeu um dente, poxa... Ele passou dos limites, na minha opinião.
+14876|Nem me diga! O cara é um maníaco!
+14877|Não havia outro jeito...
+14878|Vamos só agradecer que o Eren está bem.
+14879|Não consigo parar de me preocupar com o Eren... Só espero que ele esteja bem, onde quer que esteja.
+14880|Você também pensa assim, é? Achei que fosse diferente. Acho que me enganei.
+14881|Você tem razão. No mínimo, eu devia ficar feliz por não o terem matado.
+14882|A operação para proteger o Distrito de Trost foi um sucesso. Então por que não paro de pensar em todas as vidas perdidas?
+14883|Se eu tivesse sugerido outra estratégia... Quem sabe tudo tivesse sido diferente.
+14884|Mesmo assim, não adianta dizer isso agora... O que está feito, está feito. Não dá para mudar o passado.
+14885|De todas as horas para um ataque de Titãs... Não podiam ter esperado a poeira da formatura baixar um pouquinho?
+14886|Conseguimos escapar por pouco com vida. Não que isso console quem não conseguiu.
+14887|Que bom te ver com vida... Acho que nenhum de nós esperava que as coisas fossem assim.
+14888|Me diga, [0:HERO_FRND]. Depois de ver o que a gente enfrenta, não está mudando de ideia sobre a Exploração, está?
+14889|Até parece!
+14890|Para ser sincero, estou com um pouco de medo.
+14891|E você, Bertholdt?
+14892|Que bom ouvir isso. Você tem coragem, isso eu admito.
+14893|É mesmo? Aposto que não mais do que os outros.
+14894|Eu...? Sinceramente, eu... não sei como me sinto. Desculpa.
+14895|... ... Ainda não consigo entender tudo isso... Toda aquela violência...
+14896|Não acredito que o Marco se foi... O Thomas e a Mina também. Mortos, todos eles...
+14897|[0:HERO_FRND], eu... preciso do seu conselho. Será que devo entrar para a Polícia Militar? Ou para a Exploração?
+14898|Não pergunte para mim!
+14899|Só você pode decidir isso, Jean.
+14900|Fique no meio-termo e entre para a Estacionária.
+14901|V-Você tem razão... Certas coisas na vida a gente tem que decidir por conta própria.
+14902|V-Você tem razão, foi mal... Eu não devia pedir que os outros decidam por mim.
+14903|Estou falando sério aqui. A não ser que... Espera... É o seu jeito de me dizer para começar a pensar por mim mesmo?
+14904|Veja o Marco, por exemplo. O cara era praticamente o melhor da turma, e olha como ele acabou...
+14905|Tomara que haja outra chance.
+14906|Eu sei, sinto muito. É uma pena. 
+14907|Se quer carne, primeiro a gente tem que caçar.
+14908|Deve ter razão... Acho que vamos ter que esperar até retomar a Muralha Maria. Aí, sim, vai ser um banquete de verdade!
+14909|Né? A gente devia ter comido quando teve a chance... Assim, a Mina também teria participado.
+14910|Eu bem que queria um bife agora... Mas é estranho saber que nunca vou poder comer um com a Mina.
+14911|Então é assim enfrentar um Titã... Como diabos eu sobrevivi? É isso que eu quero saber.
+14912|Com habilidade, ora.
+14913|Acho que você só teve sorte.
+14914|Você deve isso à Ymir.
+14915|Nem tanto. Cá entre nós, acho que só tive sorte.
+14916|Também acho. Em outro dia, eu provavelmente também já era...
+14917|Acho que você pode ter razão. Se ela não estivesse bem ao meu lado me dando apoio...
+14918|Parece que saímos vivas, hein? Por pouco. Se eu nunca mais passar por algo assim, já vai ser cedo demais.
+14919|Quem diabos quer... Ei, eu me lembro de você! Do treino, né? Mandou bem lá.
+14920|Ei, se não é [0:HERO_FRND]! O Eren me contou tudo sobre você!
+14921|É verdade? Você já estava impressionando todo mundo antes de chegarmos ao Distrito de Trost?
+14922|Ora, puxa, [0:HERO_FRND]! Por que não disse antes?
+14923|Se você tiver metade da capacidade que o Eren diz, eu adoraria ter você no esquadrão na próxima missão... Que tal? Pronto para partir?
+14924|Mais pronto, impossível!
+14925|H-Hã? Quer dizer, "agora mesmo"?
+14926|É assim que se fala! Nesse caso, o que estamos esperando? Vamos ver o Erwin!
+14927|Precisa de mais um tempinho para se preparar, é? Tudo bem, vá com calma. Junte tudo de que precisa primeiro.
+14928|Você fez uma bela apresentação na operação de Trost. Conquistou minha admiração, soldado.
+14929|Você é o novo recruta, não é? Deve estar exausto... Isso é que é ser jogado na fogueira.
+14930|Não vou mentir: temos muito trabalho pela frente. Se estiver disposto a aguentar, talvez a gente se dê bem.
+14931|Hmph, quem diabos é... Ah, é você de antes, é? Bom, acabe com eles, novato.
+14932|Eliminamos os últimos Titãs do Distrito de Trost, mas há mais se juntando além da Muralha.
+14933|Quando chegar a hora, caberá a nós, da Tropa de Exploração, neutralizar a ameaça.
+14934|Ser da Tropa de Exploração é enfrentar Titãs além da Muralha todo dia... Só a nata sobrevive.
+14935|(snif) Nenhum cheiro de Titã em lugar nenhum da cidade... Parece que o povo enfim pode começar a reconstruir.
+14936|Um conselho, [0:HERO_FRND]... Se a comandante Hange começar a pedir o impossível, lembre-se de que pode dizer não.
+14937|Isto é, se conseguir abrir a boca... Pelo que ouvi, a Hange gostou muito de você.
+14938|Então você conseguiu sobreviver.
+14939|Tudo graças ao senhor.
+14940|Acho que só tive sorte.
+14941|Eu não estaria aqui se não fosse por todos os outros...
+14942|Hmph... Foi sorte, isso sim.
+14943|A sorte é só uma das ferramentas de um soldado. O que conta é saber usá-la. Talvez você tenha bastante talento nisso.
+14944|Isso mesmo, não estaria. Titãs não são o tipo de inimigo que um soldado enfrenta sozinho.
+14945|Você foi bem lá, [0:HERO_FRND]. Deve ter sido um choque e tanto, hein. Como está se sentindo?
+14946|Tire um tempo para relaxar com seus companheiros. Mesmo que não sinta, seu cansaço é maior do que pensa.
+14947|Ah, e lembre-se de passear na cidade de vez em quando também. Mudar de ares vai lhe fazer bem.
+14948|Conseguimos manter o Distrito de Trost, mas a que custo? A Tropa Estacionária sofreu pesadas baixas, alguns dos seus melhores soldados.
+14949|Faz a gente pensar... Você acha que o comandante Pyxis tomou a decisão certa?
+14950|Alguns dos combatentes mais talentosos do Esquadrão de Elite acabaram devorados por Titãs. Mitabi, Ian...
+14951|O que diabos vamos fazer sem eles? Não consigo deixar de me sentir impotente...
+14952|Não é hora de desistir.
+14953|Devíamos agradecer que a operação foi um sucesso.
+14954|Cabe a você manter vivo o espírito deles.
+14955|...Tem razão. A operação foi um sucesso. Se meus amigos mortos me vissem me lamentando assim, morreriam de rir.
+14956|Tem razão... Gente boa deu a vida por esta vitória. Mesmo assim, não é fácil simplesmente desligar os sentimentos, sabe?
+14957|Falando assim, acho que... tenho que continuar forte, para honrar a memória e a coragem deles.
+14958|Ah, [0:HERO_FRND]. Parabéns pela bela demonstração de coragem. Agora me diga: viu alguma Titã de beleza estonteante lá fora?
+14959|Não que eu me lembre.
+14960|Agora que o senhor falou, acho que sim.
+14961|Vi, sim!
+14962|Entendo... Que pena.
+14963|É sério? Queria que tivesse me chamado antes de... bem, você sabe, se livrar dela.
+14964|Ah, que tragédia! Uma pena mesmo... Se um dia vir outra Titã assim, quero que me informe imediatamente, entendido?
+14965|O quê? Nosso tratamento a Eren Jaeger? O argumento do Erwin fez sentido. Apenas agi em resposta a isso.
+14966|Quanto ao que acontecerá com ele daqui em diante, depende do desempenho dele. Se não trouxer os resultados de que precisamos... será transferido para a custódia da Polícia Militar.
+14967|Contemplem a majestade das três grandes Muralhas! A obra de Deus manifesta, impregnada do amor das nossas deusas!
+14968|Creiam nas Muralhas, pois isso é adorar o Senhor Todo-Poderoso! Que a desgraça caia sobre quem blasfemar contra nossas santas salvadoras!
+14969|Parece que o Distrito de Trost sobreviveu para ver mais um dia... Achei que estávamos perdidos. Aqueles arremedos de soldados devem ter feito a parte deles, para variar.
+14970|Não vai ser fácil reerguer esta cidade. É só olhar para isso...
+14971|F-Foi o último deles, né...? Não vem mais nenhum? Ufa... Acho que meus nervos não aguentam muito mais.
+14972|Só queria que houvesse um jeito de ver o Eren. O que será que ele está fazendo agora...?
+14973|Eu... não tenho nervos de aço como vocês. Para falar a verdade, até sinto um pouco de inveja.
+14974|Espera... Vou pensar mais um pouco...
+14975|Não adianta ficar aqui com pena de nós mesmos. Que tal comer alguma coisa?
+14976|Você também conseguiu escapar da morte, hein? Fico feliz por você, de verdade.
+14977|Descanse enquanto pode. Recuperar-se é um dever tão importante quanto qualquer outro.
+14978|Acredite, eu sei... Só nos resta lutar em dobro por eles. Pelos nossos companheiros caídos...
+14979|Haha... Brincadeiras à parte, só sou grato por a operação ter ido tão bem.
+14980|(Pelo menos todos os Titãs dos arredores do Distrito de Trost foram eliminados...)
+14981|Esquadrão de Operações Especiais, hein. Então são eles que vão acabar me matando se eu perder o controle...
+14982|Mas tenho que admitir: eles são demais.
+14983|Acha mesmo que pode perder o controle?
+14984|É um risco necessário.
+14985|Nem me diga. Só queria tê-los conhecido em outras circunstâncias.
+14986|Se eu soubesse, não estaria tão nervoso, né? Mas ataquei a Mikasa quando ia carregar aquela rocha, então...
+14987|É... Até eu achar um jeito de controlar meus poderes de Titã, não temos outra escolha.
+14988|Morrer pelas mãos dos meus companheiros não é bem como eu gostaria de ir... Droga, não posso perder o controle.
+14989|Estou preocupada com o Eren. Você acha que vão fazer alguma coisa para machucá-lo?
+14990|Você é próximo da Exploração, né? Sabe como estão tratando o Eren por lá?
+14991|Estão vigiando ele de perto.
+14992|Ele tem mais liberdade do que você imagina.
+14993|Ele faz parte da Exploração como qualquer outro!
+14994|Eu já imaginava que você diria isso... Faz sentido, eu acho.
+14995|O quê? Sério? Uau, o pessoal da Exploração tem mais coragem do que eu pensava.
+14996|Hã? É mesmo? Olha só como eu não sei de nada.
+14997|Eren... Só não faça nenhuma besteira, tá...
+14998|Oi, [0:HERO_FRND]. Como vai a Exploração? Já se sente um peixe fora d'água?
+14999|Sério, eles são de outro nível.
+15000|Logo eu os alcanço.
+15001|Eles estão mais ou menos no seu nível.
+15002|Não me surpreende. Têm que ser, encarando Titãs na linha de frente daquele jeito.
+15003|É assim que se fala. Um soldado só vale o tamanho da sua ambição, é o que eu digo.
+15004|Está tentando me bajular? Como se eu chegasse aos pés daqueles caras!
+15005|Mas, se está levando a sério essa história de Exploração, eu treinaria mais horas, se fosse você.
+15006|Então o Eren consegue mesmo virar uma daquelas coisas...? Mas como? Não faz sentido nenhum...
+15007|Agora que as coisas se acalmaram aqui em Trost, espero ser transferido para a Polícia Militar o quanto antes.
+15008|Por que eu fui virar soldado? Como pude ser tão burro?!
+15009|Cara, eu daria tudo para ver minha família agora. Mamãe e papai... Sunny, Martin...
+15010|Você já está saindo em missões com a Exploração, né? Então vocês comem carne ou não?
+15011|Espera, o quê? Você saiu para lutar com eles de novo? Tem certeza de que está bem? Não estão exigindo demais de você?
+15012|A Exploração está te pondo para trabalhar antes mesmo da designação oficial. Você sabe que estão se aproveitando, né?
+15013|Faço isso pela humanidade.
+15014|Quero ser útil às pessoas.
+15015|Estão me pagando por fora.
+15016|Nossa... Que nobre. Bom, eu, pelo menos, vou torcer por você.
+15017|Sabe como você soa irritante agora?
+15018|Espera, sério? Tipo, em comida ou em dinheiro? ...Espera aí... pff, até parece. Acha que sou boba?
+15019|Ei, se quer trabalhar para a Exploração, fique à vontade. Nós vamos relaxar por um tempo até recebermos nossas designações.
+15020|Ei, eu te conheço... Você é aquele recruta que chegou com o Eren.
+15021|Não me pergunte o quê, mas o Erwin parece achar que você tem algo de especial... Só não faça nenhuma imprudência lá fora, ouviu?
+15022|Vou cuidar para não fazer.
+15023|Às vezes a batalha pede imprudência, não?
+15024|Quem, eu? Jamais.
+15025|Ótimo. Jogar a vida fora não ajuda ninguém.
+15026|Tsc... Escuta, novato. A única coisa que a imprudência vai te render é um mundo de dor, entendeu?
+15027|Pelo que vi da última vez, não sei se acredito...
+15028|Por enquanto, concentre-se só em não acabar morto. Se conseguir isso, já terá superado minhas expectativas.
+15029|Pelo que ouvi, puseram o Eren sob vigilância do Esquadrão Levi. Pode ficar de olho nele por mim quando não houver ninguém por perto?
+15030|Hehe... Cá entre nós, tenho um plano na manga. E não é qualquer plano, é algo incrível!
+15031|Na verdade, estou indo falar com o Erwin sobre isso agora mesmo. Se tiver interesse, pode vir junto.
+15032|Claro, eu adoraria.
+15033|Acho que vou passar, se não se importa.
+15034|Eu sabia que podia contar com você! Então, o que estamos esperando? Vamos lá!
+15035|Ei, assim não tem graça! Vai, entre na brincadeira!
+15036|Agradecemos muito sua ajuda na luta contra aqueles Titãs. Parece que Hange tinha razão sobre você.
+15037|Trouxemos você aqui para falar dos próximos passos. Se possível, gostaríamos de continuar contando com seus serviços.
+15038|Não é uma designação oficial, mas posso lhe conceder o uso das nossas novas instalações como membro honorário da Exploração.
+15039|Naturalmente, você poderia registrar sugestões sobre as operações da Tropa de Exploração na Administração da Tropa.
+15040|Além disso, terá uso livre dos nossos campos de treino quando quiser. Há formas bem piores de aprimorar suas habilidades, acredite.
+15041|Para um novo recruta, você mostrou mesmo o seu valor lá fora.
+15042|Parece que você vai nos acompanhar em bem mais missões daqui em diante. É bom ter você conosco, [0:HERO_FRND].
+15043|Agradeço a acolhida.
+15044|Não vou decepcionar.
+15045|Vou provar meu valor, prometo.
+15046|Se tiver qualquer dúvida, não hesite em perguntar. Acredite, todos nós já passamos por isso. Será um prazer ajudar.
+15047|Olha, confiança não falta! Só tome cuidado para não acabar como o Oruo, e vai dar tudo certo.
+15048|Opa, calma aí! Você ainda está começando, lembra? Então não tenha medo de se apoiar em nós de vez em quando.
+15049|O mais importante é se cuidar, tá? Continuar vivo deve ser a prioridade número um de qualquer novato.
+15050|Você ainda tem um longo caminho pela frente, novato. Não fique se achando, entendeu?
+15051|Vai levar um tempo para se acostumar ao combate de verdade. Enquanto isso, tente não entrar em pânico. Só vai aumentar o perigo.
+15052|Preciso dizer: fiquei impressionado. Continue assim e logo será um combatente formidável.
+15053|Dizem que você vai nos acompanhar nas missões por um bom tempo. Ouça o comandante e o capitão, e vai dar tudo certo.
+15054|Faço o que vocês mandarem.
+15055|Seguir ordens é o que eu faço de melhor.
+15056|Mas é claro.
+15057|Hum? Por que está jurando lealdade a mim? Diga isso ao comandante e ao capitão, ora.
+15058|Hum... Bom, a ideia é essa, eu acho. Mas o capitão provavelmente vai te mandar pensar por conta própria.
+15059|Haha! Acho que é o óbvio para um soldado, né? Com certeza enfiaram tudo isso na sua cabeça no Corpo de Cadetes.
+15060|Confie no comandante e no capitão e cumpra seus deveres da melhor forma possível. É o mais perto que temos de um lema.
+15061|Hmph... Você de novo.
+15062|A comandante Hange tem mania de pedir o impossível. Capturar Titãs vivos?! Falar é fácil!
+15063|Você está começando, então não tente provar tudo de uma vez. Não dá para crescer como soldado se não voltar vivo toda vez, né?
+15064|Deixe a linha de frente conosco. A última coisa de que precisamos é um novato se precipitando e morrendo.
+15065|Olhe para mim, soldado. Hmph. Bem, pelo menos já não parece tão apavorado como antes.
+15066|Soube que tem feito uns serviços para a Exploração ultimamente. Não vou te impedir, mas não deixe que mandem demais em você, certo?
+15067|Bom trabalho ajudando a limpar os arredores de Trost, soldado. Ao menos por um tempo, podemos dormir tranquilos.
+15068|Eu não teria conseguido sem ajuda.
+15069|Só fiz meu trabalho, senhor.
+15070|Eu esperava mais apoio, senhor.
+15071|Só queria que a Estacionária tivesse oferecido mais que apoio logístico... O número de baixas foi inaceitável.
+15072|Que bom ouvir isso. Seguir ordens é o que um soldado deve fazer de melhor. Pouca gente da sua idade entende isso.
+15073|Olha a língua, soldado! A Estacionária sofreu pesadas baixas. Não havia mais nada que pudéssemos fazer.
+15074|Seja como for... eu queria agradecer seu apoio. Tenho certeza de que será um ótimo Explorador um dia.
+15075|O Ian e o Mitabi deram a vida lutando bravamente. Ainda não acredito que eles não estão mais aqui...
+15076|Com certeza vai demorar muito até o Distrito de Trost voltar a ser o que era.
+15077|Se alguém pode vigiar Eren Jaeger com segurança, é o Esquadrão de Operações Especiais do Levi.
+15078|Esses soldados intrometidos são todos iguais... Quantas vezes tenho que mandar deixarem as Muralhas em paz até me ouvirem?
+15079|Tentei levar minha fortuna comigo quando deram a ordem de evacuação. Mas não adiantou...
+15080|Sinto muito por isso.
+15081|Sua vida vale mais que dinheiro, não?
+15082|De quanto estamos falando exatamente?
+15083|Sentir muito não resolve nada! Nenhum daqueles soldados brutos mexeu um dedo para ajudar!
+15084|Passei a vida juntando aquela fortuna! E espera que eu simplesmente a abandone?
+15085|Quanto? Mais do que um vagabundo comum ganha na vida inteira, é esse tanto!
+15086|Vou te dizer: se não fosse por gente como eu, com tino para os negócios, de onde acha que esses soldados tirariam comida, hein?
+15087|H-Hã?! Você enfrentou Titãs de novo? Não sei de onde tira tanta energia, sério...
+15088|Ah, [0:HERO_FRND], aí está você. A comandante estava te procurando.
+15089|A Hange disse que ia ao antigo quartel-general da Exploração. É lá que o Esquadrão Levi está vigiando o Eren.
+15090|Só há um porém: para usar essas instalações, primeiro você precisa construir sua reputação como soldado.
+15091|Se me permite uma sugestão... Caso tenha interesse, participar das nossas missões de exploração pode ser um bom caminho.
+15092|Missões de exploração são as várias tarefas que cabem a nós, Exploradores.
+15093|Ao sair nessas missões e ganhar experiência, você certamente ficará mais popular entre os outros soldados.
+15094|Antes de sair na próxima missão, não deixe de conferir as novas instalações que pode usar.
+15095|Aproveite também para conhecer melhor alguns dos Exploradores com quem vai trabalhar, para melhorar o trabalho em equipe.
+15096|Ei, [0:HERO_FRND]! Obrigada por toda a ajuda na última missão!
+15097|Isso me lembra: o Erwin disse que tinha algo importante para falar com você. Aposto que é coisa boa!
+15098|(A operação de captura de Titãs foi um sucesso...)
+15099|Desde que entrei para a Exploração, todo dia é uma correria. O que será que o pessoal do 104º anda fazendo...?
+15100|Agora que levaram o Eren para a Exploração, não tenho como ficar perto dele. Pode ficar de olho nele por mim, [0:HERO_FRND]?
+15101|Pode contar comigo.
+15102|Não vou tirar os olhos dele nem por um segundo.
+15103|Dou uma olhada nele de vez em quando.
+15104|Obrigada. Se você não tivesse acesso à Exploração, não sei o que eu faria.
+15105|...Tá. Mas pode piscar.
+15106|Por favor, [0:HERO_FRND]. Preciso que leve isso a sério.
+15107|Me avise na hora se acontecer alguma coisa com ele. Lembre-se: até eu chegar lá, você é o anjo da guarda dele.
+15108|Não acredito que vocês conseguiram mesmo capturar um Titã... A Exploração é ainda mais incrível do que eu pensava!
+15109|É verdade que vocês capturaram um Titã vivo? Só fico feliz que tenham voltado inteiros...
+15110|Isso mostra como as notas da formatura valem pouco no mundo real... Você leva muito mais jeito para soldado do que eu.
+15111|Você acha mesmo?
+15112|Com certeza não é verdade.
+15113|Você se subestima demais.
+15114|Pode apostar... O comandante Sadies deve ter enxergado seu verdadeiro potencial.
+15115|Não, é sério. Coragem, habilidade, tudo: você ganha de mim de longe!
+15116|Ah, é? Acha que levo jeito para soldado? Eu não apostaria nisso.
+15117|Ainda não fui designado para nenhuma tropa, então por enquanto estou fora de perigo... Vou rezar para que você volte bem.
+15118|Mal acreditei quando disseram que vocês pegaram um Titã... A vida é mesmo cheia de surpresas.
+15119|Já era perigoso demais tentar matar aquelas coisas... Agora mandam vocês trazerem elas vivas?
+15120|Você também participou da operação de captura, né? Uau... Eu provavelmente teria estragado tudo.
+15121|O que está achando da Exploração, [0:HERO_FRND]? Sabe, o volume de trabalho, a camaradagem, essas coisas...
+15122|Não é para quem tem coração fraco.
+15123|Eu até contaria... mas aí teria que te matar. Heh.
+15124|Trabalhar com aqueles companheiros é um privilégio.
+15125|É tão difícil assim, hein? Eu já imaginava.
+15126|E-Ei, não precisa de tanto mistério! Se bem que a sua cara já me diz tudo.
+15127|Eles são tão bons assim, hein? Acho que têm que ser, sendo a elite da elite e tal.
+15128|Obrigado pela conversa. Vou pensar em tudo isso na hora de escolher a tropa.
+15129|Que incrível vocês terem capturado um Titã! Uau! Agora finalmente vamos resolver o mistério do que eles são de verdade, né?
+15130|Parece cada vez mais provável.
+15131|Ainda é meio cedo para dizer.
+15132|Só nos resta torcer.
+15133|Nunca tivemos Titãs vivos para experimentos. Deve dar um impulso enorme à nossa pesquisa.
+15134|Você acha mesmo? Mas vamos poder fazer todo tipo de experimento que antes não dava, né?
+15135|Acho que sim. Mesmo assim, deve dar um impulso enorme à pesquisa. Talvez a gente até ache um jeito de vencer aquelas coisas.
+15136|Você estava lá na linha de frente, né, [0:HERO_FRND]? Ajudando a capturar aqueles Titãs? Tenho até um pouco de inveja de você poder fazer algo tão incrível pela humanidade.
+15137|Então primeiro vocês capturam os Titãs e depois ficam fuçando dentro deles? Parece... interessante e tal, mas não é para mim.
+15138|Estou por aqui de seguir as ordens daquele maldito sabichão. Só labuta, dia após dia, e para quê? Para uma cova precoce, é para isso!
+15139|Obrigada por toda a ajuda, [0:HERO_FRND]! Estou prestes a começar os experimentos. Você devia vir também!
+15140|Pronto, chegamos! A Sala de Pesquisa de Titãs!
+15141|Hum? Os espécimes que capturamos? Já estão aqui, claro.
+15142|Quanto ao tipo de experimento que vamos fazer... Bateu a curiosidade, né? Claro que sim.
+15143|H-Hã, claro...
+15144|Não muito...
+15145|Como eu pensava! Eu sabia que você teria interesse intelectual nisso tudo, [0:HERO_FRND]!
+15146|Ah, vá, não precisa fingir! Pode ser sincero comigo, tá?
+15147|Agora, a boa notícia é que você vai me ajudar a tocar esta instalação. Que sorte, hein?
+15148|É que quero aumentar o número de cobaias, sabe? E vou precisar da sua ajuda para capturá-las.

@@ -1,0 +1,490 @@
+27361|Para mim acabou. Recuando!
+27362|Parece que cheguei a tempo. Hora de lutar!
+27363|Ainda estão vivos, pessoal? Vim ajudar!
+27364|Ataquem o inimigo! Não aliviem nem por um segundo!
+27365|Que esta batalha mostre nossa lealdade ao trono!
+27366|A situação está feia. Mas agora não dá para desistir!
+27367|Aguentem! Vamos salvar vocês!
+27368|Não deixem que escapem! Vamos!
+27369|Vou defender esta área, custe o que custar!
+27370|Temos que recuar, mas será que todos conseguem?
+27371|Hoje seremos vitoriosos. Pelo rei!
+27372|Não temos muito tempo! Vamos logo!
+27373|É, vamos!
+27374|Estou com você!
+27375|Isso! Vencemos!
+27376|Conseguimos. Aguentamos.
+27377|Parece que escapamos inteiros.
+27378|Sobrevivi. Agora, só por isso já fico grato.
+27379|Dedico esta vitória ao rei!
+27380|Fracassamos. Eu podia ter feito melhor.
+27381|Minha luta... acabou.
+27382|Eles estão fugindo! Esta está no papo!
+27383|Não! Estão nos fazendo recuar!
+27384|Certo, vamos começar a missão.
+27385|Iniciando nosso avanço!
+27386|Vou dar apoio aos companheiros.
+27387|Nossos companheiros estão em perigo! Vou salvá-los!
+27388|Vou defender esta área até o fim!
+27389|Vamos nos juntar aos outros.
+27390|Iniciar o avanço! Vão!
+27391|Salvar os companheiros é a prioridade! Vamos!
+27392|Defendam a área! Conto com vocês!
+27393|Somos vitoriosos! Bom trabalho, equipe!
+27394|É impossível continuar esta missão.
+27395|Pelo rei, nunca vou desistir!
+27396|Será que algum dia tivemos chance de vencer?
+27397|O Eren e o Jean vivem brigando. Deviam tentar conversar.
+27398|Meu DMT está em ótimo estado graças àquele ajuste que fiz com o Armin.
+27399|Quero entrar na Polícia Militar e me dedicar a servir ao rei.
+27400|Há coisas que só os fracos entendem de verdade.
+27401|Uau! E aqueles caras são da Polícia Militar... né?
+27402|Nunca vi ninguém se mover assim! Eu nem chegaria perto!
+27403|Você está indo muito bem, Floch. Todos fazemos o melhor que podemos, eu também.
+27404|Viram só?! Acho que estou ficando bom nisto!
+27405|Eu venci mesmo aquela coisa...?!
+27406|Nenhum Titã vai levar a melhor sobre mim!
+27407|Que tipo de Titã é aquele?!
+27408|Achei um Anormal! Cuidado!
+27409|Um pedido de socorro?! Será que dá tempo de chegar?
+27410|Ih. É melhor eu ir para lá!
+27411|Valeu, [0:HERO_FSTN]. Quase bati as botas.
+27412|Bem na hora, [0:HERO_FSTN]! Agora a coisa está melhorando!
+27413|Depois você me agradece. Vamos enterrar os desgraçados primeiro!
+27414|Não foi nada! Sempre que precisar!
+27415|Valeu, Jean. A coisa quase me pegou.
+27416|Ymir? Por essa eu não esperava.
+27417|Valeu, Marco! Pode contar que vou retribuir!
+27418|Você é um anjo, Mina. Da próxima vez, sou eu que vou te salvar.
+27419|Uau, Daz! Graças a você, ainda tenho braços e pernas!
+27420|Falou tudo! De jeito nenhum vou morrer hoje!
+27421|Vamos virar o jogo contra essas aberrações ambulantes!
+27422|Ficar parado enquanto devoram seus amigos: acredite, isso dá muito mais medo!
+27423|Olha só você! Está mesmo elevando o nível!
+27424|Vocês, veteranos, têm belas manobras. Impressionante.
+27425|Você é o cara, [0:HERO_FAMN]!
+27426|Você está arrasando, [0:HERO_FSTN]. Continue!
+27427|Estou vendo, [0:HERO_FSTN]! Nunca se cansa de se superar? Haha!
+27428|Bom trabalho, Bertholdt! Você é bem mais forte do que parece.
+27429|Caramba, Ymir! Você tem o sangue tão frio quanto o dos Titãs!
+27430|Você está pegando fogo, Mina! Logo vai ter patente maior que a nossa!
+27431|Muito legal, Jean. Mal posso esperar para ver mais!
+27432|Isso é que é garota da floresta: derruba Titãs como se fossem o jantar!
+27433|Você derrotou um Titã tão forte?! Não acredito!
+27434|Hã? Como é que você fez isso?
+27435|Mas o quê... Foi VOCÊ que fez isso, [0:HERO_FAMN]?
+27436|Nunca sonhei que você viraria essa fera, [0:HERO_FSTN]. Respeito!
+27437|Você derrubou aquele gigante, [0:HERO_FSTN]. E derrubou feio!
+27438|Ugh. Eu errei. Me tira dessa?
+27439|Desculpa, pode me dar uma mão?
+27440|Você está bem?! Estou indo!
+27441|Entendi! Estou a caminho!
+27442|É assim... que tudo acaba...?
+27443|É o meu fim. Alguém, por favor, socorro!
+27444|Não, por favor... Tenho que ajudar!
+27445|Tudo bem por aqui?
+27446|Que bom que você não se feriu.
+27447|Estou bem, valeu.
+27448|Não adianta. Tenho que sair daqui!
+27449|Que bom que cheguei. Agora lutamos juntos!
+27450|Vou lutar em dobro para compensar o atraso!
+27451|Lá vou eu! Que comece a batalha!
+27452|Vamos ver quem de nós mata mais Titãs!
+27453|Vamos salvar vocês! Aguentem!
+27454|Tentando fugir, é?! Não tão rápido!
+27455|Não podemos deixar passar um único Titã.
+27456|Se ficarmos aqui, já era! Recuar!
+27457|Quantos Titãs será que vou pegar desta vez?!
+27458|Ainda temos tempo? É melhor correr!
+27459|É, mal posso esperar!
+27460|Conseguimos! Vencemos!
+27461|Ufa, aguentamos.
+27462|Escapamos. Ainda estou vivo.
+27463|Recuar? Então fracassamos na missão?
+27464|Droga... Como deixamos isso acontecer?
+27465|Estamos dominando esta luta! Não aliviem!
+27466|Estão nos dominando. A coisa não está boa.
+27467|Iniciando a missão. Eles vão ver só!
+27468|Certo, avançando!
+27469|Nossos amigos precisam de ajuda. Vamos.
+27470|Salvar os companheiros é a prioridade!
+27471|Aconteça o que acontecer, vou defender esta área.
+27472|Ir sozinho seria arriscado. Vou me juntar aos outros!
+27473|Só há um caminho, pessoal: em frente!
+27474|Deem apoio aos companheiros!
+27475|Alguém vá salvar nossos companheiros!
+27476|Conto com vocês para segurar a área!
+27477|Isso! Missão cumprida!
+27478|Droga. Estragamos tudo.
+27479|Não tem como continuar esta missão.
+27480|Vou mostrar a todos do que sou capaz!
+27481|Acabou para nós. Só... acabou.
+27482|Como o Jean e eu somos do Distrito de Trost, não posso deixar que ele roube a cena!
+27483|Mal posso esperar para retomar a Muralha Maria, ou melhor, para aproveitar o banquete da vitória depois!
+27484|O Eren é demais. Um grande trunfo. Estranho que diziam que ele não tinha talento quando era cadete.
+27485|Mesmo sabendo o que tem que fazer, às vezes a gente não encontra a determinação.
+27486|Depois que decide lutar, você só tem que se preparar para o que vier.
+27487|Valeu, Floch! Cara, que bom te ver!
+27488|Será que... é a hora certa de tentar...? Sinto que agora eu consigo!
+27489|Não dá para depender sempre dos superiores para nos salvar! Temos que fazer a nossa parte!
+27490|Isso é tão legal, se jogar de cabeça no trabalho assim...
+27491|Temos talentos incríveis do nosso lado. Talvez derrotar os Titãs não seja impossível.
+27492|Consigo derrubar um Titã ou dois. Vocês vão ver!
+27493|E aí? Nada mau, né?
+27494|Hoje não vou deixar os Titãs vencerem!
+27495|Por favor, não se mexa mais!
+27496|Um Anormal! Cuidado!
+27497|É um pedido de socorro! Temos que ajudar!
+27498|Sinal de fumaça! Por favor, que a gente chegue a tempo!
+27499|Nem sei como agradecer, [0:HERO_FAMN].
+27500|Você é meu herói, [0:HERO_FSTN]. Agora dá para virar o jogo!
+27501|Obrigada de novo, [0:HERO_FSTN]. Só de te ver já ganho força.
+27502|Digamos que você me deve uma, heheh.
+27503|Obrigada, Thomas! Agora vamos mostrar ao inimigo do que somos capazes.
+27504|Obrigada por vir, Sasha. Depois te passo uma comidinha. Pão ou batata, você escolhe!
+27505|Annie, você veio por mim! Obrigada! Fiquei comovida.
+27506|Ufa! Obrigada por me salvar, Marco!
+27507|Obrigada, Christa. Acho que agora vou ficar bem.
+27508|Pode ter certeza de que vou cobrar!
+27509|Só fico feliz em te ver viva, Christa.
+27510|Ah, Daz. Eu nunca te deixaria para morrer! Mas tente ter cuidado.
+27511|S-Senhor, sim, senhor! Nasci em um chiqueiro, senhor! Sou gado! Não, menos que isso, SENHOR!
+27512|Uau! Como eu aprendo a fazer isso?
+27513|Então é isso que é preciso para virar um membro de verdade?
+27514|Hoje você não perdoa ninguém, [0:HERO_FAMN]!
+27515|Boa, [0:HERO_FSTN]! Ultimamente eu só como a sua poeira.
+27516|Trabalho fabuloso, [0:HERO_FSTN]. Continue assim e você vai longe!
+27517|Você é muito boa como soldado, Sasha. Bom, menos quando tem comida no meio...
+27518|Ótimo trabalho, Eren! Você é a nossa estrela!
+27519|Incrível, Thomas! Logo vou precisar de um plano para sair da sua sombra, heh!
+27520|Uau, Mikasa. A sua força é... humana?
+27521|Seu poder de observação é o melhor de todos, Marco. É melhor eu anotar!
+27522|Inacreditável! Você o matou!
+27523|Tomara que um dia eu consiga derrotar Titãs tão fortes.
+27524|Não é pouca coisa, [0:HERO_FAMN].
+27525|Você conseguiu! Com você por perto, a humanidade tem mais do que uma chance!
+27526|Você nunca deixa de impressionar, [0:HERO_FSTN]. Fiquei boquiaberta!
+27527|Ai! Por favor, me ajuda!
+27528|Por favor, preciso de reforços!
+27529|Você está bem?! Já chego aí!
+27530|Estou... tonta.
+27531|Acho... que é o meu fim...
+27532|Aguenta! Já chego aí!
+27533|Ei, você está bem?!
+27534|Está tudo bem com você?!
+27535|Que bom que você está bem.
+27536|Estou bem. Dá para continuar!
+27537|Não dá para seguir. Vou recuar!
+27538|Fiz o que podia. Saindo do campo de batalha...
+27539|Vim ajudar!
+27540|O reforço chegou! Todos bem?
+27541|Pronta para o combate.
+27542|Quem ganhar come mais carne, né?!
+27543|Será que temos chance?
+27544|Você não vai escapar! Vou te perseguir e te destruir!
+27545|Vou defender esta área, venha o que vier!
+27546|Revidar seria inútil. Recuar.
+27547|Estamos prontos para isto!
+27548|Não há tempo! Rápido!
+27549|Vencemos... e eu ajudei.
+27550|Defendi a área.
+27551|É um milagre termos escapado vivos.
+27552|Vencemos... mas o preço foi alto demais.
+27553|Vencemos! Derrotamos os Titãs!
+27554|Fracassamos na missão?
+27555|Ainda sou... menos que gado.
+27556|Que ótimo! A vitória está ao nosso alcance!
+27557|Não estão nos dominando? Não estamos em sério perigo?
+27558|É hora de eu mostrar meu valor!
+27559|Não tenho medo. Avançando!
+27560|Vou ajudar nossos companheiros! Não posso ignorá-los!
+27561|Vou manter a posição até o último suspiro! Deixem comigo!
+27562|O mais inteligente é ir até os outros.
+27563|Agora! Avancem!
+27564|Deem apoio aos companheiros!
+27565|Nossos companheiros estão em perigo! Ajudem eles!
+27566|Conto com vocês para defender a área!
+27567|Fracassamos? Não acredito.
+27568|Seria impossível continuar esta missão. Abortar!
+27569|Eu vou entrar na Exploração!
+27570|E-Eu não consigo. E, já que estamos sendo sinceros, estou com muito m-me...
+27571|O discurso do Eren na noite da formatura me tocou. Me fez perceber que tenho um papel nesta luta.
+27572|A Sasha é uma figura, sempre pensando em comida!
+27573|O Eren e o Jean se detestam. Será que a Mikasa tem algo a ver com isso?
+27574|O instrutor disse que eu era gado de chiqueiro, mas agora sou um soldado de verdade.
+27575|O que será que há de verdade entre o Eren e a Mikasa?
+27576|Obrigada, Floch! Vou te compensar. Você vai ver!
+27577|A Nifa faz exatamente o que deve fazer. Eu devia seguir o exemplo dela.
+27578|Olha só o Floch! Vou ter que me esforçar mais!
+27579|Estamos indo te buscar! Não vai escapar tão fácil!
+27580|Eh. Nada mau, acho.
+27581|Eliminamos um bom número, mas sinto o cheiro de mais.
+27582|Não foi um Titã normal que derrubamos. Eu sabia que o cheiro era estranho.
+27583|Que fera! Uma cheirada já é demais!
+27584|Hmph... Então era esse o cheiro.
+27585|É um Anormal.
+27586|Pedido de socorro! Vamos!
+27587|Ih. Temos amigos precisando de ajuda.
+27588|Você acha que ajudou? Então agradeço.
+27589|Desculpe o trabalho.
+27590|*snif* Sinto cheiro de grande potencial em você, [0:HERO_FAMN].
+27591|Obrigado por me salvar, [0:HERO_FSTN]!
+27592|Valeu, [0:HERO_FSTN]! Parece que você vive salvando a minha pele!
+27593|Só espero que consiga continuar lutando.
+27594|Senti pelo cheiro que você estava em apuros.
+27595|Desculpe, comandante. Sei que tem coisas mais importantes para fazer.
+27596|Obrigado pela ajuda. Com certeza não tem NADA a ver com possíveis espécimes na área, né?
+27597|Desculpe. Um cheiro estranho me pegou desprevenido.
+27598|Obrigado, Gelgar.
+27599|Fico muito grato, Nanaba. Mas da próxima vez sou eu que te salvo, entendeu?
+27600|Não foi nada, Erwin. Afinal, a gente se conhece há muito tempo.
+27601|Obrigado, Hange. Fico lisonjeado.
+27602|Tudo bem, Levi? Não é do seu feitio errar assim.
+27603|Vamos, Gelgar. Você devia matar Titãs assim até dormindo.
+27604|Tudo bem, Nanaba? Nada quebrado? Então volte à luta!
+27605|Um esforço admirável.
+27606|Boa, [0:HERO_FAMN]. Que bom que um de vocês levou o treinamento a sério.
+27607|Bom trabalho, [0:HERO_FSTN]. Diga, você é mesmo novato...?
+27608|Alguém dê logo uma medalha para [0:HERO_FSTN]! Que habilidade!
+27609|Preciso como sempre, Erwin. Você não muda.
+27610|Boa, Hange. Dedique-se assim a cada batalha e vai viver mais que todos nós.
+27611|Parece que o título de "mais forte da humanidade" não é só enfeite.
+27612|Sempre brigão, Gelgar. Gostei! Heheh.
+27613|A Hange tem sorte de ter um subordinado como você, Moblit.
+27614|Excelente trabalho em deter um Titã muito poderoso.
+27615|Não é muita gente que conseguiria uma façanha dessas.
+27616|Mas o quê... Isso não é obra de um novato!
+27617|Você tem faro para achar alvos!
+27618|Pah! Aquele inimigo não estava à sua altura.
+27619|Droga, preciso de apoio aqui!
+27620|Tenho que superar isto de algum jeito.
+27621|Estou indo!
+27622|É melhor correr.
+27623|Alguém... ajude... ou eu... morro.
+27624|Não consigo segurá-los! Preciso de ajuda, já!
+27625|Droga, não posso perder mais um companheiro.
+27626|Como pode ver.
+27627|É, pelo menos por enquanto.
+27628|Este é... o meu limite.
+27629|Agora é a hora.
+27630|*snif* Este cheiro significa que é hora de ir.
+27631|Cheguei. Eu cubro vocês!
+27632|Este cheiro é novo. Apareça, sinto o seu cheiro!
+27633|Não desistam! Enquanto lutarmos, não perdemos!
+27634|Resgatem-nos, custe o que custar. É a nossa missão.
+27635|Titãs vis, acham que podem fugir do meu nariz?
+27636|Não deixem os Titãs pisarem nesta área!
+27637|Não adianta lutar em vão! Só voltem vivos!
+27638|Humanos ou Titãs. Esta batalha vai decidir a quem pertence este mundo.
+27639|Estamos correndo contra o relógio! Vamos logo!
+27640|Vamos cumprir nossa missão, por mais feroz que seja a batalha.
+27641|Pronto para a ação!
+27642|Parece que acabou.
+27643|Conseguimos.
+27644|Nós os despistamos.
+27645|Vencemos... se é que dá para chamar isto de vitória.
+27646|A humanidade finalmente é vitoriosa?
+27647|A missão não é viável. Mais bons soldados morreram por nada.
+27648|A situação está claramente a nosso favor.
+27649|Estão nos dominando.
+27650|É hora. Iniciando a missão.
+27651|Salvar os companheiros é a maior prioridade.
+27652|Vou esperar os Titãs aqui.
+27653|Vou me juntar aos outros!
+27654|Detenham os Titãs!
+27655|Missão cumprida.
+27656|Fracassamos na missão?!
+27657|Não temos escolha a não ser abandonar a missão.
+27658|A humanidade só vai perder quando pararmos de lutar!
+27659|Quantas vidas terão de ser perdidas até isto acabar?
+27660|No instante em que para de lutar, o homem já perdeu.
+27661|Tenho bom nariz, claro. Mas não chega aos pés do de Erwin.
+27662|Ah, é você.
+27663|Consigo localizar a maioria dos Titãs só pelo cheiro.
+27664|Sou considerado um veterano? A maioria dos meus velhos companheiros morreu.
+27665|Te devo uma. Se não fosse você, eu estaria morto agora.
+27666|O que importa é que você está bem. Fique alerta!
+27667|Boa, Nifa. Aposto que a Hange está bem satisfeita consigo mesma.
+27668|Achei que era só partir para cima até o fim, mas parece que me enganei.
+27669|O cara está mesmo dando duro, mas... algo não me cheira bem...
+27670|Podem vir! Tenho lâminas E tempo!
+27671|Mais uns para a minha contagem.
+27672|Só um soldado como eu poderia derrubar aquela fera.
+27673|É! Você foi um pé no saco, mas teve o que merecia!
+27674|Este não é moleza... Por sorte, eu também não!
+27675|Que movimento estranho! Mas o quê?!
+27676|Parece que estão em apuros. Tenho que ir para lá.
+27677|Aquele sinal de fumaça é problema. Problema SÉRIO.
+27678|Tsc, valeu por essa.
+27679|Obrigado pela ajuda!
+27680|Ajudado por um novato como você, [0:HERO_FAMN]? Como vou superar essa vergonha?
+27681|Eu retribuo o favor, [0:HERO_FSTN]! Aí a gente esquece que isto aconteceu!
+27682|Ah, você de novo. Obrigado... acho.
+27683|Você ficou convencido demais. Cuidado!
+27684|Por favor, não vá morrer aqui.
+27685|Vou segui-lo até o amargo fim, senhor!
+27686|Eren? *suspiro* Obrigado por me salvar... acho.
+27687|Boa ajuda. Que bom que nosso esquadrão tem soldados capazes!
+27688|Acho que vacilei, Petra. Difícil de acreditar, eu sei!
+27689|Obrigado, senhora!
+27690|É muita bondade sua, capitão!
+27691|Entendido! Vamos mostrar do que o Esquadrão Levi é capaz!
+27692|Só não esqueça, senhor: eu tenho mais abates confirmados!
+27693|Bom, se é assim que você agradece, talvez eu devesse ter te deixado morrer!
+27694|Continue vivo, Moblit. Precisamos que você ajude a Hange com os experimentos, para a gente não ter que ajudar!
+27695|Você não chega ao meu nível, mas tem alguma habilidade!
+27696|Uau! Tenho que me esforçar mais.
+27697|Então você sabe lutar, é? É bom não ficar se achando!
+27698|Que habilidade, [0:HERO_FSTN]. Mais um pouco e você empata comigo.
+27699|Junte-se a mim, [0:HERO_FSTN]! Juntos, vamos rivalizar até com o capitão!
+27700|Espantoso, senhor! É uma honra servir sob o seu comando!
+27701|Tudo graças à minha excelente orientação, claro.
+27702|E é por isso que NÓS cuidamos das Operações Especiais!
+27703|Boa jogada, Petra! Eu teria feito melhor, mas boa jogada!
+27704|Caráter à parte, é um soldado com muito talento.
+27705|Parece que roubaram o meu papel. Bom... sempre há a próxima vez.
+27706|Duvido que até eu conseguisse fazer isso.
+27707|Não entenda errado, [0:HERO_FAMN]. Eu praticamente te dei aquele abate.
+27708|Nossa, [0:HERO_FSTN]. Estamos lutando com monstros: tudo bem ter medo!
+27709|Juntos, [0:HERO_FSTN], derrubamos qualquer Titã que aparecer!
+27710|Uma ajudinha, por favor!
+27711|Chegou bem na hora. Vamos juntos!
+27712|Deixa comigo! Recomponha-se!
+27713|Droga... Isto não pode estar acontecendo comigo!
+27714|Desculpa... Preciso de... ajuda.
+27715|Não vou te deixar morrer!
+27716|Não vai desistir agora, hein!
+27717|Então você ainda está vivo. Tudo bem?
+27718|Ah, como você está?
+27719|Estou bem! Se preocupe com você!
+27720|Estou bem. Ainda tenho muita luta pela frente!
+27721|Só pode ser brincadeira. É melhor recuar.
+27722|Não consigo mais. Vou recuar.
+27723|Abram caminho para a cavalaria!
+27724|Agora vão ter que me encarar, Titãs fedorentos!
+27725|Vamos mostrar aos Titãs do que somos feitos!
+27726|Tenho mais abates que todos na equipe... e vou mostrar por quê!
+27727|Ugh. Como esperam que a gente vire ISTO?
+27728|Nossos companheiros estão em perigo. Não podemos abandoná-los.
+27729|Não deixem que escapem!
+27730|Tenho que defender esta área, venha o que vier.
+27731|Se não precisamos lutar, não devemos. Simples assim. Agora... RECUAR!
+27732|Se não vencermos isto, tudo o que fizemos até agora terá sido em vão!
+27733|Mexam-se! O tempo está quase acabando!
+27734|Viram só? Cortei aquelas aberrações DIREITINHO!
+27735|Não sei se foi o bastante, mas mantivemos a posição.
+27736|É isso. Escapamos.
+27737|Como ficar satisfeito com isto?
+27738|Gostaram dessa?! Acabamos com vocês!
+27739|Agora que a missão foi para o inferno, não tem volta!
+27740|É o fim da linha para mim... Vão. Saiam daqui.
+27741|Conheça a Exploração, seu pedaço de...!
+27742|Estão em cima de nós!
+27743|Vamos começar esta missão!
+27744|Tsc, vou ter que dar apoio?
+27745|Aguentem! A ajuda está a caminho!
+27746|Deixa comigo. Nada vai passar por mim!
+27747|Ei, vou com vocês.
+27748|Não pensem, só avancem!
+27749|Deem apoio! Entendido?!
+27750|Preciso que vocês salvem nossos companheiros.
+27751|Não deixem passar nenhum!
+27752|Conseguimos! Gostaram dessa, seus brutamontes desgraçados?!
+27753|Fracassamos?! Só pode ser brincadeira!
+27754|Agora não temos a menor chance! Cancelem a missão!
+27755|Quando a coisa aperta, os fortes entram em ação!
+27756|Por quê...? Será que não tenho o que é preciso?
+27757|O novato cumpre seu trabalho quando volta. A batalha só acaba quando se chega em casa, sabia?
+27758|Por mim, os Titãs piores ficam conosco. Os outros esquadrões devem se concentrar em sobreviver.
+27759|Só eu sei o que se passa na cabeça do comandante.
+27760|Não posso ficar parado e deixar aqueles Titãs desgraçados fazerem o que querem!
+27761|Só estamos fazendo o nosso trabalho. É isso.
+27762|É melhor irmos salvar nossos amigos.
+27763|Deem apoio! Conto com vocês!
+27764|Fomos forçados a abortar a missão.
+27765|Parece que você já é quase útil, Nifa. Ainda está a um milhão de quilômetros do meu nível, mas mesmo assim...
+27766|Não acredito... Eu achava que só o capitão Levi conseguia se mover assim...
+27767|Não aliviem! Ainda não acabou!
+27768|É isso que os espera se tentarem nos atacar!
+27769|Ha! Morto! E já não era sem tempo!
+27770|Aquele era forte. Mas nós éramos mais!
+27771|Não vou deixar você fazer o que quer!
+27772|Um Anormal! Temos que detê-lo!
+27773|Aquele sinal de fumaça...! Eles não têm muito tempo!
+27774|Obrigada! Ah, [0:HERO_FAMN]? Que bela surpresa.
+27775|Me salvou de novo, [0:HERO_FSTN]. Da próxima vez eu retribuo.
+27776|Eu sabia que você viria correndo por mim, [0:HERO_FSTN]. Agora vamos acabar com isto juntos!
+27777|A luta ainda não acabou! Concentre-se!
+27778|Que bom que você está bem. Cuidado!
+27779|Obrigada, capitão! Não vai se repetir!
+27780|Obrigada pela ajuda. Agora vamos mostrar a esses brutos o que é trabalho em equipe!
+27781|Obrigada, Eren. Acho que até os superiores precisam ser salvos às vezes.
+27782|Meu mais sincero obrigada, comandante. Eles me pegaram desprevenida.
+27783|Obrigada, Oruo. Acho que sua habilidade contra Titãs compensa, sabe... o resto de você.
+27784|Eu arriscaria minha vida pelo senhor quantas vezes fosse preciso!
+27785|Falou tudo, Gunther! Vamos abatê-los juntos!
+27786|Não foi nada, Eld! Para que servem os amigos?
+27787|Humilde como sempre, Oruo...
+27788|Muito impressionante... mas não vou deixar você me superar!
+27789|Você é tão rápido! Tenho que acompanhar!
+27790|Você tem habilidade, [0:HERO_FAMN]. Mas ainda precisa aprender a confiar.
+27791|Mandou bem, [0:HERO_FSTN]! Vejo um futuro brilhante para você.
+27792|Que tal se candidatar às Operações Especiais, [0:HERO_FSTN]? Você seria muito útil!
+27793|O capitão é inigualável no campo de batalha. Eu lutaria por ele até o último suspiro!
+27794|Olha só que manobra impecável. Puxa, preciso praticar...
+27795|Desde quando você sabe fazer isso, Eren?
+27796|O senhor está dominando esta batalha, comandante! Incrível!
+27797|O caminho mais rápido para a confiança do capitão é a competência, Oruo.
+27798|Você matou aquele Titã?! Uau!
+27799|Estou surpresa que você tenha derrubado aquela coisa.
+27800|Estou sem palavras, [0:HERO_FAMN]. Nenhum novato que conheço conseguiria ISSO.
+27801|Incrível, [0:HERO_FSTN]. Até meu esquadrão teria trabalho para derrubar aquilo.
+27802|É sério, [0:HERO_FSTN]? Você podia muito bem ser um veterano!
+27803|Em boa hora. Me dá uma mão!
+27804|Odeio pedir, mas preciso de uma ajudinha!
+27805|Deixa comigo! Prepare-se!
+27806|Não era para ter acabado assim...!
+27807|Não consigo sozinha. Reforços!
+27808|Já chego aí! Aguente!
+27809|Você se feriu?!
+27810|Obrigada pela preocupação. Estou pronta!
+27811|É demais para mim. Recuando!
+27812|Estou deixando a linha de frente!
+27813|Ufa. Nossos amigos ainda estão vivos!
+27814|Petra Ral, vim dar apoio!
+27815|A gente consegue! Vamos!
+27816|Vamos mostrar do que o Esquadrão de Operações Especiais da Exploração é capaz!
+27817|Não, não quero morrer! Vamos sair dessa!
+27818|Salvar os companheiros é a maior prioridade! Rápido!
+27819|Vou defender esta área, venha o que vier!
+27820|Só se concentrem em fugir! Não tentem enfrentá-los!
+27821|Foi para isto que chegamos até aqui. Deem tudo de si!
+27822|O tempo está quase acabando! Vamos terminar logo!
+27823|Acreditem em si mesmos.
+27824|Vou cumprir meu dever!
+27825|Vencemos! Juntos, conseguimos qualquer coisa!
+27826|É, aguentamos!
+27827|Só fico feliz por termos escapado inteiros.
+27828|Da próxima vez que os enfrentarmos, teremos uma vitória decisiva!
+27829|Este é o poder do trabalho em equipe da humanidade!
+27830|Aquele sinal quer dizer que não podemos continuar a missão?! Acabou.
+27831|Não consigo... continuar.
+27832|Estamos com o vento a favor.
+27833|Isso é mau. Nesse ritmo, vamos perder.
+27834|Esta missão deve ser um passeio no parque.
+27835|Rumo ao nosso objetivo!
+27836|Deixem o apoio comigo!
+27837|Não vou deixar que morram em vão!
+27838|Não vou ceder nem um centímetro!
+27839|A toda velocidade! Fiquem alertas!
+27840|Mantenham a posição! Repilam os desgraçados!
+27841|Isso, que resultado!
+27842|Nós... fracassamos? Não acredito.
+27843|É melhor sair daqui. Abandonando a missão.
+27844|Vou pará-los onde estão!
+27845|Será que nós, humanos, temos alguma esperança de detê-los?
+27846|Sozinho não se vai muito longe. É por isso que trabalhamos juntos.
+27847|Fazer a escolha certa é difícil.
+27848|O papai deve estar morrendo de preocupação...
+27849|Luto pelo capitão Levi. Estou pronta para sacrificar tudo por ele.
+27850|É por sermos fracos que precisamos nos unir.

@@ -1,0 +1,15 @@
+7489|Agradecimento de Relação Especial 1
+7494|Resposta ao Agradecimento de Relação Especial 1
+7499|Elogio de Relação Especial 1
+7490|Agradecimento de Relação Especial 2
+7495|Resposta ao Agradecimento de Relação Especial 2
+7500|Elogio de Relação Especial 2
+7491|Agradecimento de Relação Especial 3
+7496|Resposta ao Agradecimento de Relação Especial 3
+7501|Elogio de Relação Especial 3
+7492|Agradecimento de Relação Especial 4
+7497|Resposta ao Agradecimento de Relação Especial 4
+7502|Elogio de Relação Especial 4
+7493|Agradecimento de Relação Especial 5
+7498|Resposta ao Agradecimento de Relação Especial 5
+7503|Elogio de Relação Especial 5

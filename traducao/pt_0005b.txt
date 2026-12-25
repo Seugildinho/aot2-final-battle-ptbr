@@ -1,0 +1,147 @@
+1787|Equipamento Nível 10+
+1788|Equipamento Nível 20+
+1789|Equipamento Nível 30+
+1790|Equipamento Nível 40+
+1791|Equipamento Nível 50+
+1792|Equipamento Nível 60+
+1793|Equipamento Nível 70+
+1794|Equipamento Nível 80+
+1795|Equipamento Nível 90+
+1796|Equipamento Nível 99
+1797|Equipamento [$FONT_EX_STAR] Nível 10+
+1798|Equipamento [$FONT_EX_STAR] Nível 20+
+1799|Equipamento [$FONT_EX_STAR] Nível 30+
+1800|Equipamento [$FONT_EX_STAR] Nível 40+
+1801|Equipamento [$FONT_EX_STAR] Nível 50+
+1802|Equipamento [$FONT_EX_STAR] Nível 60+
+1803|Equipamento [$FONT_EX_STAR] Nível 70+
+1804|Equipamento [$FONT_EX_STAR] Nível 80+
+1805|Equipamento [$FONT_EX_STAR] Nível 90+
+1806|Equipamento [$FONT_EX_STAR] Nível 99
+1830|Dificuldade da Missão 1[$FONT_EX_STAR]+
+1831|Dificuldade da Missão 2[$FONT_EX_STAR]+
+1832|Dificuldade da Missão 3[$FONT_EX_STAR]+
+1833|Dificuldade da Missão 4[$FONT_EX_STAR]+
+1834|Dificuldade da Missão 5[$FONT_EX_STAR]+
+1835|Dificuldade da Missão 6[$FONT_EX_STAR]+
+1836|Dificuldade da Missão 7[$FONT_EX_STAR]+
+1837|Dificuldade da Missão 8[$FONT_EX_STAR]+
+1838|Dificuldade da Missão 9[$FONT_EX_STAR]+
+1883|Mestre de "Eren"
+1884|Mestre de "Mikasa"
+1885|Mestre de "Armin"
+1886|Mestre de "Reiner"
+1887|Mestre de "Bertholdt"
+1888|Mestre de "Annie"
+1889|Mestre de "Jean"
+1890|Mestre de "Conny"
+1891|Mestre de "Sasha"
+1892|Mestre de "Christa"
+1893|Mestre de "Ymir"
+1894|Mestre de "Levi"
+1895|Mestre de "Hange"
+1896|Mestre de "Erwin"
+1897|Mestre de "Marco"
+1898|Mestre de "Thomas"
+1899|Mestre de "Mina"
+1900|Mestre de "Miche"
+1901|Mestre de "Oruo"
+1902|Mestre de "Petra"
+1903|Mestre de "Gunther"
+1904|Mestre de "Eld"
+1905|Mestre de "Moblit"
+1906|Mestre de "Ian"
+1907|Mestre de "Rico"
+1908|Mestre de "Mitabi"
+1909|Mestre de "Nile"
+1910|Mestre de "Marlo"
+1911|Mestre de "Hitch"
+1912|Mestre de "Hannes"
+1913|Mestre de "Pyxis"
+1914|Mestre de "Keith"
+1915|Mestre de "Kitz"
+1916|Mestre de "Zachary"
+1917|Mestre de "Nanaba"
+1918|Mestre de "Gelgar"
+1919|Mestre de "Daz"
+1920|Mestre de "Nifa"
+1921|Mestre de "Zeke"
+1922|Mestre de "Kenny"
+1923|Mestre de "Caven"
+1924|Mestre de "Floch"
+1982|Por vencer pelo menos %d batalhas usando Eren.
+1983|Por vencer pelo menos %d batalhas usando Mikasa.
+1984|Por vencer pelo menos %d batalhas usando Armin.
+1985|Por vencer pelo menos %d batalhas usando Reiner.
+1986|Por vencer pelo menos %d batalhas usando Bertholdt.
+1987|Por vencer pelo menos %d batalhas usando Annie.
+1988|Por vencer pelo menos %d batalhas usando Jean.
+1989|Por vencer pelo menos %d batalhas usando Conny.
+1990|Por vencer pelo menos %d batalhas usando Sasha.
+1991|Por vencer pelo menos %d batalhas usando Christa.
+1992|Por vencer pelo menos %d batalhas usando Ymir.
+1993|Por vencer pelo menos %d batalhas usando Levi.
+1994|Por vencer pelo menos %d batalhas usando Hange.
+1995|Por vencer pelo menos %d batalhas usando Erwin.
+1996|Por vencer pelo menos %d batalhas usando Marco.
+1997|Por vencer pelo menos %d batalhas usando Thomas.
+1998|Por vencer pelo menos %d batalhas usando Mina.
+1999|Por vencer pelo menos %d batalhas usando Miche.
+2000|Por vencer pelo menos %d batalhas usando Oruo.
+2001|Por vencer pelo menos %d batalhas usando Petra.
+2002|Por vencer pelo menos %d batalhas usando Gunther.
+2003|Por vencer pelo menos %d batalhas usando Eld.
+2004|Por vencer pelo menos %d batalhas usando Moblit.
+2005|Por vencer pelo menos %d batalhas usando Ian.
+2006|Por vencer pelo menos %d batalhas usando Rico.
+2007|Por vencer pelo menos %d batalhas usando Mitabi.
+2008|Por vencer pelo menos %d batalhas usando Dawk.
+2009|Por vencer pelo menos %d batalhas usando Marlo.
+2010|Por vencer pelo menos %d batalhas usando Hitch.
+2011|Por vencer pelo menos %d batalhas usando Hannes.
+2012|Por vencer pelo menos %d batalhas usando Pyxis.
+2013|Por vencer pelo menos %d batalhas usando Sadies.
+2014|Por vencer pelo menos %d batalhas usando Kitz.
+2015|Por vencer pelo menos %d batalhas usando Zachary.
+2016|Por vencer pelo menos %d batalhas usando Nanaba.
+2017|Por vencer pelo menos %d batalhas usando Gelgar.
+2018|Por vencer pelo menos %d batalhas usando Daz.
+2019|Por vencer pelo menos %d batalhas usando Nifa.
+2020|Por vencer pelo menos %d batalhas usando Zeke.
+2021|Por vencer pelo menos %d batalhas usando Kenny.
+2022|Por vencer pelo menos %d batalhas usando Caven.
+2023|Por vencer pelo menos %d batalhas usando Floch.
+2038|=
+2039|=
+2040|=
+2041|=
+2045|Num *
+2048|=
+2049|=
+2050|=
+2051|Num 7
+2052|Num 8
+2053|Num 9
+2054|Num -
+2055|Num 4
+2056|Num 5
+2057|Num 6
+2058|Num +
+2059|Num 1
+2060|Num 2
+2061|Num 3
+2062|Num 0
+2063|Num .
+2064|=
+2065|=
+2066|=
+2069|Num Enter
+2071|Num /
+2072|=
+2073|=
+2074|=
+2075|=
+2076|=
+2077|=
+2078|=
+2079|=

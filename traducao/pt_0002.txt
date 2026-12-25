@@ -1,0 +1,480 @@
+421|Variante - Outra 1
+422|Variante - Outra 2
+423|Variante - Outra 3
+424|Variante - Outra 4
+425|Variante - Outra 5
+426|Tipos Capturados
+427|Total de Capturas
+428|Cidadão
+429|Aristocrata
+430|Traje Padrão
+431|Efeito de Conjunto
+432|Alvo do Conjunto
+433|Efeito Especial
+434|Iniciar o jogo com o personagem selecionado?
+435|A versão final permitirá personalizar rosto, corpo, trajes etc.
+436|Só Gestos
+437|Só Mensagens
+438|Tamanho do Busto
+439|Pupila
+440|Largura
+441|Posição do Queixo
+442|Emblema
+443|Tropa de Exploração
+444|Polícia Militar
+445|Corpo de Cadetes
+446|Tropa Estacionária
+447|Tom
+448|Agudo
+449|Grave
+450|Recompensa de Exploração
+451|Recompensa de Exploração Completa
+452|Recompensa de Primeira Conclusão
+453|Recompensa de Rank S
+454|Recomeçar do ponto de controle.
+455|Mudar a dificuldade e recomeçar do ponto de controle.
+456|Recomeçar do início.
+457|Voltar ao acampamento.
+458|Voltar ao menu principal.
+459|%d Dias
+460|Jogo Ad Hoc
+461|Vitórias Online
+462|Assistências Online
+463|Desenvolvimentos Conjuntos
+464|Missões Passadas
+465|Editar personagem.
+466|Classificação
+467|Usuário
+468|EXP de Batalha
+469|Detalhes do Usuário
+470|Personagem Favorito Atual
+471|Itens Usados
+472|MVPs Obtidos
+473|Mais Abates
+474|Mais Assistências em Abates
+475|Vitórias
+476|Mais Pontos
+477|Para Outra Área
+478|SEM NOME
+479|=
+480|Grama
+481|Qualidade das Texturas
+482|Sombras
+483|Efeito de Contorno
+484|Janela
+485|Sem Bordas
+486|Tela Cheia
+487|=
+488|Centralizar Câmera/Trocar Alvo
+489|Lista de Membros: [0:CHARA_G]
+490|Fundos da Tropa: %d
+491|Rede
+492|Atualizado
+493|%03d hora(s) %02d minuto(s)
+494|Salvando...
+495|Possuídos
+496|Conhecidos com Amizade Máxima
+497|Relatórios de Pesquisa Biológica dos Titãs
+498|Total de Fundos da Tropa Obtidos
+499|Agilidade
+500|Objetivo
+501|Nenhum em especial
+502|Voltando ao menu principal.
+503|Encerrando a batalha.
+504|=
+505|Você recebeu um convite para jogar Attack on Titan 2.
+506|Você recebeu um convite para jogar A.O.T. 2.
+507|Sua Classificação
+508|Sem Classificação
+509|A tela do jogo será exibida dentro da área demarcada. Use [$PAD_CURSOR_UD] para ajustar a área à sua TV. (Você pode mudar isso a qualquer momento em "Configurações do Jogo", nas "Opções".)
+510|[$PAD_RR]Resgatar
+511|Velocidade de Caminhada
+512|Força do Pulo
+513|Taxa de Aumento de Fúria
+514|Pontos Obtidos
+515|Pt
+516|Cidadãos Caçados
+517|Aristocratas Caçados
+518|Construções Destruídas
+519|%s ativa [r]"%s"[/]!
+520|Reforçar Base
+521|Material 1
+522|Material 2
+523|Material 3
+524|Ferimento
+525|Outras Roupas 1
+526|=
+527|Manual
+528|Jogo Versus:
+529|Jogo Cooperativo:
+530|Cenário:
+531|Nome da missão:
+532|Missão de exploração (Inferno)
+533|=
+534|Cor padrão
+535|Conjunto de gestos
+536|Traje
+537|Mobilização de Resgate
+538|Selecionar Modo de Jogo
+539|Jogo Cooperativo
+540|Jogo Cooperativo (Inferno)
+541|Jogo Versus
+542|Batalha
+543|Jogo Local
+544|Avaliação de Dano/Abate de Titãs
+545|Exibir Distância dos Titãs
+546|[r]Aparição[/]
+547|1º
+548|2º
+549|3º
+550|Modo Duelo
+551|Jogadores: 1 x 1
+552|Modo em que os jogadores se enfrentam um contra um. Vence quem zerar primeiro o medidor do oponente.
+553|Vitória Mais Rápida
+554|Câmera Lenta na Batalha
+555|Paraíso
+556|Treino de Abate de Titãs (Expulsão)
+557|Treino de Abate de Titãs (Duelo)
+558|Seleção múltipla
+559|Material: %s
+560|Música Atual
+561|Configurações padrão
+562|Estado da Rede
+563|Offline
+564|Online
+565|Entrada Durante a Batalha
+566|Possível
+567|Impossível
+568|Sair da Sala
+569|Editar Sala
+570|Convidar Membros
+571|Transferir Anfitrião
+572|Banir Membro
+573|1º Lugar da Classificação Semanal
+574|=
+575|Cenários Concluídos
+576|Conclusões com Rank S
+577|Primeiros Lugares Online
+578|Classificação de Conclusões
+579|Classificação de Conclusões com Rank S
+580|Classificação de Abates
+581|Classificação de Capturas
+582|Classificação de Primeiros Lugares Online
+583|Rank
+584|Recompensas Obtidas
+585|Total de Asas da Liberdade Obtidas
+586|Jogar em Grupo
+587|Jogar Sozinho
+588|Conectar à Internet
+589|Criar Sala
+590|Buscar Sala (Por Condições)
+591|Buscar Sala (Por ID)
+592|Seleção de Modo
+593|Modo História
+594|Modo Episódios de Personagem
+595|Modo Recuperação de Território
+596|Seleção de Dificuldade
+597|Seleção de Categoria de Missão
+598|Seleção de Missão
+599|Não Especificado
+600|Com Repetição
+601|Sem Repetição
+602|Predefinição 1
+603|Predefinição 2
+604|Predefinição 3
+605|Predefinição 4
+606|Predefinição 5
+607|Repetição Sim/Não
+608|Finalidade
+609|Buscar
+610|A Postos
+611|Em Missão
+612|No Alojamento
+613|Definir ID da Sala
+614|ID da Sala
+615|História da Tropa de Exploração
+616|História do 104º Corpo de Cadetes
+617|História dos Guerreiros
+618|Seleção de Modo de Rede
+619|Trocar Personagem
+620|Menu Online
+621|Classificação Semanal
+622|Resultado da Classificação Semanal
+623|Período de Apuração
+624|Troca de Asas da Liberdade
+625|Menu da Sala
+626|Lista de Salas
+627|Aceitar Missão de Resgate
+628|Temporada
+629|Lista de Recompensas da Temporada
+630|Final Battle
+631|Obs.: as missões de DLC marcadas com "sim" ficarão disponíveis na sala. Porém, quem não tiver essas missões não poderá entrar, e a sala não aparecerá na busca dessas pessoas.
+632|%d vez(es)
+633|Sala %d
+634|Seleção de Mobilização
+635|Ficar Offline
+636|[$PAD_L1]Trocar Equipamento
+637|Lâminas
+638|Armas de Fogo
+639|Ataque com Arma de Fogo
+640|Lançar/Soltar Âncora
+641|Pular/Impulso/Giro Rápido
+642|Configurações de Rede Padrão
+643|Básico
+644|Data da Conquista
+645|Raridade
+646|Progresso
+647|Missão Diária 1
+648|Missão Diária 2
+649|Missão Diária 3
+650|Missão Diária 4
+651|Missão Diária 5
+652|Missão Diária 6
+653|Missão Diária 7
+654|Missão Diária 8
+655|Limite de Tempo
+656|%d/%02d/%02d %02d:%02d a %d/%02d/%02d %02d:%02d
+657|Tempo Restante
+658|Trava de Mira
+659|Só a Nuca
+660|Todas as Partes do Corpo
+661|Desligado
+662|Velocidade da Câmera de Mira
+663|Período de Apuração: %s
+664|%s está entrando na sala...
+665|Enfrente uma equipe rival abatendo Titãs. Vence a equipe que somar mais pontos dentro do limite de tempo.
+666|Dispute pontos controlando um Titã. Marque pontos atacando humanos e destruindo construções. Vence quem somar mais pontos dentro do limite de tempo.
+667|Dispute pontos de abate em um todos contra todos. Vence quem somar mais pontos dentro do limite de tempo.
+668|Modo em que os jogadores se enfrentam um contra um. Vence quem zerar primeiro o medidor do oponente.
+669|Missões da História: DLC
+670|Ver Configurações de DLC
+671|Ampliar Base
+672|Posicionar Pessoal
+673|Gerenciar Pessoal
+674|Trocar Comandante da Tropa
+675|Trocar Emblema
+676|Mudar Nome da Tropa
+677|Nomear Comandante
+678|Convites
+679|Convidar
+680|Não Convidar
+681|Missão de Exploração Externa %d
+682|Turnos Restantes: %d
+683|Materiais de Base Transportados: %d
+684|Taxa de Recuperação
+685|Distância: %d turno(s)
+686|Turnos Decorridos
+687|Materiais de Base Obtidos
+688|Vitórias em Batalha
+689|Total de Território Recuperado
+690|Membros Convidados
+691|Seleção de Episódio
+692|História de DLC
+693|Confirmar Mobilização
+694|Nível da Tropa
+695|Nível da Tropa %d
+696|Primeira Conclusão
+697|Primeira Conclusão com Rank SS
+698|Esquadrão de Limpeza
+699|Esquadrão Médico
+700|Esquadrão de Reconhecimento
+701|Esquadrão de Construção
+702|Esquadrão de Aquisição
+703|Esquadrão de Suprimentos
+704|Corpo de Engenheiros
+705|Esquadrão de Operações
+706|Praça
+707|Distrito Residencial
+708|Campo de Treino
+709|Sala de Guerra
+710|Máx. de Turnos: %d
+711|Máx. de Pessoal: %d
+712|Bônus de Dano: %d%
+713|Máx. por Esquadrão: %d
+714|Gestão da Tropa
+715|Organizar Esquadrões Mobilizados
+716|Lista de Camaradagem
+717|Conversa
+718|Aptidão Total
+719|Aptidão: %d
+720|Efetivo: %d
+721|Materiais de Base Consumíveis
+722|Personagem do Jogador
+723|Fadiga
+724|Rank %d
+725|Jogar desde o início.
+726|Inferno
+727|Éden
+728|Taxa de Liberação Antecipada
+729|Seleção de Função de Apoio
+730|Fornecer Materiais de Base
+731|Fornecer Artigos de Luxo
+732|Recrutar Voluntários
+733|Resultado da Missão de Exploração Externa %d
+734|Materiais de Base Comuns Obtidos
+735|Materiais de Base Adicionais Obtidos
+736|Total de Materiais de Base Obtidos
+737|Materiais de Base Transportados
+738|Aumento de Camaradagem
+739|Aumento de Pontos de Convite
+740|Aumento Básico
+741|Bônus de Amizade
+742|Bônus de Avaliação Pós-batalha
+743|Bônus do Esquadrão de Limpeza
+744|Distribuição de Novos Materiais
+745|Materiais Distribuíveis
+746|=
+747|Pontos de Despertar
+748|(Total %d)
+749|Habilidade Latente
+750|Desenvolver Habilidade Latente
+751|Treino Especial
+752|Meditação
+753|Pontos de Habilidade Latente
+754|Treino de Força
+755|Treino de Agilidade
+756|Treino de Saúde
+757|Treino de Liderança
+758|Treino de Concentração
+759|Treino de Destreza
+760|Pontos de Atributo Usados
+761|Itens Portáteis
+762|Ataque com Lâmina
+763|Cano da Arma
+764|Cartucheira/Cilindro
+765|Dispositivo de Manobra Tridimensional Antipessoal
+766|Salvar Configuração de Equipamento
+767|Carregar Configuração de Equipamento
+768|Salvar Conjunto de Equipamento
+769|Carregar Conjunto de Equipamento
+770|Conjunto de Lâminas %d
+771|Conjunto de Armas de Fogo %d
+772|Potência
+773|Cadência de Tiro
+774|Velocidade do Projétil
+775|Salvar Conjunto de Habilidades
+776|Carregar Conjunto de Habilidades
+777|Conjunto de Habilidades %d
+778|Incluir
+779|Sem DLC
+780|Obs.: ao escolher "Incluir", só aparecem na busca as salas em que é possível participar da missão de DLC especificada.
+781|Equipamento Fixo
+782|Equipamento Livre
+783|Mobilizar
+784|Só ao pular eventos
+785|Um pouco rápida
+786|Rápida
+787|Finalmente chegou a hora. Hoje, vamos nos aventurar além das Muralhas. A tropa aguarda suas ordens no comando!
+788|Nossa missão é retomar o território perdido! Tragam de volta todos os suprimentos que encontrarem!
+789|Vamos começar por uma região próxima. Se eliminarmos os Titãs de lá, podemos retomá-la!
+790|Demos conta desses Titãs! Se continuarmos assim, vamos recuperar todo o nosso território!
+791|Dito isso, estamos com poucas tropas. Alguns novos companheiros viriam a calhar!
+792|Muito bem, nossas fileiras cresceram! Lembre-se de que os laços entre soldados se fortalecem quando eles lutam juntos no campo de batalha!
+793|Estamos ficando sem suprimentos... É melhor voltarmos à base por enquanto.
+794|Os soldados só aguentam um certo número de batalhas antes de ficarem exaustos ou feridos demais para lutar.
+795|Vamos seguir com a expedição, mas troque o pessoal quando for preciso!
+796|Essas expedições podem ser cheias de surpresas, então esteja preparado para tudo!
+797|Membros do Esquadrão Acompanhantes
+798|Habilidades de Apoio
+799|Ver Detalhes da Sala
+800|Registrar Predefinição
+801|Recuperar Predefinição
+802|Soldado Inimigo
+803|Ver DLC
+804|Predefinição 6
+805|Predefinição 7
+806|Predefinição 8
+807|Predefinição 9
+808|Predefinição 10
+809|Precisão
+810|Turnos Restantes
+811|Nome da Região
+812|e mais %d
+813|=
+814|=
+815|Taxa Geral de Conclusão
+816|História da Tropa: Final Battle
+817|Coleção de Músicas: Final Battle
+818|Lista de Membros: Final Battle
+819|Guia de Equipamentos: Final Battle
+820|Guia de Titãs: Final Battle
+821|Guia de Lâminas Concluído
+822|Guia de Armas de Fogo Concluído
+823|Conclusão Geral da Galeria
+824|Modo Episódios de Personagem Concluído
+825|Modo Recuperação de Território Concluído
+826|Máx.
+827|Longo Alcance
+828|%d Turno(s)
+829|Máx. de Pessoal
+830|Suprimentos na Partida
+831|Limite de Posicionamento de Pessoal
+832|Atributos de Soldados Comuns
+833|Fundos da Tropa +%d
+834|Materiais de Base +%d
+835|Pontos de Despertar +%d
+836|Pontos de Habilidade +%d
+837|Habilidade Grátis: [0:SKILL]
+838|Aumento de Aptidão: [0:GROUP]
+839|Mudanças nas Habilidades de Apoio
+840|Habilidade: [0:SKILL]
+841|Treino de Manobra Tridimensional\nLimite Máximo Ampliado
+842|Treino de Combate Corpo a Corpo\nLimite Máximo Ampliado
+843|Aulas Teóricas\nLimite Máximo Ampliado
+844|Voltar à Seleção de Episódio
+845|Mover
+846|Voltar
+847|Materiais de Base
+848|Base de Suprimentos
+849|Avançar para o ponto estratégico que está piscando.
+850|Voltar à base da tropa.
+851|Escolha seu ponto de partida.
+852|Velocidade no Mapa Externo
+853|Pular Eventos de Viagem
+854|Equipamento de Duelo Permitido
+855|[r]Equipamento de Duelo Proibido[/]
+856|Armas de Fogo Permitidas
+857|[r]Armas de Fogo Proibidas[/]
+858|Título
+859|Bainhas/Cilindros
+860|DMT
+861|Recompensas Obtidas
+862|Modo Cooperativo
+863|Evento de Diálogo em Andamento
+864|Base de Recuperação de Território
+865|Missões Diárias
+866|Seleção de Repetição
+867|Materiais de Base Especiais Obtidos
+868|Digite o Nome da Tropa
+869|Selecione o Emblema
+870|Digite a Predefinição
+871|A maior dificuldade do Modo História.
+872|Jogue seguindo a história do anime Attack on Titan, mas do ponto de vista do protagonista exclusivo do jogo.
+873|Escolha seu personagem favorito e encare missões desafiadoras. Você também pode jogar online nos modos cooperativo e versus.
+874|Jogue a continuação do Modo História do ponto de vista dos personagens originais do anime.
+875|Lidere sua própria tropa e reúna companheiros para recuperar o território perdido.
+876|Nosso objetivo final é retomar o território dentro da Muralha Maria!
+877|Se eliminarmos os Titãs, conseguiremos os materiais necessários para ampliar nossas bases.
+878|Sem suprimentos, esta expedição acabou. Hora de voltar à base e preparar a próxima!
+879|Pontos de Despertar Usados
+880|Assistência de Controle
+881|Ver Configurações de Complementos
+882|Requisitos do Rank SS
+883|Attack on Titan 2 Demo
+884|A.O.T. 2 Demo
+885|Obs.: as missões complementares marcadas com "sim" ficarão disponíveis na sala. Porém, quem não tiver essas missões não poderá entrar, e a sala não aparecerá na busca dessas pessoas.
+886|Missões da História: Complementos
+887|História Complementar
+888|Obs.: ao escolher "Incluir", só aparecem na busca as salas em que é possível participar da missão complementar especificada.
+889|Ver Complementos
+890|Você recebeu um convite para jogar Attack on Titan 2.
+891|Você recebeu um convite para jogar A.O.T. 2.
+892|Máx. de Pontos de Despertar
+893|Convidar [0:CHARA_G] para uma missão de exploração?
+894|Dar um presente para [0:CHARA_G]?
+895|[0:CHARA_G] sairá do grupo. Continuar?
+896|Remover [0:CHARA_G] do grupo?
+897|Você vai sugerir [0:CORPS_MNG]. Continuar?
+898|Você vai construir [0:FACILITY_BF]. Continuar?
+899|Você vai reforçar [0:FACILITY_BF]. Continuar?
+900|Você já fez isso.

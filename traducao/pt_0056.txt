@@ -1,0 +1,379 @@
+24012|Que ótimo ter aceitado vir conosco, [0:HERO_FRND]. Então... vamos buscar esses resultados!
+24013|Mas não faça nada muito arriscado. Uma pessoa imprudente na equipe já é mais que suficiente!
+24014|Quando voltarmos, vamos direto aos experimentos. Isto vai dar um grande impulso à pesquisa!
+24015|Uau, conseguimos ótimos resultados! Com certeza a comandante vai às nuvens, né?
+24016|Você não se machucou, né, [0:HERO_FRND]? A missão foi um grande sucesso graças ao seu esforço.
+24017|Que ótimo ter aceitado ajudar. Desculpa te meter em uma missão da Estacionária. Estamos com falta de gente, como a Exploração.
+24018|Mas lembre-se: há regras a cumprir. Desertar pega muito mal, entendeu? E eu digo MUITO mal mesmo.
+24019|Não se preocupe, capitão. [0:HERO_FRND] lutou na libertação de Trost. Sempre se pode contar com a Exploração, né?
+24020|Certo, a missão acabou. A-Acho que não há Titãs à espreita... há?
+24021|Tudo limpo, senhor. Acho que foi graças a você, [0:HERO_FRND], que resolvemos tão rápido.
+24022|Vou informar ao comandante que a missão foi cumprida. Você foi bem para um novato, [0:HERO_FRND].
+24023|Você está levando isto numa boa, hein? Tem certeza de que é um novato, [0:HERO_FRND]?
+24024|Bom, então não posso deixar que veja como estou com medo. Mas estou me esforçando muito para me controlar!
+24025|Ufa, finalmente acabou! Nenhum ferimento, [0:HERO_FRND]?
+24026|Como você aceitou vir comigo, consegui vencer meu medo desta vez. Agradeço muito.
+24027|Bom, estou me sentindo bem melhor agora que isso acabou. É melhor eu escrever logo o relatório.
+24028|Então, vou acompanhar vocês nesta missão. Quero ver no que deram os três anos em que treinei vocês.
+24029|Lembre-se: não importa a situação, um soldado tem que se adaptar e agir de cabeça fria.
+24030|Você passou por um treinamento exaustivo, [0:HERO_FRND]. E agora já tem experiência real em batalha. Você consegue.
+24031|Não baixe a guarda depois de derrubar um Titã. Pense sempre no próximo passo, soldado.
+24032|No exército é preciso decidir em um instante o tempo todo. Tenha isso em mente a cada segundo do dia.
+24033|Ai, meu Deus... Estou com tanto medo... Não quero ser devorado... Cara, não paro de tremer...
+24034|Não! N-Não posso me entregar! Titãs não dão medo... Titãs não dão medo... Titãs não dão medo...
+24035|Quem eu quero enganar? Titãs dão MUITO medo! Por favor, [0:HERO_FRND], não saia do meu lado nem por um instante!
+24036|Ugh, acabou? T-Tive tanto medo! Queria nunca mais ter que ver um Titã!
+24037|Desculpa... Ainda não consigo parar de tremer. P-Posso te pedir para fazer o relatório?
+24038|Certo, [0:HERO_FRND], se a coisa esquentar demais para você, nos chame na hora, tá?
+24039|Não duvidamos da sua capacidade. Só não queremos pôr alguém que está começando em perigo à toa.
+24040|Mas, fora isso, é uma ótima oportunidade! Então vamos com tudo!
+24041|Acho que fiquei no topo dos abates, mas você fez umas manobras incríveis lá, [0:HERO_FRND]!
+24042|É, você me surpreendeu mesmo. Tem talento, isso é certo.
+24043|Todos esperam grandes coisas de você. Continue assim, [0:HERO_FRND]!
+24044|Droga, a Muralha finalmente à vista, e ainda há Titãs na nossa cola!
+24045|Se usarmos o DMT para nos mover entre as árvores, fica mais difícil os Titãs nos verem.
+24046|O comandante está ferido. Não consegue conduzir bem a missão. Agora precisamos evitar os Titãs ao máximo.
+24047|Acho que devemos ir pelas árvores e usar o DMT para contornar o inimigo.
+24048|Droga! Titãs aqui também!
+24049|Vamos ser aniquilados se lutarmos aqui. Temos que evitar contato ao máximo e seguir em frente.
+24050|Vamos nos concentrar em fugir, não em lutar!
+24051|Temos feridos demais para enfrentá-los! Façam de tudo para evitar o combate!
+24052|Agh! Um Titã! Socorro!
+24053|Estão vindo atrás de nós? Então não temos escolha a não ser lutar. Pelo menos com este.
+24054|Não vai ser fácil, mas vou ter que fazer o que puder.
+24055|Consegui! Agora, acabar com o resto!
+24056|Certo, recuperamos o Eren do Reiner e dos outros. Agora é só voltar para dentro das Muralhas...
+24057|Mas por que todos os Titãs nos ignoram e vão direto para o Titã Blindado?
+24058|Será que é o Eren que está fazendo isto?
+24059|Certo, só falta um!
+24060|Essa missão nos custou metade dos veteranos... O comandante está muito mal... O que diabos vai acontecer agora?
+24061|Jean, você está ferido, né? Afaste-se! Deixe a luta conosco!
+24062|Nem morto! ...Ai!
+24063|Nós, do 104º, temos sorte, né? Sempre escapamos dessas enrascadas! A gente consegue chegar à Muralha... não consegue?
+24064|Se quer voltar vivo, não conte com a sorte! Fique atento!
+24065|Por quê, Ymir...? Depois de me dizer para viver uma vida de que eu me orgulhasse...
+24066|Não faço ideia do que há com a Ymir, mas, por enquanto, vamos nos concentrar em voltar em segurança.
+24067|Boa, Armin. Agora vamos voltar para as Muralhas!
+24068|Argh! A um passo da Muralha e temos que topar com um maldito Titã!
+24069|Mantenham a calma e observem bem o inimigo. A gente consegue. Só precisamos de cabeça fria.
+24070|Não parece que dá para ir direto na nuca. Vamos ter que planejar o ataque.
+24071|Acho que precisamos prestar mais atenção em como se move e no que ele se concentra.
+24072|Conseguimos! Ótimo! Agora podemos recuar para trás da Muralha Rose.
+24073|Ainda não sei o que o Reiner e os outros planejam, mas acho que vamos ter que enfrentá-los de novo em breve.
+24074|Um pedido de socorro! Um dos outros esquadrões precisa de apoio!
+24075|Socorro! Eu fugia de um Titã e me separei da minha unidade!
+24076|É-É o nosso fim?
+24077|Obrigado! Você salvou minha vida!
+24078|Ugh... Faltava... tão pouco...
+24079|Aquele sinal de fumaça pode querer dizer... Devem estar enfrentando um Titã poderoso!
+24080|N-Não sei se tenho o que é preciso para derrubar um Titã desses...
+24081|Será que não tenho habilidade para lidar com uma ameaça assim...?
+24082|Consegui! Consegui mesmo! ...Certo, vamos direto para dentro da Muralha Rose!
+24083|Ei, nanico! Quem diria que chegaria a isto, hein? Você e eu, frente a frente.
+24084|Kenny... O que diabos ele faz trabalhando com a PM?
+24085|O que foi, nanico? Estou aqui!
+24086|Está difícil acompanhar?
+24087|O quê? O medo anda te vencendo, Levi?
+24088|Faz muito tempo, hein, Levi? Vai. Não vai mostrar a cara para o seu velho amigo?
+24089|O quê? Para você abrir um buraco no meio dela?
+24090|Isso mesmo. Vim descobrir exatamente que tipo de merda há dentro desse seu crânio!
+24091|Achei mesmo que você já estivesse morto, Kenny.
+24092|Então, depois de degolar centenas deles, você resolveu entrar para a PM? Deve ser a primeira piada sua que achei engraçada.
+24093|É, bom, eu não esperaria que um garoto como você entendesse. Ah, não. É mesmo. Agora você é adulto, né?
+24094|Vamos ter que parar por hoje, nanico. A gente se vê!
+24095|Tsc! Certo, acho que vamos para a saída. E matamos quem tentar nos impedir.
+24096|Se formos pela rua principal, seremos alvos fáceis. É melhor achar outro caminho.
+24097|É o Levi! Vão!
+24098|Uma emboscada? Aquele desgraçado!
+24099|Mas que diabos...?! O cara se move feito um raio!
+24100|Levi, eu nunca te contei o que acontece com um rato encurralado?
+24101|Porque, se contei, você saberia que, sempre que corre, há uma bala à sua espera.
+24102|Então, você deve ter virado Explorador por algum motivo, e tenho um palpite de qual é.
+24103|Fomos forçados a sobreviver naquele buraco, dando tudo só para continuar vivos.
+24104|Então, quando descobrimos como o mundo era grande de verdade, pode apostar que doeu para diabo!
+24105|Não quer falar dos velhos tempos, hein?
+24106|Se não sairmos da rua principal, não temos chance. Vão nos abater feito moscas.
+24107|Droga! Quantos desses desgraçados o Kenny trouxe?
+24108|P-Paraaaaa!
+24109|Tsc! Sai da frente!
+24110|Hyaaagh!
+24111|Achamos algo que gostamos de fazer. É simples assim.
+24112|Todo homem precisa de um passatempo. Pode ser a única satisfação que vai achar neste mundo miserável.
+24113|Ah, entendi. Então foi por isso que explodiu a cabeça do meu pessoal? Porque dá satisfação?
+24114|É. Para atingir meu grande objetivo, mato quantos ficarem no caminho.
+24115|Você é um pé no saco, seu nanico!
+24116|Onde o Kenny se meteu? ...Deixa. Vamos em frente.
+24117|O Levi vem para cá! Não o deixem escapar desta vez!
+24118|Então é ela que dá as ordens aqui?
+24119|Capitão, finalmente bateu as botas ou o quê?
+24120|Que pergunta idiota. Como eu responderia se estivesse morto, garota? O pirralho me pegou de jeito.
+24121|Parece que o nanico cresceu mais do que imaginei.
+24122|Que lindo, senhor.
+24123|Lindo nada! O garoto é uma pedra no meu sapato.
+24124|Por ora acabamos aqui, nanico. A gente se vê, garoto.
+24125|Tsc. O soldado mais forte da humanidade? Que piada.
+24126|Certo, já chega. Pelo menos devemos ter ganhado algum tempo.
+24127|Perdemos muito tempo ali. Temos que ir atrás daquela carroça!
+24128|Alvo avistado!
+24129|Droga. Temos que usar as ruas de trás.
+24130|Peguei o Levi!
+24131|Tsc! Eu devia ter ido por outro caminho.
+24132|Gyaaargh!
+24133|Uaaagh!
+24134|Devo estar ficando sem gás e lâminas...
+24135|É só algo que tenho que fazer para realizar meu grande plano, garoto. Sem ressentimentos, hein?
+24136|Um Titã? Agora?
+24137|Não posso deixar que nada me atrase!
+24138|Parece que limpamos tudo.
+24139|A fumaça está densa demais! Não dá para localizar o inimigo. Todas as unidades, dispersar! Deixem que se espalhem e depois cerquem!
+24140|Sigam o plano! Vamos acabar com todos aqui mesmo!
+24141|Não dá para reabastecer aqui. Se ficarem sem gás, derrubem um inimigo e peguem os cilindros dele!
+24142|Estamos no fim do gás. Vamos ter que roubar o do inimigo quando derrubarmos um.
+24143|Ainda há barris que não pegaram fogo, mas não dá para acertar com as flechas incendiárias. O inimigo está no caminho.
+24144|Capitão! Pode eliminar as tropas em volta dos barris? Aí acendemos mais e aumentamos a fumaça!
+24145|O DMT do inimigo tem um ponto fraco óbvio. O gancho aponta para o mesmo lado que a arma.
+24146|Ou seja, em movimento, tudo que está atrás fica fora do alcance deles!
+24147|Certo, um a menos!
+24148|Boa! Vamos manter a fumaça e abatê-los um a um!
+24149|Próximo...
+24150|É só manter a fumaça subindo que eles não vão nos ver.
+24151|Gyagh!
+24152|Se não os matarmos, eles não vão hesitar em nos matar!
+24153|Droga! O capitão me avisou para não hesitar!
+24154|Já sujei as mãos aqui. É tarde demais para questionar!
+24155|Há escolhas difíceis a fazer aqui, mas... se é para proteger meus companheiros, só há uma opção.
+24156|Parece que acabamos com todos.
+24157|Oi, gente. Desculpem o atraso! Posso entrar na festa? Trouxe gás e lâminas para todos!
+24158|Opa, encrenca! Desculpem. Vamos recuar!
+24159|Me deixem participar! Trouxe gás e lâminas para todos!
+24160|Eles não passam daqui!
+24161|Não esqueçam por que nos juntamos ao Kenny. Para dar algum sentido a este mundo inútil!
+24162|O plano do Kenny de virar a ordem do mundo de cabeça para baixo é tudo o que temos! Então vou até o fim!
+24163|Então... você é tipo o "braço direito" do Kenny?
+24164|...E você é o quê? A chefe do Levi?
+24165|Agora não tem volta... Matei outro ser humano...
+24166|Se não tivesse, um dos seus companheiros estaria morto agora. Para mim, isso já é motivo suficiente.
+24167|Ufa, esses caras são bons. Considerando que enfrentam um gênio!
+24168|Tsc. Esses caras claramente sabem o que fazem quando se trata de matar gente.
+24169|Não podemos desistir! Não até realizar o sonho do Kenny!
+24170|Avançar!
+24171|Não deixem o Levi passar!
+24172|Cala a boca. Vocês, acabem com esse bando.
+24173|Isso nos custou muito tempo. Agora, cadê o Kenny?
+24174|Tsc. Ainda há mais deles resistindo...
+24175|Droga. Ainda são muitos! Estamos encrencados.
+24176|Sabe, tenho coisa mais importante para fazer agora, garoto.
+24177|Mas você vai estragar tudo se eu deixar que passe daqui. Então vamos dançar, nanico!
+24178|Kenny!
+24179|Devolvam o Eren!
+24180|Não dê nem um centímetro a ele. Quem o subestima morre.
+24181|Kenny Ackermann... Bem, podemos ter o mesmo sobrenome...
+24182|...mas, mesmo que sejamos parentes de sangue, ninguém tira de mim a minha verdadeira família!
+24183|Parece que você quase virou homem, hein, Levi?
+24184|Acha que tem tempo para jogar conversa fora?
+24185|Tsc. Não esqueça com quem está falando, garoto. Eu te ensinei a empunhar essa lâmina, lembra?
+24186|Então, como é lutar contra o cara com quem você morava?
+24187|Você não é mais nada para mim. Você foi embora. Lembra?
+24188|Tsc. Você continua um pé no saco sem coração!
+24189|O quê? Ainda não se cansou? Tsc!
+24190|Tsc! Você não morre nunca, droga?
+24191|Um Titã? Aqui?
+24192|Parece que vamos ter que derrubá-lo.
+24193|Já perdemos tempo demais aqui!
+24194|Não podemos deixar aquele Titã entrar em Orvud!
+24195|Temos que pará-lo! Usem toda a artilharia que conseguirmos!
+24196|Não imagino que a artilharia faça efeito naquela coisa. Mas não temos nada a perder tentando.
+24197|E então? A artilharia funcionou?
+24198|Foi como mijar contra o vento.
+24199|Concentrem todo o fogo em um único ponto! Sigam as ordens e mirem exatamente onde mandarem!
+24200|FOGOOOO!
+24201|Mirem na cabeça!
+24202|Mirem na cabeça do desgraçado!
+24203|Mirem na nuca!
+24204|Mirem na nuca do desgraçado!
+24205|Mirem no corpo!
+24206|Vamos no corpo! Todo o fogo de artilharia no corpo!
+24207|Mirem no braço direito!
+24208|Fogo no braço direito!
+24209|Mirem na esquerda! Destruam o braço esquerdo!
+24210|Mirem no braço esquerdo!
+24211|Fogo no braço esquerdo!
+24212|Mirem na direita! Destruam o braço direito!
+24213|Mirem no ombro direito do monstro!
+24214|No ombro direito! Fogo!
+24215|Mirem no ombro à nossa esquerda!
+24216|Mirem no ombro esquerdo!
+24217|Atirem no ombro esquerdo!
+24218|É no ombro à nossa direita!
+24219|Concentrem tudo no meio do desgraçado e acabem com ele!
+24220|Concentrem no lado direito!
+24221|Concentrem no lado esquerdo!
+24222|Isso! O fogo de artilharia está acertando o alvo!
+24223|E sem fazer a menor diferença, pelo que vejo.
+24224|Isso! Em cheio!
+24225|Sim, vamos.
+24226|É hora de usar tudo o que temos contra esta ameaça.
+24227|Concordo.
+24228|Está funcionando?
+24229|Mantenham a posição! FOGO!
+24230|Tsc. Não acertamos o alvo?
+24231|Mirem bem antes de disparar.
+24232|O que é isso? O soldado mais forte da humanidade é desastrado com um canhão? Não pode ser!
+24233|Cala a boca, quatro-olhos.
+24234|Recarregar, rápido!
+24235|Preparem-se para disparar de novo!
+24236|Aquele Titã não vai esperar a gente recarregar! Rápido!
+24237|O corpo deste Titã é maior que o de qualquer outro que já vimos. Por isso é desajeitado e um alvo fácil. A artilharia da Muralha deve ser muito eficaz.
+24238|Parece ter o dobro do tamanho do Titã Colossal. E o calor que ele gera é fenomenal.
+24239|Se aquela coisa chegar à Muralha, nossos canhões serão inúteis. Não temos muito tempo.
+24240|Não podemos dar um momento de trégua! A artilharia tem que disparar o tempo todo!
+24241|Então nem com tantos canhões dá para parar aquela coisa...?
+24242|Sasha! Armin! Façam um ataque coordenado contra as mãos dele!
+24243|Sim, comandante! Armin, eu dou o sinal, tá?
+24244|Lá vamos nós, Armin!
+24245|Manda ver!
+24246|Agora, Armin! ATACAAAAR!
+24247|Ei, isso ele sentiu! Vamos de novo, Sasha!
+24248|Boa, vocês dois! De novo!
+24249|Está funcionando, Armin! Mais uma vez!
+24250|Espere o sinal da Sasha, Armin, e aí manda ver!
+24251|Calma, Armin. É só disparar ao mesmo tempo que a Sasha. Você consegue.
+24252|O que foi, Armin? Não ouviu a Sasha?
+24253|Considerando o tamanho absurdo daquela coisa, os braços são meio fracos. Se continuarmos acertando, talvez...
+24254|Se conseguíssemos acertar os dois braços ao mesmo tempo... Com uma explosão dessas, talvez...
+24255|De qualquer jeito, não dá para chegar perto. É quente demais. Agora depende do Armin e da Sasha...
+24256|Aquele desgraçado ainda não caiu?! A Muralha não vai aguentar muito mais!
+24257|Isso é mau... Armin, rápido! A Muralha está quase desabando!
+24258|Conseguimos?
+24259|É igualzinho a cinco anos atrás, tudo de novo...
+24260|Por mais gigantesco que seja, o ponto vital ainda tem só um metro de comprimento por dez centímetros de largura.
+24261|Se não o destruirmos, ele vai se regenerar.
+24262|Comandante, quero participar da operação!
+24263|Entendo como você se sente, Historia, mas não posso autorizar. Claro, também não posso impedi-la fisicamente.
+24264|É algo que eu tenho que fazer! É meu destino!
+24265|Destruam até o último pedaço de carne!
+24266|Fiquem atentos, ou nunca vamos achar!
+24267|Cortem cada maldito pedaço que virem!
+24268|Droga! Cadê aquele filho da mãe?!
+24269|Há milhares de civis neste distrito... Temos que achar e matar aquela coisa antes que vire um inferno.
+24270|Sem efeito... Então não era esse.
+24271|Tsc! Vamos ter que continuar retalhando esta carne até achar!
+24272|Droga! Também não era esse...
+24273|Explodiu em milhares de pedaços. Nunca vamos achar o certo!
+24274|Onde você está...? Temos que te matar... rápido!
+24275|Cortem tudo, pessoal! Piquem tudo!
+24276|...! Alguém achou? A Historia...?
+24277|Não conseguimos achar o pedaço de carne com o ponto vital. Fracassamos...
+24278|Então, vamos começar a testar os novos equipamentos! Mal posso esperar para ver do que são capazes em combate real! Ha ha ha!
+24279|Tente se controlar, comandante!
+24280|Primeiro, precisamos preparar o palco. Vamos eliminar estes Titãs.
+24281|Hum, este rapazinho tem uma expressão interessante. Dá quase pena de matar...
+24282|Não vamos esquecer nosso objetivo aqui, comandante.
+24283|Ah, olha só. Matei...
+24284|Era essa a ideia.
+24285|Bom, parece que eliminamos todos os Titãs daqui. Então, vamos começar o teste da nova arma ali?
+24286|Sim, parece um bom lugar.
+24287|Então, primeiro, vamos testar a Lança Relâmpago! A ponta entra bem fundo no corpo do Titã e depois explode tudo!
+24288|Onde será que devemos mirar para o máximo de efeito...? Isso vai ser essencial.
+24289|Comandante! Esta operação toda vai ser perda de tempo se não usarmos mesmo a Lança Relâmpago!
+24290|Pronto! Agora, sim! Então... cadê nosso primeiro voluntário Titã?
+24291|Vamos usar a Lança Relâmpago de novo para atacar outro Titã!
+24292|Bom, a Lança Relâmpago é tão eficaz quanto esperávamos. Mas é meio difícil de manejar.
+24293|Sim, vai ser preciso experiência para aprender a usá-la bem.
+24294|Iuhuu! Isso é que é potência! Ha ha! Os cálculos já previam, mas ver ao vivo é outra coisa!
+24295|A batalha vai ser meio difícil até nos acostumarmos. Mas, com perseverança, a gente chega lá!
+24296|Isso! Com este poder de fogo, vamos mesmo poder enfrentar o Titã Blindado!
+24297|Comandante, acho que devemos passar à próxima arma agora.
+24298|Primeiro temos que voltar à base. Podemos trocar o equipamento lá.
+24299|Pronto, está tudo certo! Hora de continuar o teste.
+24300|Há uns Titãs ali. Veja. Vamos!
+24301|Ah, quantos Titãs!
+24302|O DMT antipessoal é extremamente ágil. Ótimo para curvas fechadas.
+24303|Mas as armas têm munição limitada, e mirar é complicado.
+24304|Garanti que tivéssemos munição de sobra para o exercício. Atire à vontade.
+24305|Hum, este equipamento também é mais ou menos o que eu esperava.
+24306|É bem diferente do nosso DMT tradicional com lâminas, mas pode ser muito eficaz para quem aprender a manejá-lo.
+24307|Está tudo bem, comandante?!
+24308|Comandante, sua mira está horrível!
+24309|Tem que puxar o gatilho, comandante!
+24310|Se ficar sem munição, me avise que eu dou mais.
+24311|Tome. Use isto.
+24312|Vou precisar de mais uns cinquenta mil tiros até acertar o alvo toda vez.
+24313|Nem com toda a verba do governo!
+24314|Bom, acho que já entendemos bem o novo equipamento. E tivemos ótimos resultados, não acha?
+24315|Sim, concordo. Então, vamos voltar?
+24316|Não acerto nada com estas armas! Por que os malditos Titãs não ficam parados?
+24317|Isto é completamente diferente das espadas, hein?
+24318|Não dá para testar se são eficazes se nem consigo mirar.
+24319|Ah, tá... Quando se aprende a usar, estas armas parecem bem eficazes.
+24320|Mas que diabos...? Como se atira com isto?
+24321|Consegui! Acertei! Ha ha! É, você está diante de um gênio, bem aqui!
+24322|Ugh... Isto NÃO funciona como arco e flecha.
+24323|Uau, causam mais dano que flechas e, sinceramente, dá uma sensação boa quando se acerta!
+24324|Hum...? Comandante! Um Anormal se aproxima!
+24325|Que péssima hora. Vamos ter que derrubá-lo.
+24326|Ah, os Anormais são tão fascinantes!
+24327|Por favor, comandante! Concentre-se!
+24328|Excelente trabalho, comandante! Acho que isso provou o valor do novo equipamento.
+24329|Sim, até conseguimos testar em um Anormal. Um ótimo teste! Muito bem. Vamos voltar.
+24330|Comandante, a senhora quer morrer?!
+24331|Tsc. Então acabou, hein? Eu queria ter testado isto um pouco mais.
+24332|Acho que vou demorar um pouco para me sentir à vontade com este novo equipamento.
+24333|Ah, cara! Eu estava começando a pegar o jeito!
+24334|Que pena... Acho que este equipamento combina comigo.
+24335|Ah, veja! Um durão veio se juntar à diversão!
+24336|Uau! Aquela coisa, sim, parece durona!
+24337|Obrigada por participar! Mas infelizmente você perdeu!
+24338|Levi, fique aqui e proteja os cavalos.
+24339|Se vir uma brecha, acabe com ele. Só você entre nós tem chance contra o Titã Bestial.
+24340|Não podemos perder nosso meio de fuga. Proteja os cavalos enquanto orienta os novatos.
+24341|Se perdermos cavalos demais, não vamos conseguir fugir. Vou ter que ficar de olho na quantidade...
+24342|Um Titã está indo para os cavalos! Derrubem-no!
+24343|Aquela coisa é minúscula. Mas há novatos demais neste esquadrão para deixar com eles...
+24344|Novatos, escutem! Tomem posição em todos os lados dos cavalos! Entendido?
+24345|É melhor eu não me afastar muito dos novatos...
+24346|Olhem! Ali! Titãs!
+24347|Todos os novatos, protejam os cavalos! Deixem os Titãs conosco!
+24348|Ugh... Uaaagh!
+24349|Eles não vão conseguir proteger os cavalos. Temos que eliminar estes Titãs rápido!
+24350|Levem os cavalos! Rápido! Estão sendo massacrados!
+24351|Droga! Já estou cansando disto. Os mais fracos estão caindo feito moscas.
+24352|Bom, pelo menos conseguimos tirar os cavalos daqui.
+24353|Capitão Levi! Mais Titãs se aproximando, senhor!
+24354|Tsc. Certo, peguem os cavalos e vão para o nordeste. Rápido!
+24355|Temos que diminuir estes Titãs, ou estaremos em sérios apuros...
+24356|Capitão Levi! Não nos abandone!
+24357|O potencial da tropa foi seriamente comprometido. Sofremos baixas demais lutando contra aqueles Titãs de três a quatro metros.
+24358|Mas, se não tivéssemos sofrido essas perdas, não estaríamos onde estamos agora.
+24359|Aaaaargh! Sai de perto de mim!
+24360|Precisamos que estes Titãs sumam agora mesmo!
+24361|Estamos perdendo um cavalo atrás do outro! Temos que movê-los!
+24362|Capitão, terminamos de mover os cavalos. Acho que finalmente podemos respirar alivi...
+24363|Invasão de Titãs aumentando a nordeste!
+24364|Peguem os cavalos e vão para a Muralha! Eu cuido dos Titãs!
+24365|Esses desgraçados teimosos ainda estão vindo? Temos que eliminar alguns, ou será impossível proteger os cavalos.
+24366|Argh! Os Titãs estão nos cercando! Capitão Levi! Por favor! Volte!
+24367|Por que raios eu decidi entrar para a Exploração mesmo?
+24368|Pare de choramingar e faça seu trabalho! E isso quer dizer proteger estes cavalos enquanto dá o fora daqui!
+24369|Andem logo! Movam os cavalos agora! Estamos perdendo muitos!
+24370|Agora que chegamos até aqui, com certez...
+24371|Nunca baixe a guarda. Não sabemos onde nem quando o Titã Bestial vai aparecer de novo.
+24372|Mensagem da frente, senhor! Fomos atingidos por destroços de pedra! E um Anormal se aproxima, junto com vários Titãs menores!
+24373|O quê...? Então... não há nada que possamos fazer...
+24374|Usem os prédios como cobertura e tirem os cavalos daqui! Não podemos ter mais perdas! Ninguém mais vai morrer aqui!
+24375|Droga! Se ao menos eu pudesse eliminar aquele Titã Bestial...
+24376|Gyaaaaagh!
+24377|Mais um soldado e um cavalo se foram... O que nos resta para a retirada?
+24378|YAAAAAGH!
+24379|Temos que lutar contra os Titãs! Mas, se não protegermos os cavalos, nunca vamos conseguir sair daqui!
+24380|Perdemos tantos cavalos! Não há mais o bastante para todos!
+24381|Não adianta... É o nosso fim...
+24382|Saia da frente! Quem vai ter fim são os desgraçados atrás de você!
+24383|Não dá! Não conseguimos impedir que massacrem os cavalos!
+24384|Só se concentre em continuar vivo e deixe o resto comigo!
+24385|Não, capitão Levi! É demais!
+24386|Aguente firme! Vou fazer uma limpeza por aqui!
+24387|Tsc. Nunca é simples. Então, restam cavalos?
+24388|Muitos companheiros morreram, mas...
+24389|Como será que está do lado deles? Será que o Eren ainda está conosco?
+24390|Capitão Levi! Mataram todos os cavalos!

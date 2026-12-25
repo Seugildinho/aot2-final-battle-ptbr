@@ -1,0 +1,410 @@
+20231|Não acredito nisto..
+20232|Hange...
+20233|C-Comandante...
+20234|Que alívio...
+20235|Vamos ver como eles estão.
+20236|Estou preocupado com a Hange.
+20237|Nem consigo imaginar.
+20238|Ugh...!
+20239|Não acredito que isto seja obra de um só soldado.
+20240|E logo depois de termos pegado um.
+20241|Paciência.
+20242|Precisamos pensar nisso com clareza.
+20243|Na hora certa.
+20244|É natural que isso aconteça.
+20245|Ufa, que alívio...
+20246|Ei, que barulho é esse?
+20247|Fiquei sabendo.
+20248|Vou fazer isto.
+20249|Tenho que dar o meu melhor.
+20250|Como está o Eren?
+20251|Agora estamos a salvo.
+20252|Não vou perder o foco.
+20253|Estou ficando nervoso.
+20254|Finalmente.
+20255|Vamos fazer isto juntos.
+20256|Estou com um mau pressentimento.
+20257|É uma despedida.
+20258|...Já acabou?
+20259|Mãe, eu...
+20260|Agh...
+20261|O-O que é que eu faço...?
+20262|Quero ir para casa...
+20263|Ahn...
+20264|Não se preocupe comigo...
+20265|Precisa de algo?
+20266|Aquele idiota.
+20267|Sabemos o que temos que fazer.
+20268|Preciso fazer mais experimentos!
+20269|Boas-vindas à Tropa de Exploração!
+20270|Então, sobre nossos próximos planos...
+20271|O experimento fracassou...
+20272|Vai ser bom trabalhar com você.
+20273|Está quase na hora de sair das Muralhas.
+20274|Finalmente fomos designados.
+20275|Chegou tão rápido...
+20276|Eu sabia que você viria.
+20277|Está quase na hora de sermos designados.
+20278|Muito bem, [0:HERO_FRND]!
+20279|[0:HERO_FRND]?
+20280|A Hange deve estar feliz.
+20281|Quantos será que vão entrar este ano?
+20282|Obrigado por escolher a Exploração.
+20283|Já escolheu sua tropa?
+20284|Boas-vindas, [0:HERO_FRND]!
+20285|Os cadetes têm que ser bem treinados.
+20286|Achei que você nos escolheria.
+20287|Finalmente chegou o dia.
+20288|Está quase na hora.
+20289|Achei que isso ia acontecer.
+20290|Você também...?
+20291|Acho que é assim que as coisas são.
+20292|Vamos ver como vai ser a próxima expedição.
+20293|Faça uma oração às Muralhas...
+20294|Havia outra escolha?
+20295|Boa sorte, [0:HERO_FRND]!
+20296|Vamos mostrar que também sabemos lutar.
+20297|Agora, sobre amanhã...
+20298|Enfim.
+20299|Vamos lá.
+20300|A Polícia Militar...
+20301|Estamos quase em formação.
+20302|De algum jeito, vamos conseguir.
+20303|Por favor, fiquem bem, todos vocês...
+20304|Você tem o coração mole demais, Christa.
+20305|Aquele Titã... Por quê...?
+20306|Conseguimos escapar, mas...
+20307|Será que dá?
+20308|Obrigado pela ajuda lá atrás.
+20309|Ainda não podemos relaxar.
+20310|O quê...!
+20311|Já reabasteceu?
+20312|Aquele vapor, será que é...?
+20313|Estou com um mau pressentimento.
+20314|Está tudo pronto?
+20315|A Annie...?!
+20316|É tudo por minha causa...
+20317|Annie...
+20318|Claro...
+20319|O que foi?
+20320|Não temos escolha...
+20321|Dá um tempo...
+20322|...Foi difícil.
+20323|Annie...!
+20324|Eu estava preparado, mas mesmo assim...
+20325|Conseguimos sobreviver!
+20326|Eu tenho que...
+20327|A Titã Fêmea...
+20328|Tenho um pedido para você.
+20329|Temos que ir para o Distrito de Stohess.
+20330|É melhor nos prepararmos.
+20331|Opa...
+20332|O comandante está na capital...?
+20333|Só pode ser brincadeira...
+20334|Você voltou bem.
+20335|O que isso quer dizer?!
+20336|É a decisão certa.
+20337|A Titã Fêmea... Hum.
+20338|Está fora do nosso controle.
+20339|Hmph, claro!
+20340|Como foi?
+20341|Jaeger...
+20342|E-Ei...
+20343|Até mais.
+20344|Ande logo.
+20345|Vamos ficar aqui.
+20346|Entendeu sua missão?
+20347|Dentro das Muralhas...? Não acredito.
+20348|Bem... Sua aposta deu certo.
+20349|Precisamos convencer o pessoal da capital.
+20350|Não posso permitir isso...
+20351|Por quê...?!
+20352|Soldados idiotas.
+20353|Ufa, que alívio!
+20354|Maldita Annie...!
+20355|Certo...
+20356|Estou preocupado com o Miche.
+20357|Muito obrigada!
+20358|Por favor, tome cuidado!
+20359|Obrigada...
+20360|Deixe as duas comigo.
+20361|A-Ainda estou vivo...
+20362|Droga...
+20363|...Que pena.
+20364|Droga, Ymir!
+20365|Só de pensar já dá vontade de sorrir.
+20366|Descanse.
+20367|Não em uma hora destas...
+20368|Não está cansado?
+20369|Ainda dói...
+20370|Talvez nossa sorte tenha acabado.
+20371|O que exatamente está sugerindo?
+20372|Não acredito que a Ymir é um Titã...
+20373|Eu não fazia ideia.
+20374|Por que ela...?
+20375|Essa eu não esperava.
+20376|Foi perigoso...
+20377|Eu devia ter percebido.
+20378|Como isso é possível?
+20379|Incrível...
+20380|Vamos começar o transporte.
+20381|[0:HERO_FRND]?!
+20382|Como vai tudo?
+20383|Eles estão bem...?
+20384|A coisa não parece boa...
+20385|Bom trabalho com a entrega.
+20386|...Não posso falar sobre isso.
+20387|Então, hã...
+20388|Temos que manter a segurança dentro das Muralhas!
+20389|Não pode estar falando sério...!
+20390|Aquele esquadrão de vanguarda não vai voltar...
+20391|Destruíram a Muralha?
+20392|O que está acontecendo...?
+20393|O que faz aqui...?
+20394|O Eren vai ficar bem, eu sei...
+20395|Rápido!
+20396|Reiner... Bertholdt...
+20397|Temos que persegui-los.
+20398|Não acredito nisto.
+20399|A Ymir está viva!
+20400|Não podemos deixar que os levem de nós.
+20401|Precisamos fazer uns ajustes.
+20402|Não temos escolha a não ser recuar...
+20403|Vou proteger o Eren custe o que custar.
+20404|Temos que recuar!
+20405|Temos que sair daqui de algum jeito...!
+20406|Temos que recuar...
+20407|Ymir...!
+20408|Vamos sobreviver e voltar para dentro das Muralhas.
+20409|Tenho que proteger o Eren a todo custo...
+20410|Nem que me custe a vida...
+20411|Certo, hora de recuar!
+20412|E agora...?
+20413|Que bom que o Eren está bem.
+20414|Não posso deixar o Eren morrer...
+20415|Hannes...
+20416|O que vocês querem aqui...?!
+20417|É a minha primeira vez.
+20418|Em uma situação dessas...!
+20419|Eles...
+20420|Vou acabar com eles...!
+20421|Por quê, Ymir...?
+20422|Não podemos parar agora!
+20423|Não vou deixar você fazer isso, Ymir...
+20424|Não vou morrer aqui.
+20425|Não desperdice sua pena com eles.
+20426|É preciso acabar com eles.
+20427|Temos que apoiar o Erwin.
+20428|Finalmente, a grande batalha.
+20429|A situação é ruim...
+20430|Estou pronta.
+20431|Parece que houve muitas baixas.
+20432|...Viva o bastante para voltar.
+20433|Vamos trabalhar juntos.
+20434|Primeiro de tudo...
+20435|Não podemos deixar os Titãs passarem!
+20436|Espero coisas boas de você.
+20437|Recebemos os relatórios.
+20438|Não há mais volta.
+20439|Conto com você, [0:HERO_FRND]...!
+20440|O que aconteceu?
+20441|O que está acontecendo, hein?
+20442|Ei, espera!
+20443|É brincadeira...?!
+20444|Ouvi falar disso.
+20445|Temos que pegá-los...!
+20446|O-O que aconteceu?!
+20447|N-Não, não pode ser!
+20448|E então, como foi?
+20449|Como você está?
+20450|Tenho que fazer o meu melhor também.
+20451|Queria passar na minha terra natal às vezes.
+20452|A manobra tridimensional é mesmo difícil.
+20453|Todo esse treino abre o apetite.
+20454|O instrutor dá mesmo medo...
+20455|Odeio aula.
+20456|Alguém roubou carne da despensa.
+20457|Nunca te vi antes.
+20458|Nunca vou entender quem entra para a Exploração.
+20459|Claro que quero entrar para a Estacionária.
+20460|Temos que levar o treino a sério.
+20461|Ufa, estou exausto.
+20462|Como será que está minha mãe?
+20463|Vou ser um grande soldado.
+20464|O instrutor brigou comigo de novo.
+20465|Tenho que dar o meu melhor no treino.
+20466|Odeio ficar sem comer.
+20467|Não sei se consigo mesmo fazer isto.
+20468|É a primeira vez que vejo sua cara por aqui.
+20469|A Estacionária é o melhor lugar, né?
+20470|Ficar entre os melhores não é para mim.
+20471|Queria comer carne até não poder mais.
+20472|Agh, estou tão ocupado.
+20473|Espero muito de você.
+20474|Seja forte, cadete.
+20475|Boa sorte, cadete.
+20476|Se os Titãs vierem agora...
+20477|O que será que vou jantar hoje...?
+20478|Também quero ser soldado...
+20479|A Tropa de Exploração é demais!
+20480|Isso! Não se segure!
+20481|Não consigo mexer um músculo...
+20482|De jeito nenhum vou fazer mais treino noturno...
+20483|Alguém roubou batatas da despensa.
+20484|Vi como você se saiu!
+20485|Nunca pensei que isso aconteceria...
+20486|Meus companheiros me salvaram.
+20487|Foi graças àquele Titã.
+20488|Você está indo muito bem.
+20489|Como eu sobrevivi...?
+20490|Será que foi certo capturar um Titã?
+20491|Tantos companheiros morreram...
+20492|O treino da Exploração é de outro nível.
+20493|Que bom que a missão de retomada deu certo.
+20494|Hã...? Ainda não é hora de comer?
+20495|A Exploração está cheia de soldados de elite.
+20496|Ótimo trabalho.
+20497|Imagine como a líder Rico se sente...
+20498|Mantenha essa boa atitude no treino.
+20499|Tenho medo de lutar de verdade.
+20500|Quem diria que um Titã ajudaria os humanos?
+20501|Não quero mais lutar...
+20502|Não quero sair das Muralhas.
+20503|Não vou perder para um Titã...!
+20504|Você não é nada mau...
+20505|Quer entrar para a Exploração? Que gracinha.
+20506|Tenho que me preparar para a próxima missão.
+20507|Pesquisa de Titãs... Parece assustador.
+20508|Não levo jeito para soldado.
+20509|Que dedicação.
+20510|Vai em outra missão hoje?
+20511|De algum jeito, sobrevivemos.
+20512|Tantos companheiros morreram...
+20513|Talvez eu devesse ajustar meu equipamento.
+20514|Talvez eu devesse fazer compras enquanto posso.
+20515|Quero morar no interior, onde é seguro...
+20516|Obrigado por retomar a cidade.
+20517|Os soldados fizeram a parte deles, para variar.
+20518|Boa sorte, jovem.
+20519|O que vamos fazer agora...?
+20520|Temos que recomeçar do zero.
+20521|Nossa cidade está... em ruínas...
+20522|Isto basta para fazer a gente acreditar em Deus.
+20523|Achei que ia morrer.
+20524|Para que tropa você vai?
+20525|Sair das Muralhas com a Exploração é burrice...
+20526|Temos que fazer tudo voltar ao normal...
+20527|Se os Titãs atacarem de novo...
+20528|Não acredito que estou vivo.
+20529|Boa sorte, soldado.
+20530|Você está sempre dando duro.
+20531|Hora de se preparar para o trabalho pesado.
+20532|Já é sorte estar vivo.
+20533|Vai entrar para a Estacionária?
+20534|Um Titã ajudando humanos...? Até parece!
+20535|Até em horas assim a gente sente fome.
+20536|Talvez eu devesse me mudar daqui...
+20537|Nunca mais quero ver um Titã.
+20538|Está quase na hora da oração.
+20539|Tomara que dê certo.
+20540|O Titã que tapou a Muralha é o verdadeiro salvador.
+20541|O que vamos fazer se ficarmos sem trabalho...?
+20542|Nunca te vi antes.
+20543|Estamos ferrados se não tivermos onde trabalhar.
+20544|Adoraria tentar viver no interior.
+20545|Queria que aqueles Titãs parassem com isso.
+20546|Então vocês não são inúteis, afinal.
+20547|Havia uns soldados bem ferozes.
+20548|Odeio viver assim.
+20549|Faça o seu melhor.
+20550|Está indo treinar?
+20551|Como será que o capitão Levi é de verdade?
+20552|Levei um susto quando vi aquele Titã de repente.
+20553|Meu pai ainda não voltou...
+20554|Oh, um soldado!
+20555|Aqueles soldados eram demais.
+20556|Conseguimos capturar um Titã, mas agora...
+20557|Entendo o que a pessoa que fez isso deve sentir.
+20558|Comandante Hange...
+20559|Você está ótimo hoje, como sempre!
+20560|Quem faria uma coisa dessas...?
+20561|Que tipo de experimento será?
+20562|Como foi o experimento?
+20563|Faça a escolha que não te deixe arrependimentos.
+20564|Uma missão fora das Muralhas... Agora é sério.
+20565|Eu queria ir para o interior...
+20566|Fazer corpo mole no treino nunca compensa.
+20567|Talvez eu falte ao treino...
+20568|Mataram o Titã?!
+20569|Finalmente é hora de escolher uma tropa.
+20570|Você trabalha duro mesmo...
+20571|Quantos cadetes será que vêm este ano?
+20572|Está quase na hora de uma expedição.
+20573|Talvez eu devesse treinar também.
+20574|Que tropa eu escolho...?
+20575|Tivemos tanto trabalho para capturar aquele Titã...
+20576|O experimento de transformação deu certo?
+20577|Você está sempre bem.
+20578|Vou para a Estacionária.
+20579|O capitão é menor do que eu pensava.
+20580|Queria estar na Polícia Militar...
+20581|Junte todo o seu equipamento.
+20582|Estou nervoso com a expedição fora das Muralhas.
+20583|Devíamos checar a formação.
+20584|É a minha primeira vez fora das Muralhas.
+20585|Tenho medo de sair das Muralhas.
+20586|Sinceramente, me senti melhor depois que mataram aquele Titã.
+20587|Já cansei de lutar.
+20588|O Eren conseguiu virar Titã direito?
+20589|Ainda não estou pronto.
+20590|O que eu faço...?
+20591|É loucura sair das Muralhas.
+20592|Ei, que alvoroço é esse?
+20593|Ei, tudo bem?
+20594|Expedições são um desperdício de dinheiro.
+20595|Bebi demais ontem à noite.
+20596|Queria que a Exploração se esforçasse mais.
+20597|A Exploração é um bando de loucos imprudentes.
+20598|Devemos tudo ao chefe da Associação de Mercadores.
+20599|Os soldados são mesmo barulhentos.
+20600|Para que tropa você vai?
+20601|Está quase na hora do culto.
+20602|Você também vai sair das Muralhas?
+20603|Hora de escolher para que tropa ir.
+20604|Deve ser duro ser soldado.
+20605|Nunca mais vai ser como antes, né?
+20606|Queria que não viessem mais Titãs para cá.
+20607|Está uma bagunça desde hoje cedo.
+20608|Meu filho também é da Exploração.
+20609|Então você vai ser designado em breve?
+20610|Expedições fora das Muralhas são inúteis.
+20611|O que os chefões têm na cabeça?
+20612|Faça o que fizer, não entre para a Exploração.
+20613|O chefe da Associação de Mercadores vai nos ajudar.
+20614|Para que serve uma expedição...?
+20615|Quem sabe quando vão nos atacar de novo...
+20616|Espero que você vire um bom soldado.
+20617|Não vão vir mais Titãs, né...?
+20618|Bom, boa sorte.
+20619|Tanto faz o que os soldados fazem.
+20620|Outra expedição tola, é?
+20621|Vocês só desperdiçam nosso dinheiro.
+20622|Outra expedição fora das Muralhas?
+20623|Você devia entrar para a Polícia Militar.
+20624|Então, para qual você vai?
+20625|É verdade que vão sair das Muralhas?
+20626|Se eu fosse você, entrava para a Exploração!
+20627|O que aconteceu com os soldados?
+20628|Por que as pessoas saem das Muralhas? Que estranho...
+20629|Vou crescer, ficar forte e entrar para a Polícia Militar.
+20630|Nunca esperei que aquele Titã aparecesse...
+20631|Não conseguimos absolutamente nada...
+20632|Todos morreram...
+20633|Acho que nossa chance de sobreviver diminuiu.
+20634|O comandante vai voltar, né?
+20635|Acho um milagre eu ter voltado.
+20636|Eu nem percebi...
+20637|O que aconteceu com a Exploração?
+20638|Vou deixar de ser soldado.
+20639|O comandante vai à capital?
+20640|Você sobreviveu.

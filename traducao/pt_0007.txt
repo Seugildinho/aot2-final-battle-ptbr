@@ -1,0 +1,324 @@
+2701|Destruição de todas as [b]principais bases de suprimentos[/] ou morte de [0:CHARA_G].
+2702|Introdução
+2729|Capítulo Final
+2730|Prólogo
+2752|Base Geral
+2753|Base Desgastada
+2754|Base Semidestruída
+2776|Ataque à Base
+2780|Quartel-General do Distrito de Trost
+2781|Contenção da Titã Fêmea
+2782|Filial da Tropa
+2783|Base do Velho Castelo
+2784|Principal Base de Suprimentos
+2785|Base de Defesa
+2786|Base Principal
+2787|Posto da Última Linha de Defesa
+2788|Defendendo Bases
+2789|Repõe gás e lâminas.
+2790|Dispara automaticamente nos Titãs \nda região.
+2791|Explode ao ser atacada, \nferindo Titãs próximos.
+2792|Artilharia antititã de \noperação manual.
+2793|Repõe o estoque de todos os \nitens.
+2794|Aumenta as capacidades dos \naliados próximos.
+2795|Permite obter mais materiais \napós a batalha.
+2796|Concede um sinal de construção \napós algum tempo.
+2797|Quanto mais destas, mais dano \nvocê causa aos Titãs.
+2798|Concede um item \napós algum tempo.
+2799|Batalha - Fundamentos
+2800|Batalha - Avançado
+2801|Batalha - Armas de Fogo
+2802|Batalha - Equipamento de Duelo
+2803|Explicação das Bases
+2804|Tela Pós-Batalha
+2805|Dia a Dia
+2806|Explicação das Instalações 1
+2807|Explicação das Instalações 2
+2808|Movimentação Básica
+2809|Combate Básico
+2810|Construindo Bases
+2811|Usando Itens
+2812|Ataques Furtivos
+2813|Combate contra Titãs
+2814|Transformação em Titã
+2815|Detecção por Titãs
+2816|Características dos Titãs
+2817|Missões Secundárias
+2818|Ações em Dupla
+2819|Estratégia de Missões Secundárias
+2820|Defendendo Alvos
+2821|Anormais
+2822|Cavalos
+2823|Captura
+2824|Combate nas Planícies
+2825|Bases: Suprimentos
+2826|Bases: Artilharia Automática
+2827|Bases: Artilharia Manual
+2828|Bases: Mineração
+2829|Bases: Bombas
+2830|Bases: Avançadas
+2831|Formando sua Equipe
+2832|Bases: Guarnição
+2833|Bases: Fabricação
+2834|Bases: Ataque
+2835|Alvos de Abate Crítico
+2836|Jogo Online: Modo Aniquilação
+2837|Jogo Online: Modo Predador
+2838|Jogo Online: Modo Duelo
+2839|Minimapa
+2840|Tipos de Ação em Dupla - 1
+2841|Esquiva e Investida com Gancho
+2842|Editor de Personagem
+2843|Enfrentando Titãs Poderosos - 1
+2844|Enfrentando Titãs Poderosos - 2
+2845|Tipos de Ação em Dupla - 2
+2846|Controles do Titã
+2847|Jogo Online: Modo Expulsão
+2848|Pessoas Importantes
+2849|Travessia de Áreas
+2850|Diário de Exploração
+2851|Histórias Paralelas e Amizade
+2852|Habilidades
+2853|Loja da Tropa
+2854|Loja de Aquisição de Materiais
+2855|Acampamento
+2856|Lembranças - 1
+2857|Lembranças - 2
+2858|Novas Páginas do Diário de Exploração
+2859|Popularidade: Explorador de Verdade
+2860|Missões de Exploração
+2861|Dia a Dia Após Zerar
+2862|Atributos do Soldado
+2863|Parâmetros de Equipamento
+2864|Efeitos de Conjunto
+2865|Evolução dos Companheiros
+2866|Recompensas de Batalha
+2867|Espólios de Guerra
+2868|Titãs Capturados
+2869|Avançando para a Próxima Batalha
+2870|Conversando
+2871|Reforço Além do Limite Normal
+2872|Popularidade e Conversas
+2873|Reforço Militar
+2874|Editor de Personagem no Quarto
+2875|Comunicação
+2876|Aumentando a Amizade
+2877|Recompensas de Exploração e de Exploração Completa
+2878|Ampliando a Área de Exploração
+2879|Reforçando Equipamento
+2880|Aquisição Automática de Materiais
+2881|Treino na Sala de Pesquisa de Titãs
+2882|Batalha contra o Titã Rod Reiss 1
+2883|Batalha contra o Titã Rod Reiss 2
+2884|Movimentação Básica 1
+2885|Movimentação Básica 2
+2886|Enfrentando Titãs Poderosos
+2887|Atacando em Batalhas Antipessoal
+2888|Linha de Tiro e Esquiva em Batalhas Antipessoal
+2889|Ataques Fortes em Batalhas Antipessoal
+2890|Cortinas de Fumaça em Cavernas
+2891|Modo Equipamento de Duelo
+2892|Ataques Fortes com Lança Relâmpago
+2893|Trocando o Tipo de Equipamento
+2894|Tiro com Uma Mão
+2895|Tiro com Duas Mãos
+2896|Tiro Contínuo
+2897|Trocando a Munição
+2898|Tipos de Munição
+2899|Giros Rápidos
+2900|Recarga Perfeita
+2901|Tiros de Quebra
+2902|Metralhadora Gatling
+2903|Novo Equipamento
+2904|Apoiando Companheiros
+2905|Títulos
+2906|Classificações Semanais
+2907|Trocando Asas da Liberdade
+2908|Estado Caído
+2909|Golpes Críticos com Lâminas
+2910|Introdução: Recuperação de Território 1
+2911|Introdução: Recuperação de Território 2
+2912|Fase de Recuperação de Território
+2913|Eventos de Local
+2914|Camaradagem
+2915|Eventos de Diálogo
+2916|Organizando Esquadrões Mobilizados
+2917|Fadiga e Ferimentos
+2918|Eventos de Viagem
+2919|Posicionando o Pessoal
+2920|Pedidos de Socorro
+2921|Concluindo o Modo Recuperação de Território
+2922|Aumento dos Pontos de Atributo
+2923|Habilidades Grátis
+2924|Ampliando Limites de Treinamento
+2925|Turnos e Retorno à Base
+2926|Ampliação da Base
+2927|Gotas Douradas
+2928|Instalações da Base da Tropa
+2929|Encontrando Soldados para Convidar
+2930|Introdução: Modo Episódios de Personagem
+2931|Fundos da Tropa e Materiais
+2932|Personagens Controláveis
+2933|Introdução: Batalhas Fora das Muralhas
+2934|Restrições de Equipamento de Duelo e Armas de Fogo
+2935|Seleção de Equipamento
+2936|Use [$PAD_L3] para andar. [$PAD_RD] pula. Pressione [$PAD_RL] para lançar uma âncora em objetos próximos e voar com a [h]manobra tridimensional (DMT)[/].
+2937|No ar, [$PAD_RL] lança outra âncora, enquanto [$PAD_L3] controla a direção. Aperte [$PAD_RD] para um [h]pulo aéreo[/] ou segure o botão para avançar a toda velocidade, técnica chamada de [h]arrancada[/]. Em contato com uma parede, mantenha [$PAD_L3] inclinado para [h]correr pela parede[/]. Você pode até parar nela.
+2938|Nem todo lugar aceita âncoras. Nesses pontos, um ícone de [h]âncora desativada[/] aparece no alto. Mova a câmera com [$PAD_R3]. Pressione [$PAD_R3_T] para centralizá-la (posição padrão, atrás do jogador).
+2939|Com Titãs por perto, use [$PAD_R1] para entrar em [h]modo de combate[/]. Usar [$PAD_RU] lança uma âncora em uma parte do corpo do Titã e inicia o [h]combate com DMT[/]. Use [$PAD_L3] para [h]circular o alvo[/] e [$PAD_RD] para dar [h]impulso[/].
+2940|Durante o combate com DMT, deixe [h][$PAD_L3] solto[/] para avançar direto no alvo. Então pressione [$PAD_RU] pouco antes do contato para atacar a parte do corpo escolhida. Você também pode apertar [$PAD_RD] para acelerar antes do ataque e causar dano enorme.
+2941|[h]Use [$PAD_R3] para mudar o foco para outra parte do corpo e aperte [$PAD_RU] em seguida[/] para prender a âncora nela. Se houver vários Titãs, você pode mirar em outro com [$PAD_R3_T]. Mas atenção: circular o alvo e usar impulso desgasta a âncora, que acaba se soltando.
+2942|Você pode construir várias [h]bases[/] no campo de batalha para ajudar no esforço de guerra, repondo gás, lâminas e muito mais. Algumas até enchem os Titãs de tiros de canhão. Conheça os diversos tipos.
+2943|Perto de um [h]local de construção[/], pressione [$PAD_RR] para abrir o menu de construções. Escolha uma com [$PAD_L3] e confirme com [$PAD_DECIDE] para começar a obra. Para isso, você precisa ter um [$PIC_BTL_ICON_ITEM_07] [h]sinal de construção[/]. Como eles só são obtidos em certas situações, use-os com sabedoria.
+2944|Construa uma base ou aproxime-se de uma e pressione [$PAD_RU] para repor [h]itens[/]. Use os itens que carrega com [$PAD_CURSOR_ALL] ou troque de item com [$PAD_L2].
+2945|[$PIC_BTL_ICON_ITEM_01] [h]Gás[/]: troca os cilindros e enche o gás ao máximo. [$PIC_BTL_ICON_ITEM_02] [h]Lâminas[/]: troca as lâminas e enche o estoque ao máximo. Há muitos outros itens. Para mais detalhes, veja Itens de Equipamento na Tela de Status, no Menu de Pausa do [h]Dia a Dia[/].
+2946|Usar o DMT consome gás. Sem ele, seus movimentos ficam muito limitados. Atacar o inimigo também desgasta as lâminas. Use itens para reabastecer na hora certa.
+2947|Os [n]membros da equipe[/] têm várias [h]ações em dupla[/] para apoiar você em campo. Quando o ícone de um deles acender, pressione [$PAD_CURSOR_ALL] enquanto segura [$PAD_L1] para ativar a ação em dupla. Depois do uso, é preciso esperar a [h]ação em dupla[/] [h]recarregar[/] para usá-la de novo.
+2948|O corpo de um Titã é formado por várias [t]partes[/]. Para matá-lo, é preciso destruir a [t]nuca[/], mas isso exige estratégia. Primeiro, tente destruir as pernas para dificultar o movimento e depois os braços para limitar o ataque.
+2949|As partes dos Titãs se [t]recuperam[/] com o tempo. Até as destruídas acabam se [t]regenerando[/]. Por isso, para vencer, use ataques com impulso, que causam mais dano, e destrua as partes rapidamente, uma após a outra. Algumas rendem [h]materiais[/] úteis quando destruídas, então comece a cortar!
+2950|Se um Titã agarrar você, [h]aperte [$PAD_RU] rapidamente[/] para se soltar. Se falhar, ele vai devorar você, e será fim de jogo. Ser pego deixa você em [h]estado ferido[/], mas um [$PIC_BTL_ICON_ITEM_00] [h]restaurador[/] coloca você de volta na luta! Após a captura, [h]apertar [$PAD_RD] na hora certa permite escapar na mesma hora[/].
+2951|Os Titãs começam a [t]notar sua presença[/] se você ficar tempo demais no campo de visão deles, como mostra o [t]medidor de detecção[/]. Quando ele enche, surge a chamada [t]zona de perigo[/].
+2952|Enquanto a zona de perigo está ativa, [t]as capacidades dos Titãs aumentam[/]. Porém, ela [h]se dissipa com o tempo[/], e [h]os ataques dos Titãs aceleram esse processo[/]. Ao chegar a zero, a zona de perigo termina.
+2953|[$PIC_BTL_ICON_ITEM_03] [h]Granadas de luz[/] reduzem a detecção dos Titãs. Se houver uma zona de perigo ativa, jogue uma para neutralizá-la.
+2954|Pressione [$PAD_RD] no ar para dar um [h]pulo aéreo[/]. Ao contrário do movimento comum com DMT, essa manobra permite curvas fechadas, úteis para fugir de Titãs e mudar rápido de direção. Use-a para se mover com mais precisão.
+2955|Um pulo aéreo logo antes do ataque de um Titã resulta em uma [h]esquiva[/]. Se der certo, você surge rapidamente atrás do Titã.
+2956|Depois de se esquivar e ir para trás de um Titã, o ícone [$PAD_RU] aparece. Apertar o botão no instante certo desencadeia a chamada [h]investida com gancho[/], um ataque tão poderoso quanto deslumbrante.
+2957|Alguns aliados podem entrar na sua [n]equipe[/]. Para isso, aproxime-se do personagem desejado e pressione [$PAD_RR].
+2958|Você pode lutar com [n]até quatro membros de equipe[/] ao seu lado. Se encontrar mais, use [$PAD_CURSOR_ALL] para escolher quem sairá e faça a troca. Se preferir manter a equipe, pressione [$PAD_CANCEL] para cancelar. A força dos soldados varia e é indicada pelos ranks [n]de D a S+[/]. Procure membros fortes para montar a equipe dos sonhos!
+2959|Às vezes, você pode avançar de longe para fazer um [h]ataque furtivo[/].
+2960|Segure [$PAD_R2] para usar a visão telescópica e mire com [$PAD_L3]. Com o alvo na mira, aperte [$PAD_RU] para avançar contra a presa em altíssima velocidade. [h]Já perto, aperte [$PAD_RU] no momento exato[/] para dar um golpe devastador.
+2961|[t]Se o Titã detectar você por tempo demais enquanto você mira[/], surgirá uma zona de perigo e sua investida será frustrada. É uma manobra de alto risco e alto retorno. Use com prudência.
+2962|Há vários tipos de [h]ação em dupla[/]. Veja os ícones dos membros da equipe para saber o [h]tipo[/] de ação em dupla de cada personagem.
+2963|Membros com o ícone [$BTL_ICON_TYPEBUDDY_00] atacam por iniciativa própria. Membros com os ícones [$BTL_ICON_TYPEBUDDY_07], [$BTL_ICON_TYPEBUDDY_09] ou [$BTL_ICON_TYPEBUDDY_10] fazem ataques coordenados com você. Membros com o ícone [$BTL_ICON_TYPEBUDDY_06] tentam capturar Titãs.
+2964|Membros com o ícone [$BTL_ICON_TYPEBUDDY_03] usam granadas de luz. Membros com o ícone [$BTL_ICON_TYPEBUDDY_01] ajudam a curar ferimentos. Além disso, se um Titã agarrar você, o ícone de um membro pode mudar para [$BTL_ICON_TYPEBUDDY_02]. Nesse caso, pressione [$PAD_CURSOR_ALL] enquanto segura [$PAD_L1] para que ele venha em seu socorro.
+2965|O campo de batalha é perigoso, e você pode ver [h]sinais de fumaça[/] de amigos em apuros. Ir até eles inicia [h]missões secundárias[/]. Mas atenção: os sinais de fumaça podem sumir com o tempo.
+2966|Concluir uma missão secundária rende um [$PIC_BTL_ICON_ITEM_07] [h]sinal de construção[/]. Outros benefícios incluem novos membros de equipe poderosos, a construção de bases que repõem itens e muito mais.
+2967|Alguns Titãs são bem mais fortes que a maioria. Ao enfrentá-los, [t]medidores de saúde e vigor[/] aparecem no topo da tela. Eles também têm [h]pontos fracos[/], que piscam em verde. Mas prepare-se: esses Titãs têm muito mais saúde que os comuns.
+2968|Ao zerar o vigor de um Titã forte, ele fica indefeso por um instante. Você pode reduzir o vigor assim: - Atacando um ponto fraco. - Acertando uma investida com gancho. - Cansando o Titã (fazendo-o correr, por exemplo).
+2969|Concluir uma [h]missão secundária[/] rende um [$PIC_BTL_ICON_ITEM_07] [h]sinal de construção[/]. Outros benefícios incluem novos membros de equipe poderosos, a construção de bases e muito mais. É importante avaliar a situação da batalha e cumprir missões secundárias na hora certa.
+2970|Alguns [n]alvos importantes precisam da sua proteção[/] no campo de batalha. Se todos forem eliminados, a batalha estará perdida. Se um Titã estiver prestes a devorar um deles, [n]um pedido de socorro surgirá[/]. Corra até lá e salve o dia!
+2971|Os [t]Anormais[/] diferem dos Titãs comuns porque seu comportamento é imprevisível: alguns só miram humanos específicos, por exemplo. Enfrente-os com cautela.
+2972|Em campo, [n]algumas bases podem precisar da sua defesa[/]. Elas mostram um [n]medidor de durabilidade[/]. Se ele chegar a zero, você perde. Fique alerta e termine a missão depressa.
+2973|Pressione [$PAD_RR] perto de um [h]cavalo[/] para montar. Quando estiver a cavalo, [h]segure[/] [$PAD_RR] para descer. Se não houver cavalos por perto, segure [$PAD_RR] para chamar um. Se continuar pressionando [$PAD_RR] quando ele chegar, você já salta para a sela.
+2974|É possível usar o DMT mesmo a cavalo. Você também pode usar [$PAD_RD] em movimento para galopar mais rápido. Mas fique de olho no [h]vigor[/] do cavalo: se acabar, ele para de galopar.
+2975|Contra Titãs fortes, costuma ser eficaz atacar os pontos fracos para reduzir o vigor, mas alguns têm [t]pontos fracos que mudam de lugar[/]. A cada ataque, o ponto fraco passa para outra parte, então observe bem onde está acertando para derrubá-los.
+2976|[h]Armas de contenção[/] são usadas para capturar Titãs.
+2977|[t]Titãs pequenos[/] podem ser capturados ao [h]travar a mira[/] e usar uma arma de contenção. Para [t]Titãs médios e grandes[/], também é preciso [h]inutilizar as duas pernas[/] antes. Para os mais fortes, pode ser necessário [h]inutilizar os dois braços e as duas pernas[/].
+2978|Alguns Titãs são [t]imunes à captura[/]. Tenha cautela ao enfrentá-los.
+2979|As planícies abertas não são adequadas ao DMT, e o ícone de [h]âncora desativada[/] aparece com frequência. Isso significa que você está preso ao chão e será mais difícil ganhar altura na luta. Use [h]cavalos[/] para dar a volta e atacar por trás.
+2980|Cumprir certos objetivos em campo libera [h]missões especiais[/] com os chamados [t]alvos de abate crítico[/]. Conclua-as para ganhar materiais raros e outras recompensas tentadoras. Se você obtiver [h]o rank geral "S" e eliminar todos os alvos de abate crítico[/], alcançará [h]o rank geral "SS"[/] e ganhará uma recompensa especial.
+2981|Quando alguém da equipe tem a [$BTL_ICON_TYPEBUDDY_04] [n]capacidade de virar Titã[/], essa pessoa pode se transformar com uma ação em dupla. Então, por certo tempo, você poderá [h]controlar o membro transformado[/] em forma de Titã.
+2982|Em missões de exploração ou apoio online, perder para um Titã deixa você [h]caído[/]. Se ficar assim por certo tempo, você morre de vez. Porém, se outros jogadores chegarem perto e pressionarem [$PAD_RR], você pode ser reanimado e voltar à luta. O jogo acaba se um jogador não for reanimado a tempo ou se todos estiverem caídos.
+2983|No [h]Modo Aniquilação[/], equipes disputam pontos abatendo Titãs. Cada Titã eliminado rende pontos, e partes do corpo destruídas dão pontos extras. Quando o tempo acabar, a equipe com mais pontos vence.
+2984|Quanto menos tempo restar, mais pontos você pode ganhar.
+2985|Certos itens são exclusivos do [h]Modo Aniquilação[/]. [$PIC_BTL_ICON_ITEM_10] [n]Balas de escudo[/] protegem você e os aliados próximos das balas de tinta e das balas paralisantes inimigas. [$PIC_BTL_ICON_ITEM_11] [t]Balas destruidoras de base[/] podem destruir bases inimigas próximas. [$PIC_BTL_ICON_ITEM_12] [t]Balas paralisantes[/] impedem os inimigos de se mover por algum tempo. [$PIC_BTL_ICON_ITEM_13] [t]Balas de tinta[/] mancham a tela dos inimigos.
+2986|No [h]Modo Predador[/], você disputa pontos controlando um Titã. Marque pontos atacando humanos e destruindo construções. [h]Devorar[/] humanos é o que mais rende, então esse deve ser seu foco.
+2987|Mas nem todos serão petiscos indefesos. [t]Soldados[/] poderosos e armados também aparecem. Cuidado ao encontrá-los, pois perder para eles custa pontos. Se um soldado mirar em você, desvie a atenção dele atacando outro Titã.
+2988|No [h]Modo Duelo[/], os jogadores se enfrentam um contra um. Vence quem zerar primeiro o medidor do oponente. Elimine Titãs para reduzir o medidor da cor correspondente e capture Titãs para recuperá-lo. As quantidades dependem do tipo de Titã.
+2989|Neste modo, atributos, equipamento e habilidades variam conforme o tipo de conjunto escolhido. Escolha um que combine com seu estilo de jogo.
+2990|O minimapa tem dois níveis de zoom. Pressione [$PAD_SELECT] para alternar entre a visão ampliada e a geral.
+2991|Os ícones do mapa trazem várias informações. [$MAP_ICON_PLAYER] Sua posição [$MAP_ICON_HUMAN] Outros humanos [$MAP_ICON_TITAN] Titãs [$MAP_ICON_MISSION] Sinais de fumaça de missão. Veja o manual para saber mais sobre os outros ícones.
+2992|Edite o rosto, o corpo, os trajes e muito mais do seu personagem nos mínimos detalhes. É possível fazer mudanças mesmo depois da criação inicial. Primeiro escolha o gênero e depois use as predefinições para criar um protagonista só seu.
+2993|Sob certas condições, você controla um Titã por algum tempo. Os Titãs têm um [h]medidor de fúria[/], que enche ao atacar inimigos com [$PAD_RL] ou [$PAD_RU]. Pressionar [$PAD_RR] com o medidor de fúria no máximo desencadeia um poderoso [h]ataque de fúria[/].
+2994|[$PAD_L3] Mover [$PAD_RL] Ataque comum [$PAD_RU] Ataque forte [$PAD_RD] Passo rápido [$PAD_RD] [h]SEGURAR[/] Pular [$PAD_RL] [h]no pulo[/] Ataque aéreo [$PAD_RR] [h]com medidor de fúria cheio[/] Ataque de fúria
+2995|Alguns personagens podem se transformar em Titã. Ao controlar um personagem com a habilidade [h]transformação em Titã[/], você pode se transformar por algum tempo usando um [h]sinal de alerta de batalha[/].
+2996|No Modo Predador, você pode usar [h]Titãs capturados em outros modos[/]. Além da altura e do porte, eles diferem em atributos como [h]velocidade de caminhada[/], [h]vigor[/], [h]força do pulo[/] etc. Também há vários tipos de [h]ataque de fúria[/]. Veja quantos tipos diferentes você consegue capturar. (O ataque de fúria de cada Titã consta no [h]relatório de pesquisa biológica[/], disponível na [h]Sala de Pesquisa de Titãs[/].)
+2997|Quando uma [h]base de suprimentos[/] é construída, você pode repor todos os itens nela. Depois de certo tempo, é possível repor de novo aproximando-se dela e pressionando [$PAD_RU]. Construa bases de suprimentos quando seus itens estiverem acabando.
+2998|As bases de [h]artilharia automática[/] disparam nos Titãs próximos sem ajuda humana. Conforme o nível aumenta, mais tiros são disparados por rajada.
+2999|Pressione [$PAD_RU] perto de uma base de [h]artilharia manual[/] para usá-la. Mire com [$PAD_L3] / [$PAD_R3] e pressione [$PAD_RU] para atirar. Segure [$PAD_RR] para sair da arma.
+3000|As [h]bases de mineração[/] aumentam os materiais obtidos após a batalha a intervalos fixos. Conforme o nível aumenta, surgem materiais mais raros. Alguns só podem ser obtidos durante tempestades.
+3001|As [h]bases de bombas[/] explodem quando atacadas por Titãs, causando dano enorme. Conforme o nível aumenta, a explosão fica mais forte. Mas atenção: depois de explodir, a base é destruída, ou seja, só funciona uma vez.
+3002|Perto de uma [h]base avançada[/], todos os seus atributos, como [h]força[/] e [h]destreza[/], aumentam. Contra um Titã poderoso ou em outra situação difícil, construa uma base avançada para ganhar vantagem.
+3003|As [h]bases de guarnição[/] dão [h]sinais de construção[/] automaticamente a certos intervalos. Com elas, você consegue mais [h]sinais de construção[/] e pode erguer outras bases úteis.
+3004|As [h]bases de fabricação[/] dão itens automaticamente a certos intervalos. Como não é preciso estar perto de uma base nem de materiais para recebê-los, você pode se concentrar no combate contra os Titãs.
+3005|As [h]bases de ataque[/] aumentam o dano que você causa aos Titãs. Quanto mais bases dessas, maior o dano. Mãos à obra!
+3006|O Jogo Online usa a rede e a internet para você jogar de várias formas com pessoas do mundo todo: [$CMN_ICON_ONLINE_BATTLE] Enfrente outros jogadores em diferentes modos. [$CMN_ICON_ONLINE_PARTYPLAY] Cumpra missões de exploração em equipe com outros jogadores. [$CMN_ICON_ONLINE_RANKING] Veja quem está em cada posição da classificação.
+3007|[$CMN_ICON_ONLINE_COOPMAKE] Faça desenvolvimento conjunto com outros jogadores. Quem recruta fornece o equipamento e a outra pessoa, os materiais necessários; ambos ficam com o novo equipamento. [$CMN_ICON_ONLINE_RESCUE] Escolha um pedido de socorro para responder e ajude outro jogador. Em uma operação de apoio, você participa da missão de quem pediu socorro.
+3008|Titãs fortes às vezes usam [t]ataques contra os quais a esquiva não funciona[/]. Cuidado quando o corpo de um Titã piscar em vermelho.
+3009|No [h]Modo Expulsão[/], até seis pessoas competem em um todos contra todos. Vence quem somar mais pontos dentro do limite de tempo eliminando Titãs ou destruindo partes do corpo. Os pontos variam conforme o tipo de Titã. Atributos, equipamento e habilidades variam conforme o tipo de conjunto escolhido, então escolha um que combine com seu estilo de jogo.
+3010|Nem todo lugar aceita âncoras. Nesses pontos, um ícone de [h]âncora desativada[/] aparece no alto. Mova a câmera com [$FN_CAMERA]. Pressione [$PAD_R3_T] para centralizá-la (posição padrão, atrás do jogador).
+3011|[h]Use [$FN_PARTS_CHANGE] para mudar o foco para outra parte do corpo e aperte [$PAD_RU] em seguida[/] para prender a âncora nela. Se houver vários Titãs, você pode mirar em outro com [$PAD_R3_T]. Mas atenção: circular o alvo e usar impulso desgasta a âncora, que acaba se soltando.
+3012|O minimapa tem dois níveis de zoom. Pressione [$FN_MAP] para alternar entre a visão ampliada e a geral.
+3013|Pressione [$PAD_RU] perto de uma base de [h]artilharia manual[/] para usá-la. Mire com [$PAD_L3] / [$FN_CAMERA] e pressione [$PAD_RU] para atirar. Segure [$PAD_RR] para sair da arma.
+3014|Voltar de uma missão significa retomar o seu [h]dia a dia[/] como soldado. Nesta parte do jogo, você tem acesso a lojas e serviços, além de poder conversar com vários personagens. Para usar um serviço ou iniciar uma conversa, vá até um personagem e use [$PAD_DECIDE].
+3015|Conversar com [n]personagens com o ícone [$CMN_ICON_VIP] sobre a cabeça[/] faz o seu dia a dia avançar. Se não souber para onde ir, procure esses personagens.
+3016|Conversar com personagens com o ícone [$CMN_ICON_VIP] sobre a cabeça faz o seu dia a dia avançar. Se não souber para onde ir, procure esses personagens.
+3017|Conforme você avança no dia a dia, novas áreas são liberadas. Vale a pena visitá-las assim que puder: novas lojas, novos aliados e muito mais esperam por você! Você também pode usar o menu de pausa como [h]atalho[/] até pessoas ou lugares.
+3018|No dia a dia, pressione [$TUT_PAD_RL] para abrir seu [h]diário de exploração[/]. Esse livrinho útil traz informações sobre missões, o dia a dia e muito mais, em várias seções. [h]Registro de exploração[/]: resumos das missões passadas e da história geral. [h]Registro de pessoas[/]: suas interações com os aliados e o nível de amizade com cada um.
+3019|[h]Registro de atividades[/]: informações acumuladas sobre o dia a dia e as batalhas de que você participou. [h]Histórico[/]: uma linha do tempo dos eventos e batalhas do mundo de Attack on Titan. [h]Informações públicas[/]: um glossário dos termos principais e seus significados.
+3020|Há um parâmetro chamado [n]amizade[/], que representa a força das suas relações. Você pode aumentá-la de várias formas, como dizendo a coisa certa nas conversas ou agradando a pessoa em questão.
+3021|Falar com pessoas com o ícone [$CMN_ICON_TALK_CONVERSATION] sobre a cabeça inicia uma [n]conversa[/] em que você escolhe as respostas. É a sua chance de aumentar a amizade, então escolha bem.
+3022|Falar com alguém com o ícone [$CMN_ICON_SCENARIO_START] sobre a cabeça encerra o dia a dia atual, avança a história e leva você à próxima missão. Prepare-se bem antes de partir.
+3023|Quando a amizade com um personagem atinge certo ponto, seu laço se aprofunda e o [n]rank de amizade[/] sobe. Com isso, você pode receber benefícios próprios dele em batalha ou no dia a dia. Você pode ganhar um novo apelido, por exemplo, ou sua rotina pode mudar. Personagens prontos para subir de rank mostram o ícone [$CMN_ICON_FRIENDSHIP_LEVELUP] sobre a cabeça. Converse com eles!
+3024|Subir o rank de amizade às vezes permite aprender uma [h]habilidade[/]. Habilidades trazem efeitos especiais em batalha ou no dia a dia: algumas são ações novas, outras aumentam atributos e outras ajudam na sua rotina.
+3025|[h]As habilidades precisam ser equipadas para ter efeito[/]. Cada uma tem um certo "[h]custo[/]". Desde que o custo total não passe dos seus [h]pontos de habilidade (PH)[/], você pode equipar à vontade. Os pontos de habilidade aumentam naturalmente conforme você sobe de nível.
+3026|A [h]Loja da Tropa[/] é onde se obtêm itens, materiais e equipamentos, desde que você tenha fundos da tropa suficientes.
+3027|A [h]Loja de Aquisição de Materiais[/] vende os materiais necessários para desenvolver e aprimorar equipamentos. Se tiver materiais de que não precisa mais, venda-os aqui.
+3028|A [h]Estação de Equipamento[/] é o lugar certo para obter e fortalecer lâminas, bainhas/cilindros e DMT. Você pode fazer várias coisas: [h]Nova construção[/]: crie equipamentos do zero com seus materiais. [h]Aprimorar[/]: use materiais para transformar um equipamento em algo melhor. [h]Reforçar[/]: combine equipamentos para melhorar a força e o desempenho.
+3029|Usando um material especial chamado [h]gota arco-íris[/] no reforço de equipamento, você pode superar o limite normal de força, +99, e criar algo ainda mais resistente.
+3030|Campanhas longas são intercaladas com [h]acampamentos[/], uma versão resumida do dia a dia atrás da Muralha. Mas há bem menos atividades disponíveis.
+3031|Nos acampamentos, você pode:\n - Desenvolver equipamento.\n - Obter materiais.\n - Conversar com aliados. \n\nNos acampamentos, você NÃO pode:\n - Ir para outra área.\n - Subir ranks de amizade.\n - Partir em missões de exploração.
+3032|Falar com personagens com o ícone [$CMN_ICON_TIME_TRAVEL] sobre a cabeça permite relembrar o dia a dia do passado. Se deixou algo por fazer, use esse recurso para resolver. Mas isso só vale para dias recentes. Para voltar ao presente, fale de novo com o personagem com o ícone [$CMN_ICON_TIME_TRAVEL].
+3033|No passado, fale de novo com o personagem com o ícone [$CMN_ICON_TIME_TRAVEL] sobre a cabeça. Você voltará na hora ao presente.
+3034|Falar com alguém pela primeira vez pode adicionar uma página ao "registro de pessoas" do seu diário de exploração. Converse bastante com quem tem página e cultive suas amizades.
+3035|Agora que Erwin reconhece você como membro legítimo da Exploração, você pode acumular [h]popularidade[/]. Um ótimo trabalho em campo, ajudar pessoas no dia a dia e até repreender soldados que fazem corpo mole contribuem. Em suma, [h]tudo o que mostre que você é um bom soldado[/]. Para ver sua popularidade atual, consulte o [h]medidor de Asas da Liberdade[/] no canto superior direito.
+3036|Quando a barra de popularidade enche, ela é guardada como uma unidade do [h]medidor de Asas da Liberdade[/]. Esse estoque será útil para [h]opinar sobre assuntos da tropa, usar serviços e muito mais[/].
+3037|Na cidade e no alojamento, você encontrará todo tipo de gente, como soldados fazendo corpo mole e cidadãos em apuros. Se agir como um soldado deve agir, sua popularidade pode aumentar.
+3038|Exploradores podem receber [h]missões de exploração[/] dos oficiais da tropa. Elas são uma boa forma de ganhar EXP, fundos da tropa e materiais raros que você não encontraria nem em missões importantes. Ao emendar batalhas nessas missões sem voltar ao alojamento, você ganha um [h]bônus de batalhas seguidas[/] de EXP e dinheiro.
+3039|Você também pode [n]convidar aliados para as missões de exploração[/]. Basta falar com o aliado usando [$TUT_PAD_RU], colocá-lo na equipe e partir. A amizade com quem for com você aumentará. Só é possível partir com personagens que tenham página no registro de pessoas do seu diário.
+3040|No dia a dia, você pode relembrar missões importantes do passado quando quiser.
+3041|Na [h]Administração da Tropa[/], você pode fazer propostas sobre assuntos da tropa. Isso consome o estoque do medidor de Asas da Liberdade. Em [h]Política[/], você faz propostas que ajudam no dia a dia e em combate. Em [h]Reforço Militar[/], você aprimora as bases usadas em campo.
+3042|Em [h]Política[/], você faz várias propostas que ajudam no dia a dia e em combate. A política proposta vale até você propor outra ou voltar de uma missão.
+3043|Em [h]Reforço Militar[/], você aprimora as bases usadas em campo.
+3044|No [h]Campo de Treinamento[/], você gasta o estoque do medidor de Asas da Liberdade em treinos que aumentam os atributos básicos. No [h]Treino Individual[/], gastar mais estoque aumenta a taxa de êxito. No [h]Treino Conjunto[/], os pontos fortes e fracos do parceiro e o rank de amizade definem a taxa de êxito. Dependendo do rank de amizade, também pode ocorrer, raramente, um "grande êxito".
+3045|O treino aumenta o [h]nível de treinamento[/] da categoria escolhida. [h]Ao atingir um nível suficiente, os atributos dessa categoria aumentam.[/] Depois do nível máximo, repetir o mesmo treino não aumenta mais os atributos. Use o treino individual e o conjunto conforme sua necessidade: o primeiro custa caro, mas tem alta chance de êxito; o segundo tem chance menor, mas recompensas maiores.
+3046|A [h]Loja de Presentes[/] vende todo tipo de presente. Para presentear alguém, fale com a pessoa usando [$TUT_PAD_RL]. Se ela gostar, o nível de amizade aumenta. As reações variam, umas melhores que outras. Também há Lojas de Presentes em outras cidades, cada uma com um estoque diferente. Dê uma olhada sempre que visitar uma cidade nova.
+3047|Adquira cavalos no [h]Estábulo[/] em troca de fundos da tropa.
+3048|A Sala de Pesquisa de Titãs sempre procura mais espécimes. Entregue os Titãs capturados falando com o responsável pela Sala. Ao fornecer espécimes, você recebe fundos da tropa, e a Sala de Pesquisa ganha EXP. Com isso, o nível dela sobe, o que pode liberar novos itens úteis para as batalhas contra os Titãs.
+3049|É na Sala de Pesquisa de Titãs que são feitos os [h]Relatórios de Pesquisa Biológica dos Titãs[/]. Neles, você controla um Titã que capturou para estudar como ele atacaria povoados e pessoas e quanto dano causaria, avançando a pesquisa e rendendo EXP à Sala.
+3050|De agora em diante, no dia a dia, você poderá voltar a conversar com [n]companheiros que seguiram o caminho errado no passado[/]. Também poderá [n]salvar quem caiu em missões anteriores[/] refazendo essas [h]missões passadas[/]. Ao voltar a uma missão que matou um aliado, você pode dar apoio e evitar a morte. Se conseguir, ele voltará a aparecer no seu dia a dia, e vocês poderão conversar normalmente.
+3051|A [h]força[/] contribui diretamente para o poder de ataque, e a [h]destreza[/] otimiza o consumo de gás e a durabilidade das lâminas em campo. Ela também aumenta o dano de ataques com artilharia, itens etc.
+3052|A [h]saúde[/] é a sua capacidade de resistir aos ataques dos Titãs. Quanto maior, mais você aguenta, e fica mais fácil escapar quando for agarrado. A [h]agilidade[/] determina a velocidade com que você circula os Titãs com o DMT, facilitando ataques por trás. Também afeta a velocidade de várias outras ações.
+3053|Quanto maior a [h]concentração[/], maior o dano dos seus golpes críticos e ataques furtivos. Quanto maior a [h]liderança[/], maior o dano dos ataques dos companheiros e menor o tempo de recarga das ações em dupla.
+3054|As lâminas têm três parâmetros: [h]fio, comprimento e durabilidade[/]. O [h]fio[/] afeta o poder de ataque. O [h]comprimento[/] afeta o alcance do golpe. A [h]durabilidade[/] é a resistência da lâmina à quebra.
+3055|Bainhas/cilindros têm três parâmetros: [h]capacidade de gás, pressão do gás e máx. de lâminas[/]. A [h]capacidade de gás[/] é o tamanho do seu medidor de gás. A [h]pressão do gás[/] determina sua velocidade ao acelerar com gás. E o [h]máx. de lâminas[/] indica quantas lâminas a unidade comporta.
+3056|O DMT tem três parâmetros: [h]velocidade de recolhimento, alcance da âncora e força da âncora[/]. A [h]velocidade de recolhimento[/] determina sua velocidade no ar e ao avançar contra um Titã ancorado. O [h]alcance da âncora[/] é a distância máxima que ela atinge; com um alcance longo, dá para entrar em modo de combate mesmo de longe. E a [h]força da âncora[/] determina por quanto tempo você fica preso a um Titã.
+3057|Ao equipar lâmina, bainha/cilindro e DMT da mesma série, você ativa o chamado [h]efeito de conjunto[/], que aumenta seus atributos. Os detalhes do equipamento mostram a que conjunto ele pertence.
+3058|Examinando o armário do seu quarto, você pode editar seu personagem quando quiser.
+3059|Segurar [$PAD_SELECT] em batalha ou no dia a dia abre uma lista de mensagens. Escolha uma com [$PAD_CURSOR_UD] e confirme com [$PAD_DECIDE]. Em batalha, a mensagem aparece na tela; no dia a dia, vem acompanhada de um gesto. No dia a dia, você também pode usar só o gesto com [$TUT_PAD_RU] ou só a mensagem com [$TUT_PAD_RL].
+3060|No Menu de Pausa, você também pode escolher o gesto que acompanha cada mensagem, deixando-a do seu jeito.
+3061|Suas ações em batalha são [h]avaliadas[/], e um desempenho excepcional rende ótimas recompensas. A cada vitória, você ganha [h]EXP[/]. Com EXP suficiente, seu [h]nível[/] sobe. Quanto maior o nível, mais [h]PH (pontos de habilidade)[/] você tem para equipar habilidades.
+3062|Quando os membros da equipe acumulam certa experiência, o [h]nível[/] deles sobe. Com isso, eles aprendem novas habilidades que combinam com sua personalidade.
+3063|Cada vitória em campo rende [h]fundos da tropa[/]. [t]Derrube um número excepcional de Titãs[/] para ganhar recompensas extras. Os fundos são necessários para comprar itens, criar equipamentos etc.
+3064|Cada vitória em campo rende [h]materiais[/], necessários para criar novos equipamentos. Destrua [t]partes do corpo dos Titãs[/] para obter materiais extras.
+3065|Ao fim de uma batalha com outros membros da equipe, ou ao lado de outros em uma missão secundária, você pode ver quanto a amizade com eles aumentou. Se o medidor de amizade com alguém encher, você poderá subir o rank de amizade com essa pessoa no dia a dia.
+3066|Um Titã capturado em campo entra em uma lista que você pode ver depois da batalha. Entregue-o à Sala de Pesquisa de Titãs para ganhar recompensas.
+3067|Se você vencer todas as batalhas de uma missão de exploração, ganhará uma [h]recompensa de exploração[/]. Se conseguir rank S ou maior em todas elas, ganhará a chamada [h]recompensa de exploração completa[/].
+3068|O sucesso nas missões de exploração abre cada vez mais território para explorar, o que dá origem a novas missões. Trabalhe no seu equipamento e nas suas habilidades para os desafios maiores que virão.
+3069|Além disso, subir o rank de amizade com [n]pessoas muito influentes na tropa[/] ou [n]mestres em estratégia[/] libera novas políticas e opções de reforço militar.
+3070|Quando você compra algo em uma loja de presentes, o produto fica indisponível por um tempo. Mas, depois de várias missões, ele pode [h]voltar ao estoque[/].
+3071|Sempre que seu rank de amizade com alguém subir, essa pessoa virá pedir seu conselho. Resolvam problemas juntos e acompanhe um drama emocionante!
+3072|Para [h]reforçar[/] um equipamento, escolha o item que quer fortalecer e até trinta outros como materiais, que serão gastos no processo. Ao fazer o reforço, os materiais somem, mas o [h]atributo de força[/] e as capacidades do equipamento escolhido aumentam. Se os materiais forem mais comuns que o equipamento a reforçar, a força custará a subir.
+3073|Se faltarem fundos ou materiais para aprimorar ou desenvolver um equipamento, estes avisos aparecem: - Falta de materiais (vermelho): materiais que a Loja de Aquisição de Materiais não vende. - Falta de materiais (amarelo): materiais disponíveis na Loja de Aquisição de Materiais. - Falta de fundos (vermelho): fundos insuficientes para comprar materiais ou pagar o desenvolvimento.
+3074|Se faltarem materiais disponíveis na Loja de Aquisição de Materiais, você pode obtê-los automaticamente ao pressionar [$PAD_DECIDE] para escolher o equipamento que quer aprimorar ou desenvolver.
+3075|Na Sala de Pesquisa de Titãs, você pode jogar sozinho os modos versus online: Modo Predador, Modo Expulsão e Modo Duelo. Dá para treinar sem se preocupar com vitória ou derrota. Ao concluir uma rodada, você pode obter uma Declaração Genérica de Mobilização.
+3076|Segurar [$FN_EMOTION] em batalha ou no dia a dia abre uma lista de mensagens. Escolha uma com [$PAD_CURSOR_UD] e confirme com [$PAD_DECIDE]. Em batalha, a mensagem aparece na tela; no dia a dia, vem acompanhada de um gesto. No dia a dia, você também pode usar só o gesto com [$TUT_PAD_RU] ou só a mensagem com [$TUT_PAD_RL].
+3077|Na segunda etapa da batalha contra o Titã de Rod Reiss, use [$PAD_RR] para lançar [h]bombas de DMT[/].\n[t]Acerte uma bomba ao mesmo tempo que Sasha[/] para desequilibrar o Titã Rod Reiss e derrubá-lo.\nPreste atenção ao que Sasha diz e faz para saber a melhor hora de lançar.
+3078|Na terceira etapa da batalha contra o Titã de Rod Reiss, use [$PAD_L3] para mirar nos pedaços de carne que caem do céu.\n[t]Com um alvo na mira, aperte [$PAD_RU][/] para avançar contra ele em altíssima velocidade.\n[t]Já perto, aperte [$PAD_RU] no momento exato[/] para cortar o pedaço de carne.
+3079|O objetivo do [h]Modo Recuperação de Território[/] é mobilizar a nova tropa e retomar o território perdido para os Titãs. Escolha o comandante, o emblema e o nome para criar uma tropa só sua. Você pode mudar qualquer uma dessas opções depois.
+3080|No Modo Recuperação de Território, você alterna entre a [h]Fase da Base da Tropa[/], em que administra a tropa e conversa com os companheiros, e a [h]Fase de Recuperação de Território[/], em que junta materiais e enfrenta Titãs fora das Muralhas.
+3081|Os [h]materiais de base[/] necessários para manter sua tropa são obtidos fora das Muralhas. Use-os para tornar a tropa maior e melhor e retomar o território dos Titãs!
+3082|O território fora das Muralhas é dividido em [h]regiões[/]. Em cada região há vários [h]pontos estratégicos[/] ligados por estradas.
+3083|Ao conquistar um [h]ponto estratégico[/], você retoma aquela terra e ganha acesso aos pontos ligados a ela. Se conquistar todos os pontos estratégicos de uma região, poderá avançar para a próxima.
+3084|Você tem um certo número de [h]turnos[/] para se mover e lutar fora das Muralhas. Quando eles acabam, você volta automaticamente à base da tropa. Também pode voltar quando quiser, selecionando a base no mapa ou escolhendo [h]Voltar à Base[/] no menu.
+3085|Nos [h]pontos estratégicos[/], você pode iniciar vários [h]eventos de local[/]. Cada um gasta alguns dos turnos restantes, mas ajuda a recuperar mais território.
+3086|[$EXPEDITION_00] Convide soldados que encontrar em batalha para a sua tropa!\n[$EXPEDITION_01] Some materiais obtidos em batalha aos seus materiais de base!\n[$EXPEDITION_02] Aumente a camaradagem em batalha!\n[$EXPEDITION_03] Enfrente Titãs poderosos!
+3087|Lutar em pontos estratégicos com [h]eventos de convite[/] permite encontrar soldados de outras tropas. Se vocês colaborarem e vencerem juntos, seus [h]pontos de convite[/] aumentam. Quando chegarem ao máximo, você poderá convidar o soldado para a sua tropa.
+3088|Se não conseguir em uma só batalha, você pode lutar várias vezes com o mesmo soldado até alcançar o máximo de pontos de convite. Há formas de aumentá-los mais rápido: ter um desempenho excepcional em batalha, incluir certos soldados no esquadrão ou reforçar o esquadrão de limpeza, por exemplo.
+3089|A [h]camaradagem[/] entre soldados aumenta quando você luta com os mesmos membros no esquadrão, e isso rende várias recompensas. Também há eventos de local e políticas que ajudam. Você pode ver os níveis a qualquer momento na [h]Lista de Camaradagem[/] do menu.
+3090|Tome decisões sobre a tropa em [h]Gestão da Tropa[/]. -[h]Ampliar Base[/]: amplie as instalações da sua base. -[h]Posicionar Pessoal[/]: redistribua os membros dos esquadrões. -[h]Gerenciar Pessoal[/]: dispense membros da tropa.
+3091|-[h]Trocar Comandante[/]: troque quem comanda a tropa. -[h]Trocar Emblema[/]: troque a insígnia usada pela tropa. -[h]Mudar Nome da Tropa[/]: escolha um novo nome para a tropa.
+3092|Se você partir com certos personagens no esquadrão, um [h]evento de diálogo[/] pode acontecer na praça quando voltar à base. A [h]Lista de Camaradagem[/] do menu mostra quais combinações de personagens iniciam esses eventos.
+3093|Selecione [h]Organizar Esquadrões Mobilizados[/] no menu para escolher o personagem que você controla em batalha e quem vai acompanhá-lo. Trocar de personagem não muda quem comanda a tropa.
+3094|Cada soldado tem [h]habilidades de apoio[/] diferentes, que podem ser usadas em batalha quando ele é escolhido como [h]membro acompanhante[/]. Mesmo que vocês se separem no combate, a habilidade de apoio continua valendo. Conforme a camaradagem aumenta, as habilidades de apoio podem mudar.
+3095|Mobilizar soldados aumenta a [t]fadiga[/] deles e afeta o poder de ataque.\n\n[$EXPEDITION_04]: o ATQ aumenta.\n\n[$EXPEDITION_05]: o ATQ não muda.\n\n[$EXPEDITION_06]: o ATQ diminui.

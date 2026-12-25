@@ -1,0 +1,490 @@
+27851|Um talento desses seria muito útil na Exploração.
+27852|Aposto que a comandante de divisão ficaria contente se eu capturasse um Titã vivo.
+27853|Eu pediria transferência se o capitão também fosse, mas... acho que isso não vai acontecer.
+27854|Aquele sinal de fumaça! O que está acontecendo?!
+27855|Então é isso que um membro treinado da Polícia do Interior consegue fazer, hein? Sem dúvida, é impressionante.
+27856|Não consigo me livrar da sensação ruim sobre ele, mas, com esses resultados, não posso dizer nada.
+27857|Alvo abatido. Que venha o próximo!
+27858|Isto deve facilitar um pouco as coisas para nós.
+27859|Tomara que seja o último desses que vamos ver.
+27860|Mais um inimigo da humanidade no chão!
+27861|Não podemos fugir deste adversário! Avancem com cuidado!
+27862|Um Anormal! Fiquem alertas!
+27863|Um sinal de fumaça... Temos que salvá-los.
+27864|Nossos aliados precisam de ajuda! É melhor ir, e rápido!
+27865|Obrigado, você me tirou de um aperto.
+27866|Muito obrigado pela gentil ajuda.
+27867|Obrigado pela ajuda, [0:HERO_FAMN]. Não esperava ser salvo por um novato.
+27868|Que bom que está aqui, [0:HERO_FSTN]. Ponha essa na minha conta.
+27869|[0:HERO_FSTN], eu sabia. Da próxima vez sou eu que TE salvo, combinado?
+27870|Cuidado nunca é demais. Fique em guarda!
+27871|Não podemos te perder agora. Tenha cuidado.
+27872|Não vai se repetir, capitão!
+27873|Obrigado. Agora, à missão!
+27874|Obrigado, comandante. Daqui em diante, o trabalho pesado é conosco.
+27875|Não queria envolver outro esquadrão nisto. Agora vou ficar bem. Obrigado.
+27876|Agir sob o seu comando e pelo senhor: é esse o nosso dever!
+27877|Não há vergonha em ser salvo, Oruo. Afinal, morto você não serve para nada!
+27878|Não podemos te perder, Eld. Então se cuide, tá?
+27879|Música para os meus ouvidos, Petra! Vamos!
+27880|Bom trabalho. Preciso me esforçar mais.
+27881|Incrível. Se eu treinar muito, um dia serei assim.
+27882|Nossa, [0:HERO_FAMN]. Esses não são os movimentos de um novato!
+27883|Existe o incrível e existe você, [0:HERO_FSTN]. Nós, superiores, temos que nos esforçar.
+27884|Sua força já é parte essencial da tropa, [0:HERO_FSTN].
+27885|O que preciso fazer para chegar ao seu nível, capitão...?
+27886|Bom trabalho! Pelo capitão, equipe!
+27887|Você é um soldado de verdade, Eren. Não, mais que isso!
+27888|Quando o capitão não está, você é sem dúvida o mais qualificado para nos liderar, Eld.
+27889|Incrível. É no que dá ter mais tempo de serviço que o capitão.
+27890|Como você derrotou um Titã tão forte?!
+27891|Você o matou?! Estou sem palavras!
+27892|Nota dez pelo esforço, novato. Mas nos faça um favor e se concentre em sobreviver, tá?
+27893|Eu nunca teria derrubado aquilo quando tinha a sua idade, [0:HERO_FSTN].
+27894|Foi obra sua, [0:HERO_FSTN]? Nossa. Talvez eu é que devesse receber ordens de VOCÊ!
+27895|Desculpe, preciso de uma mão.
+27896|É demais! Reforços!
+27897|Entendido. Deixe comigo.
+27898|Estou indo! Aguente!
+27899|Urgh... E eu tinha chegado tão longe...
+27900|Ajuda, por favor... Prefiro não morrer em vão.
+27901|Já chego aí! Só aguente!
+27902|Tenho que ajudar. Não vou deixar você morrer!
+27903|Ufa, você está bem?
+27904|É, ainda respiro.
+27905|Não consigo mais lutar. Desculpem, mas tenho que recuar.
+27906|É hora de eu recuar!
+27907|Gunther aqui. Imagino que os Titãs estejam para lá?
+27908|Cheguei a tempo? O reforço está aqui!
+27909|Prontos? Vamos!
+27910|Disseram que podemos fazer o que quisermos, mas não se empolguem demais.
+27911|Só depende de nós sair deste impasse.
+27912|Ainda dá tempo. Devemos salvá-los!
+27913|Não saiam correndo atrás deles às cegas! Precisamos ser espertos.
+27914|Mantenham a defesa firme! Não deixem os Titãs fazerem o que querem!
+27915|Recuar! Corram o mais rápido que puderem!
+27916|Isto é guerra! Vamos mostrar aos Titãs como nós, humanos, somos poderosos!
+27917|O tempo não está a nosso favor. Rápido!
+27918|Por favor, não corra riscos desnecessários.
+27919|Pode ser só uma pequena vitória, mas um dia vamos acabar com os Titãs!
+27920|Ufa, aguentamos.
+27921|Parece que escapamos.
+27922|Não é o resultado ideal, mas serve.
+27923|Conseguimos! Esta vitória é um novo começo para a humanidade!
+27924|Aquele sinal... Então fracassamos na missão?
+27925|Eu... Nós... falhamos... com toda a humanidade.
+27926|Ugh. Nesse ritmo, vão nos comer no almoço.
+27927|Não olhem para trás!
+27928|Vou salvar nossos companheiros!
+27929|Vou defender esta área! Nem um único Titã vai passar!
+27930|É melhor me juntar aos outros.
+27931|Avancem! Vão!
+27932|Ajudem os companheiros! Rápido!
+27933|Salvem os companheiros! Agora!
+27934|Defendam a área. Vocês dão conta?
+27935|Viram só?! Conseguimos!
+27936|Não, missão fracassada.
+27937|Abortando a missão.
+27938|Custe o que custar, vou deter o inimigo!
+27939|Não temos a menor chance!
+27940|Cada missão nos deixa mais perto do triunfo de toda a humanidade!
+27941|Ser mandado para a luta tão de repente deve ser difícil para os novatos deste ano.
+27942|Enquanto seus companheiros te cobrirem, tudo se resolve.
+27943|Não tenho muito a dizer sobre o comandante e o capitão, mas confio neles!
+27944|O preço de um erro de julgamento é alto. Devo ficar vigilante.
+27945|Aí está você, [0:HERO_FSTN]. Ser salvo por você está virando hábito.
+27946|Obrigado. Fico feliz em servir ao seu lado.
+27947|Obrigado, comandante! Mas acho que o senhor me dá crédito demais.
+27948|É tudo graças ao tempo de treino que o senhor nos dá!
+27949|Tá, eu sabia que ele não era um soldado qualquer, mas nunca imaginei isto...
+27950|Acho que é disso que você é capaz se ficar tempo suficiente na Exploração.
+27951|Foi um bom número de abates. Eu diria que contribuímos.
+27952|Sumam deste mundo, Titãs vis!
+27953|Ha! Quem subestima os humanos vira tirinhas.
+27954|Agora vocês conhecem o poder da Exploração!
+27955|Não estou otimista em enfrentar este.
+27956|Um Anormal. Deixem comigo!
+27957|Ao sinal! Nossos aliados precisam de ajuda!
+27958|Temos que chegar antes que sejam exterminados!
+27959|Agradeço a ajuda.
+27960|Obrigado! Daqui em diante vou ter cuidado!
+27961|Você é novato, entrou com o Eren, né? Obrigado pela ajuda.
+27962|Você me salvou, [0:HERO_FSTN]. Com certeza vou retribuir o favor.
+27963|[0:HERO_FSTN]...! Você é um santo. Obrigado.
+27964|Todos precisamos de ajuda às vezes.
+27965|Por favor, recue se for demais para você.
+27966|Muito grato, capitão! Agora estou bem.
+27967|Obrigado por me salvar. Que bom que somos do mesmo esquadrão!
+27968|Nós é que devíamos te salvar... Enfim, obrigado, Eren!
+27969|Sem o senhor, capitão, este esquadrão não é nada.
+27970|Agora você fala demais, Oruo, mas lembra da sua primeira missão? Estava tremendo nas botas!
+27971|Não foi nada, Petra. Você tem mais assistências que todos. Precisamos de você!
+27972|Vejo que está em plena forma. Vamos com tudo, Gunther!
+27973|Muito bem! Agora é a minha vez!
+27974|Você está em excelente forma hoje.
+27975|Louvável, [0:HERO_FAMN]. Só não esqueça de pensar antes de agir.
+27976|Não me surpreendo fácil, mas, uau, [0:HERO_FSTN]. Mostre mais!
+27977|Soldados habilidosos como você são o futuro desta tropa, [0:HERO_FSTN]!
+27978|Ninguém chega aos pés do capitão... Mas vou fazer o possível para apoiá-lo!
+27979|Muito bem aí. Também vou fazer a minha parte pelo esquadrão!
+27980|No começo eu tinha dúvidas sobre você, mas agora vejo como é valioso para a humanidade, Eren!
+27981|É um estrategista brilhante e um dos matadores de Titãs mais fortes. Não há escolha melhor para comandar a Exploração.
+27982|Uau. Vejo que a Estacionária também tem sua estrela.
+27983|Você matou aquele monstro?! Não acredito!
+27984|Eu sabia que você era forte, mas isso foi inacreditável.
+27985|Trabalho esplêndido, [0:HERO_FAMN]. Só não force demais. Desconfiar do adversário também é uma habilidade.
+27986|Mais um abate, [0:HERO_FSTN]? E já perdeu aquela imprudência de novato. Ótimo!
+27987|Você é uma fera, [0:HERO_FSTN]. Não sei se eu teria derrubado esse.
+27988|Podem me ajudar aqui?
+27989|É demais. Uma ajudinha, por favor!
+27990|Isso parece grave. Tenho que ajudar.
+27991|Só vou atrapalhar todo mundo.
+27992|Desculpe pedir, mas me ajude, por favor!
+27993|Eu ajudo! Consegue continuar?
+27994|Não tenha tanta pressa de chegar à próxima vida.
+27995|Ufa, você está bem.
+27996|Estou bem. Pronto para seguir.
+27997|Não precisa se preocupar comigo.
+27998|Para mim acabou. Recuando!
+27999|Não posso correr mais riscos. Vou recuar.
+28000|Desculpem a espera.
+28001|Vejo que a situação ainda não se resolveu. Lá vou eu!
+28002|Certo, vamos terminar logo esta missão!
+28003|Lutem com toda a alma! Não se arrependam de não ter dado tudo!
+28004|Só não morram por nada! Lutem com toda a força e sobrevivam!
+28005|Temos que salvá-los, por maior que seja o risco.
+28006|Não deixem que escapem! Vão, o mais rápido que puderem!
+28007|Concentrem-se na defesa! Parem os Titãs!
+28008|Só temos que dar o fora daqui! Evitem conflitos desnecessários!
+28009|Agora é hora de resolver tudo de uma vez por todas!
+28010|E o tempo que resta é... Ih. Só corram!
+28011|Não percam de vista o nosso objetivo.
+28012|Vou garantir que qualquer missão seja cumprida!
+28013|Pelo menos vencemos esta batalha, mesmo que ainda não a guerra.
+28014|Vamos ser gratos por ter mantido a posição.
+28015|Conseguimos escapar. Tomara que da próxima vez a gente é que os persiga.
+28016|Há um lado bom até em situações como esta.
+28017|É um grande passo à frente! Para nós e para toda a humanidade!
+28018|Missão fracassada. Eu não tinha o que era preciso.
+28019|Alguém... me vingue.
+28020|Estão nas cordas.
+28021|Não temos chance de vencer. Não devíamos recuar?!
+28022|Vou levar esta missão até o fim!
+28023|Avançando rumo ao objetivo!
+28024|Alguém os salve!
+28025|De jeito nenhum vão passar por aqui!
+28026|Vou me juntar aos outros.
+28027|Avancem! Não olhem para trás!
+28028|Ajudem eles agora!
+28029|Que desastre. Hora de repensar!
+28030|Farei tudo o que for preciso para matar os Titãs!
+28031|No fim... simplesmente não somos fortes o bastante.
+28032|O valor de um soldado não se mede pelos abates. Tirar os amigos de um aperto também é importante.
+28033|Comando o esquadrão quando o capitão não está. Não encaro essa responsabilidade com leviandade.
+28034|Seja qual for a situação, confio totalmente no julgamento do capitão e do comandante.
+28035|Sozinhos somos fracos... mas, quando nos unimos, somos tudo menos isso!
+28036|Sobrevivi a tantas campanhas. De jeito nenhum vou morrer hoje!
+28037|Um abate de manual, [0:HERO_FAMN]. Você levou a sério o Corpo de Cadetes.
+28038|Lindo. Lembre-se dessa manobra, por mais que suba de patente.
+28039|Você não é um novato comum, [0:HERO_FAMN]. Tem um grande futuro pela frente.
+28040|Belos movimentos, Nifa. Por acaso foi a Hange que te treinou?
+28041|Uau... Acompanhando o capitão? Aquele ali parece um raio...
+28042|Hoje estou pegando fogo!
+28043|Caiu! Ao próximo alvo!
+28044|Ufa. A comandante não vai gostar, mas parar para estudar AQUILO seria a minha morte.
+28045|Isso é o que eu chamo de espécime raro! ...O que era aquilo, afinal?
+28046|Que tipo de Titã é aquele?! A comandante vai explodir se o vir.
+28047|É um Anormal!
+28048|É um pedido de socorro! Estou indo!
+28049|Aquele sinal de fumaça...! Eles não têm muito tempo!
+28050|Obrigado. Você salvou minha vida.
+28051|Foi por um triz. Obrigado pela ajuda.
+28052|Obrigado, [0:HERO_FAMN]. Não é minha intenção pôr novatos em perigo.
+28053|Salvo por você de novo, [0:HERO_FSTN]. Espero que não se incomode com o trabalho extra.
+28054|Você é meu herói, [0:HERO_FSTN]. Eu sabia que você viria!
+28055|É para isso que servem os companheiros.
+28056|Você percebeu que eu corria perigo e veio. Obrigado.
+28057|É uma honra ser ajudado pelo comandante da tropa. Obrigado.
+28058|Obrigado, senhor! Dei um passo maior que a perna.
+28059|Agora entendo por que o Esquadrão Levi tem mais abates confirmados.
+28060|Por favor, só não vá morrer por aí!
+28061|Que bom que está bem. Vou voltar à minha missão!
+28062|Você está pegando fogo! Tenho que acompanhar!
+28063|Uau! Que impressionante!
+28064|Que novato valente, [0:HERO_FAMN]!
+28065|Mandou bem, [0:HERO_FSTN]! Tomara que um pouco do seu talento passe para mim.
+28066|Eu diria que você já é forte o bastante para ajudar nos experimentos da comandante!
+28067|E eu achando que a senhora só tinha vindo observar os Titãs! Desculpe ter duvidado!
+28068|Boa, Eren! Imagino que os experimentos da comandante tenham te deixado mais forte?
+28069|Essa força é um dos motivos de ele comandar com tanta naturalidade uma tropa de excêntricos.
+28070|Não esperava menos da equipe escolhida pelo mais forte da humanidade.
+28071|Muito bem, senhor! Sua coragem é sempre um espetáculo.
+28072|Você matou aquele Titã? Inacreditável.
+28073|Achei que aquele Titã fosse invencível! Agora já vi de tudo!
+28074|Você conseguiu isso, [0:HERO_FAMN]? Os novatos deste ano são mesmo demais.
+28075|Você acabou com aquela fera, [0:HERO_FSTN]?! De soldado comum você não tem nada.
+28076|Com essa habilidade, [0:HERO_FSTN], talvez você tivesse conseguido trazer aquela coisa viva...
+28077|Pode me dar uma mão?!
+28078|Desculpe, mas preciso de ajuda aqui!
+28079|Acho que logo vou estar fora de combate...
+28080|Desculpem... Cheguei ao meu limite!
+28081|Não vou perder mais companheiros!
+28082|Entendido! Estou indo te buscar!
+28083|Estou bem.
+28084|É, estou bem.
+28085|Tenho vergonha de encarar a comandante.
+28086|Preciso pensar na próxima missão. Por ora, acabou para mim.
+28087|Solicito relatório da situação!
+28088|Antes tarde do que nunca!
+28089|Titãs avistados! Que comece a batalha!
+28090|Sou o único que consegue impedir a comandante de perder o controle!
+28091|Ainda temos um fio de esperança! Vamos lutar!
+28092|Vamos logo! A vida dos nossos companheiros está em jogo!
+28093|Não deixem os Titãs escaparem!
+28094|Não deixem os Titãs tomarem este território!
+28095|Os Titãs estão se aproximando! Saiam daqui o mais rápido possível!
+28096|A vitória da humanidade está enfim ao nosso alcance!
+28097|Não há tempo a perder!
+28098|Vou garantir que cumpramos a missão!
+28099|Isso! A vitória é nossa!
+28100|Nossa defesa resistiu! A vitória é nossa!
+28101|Escapamos! Retirada concluída!
+28102|Não é o resultado que esperávamos, mas a missão acabou.
+28103|Vencemos, né? Nós, humanos, vencemos os Titãs!
+28104|É o sinal de retirada total! Parece que fracassamos na missão.
+28105|A culpa é minha. Desculpem.
+28106|Está indo a nosso favor! Não aliviem!
+28107|Estão todos cansados. Isso não está bom...
+28108|Iniciando a missão!
+28109|Tenho que salvar nossos companheiros!
+28110|Não vou deixar nosso território cair em mãos inimigas!
+28111|Salvem os companheiros!
+28112|Conseguimos! Missão cumprida!
+28113|Lamento dizer que fracassamos na missão!
+28114|A operação não é mais viável! Abandonando a missão!
+28115|Sirvo diretamente à comandante Hange Zoë! Os Titãs ainda não vão me vencer!
+28116|Nunca serei como a comandante.
+28117|Bebi demais ontem à noite. Demais mesmo.
+28118|É só tirar os olhos da comandante por um segundo que ela sai fazendo loucura.
+28119|Servir a alguém com um lado selvagem nos deixa mais prudentes.
+28120|A Exploração é mesmo uma turma peculiar.
+28121|Desculpe por você ter que se envolver, Nifa. Mas obrigado.
+28122|Somos do mesmo esquadrão, não somos? Claro que vou ajudar.
+28123|O comandante Sadies é uma lenda! Não admira que os comandantes de divisão confiem tanto nele.
+28124|Boa, Nifa! Vou ter que dar tudo de mim para te acompanhar!
+28125|Continue com o bom trabalho, Floch! Só nunca baixe a guarda.
+28126|Cada movimento é perfeitamente controlado... É como ver o capitão Levi.
+28127|Não aliviem! Atravessem de vez!
+28128|Consegui... mas não há tempo para comemorar.
+28129|Esse foi difícil, mas eu o venci pelo cansaço!
+28130|Nunca mais quero encontrar outro assim.
+28131|As chances não parecem boas, mas temos que lutar!
+28132|Cuidado! É um Anormal!
+28133|Você é novato, né? [0:HERO_FAMN], não é? Obrigado por me salvar.
+28134|A próxima ajuda vai vir de mim, [0:HERO_FSTN]. Obrigado.
+28135|Obrigado, como sempre, [0:HERO_FSTN]. Você é meu herói.
+28136|Não foi nada.
+28137|Não há de quê. Agora vamos limpar os Titãs que restam.
+28138|Sabe o que eu acho, Eren? Vale a pena arriscarmos a vida por você.
+28139|Obrigado. Mas da próxima vez não se preocupe comigo. Precisamos de você no seu melhor, sem distrações.
+28140|Desculpe por isso. Lutando assim, talvez eu não devesse dar ordens, ha!
+28141|Desculpe arrastá-lo até a linha de frente, senhor!
+28142|Digo o mesmo, Rico. Da próxima vez que eu vacilar, espero que você venha correndo!
+28143|Sem problema, Mitabi. Você me salvou da última vez, então estamos quites.
+28144|Se me permite discordar, senhor, nada é mais essencial a esta tropa que o seu engenho e o seu julgamento.
+28145|Por favor, deixe o trabalho pesado conosco, senhor!
+28146|Incrível!
+28147|Mandou bem, [0:HERO_FAMN]. Gosto do seu entusiasmo!
+28148|Muito bem, [0:HERO_FSTN]. Um soldado como você seria útil na Estacionária.
+28149|Você é bom demais, [0:HERO_FSTN]. Não sobra nada para nós, da elite, matarmos!
+28150|Mal posso esperar para ver a sua próxima carta na manga, Eren.
+28151|Você é um gênio do combate, Ackermann! Tremo só de pensar em como foi a sua infância.
+28152|Nós, da elite, somos exemplo para os outros soldados. Precisamos ficar no topo.
+28153|O senhor se vira na linha de frente como um soldado de elite, comandante.
+28154|O capitão Woermann plana como um pássaro. Ainda temos muito a aprender com ele.
+28155|Matar um Titã assim...?! Como alguém pode ser tão poderoso?
+28156|Uma demonstração perfeita de como derrubar um Titã.
+28157|Achei que você estava sendo imprudente, mas parece que sabia o que fazia, [0:HERO_FAMN].
+28158|Você destruiu aquele Titã, [0:HERO_FSTN]. É praticamente da elite.
+28159|Junto com você, não há Titã que não possamos derrubar.
+28160|Preciso de apoio aqui!
+28161|Vou resistir... até... o fim.
+28162|Estou pronto... para dar... a minha vida.
+28163|Não desista. Não vou te abandonar.
+28164|Não há tempo a perder! Tenho que correr!
+28165|A questão é: você ainda consegue lutar?
+28166|Hah, ainda posso lutar!
+28167|É isso. Vou recuar.
+28168|Ian Dietrich aqui, pronto para a batalha!
+28169|Entrando na luta!
+28170|É agora! Avancem!
+28171|Vamos cuidar desses Titãs e depois sair para beber!
+28172|Fomos nós que deixamos a situação chegar a isto.
+28173|Aguentem! O Esquadrão de Elite vai salvar vocês!
+28174|Os Titãs estão fugindo! Persigam e destruam!
+28175|Não importa quantos de nós percam a vida, vamos defender esta área!
+28176|Os Titãs estão se aproximando! Recuem!
+28177|Pelo futuro da humanidade, avancem!
+28178|Não há tempo para pensar! Só sigam em frente!
+28179|Entendido!
+28180|Vencemos!
+28181|Vocês perseveraram, equipe. Missão bem-sucedida.
+28182|Foi por pouco, mas escapamos.
+28183|A batalha acabou... mas não estou contente com o resultado.
+28184|Vitória da humanidade. Então este dia enfim chegou.
+28185|Fracassamos na missão?! Então é isso: todas as unidades, recuar!
+28186|A humanidade não tem mais esperança de vitória.
+28187|Mantenham o ritmo!
+28188|Seja como for, os Titãs estão nos dominando.
+28189|Hora de começar esta campanha!
+28190|Eu vou na frente!
+28191|Vou deter os Titãs!
+28192|Vou me juntar a eles.
+28193|Salvem os companheiros! Não os deixem morrer!
+28194|Concentrem todo o esforço na defesa!
+28195|Missão cumprida!
+28196|Acabaram com a gente. Missão fracassada.
+28197|A missão é inviável! Abortando!
+28198|Vou continuar resistindo até o fim.
+28199|Por mais que lutemos, a humanidade nunca vai conseguir resistir aos Titãs.
+28200|Sabe como nos chamam? A "elite da elite". Nosso desempenho deve estar à altura do título.
+28201|Se houver uma mínima chance de a humanidade repelir os Titãs... estou disposto a apostar tudo nela.
+28202|A Estacionária existe para proteger as cidades que ficam na linha de frente.
+28203|Quero terminar logo com isto e tomar uma boa bebida.
+28204|Ponho o coração e a alma em cada missão.
+28205|Lutar tão bem e tão jovem... Cara, esses Exploradores são durões!
+28206|Então esse é o transferido da Estacionária, hein? Está indo bem, pelo menos até agora.
+28207|Não confiaria minha vida a ele, mas luta bem, com certeza.
+28208|A vantagem dos Titãs está no número. Vamos diminuí-lo um pouco.
+28209|Mais um no chão! Ao próximo alvo!
+28210|Não esperava um tão feroz. Que bom que ainda tenho braços e pernas.
+28211|Quanto maior, maior a queda.
+28212|Temam a humanidade!
+28213|Aquele sinal de fumaça... É um pedido de socorro!
+28214|Aquele sinal de fumaça?! Temos que correr!
+28215|Escapei dessa graças a você.
+28216|Obrigada! Nem quero pensar no que aconteceria se você não viesse.
+28217|Desculpe o trabalho, [0:HERO_FAMN]. Agora eu compenso.
+28218|Obrigada, [0:HERO_FSTN]. Saber que você me cobre faz toda a diferença.
+28219|Não baixe a guarda ainda. Há mais Titãs.
+28220|Só fiz o melhor para a missão.
+28221|Obrigada, Jaeger. Vou ficar bem. Volte a priorizar a missão.
+28222|Você me salvou, Ackermann. Espero que faça o mesmo pelos outros.
+28223|Comandante?! Não sou digna desta honra!
+28224|Acho que você é um líder muito capaz, Ian.
+28225|Bem dito, Mitabi. Agimos como esquadrão, não como indivíduos.
+28226|Não sou nem de longe tão forte quanto você pensa. Desesperada, talvez.
+28227|Bom trabalho.
+28228|Excepcional.
+28229|Você é bem mais ágil que qualquer novato que já vi, [0:HERO_FAMN]. Que tipo de treinamento te deram?
+28230|Sei que você é capaz de ainda mais, [0:HERO_FSTN]. Continue!
+28231|Com você nas nossas fileiras, [0:HERO_FSTN], a vitória da humanidade não é mais fantasia.
+28232|Centenas de soldados arriscaram a vida pela sua. Mostre que o risco deles tem sentido.
+28233|Você tinha razão. Sua especialidade é rasgar carne.
+28234|É isso que faz de nós a elite.
+28235|O capitão é assim. Move-se como seda ao vento.
+28236|Trabalho espantoso, comandante. Sob os seus cuidados, o sul é uma fortaleza impenetrável.
+28237|Um humano derrotar um Titã tão forte assim... É inacreditável.
+28238|Foi extraordinário! Você é um modelo para todos nós.
+28239|Uau, você conseguiu mesmo, [0:HERO_FAMN]. Mas não deixe subir à cabeça.
+28240|Não foi sorte. Foi mérito seu, [0:HERO_FSTN]. Impressionante!
+28241|Você picou aquele gigante em pedacinhos, [0:HERO_FSTN]! É a nova arma secreta da tropa.
+28242|Falta gente aqui! Preciso de apoio!
+28243|Um reforço cairia bem!
+28244|Não vou permitir que morram.
+28245|Eu te cubro!
+28246|Vou lutar... até o último suspiro.
+28247|Preciso de apoio agora mesmo!
+28248|Aguente! Não vou deixar você morrer em vão!
+28249|Vejo que ainda está vivo e inteiro.
+28250|Cheguei até aqui só para vacilar...?!
+28251|Não é preciso exagerar. Vou recuar.
+28252|Bem na hora, pelo visto.
+28253|Deixem o resto comigo!
+28254|Titãs à frente! Atacar!
+28255|Sintam o poder do Esquadrão de Elite!
+28256|Agora é a vez de vocês nos temerem, Titãs!
+28257|Não os deixem morrer em vão! Temos que salvá-los!
+28258|A perseguição começou! Não deixem escapar nenhum!
+28259|Defendam esta área até o último homem! Nenhuma dessas coisas passa!
+28260|Todas as unidades, recuar! Nem tentem lutar!
+28261|Hoje a humanidade vai derrotar os Titãs! Vamos!
+28262|Não há tempo a perder! Rápido!
+28263|O Esquadrão de Elite deve sempre lutar com compostura.
+28264|Missão cumprida. Muito bem, equipe.
+28265|Conseguimos. Contivemos os Titãs.
+28266|Retirada concluída! Mas não se esqueçam dos que perderam a vida.
+28267|Nossas perdas foram grandes demais para comemorar.
+28268|Esta vitória foi possível graças aos que caíram!
+28269|Ordem de recuar?! Fracassamos na missão?
+28270|Não...! Nossas perdas terão sido em vão?!
+28271|Até aqui, foi tudo tranquilo.
+28272|Por que isto não está saindo conforme o plano?!
+28273|Hora de usar a estratégia que planejamos!
+28274|Avançando.
+28275|Dando apoio.
+28276|Indo ao resgate.
+28277|Deixem a defesa comigo.
+28278|Iniciar o avanço!
+28279|Resgatem os companheiros!
+28280|Reforcem a defesa!
+28281|Missão abortada!
+28282|Não vou deixar que acabe assim!
+28283|O que será preciso para vencermos os Titãs?
+28284|Como soldado, estou pronta para dar a vida. Mas isso não quer dizer que eu não tenha opinião.
+28285|A tropa está no limite, mas lutamos mesmo assim. Soldados e tempo são recursos que não se desperdiçam.
+28286|Lutarei até o último suspiro se for para ensinar aqueles Titãs a temer a humanidade.
+28287|Quantos humanos será que vão perder a vida nesta batalha?
+28288|Se houver a mínima chance, temos que agarrá-la.
+28289|Boa habilidade. É esse tipo de soldado que queremos na Estacionária.
+28290|Se eu entrasse na PM agora, meus companheiros mortos nunca me perdoariam.
+28291|Esses caras dariam trabalho ao Esquadrão de Elite. A Polícia do Interior é mesmo muito bem treinada.
+28292|Foi muita coragem sua, Floch. Vou ter trabalho para te acompanhar.
+28293|Se ignorarmos a arrogância, não há dúvida da habilidade daquele soldado.
+28294|Enfrentar o Esquadrão de Elite tem consequências letais!
+28295|Fizemos mesmo uma limpeza.
+28296|Droga, quase morri ali! Tomara que não haja mais desses...
+28297|Caiu! Agora as coisas devem ficar um pouco mais fáceis.
+28298|Isto não vai ser divertido. Nem um pouco.
+28299|É... um Anormal?!
+28300|Um sinal de fumaça! O que está acontecendo?
+28301|Aquele sinal de fumaça é problema. É melhor correr.
+28302|Nossa, salvo por um garoto... Ah, bom, te devo uma!
+28303|Desculpe o incômodo, [0:HERO_FSTN]! Ei, o almoço é por minha conta, tá?
+28304|Obrigado, [0:HERO_FSTN]. Você vive limpando a minha bagunça.
+28305|Não foi nada. Volte ao trabalho.
+28306|É o dever de um soldado.
+28307|Acho que não estou mais em posição de te chamar de garoto!
+28308|Ouvi dizer que havia um novato matador à solta... e era verdade. Me lembre de ficar do seu lado!
+28309|Obrigado! Cuidar uns dos outros: é por isso que somos a elite.
+28310|Obrigado, comandante Pyxis! Não vai se repetir!
+28311|Salvo por um explorador, é? Que bom servir com você!
+28312|Por favor... Se eu desse as ordens, estaríamos todos mortos!
+28313|Recomponha-se, Rico! Sei que você pode mais.
+28314|Obrigado, senhor. Suas palavras são uma honra grande demais para mim.
+28315|Por favor, tenha cuidado, capitão. Nem sempre estaremos por perto.
+28316|Hum, nada mau.
+28317|Isso está totalmente fora do meu alcance.
+28318|Falta um pouco de refino, mas está bom, [0:HERO_FAMN]. Agora vou te mostrar como a elite trabalha!
+28319|Nunca vi um novato com tanta habilidade. Você tem um futuro brilhante, [0:HERO_FSTN]. De cegar, até!
+28320|Você continua a impressionar, [0:HERO_FSTN]. Tenho orgulho da nossa amizade!
+28321|Boaaa. Você é mesmo uma arma ambulante.
+28322|Meus parabéns. Agora entendo por que o Ian te mandou com a elite dele.
+28323|É disso que estou falando! A elite vai abrir caminho direto por essas muralhas de carne!
+28324|O comandante só pode treinar nas horas vagas...
+28325|Muito bem. Parece que a Estacionária também tem a sua elite!
+28326|Bom trabalho! Parece que preciso me esforçar mais.
+28327|Você derrotou aquele Titã?! Se feriu?
+28328|Bom saber que você não estava só atacando às cegas, [0:HERO_FAMN]!
+28329|Que tipo de treino você faz, [0:HERO_FSTN]? Foi surreal!
+28330|Você nasceu para matar Titãs, [0:HERO_FSTN]. Nenhum desses monstros é páreo.
+28331|Ei, uma ajudinha aqui?!
+28332|Mas que droga, preciso de ajuda!
+28333|Não posso simplesmente deixá-los!
+28334|Droga, cadê os meus reforços?
+28335|Solicito ajuda imediata! Não consigo segurá-los!
+28336|Aguente mais um pouco! Não desista!
+28337|Entendido! Já chego aí!
+28338|Ainda está vivo?
+28339|É, vou sobreviver.
+28340|Desculpem... Preciso recuar.

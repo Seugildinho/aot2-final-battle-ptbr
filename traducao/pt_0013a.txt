@@ -1,0 +1,244 @@
+5150|Aumenta um pouco a força.
+5151|Aumenta bastante a força.
+5152|Aumenta muito a força.
+5153|Aumenta um pouco a destreza.
+5154|Aumenta bastante a destreza.
+5155|Aumenta muito a destreza.
+5156|Aumenta um pouco a concentração.
+5157|Aumenta bastante a concentração.
+5158|Aumenta muito a concentração.
+5159|Aumenta um pouco a agilidade.
+5160|Aumenta bastante a agilidade.
+5161|Aumenta muito a agilidade.
+5162|Aumenta um pouco a saúde.
+5163|Aumenta bastante a saúde.
+5164|Aumenta muito a saúde.
+5165|Aumenta um pouco a liderança.
+5166|Aumenta bastante a liderança.
+5167|Aumenta muito a liderança.
+5183|Aumenta um pouco a força. (Efeito de Conjunto)
+5184|Aumenta bastante a força. (Efeito de Conjunto)
+5185|Aumenta um pouco a destreza. (Efeito de Conjunto)
+5186|Aumenta bastante a destreza. (Efeito de Conjunto)
+5187|Aumenta um pouco a concentração. (Efeito de Conjunto)
+5188|Aumenta bastante a concentração. (Efeito de Conjunto)
+5189|Aumenta um pouco a agilidade. (Efeito de Conjunto)
+5190|Aumenta bastante a agilidade. (Efeito de Conjunto)
+5191|Aumenta um pouco a saúde. (Efeito de Conjunto)
+5192|Aumenta bastante a saúde. (Efeito de Conjunto)
+5193|Aumenta um pouco a liderança. (Efeito de Conjunto)
+5194|Aumenta bastante a liderança. (Efeito de Conjunto)
+5195|Aumenta muito a força.\n(Efeito de Conjunto)
+5196|Aumenta muito a destreza.\n(Efeito de Conjunto)
+5197|Aumenta muito a concentração.\n(Efeito de Conjunto)
+5198|Aumenta muito a agilidade.\n(Efeito de Conjunto)
+5199|Aumenta muito a saúde.\n(Efeito de Conjunto)
+5200|Aumenta muito a liderança.\n(Efeito de Conjunto)
+5204|Titã Bizarro 1
+5205|Titã Bizarro 2
+5206|Titã Bizarro 3
+5207|Titã Bizarro 4
+5208|Titã Bizarro 5
+5269|Força +1
+5270|Força +2
+5271|Destreza +1
+5272|Destreza +2
+5273|Concentração +1
+5274|Concentração +2
+5275|Agilidade +1
+5276|Agilidade +2
+5277|Saúde +1
+5278|Saúde +2
+5279|Liderança +1
+5280|Liderança +2
+5281|Gás e Lâminas +1
+5282|Gás e Lâminas +2
+5283|Gás e Lâminas +3
+5284|Redução de Fadiga Nv.1
+5285|Redução de Fadiga Nv.2
+5286|Redução de Fadiga Nv.3
+5287|Bom de Negócio Nv.1
+5288|Bom de Negócio Nv.2
+5289|Bom de Negócio Nv.3
+5290|Olhar Apurado Nv.1
+5291|Olhar Apurado Nv.2
+5292|Olhar Apurado Nv.3
+5293|Virtuoso Nv.1
+5294|Virtuoso Nv.2
+5295|Virtuoso Nv.3
+5296|Treino com Lâminas Nv.1
+5297|Treino com Lâminas Nv.2
+5298|Treino com Lâminas Nv.3
+5299|Treino com Armas de Fogo Nv.1
+5300|Treino com Armas de Fogo Nv.2
+5301|Treino com Armas de Fogo Nv.3
+5320|Restaurador +1
+5321|Restaurador +2
+5322|Restaurador +3
+5323|Sinal de Alerta de Batalha +1
+5324|Sinal de Alerta de Batalha +2
+5325|Sinal de Alerta de Batalha +3
+5326|Arma de Contenção +1
+5327|Arma de Contenção +2
+5328|Arma de Contenção +3
+5329|Sinal de Socorro +1
+5330|Sinal de Socorro +2
+5331|Sinal de Socorro +3
+5332|Sinal de Construção +1
+5333|Sinal de Construção +2
+5334|Sinal de Construção +3
+5335|Carregador de Munição Comum +1
+5336|Carregador de Munição Comum +2
+5337|Carregador de Munição Comum +3
+5338|Conhecimento de Paralisia Nv.1
+5339|Conhecimento de Paralisia Nv.2
+5340|Conhecimento de Paralisia Nv.3
+5341|Conhecimento de Ignição Nv.1
+5342|Conhecimento de Ignição Nv.2
+5343|Conhecimento de Ignição Nv.3
+5344|Conhecimento Letal Nv.1
+5345|Conhecimento Letal Nv.2
+5346|Conhecimento Letal Nv.3
+5347|Aumenta em 1 a força do personagem que você controla.
+5348|Aumenta em 2 a força do personagem que você controla.
+5349|Aumenta em 3 a força do personagem que você controla.
+5350|Aumenta em 1 a destreza do personagem que você controla.
+5351|Aumenta em 2 a destreza do personagem que você controla.
+5352|Aumenta em 3 a destreza do personagem que você controla.
+5353|Aumenta em 1 a concentração do personagem que você controla.
+5354|Aumenta em 2 a concentração do personagem que você controla.
+5355|Aumenta em 3 a concentração do personagem que você controla.
+5356|Aumenta em 1 a agilidade do personagem que você controla.
+5357|Aumenta em 2 a agilidade do personagem que você controla.
+5358|Aumenta em 3 a agilidade do personagem que você controla.
+5359|Aumenta em 1 a saúde do personagem que você controla.
+5360|Aumenta em 2 a saúde do personagem que você controla.
+5361|Aumenta em 3 a saúde do personagem que você controla.
+5362|Aumenta em 1 a liderança do personagem que você controla.
+5363|Aumenta em 2 a liderança do personagem que você controla.
+5364|Aumenta em 3 a liderança do personagem que você controla.
+5404|Aumenta em 1 a quantidade inicial e máxima de restauradores.
+5405|Aumenta em 2 a quantidade inicial e máxima de restauradores.
+5406|Aumenta em 3 a quantidade inicial e máxima de restauradores.
+5407|Aumenta em 1 a quantidade inicial e máxima de sinais de alerta de batalha.
+5408|Aumenta em 2 a quantidade inicial e máxima de sinais de alerta de batalha.
+5409|Aumenta em 3 a quantidade inicial e máxima de sinais de alerta de batalha.
+5410|Aumenta em 1 a quantidade inicial e máxima de armas de contenção.
+5411|Aumenta em 2 a quantidade inicial e máxima de armas de contenção.
+5412|Aumenta em 3 a quantidade inicial e máxima de armas de contenção.
+5413|Aumenta em 1 a quantidade inicial e máxima de sinais de socorro.
+5414|Aumenta em 2 a quantidade inicial e máxima de sinais de socorro.
+5415|Aumenta em 3 a quantidade inicial e máxima de sinais de socorro.
+5416|Aumenta em 1 a quantidade inicial e máxima de sinais de construção.
+5417|Aumenta em 2 a quantidade inicial e máxima de sinais de construção.
+5418|Aumenta em 3 a quantidade inicial e máxima de sinais de construção.
+5419|Aumenta em 1 a quantidade inicial e máxima de carregadores de munição comum.
+5420|Aumenta em 2 a quantidade inicial e máxima de carregadores de munição comum.
+5421|Aumenta em 3 a quantidade inicial e máxima de carregadores de munição comum.
+5439|Arma de Primeira Geração
+5440|Arma de Primeira Geração Mk II
+5441|Arma de Primeira Geração Mk III
+5442|Arma de Segunda Geração
+5443|Arma de Segunda Geração Mk II
+5444|Arma de Segunda Geração Mk III
+5445|Arma de Terceira Geração
+5446|Arma de Terceira Geração Mk II
+5447|Arma de Terceira Geração Mk III
+5448|Arma Perfeita
+5449|Canhão Duro
+5450|Canhão Duro Rev.2
+5451|Canhão Pesado
+5452|Canhão Pesado Rev.2
+5453|Canhão Temível
+5454|RF-01 Krieger
+5455|RF-01 Krieger Personalizado
+5456|RF-11 Jaeger
+5457|RF-11 Jaeger Personalizado
+5458|RF-21 Meister
+5459|Cano Valete
+5460|Cano Rainha
+5461|Cano Rei
+5462|Cano Ás
+5463|Cano Curinga
+5464|Luvas do Barão
+5465|Luvas do Marquês
+5466|Luvas do Príncipe
+5467|Luvas do Duque
+5468|Luvas do Grão-duque
+5474|Blaster Estelar
+5475|Blaster Cosmos
+5476|Blaster Espacial
+5477|Blaster Galáctico
+5478|Blaster Gênesis
+5519|Cartucheira de Primeira Geração
+5520|Cartucheira de Primeira Geração Mk II
+5521|Cartucheira de Primeira Geração Mk III
+5522|Cartucheira de Segunda Geração
+5523|Cartucheira de Segunda Geração Mk II
+5524|Cartucheira de Segunda Geração Mk III
+5525|Cartucheira de Terceira Geração
+5526|Cartucheira de Terceira Geração Mk II
+5527|Cartucheira de Terceira Geração Mk III
+5528|Cartucheira Perfeita
+5529|Suporte Duro
+5530|Suporte Duro Rev.2
+5531|Suporte Pesado
+5532|Suporte Pesado Rev.2
+5533|Suporte Temível
+5534|TN-01 Krieger
+5535|TN-01 Krieger Personalizado
+5536|TN-11 Jaeger
+5537|TN-11 Jaeger Personalizado
+5538|TN-21 Meister
+5539|Cinto Valete
+5540|Cinto Rainha
+5541|Cinto Rei
+5542|Cinto Ás
+5543|Cinto Curinga
+5544|Faixa do Barão
+5545|Faixa do Marquês
+5546|Faixa do Príncipe
+5547|Faixa do Duque
+5548|Faixa do Grão-duque
+5554|Carregador Estelar
+5555|Carregador Cosmos
+5556|Carregador Espacial
+5557|Carregador Galáctico
+5558|Carregador Gênesis
+5599|Mecanismo de Primeira Geração
+5600|Mecanismo de Primeira Geração Mk II
+5601|Mecanismo de Primeira Geração Mk III
+5602|Mecanismo de Segunda Geração
+5603|Mecanismo de Segunda Geração Mk II
+5604|Mecanismo de Segunda Geração Mk III
+5605|Mecanismo de Terceira Geração
+5606|Mecanismo de Terceira Geração Mk II
+5607|Mecanismo de Terceira Geração Mk III
+5608|Mecanismo Perfeito
+5609|Motor Duro
+5610|Motor Duro Rev.2
+5611|Motor Pesado
+5612|Motor Pesado Rev.2
+5613|Motor Temível
+5614|MC-01 Krieger
+5615|MC-01 Krieger Personalizado
+5616|MC-11 Jaeger
+5617|MC-11 Jaeger Personalizado
+5618|MC-21 Meister
+5619|Tambor Valete
+5620|Tambor Rainha
+5621|Tambor Rei
+5622|Tambor Ás
+5623|Tambor Curinga
+5624|Manto do Barão
+5625|Manto do Marquês
+5626|Manto do Príncipe
+5627|Manto do Duque
+5628|Manto do Grão-duque
+5634|Bobina Estelar
+5635|Bobina Cosmos
+5636|Bobina Espacial
+5637|Bobina Galáctica
+5638|Bobina Gênesis
+5698|Créditos 1
+5699|Créditos 2

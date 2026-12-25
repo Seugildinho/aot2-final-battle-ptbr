@@ -1,0 +1,746 @@
+30801|Junte forças com [0:CHARA_G] para eliminar os [r][0:PARTY][/]!
+30802|Elimine [0:CHARA_G] e ajude [1:CHARA_G]!
+30803|Elimine os [r][0:PARTY][/] e ajude [0:CHARA_G]!
+30804|Elimine os [y][0:PARTY][/] e ajude [0:CHARA_G]!
+30805|Elimine os [r][0:PARTY][/] e ajude [0:CHARA_G] e companhia!
+30806|Vá para a [g]área-alvo[/]!
+30807|Elimine os [r][0:PARTY][/]! Alvo a defender: [0:FACILITY_BF]!
+30808|[0:CHARA_G] e [1:CHARA_G] se juntaram!
+30809|Os [r][0:PARTY][/] partiram em direção a [0:CHARA_G]!
+30810|Os [r][0:PARTY][/] estão partindo em direção a [0:CHARA_G]!
+30811|Os [r][0:PARTY][/] partiram! Destino: [0:FACILITY_BF]!
+30812|Um grupo inimigo ([0:CHARA_G]) partiu! Destino: [0:FACILITY_BF]!
+30813|[0:CHARA_G] e [1:CHARA_G] partiram para a [g]área-alvo[/]!
+30814|[0:CHARA_G] partiu para a [g]área-alvo[/]!
+30815|[0:CHARA_G] chegou à [g]área-alvo[/]!
+30816|Chegada à [g]área-alvo[/]: [0:CHARA_G]!
+30817|[0:CHARA_G] se aproxima de [1:CHARA_G]!
+30818|Os [r][0:PARTY][/] se aproximam de [0:CHARA_G]!
+30819|Os [r][0:PARTY][/] chegam mais perto de [0:CHARA_G]!
+30820|[0:CHARA_G] entrou em combate com [1:CHARA_G]!
+30821|[1:CHARA_G] à vista, em combate com [0:CHARA_G]!
+30822|[0:CHARA_G] à vista, em combate com os [r][0:PARTY][/]!
+30823|[1:CHARA_G] à vista, sob ataque de [0:CHARA_G]!
+30824|[0:CHARA_G] à vista, sob ataque dos [r][0:PARTY][/]!
+30825|[0:CHARA_G] e companhia à vista, sob ataque dos [r][0:PARTY][/]!
+30826|[0:CHARA_G] à vista, montando uma [g]base[/].
+30827|[0:CHARA_G] e companhia à vista, montando uma [g]base[/].
+30828|[0:CHARA_G] à vista, em plena defesa: [0:FACILITY_BF]!
+30829|[r][0:PARTY][/] apareceram!
+30830|Um grupo inimigo apareceu: [0:CHARA_G]!
+30831|[0:CHARA_G] apareceu de novo!
+30832|Mais [r][0:PARTY][/] a caminho!
+30833|[0:CHARA_G] deixou o campo de batalha!
+30834|Você eliminou os [r][0:PARTY][/]!
+30835|Eliminação total: [0:CHARA_G]!
+30836|Você ajudou [0:CHARA_G]!
+30837|Você ajudou [0:CHARA_G] e companhia!
+30838|Você deu apoio a [0:CHARA_G] e companhia!
+30839|Defesa bem-sucedida: [0:FACILITY_BF]!
+30840|[0:CHARA_G] concluiu uma construção: [0:FACILITY_BF]!
+30841|Falha ao eliminar os [r][0:PARTY][/]!
+30842|Falha ao ajudar [0:CHARA_G]!
+30843|Falha ao ajudar [0:CHARA_G] e companhia!
+30844|Falha na defesa: [0:FACILITY_BF]!
+30845|[0:CHARA_G] sofreu uma derrota em combate!
+30846|[0:CHARA_G] morreu!
+30847|[0:CHARA_G], elimine [1:CHARA_G]!
+30848|Vá para a [g]área-alvo[/] marcada pelo sinal de fumaça!
+30849|Ataque o alvo pequeno: [0:CHARA_G]!
+30850|Treino de ataque concluído: [0:CHARA_G]!
+30851|Concentre os ataques naquela parte o máximo possível!
+30852|Treinamento concluído!
+30853|Siga o sinal de fumaça e vá para a [g]área-alvo[/]!
+30854|Com a mira travada por [$PAD_R1], dispare uma âncora com [$PAD_RU]
+30855|Com a mira travada por [$PAD_R1], troque a parte mirada com [$FN_PARTS_CHANGE]
+30856|Com a âncora presa, acelere com [$PAD_RD] para se aproximar rápido do alvo
+30857|Ataque o alvo grande: [0:CHARA_G]!
+30858|Ao se aproximar do alvo, ataque no momento certo com [$PAD_RU]
+30859|Dê ordens à equipe e ataque: [0:CHARA_G]!
+30860|Exercício de trabalho em equipe concluído!
+30861|Todos os esquadrões, comecem os preparativos para o treinamento final!
+30862|Com o menu de bases aberto, você pode montar uma base com [$PAD_L3] e [$PAD_RR]
+30863|Com a mira travada por [$PAD_R1], dê ordens à equipe com [$PAD_RR]
+30864|[g]Sinal de construção[/] de [1:CHARA_G] avistado, [0:CHARA_G]!
+30865|Você montou uma [g]base[/]!
+30866|[0:CHARA_G] e companhia à vista, discutindo!
+30867|[0:CHARA_G] e companhia continuam a discutir!
+30868|[0:CHARA_G] e companhia ainda estão discutindo!
+30869|[0:CHARA_G] e companhia à vista, com cara séria!
+30870|[0:CHARA_G] e companhia à vista, com cara ainda mais séria!
+30871|[0:CHARA_G] e companhia à vista, com dificuldade no treino!
+30872|[0:CHARA_G] e companhia à vista, treinando sem problemas!
+30873|[0:CHARA_G] e companhia seguem o treino conforme o plano!
+30874|[0:CHARA_G] e companhia estão treinando bem!
+30875|[0:CHARA_G] e companhia lideram os outros esquadrões!
+30876|Falta trabalho em equipe a [0:CHARA_G] e companhia!
+30877|Os [r][0:PARTY][/] avançaram ainda mais no [g]Distrito de Trost[/]!
+30878|Elimine os [r][0:PARTY][/] que entraram pela [g]Muralha[/]!
+30879|Ajude os companheiros e elimine os [r][0:PARTY][/]!
+30880|Aniquile todos os [r][0:PARTY][/] que romperam a [g]Muralha[/]!
+30881|Vá ao alto da Muralha para eliminar [0:CHARA_G] e [1:CHARA_G]!
+30882|Corte os braços e as pernas do alvo ([0:CHARA_G]) e imobilize-o!
+30883|Após apertar [$PAD_R1], use o DMT para se mover em volta com [$PAD_RL]. Procure uma brecha
+30884|Quando [$PAD_RU] aparecer na tela, é a sua chance de uma investida com gancho
+30885|Fique ainda mais alerta: [0:CHARA_G]!
+30886|Encontre [0:CHARA_G] e junte forças!
+30887|Elimine os [r][0:PARTY][/] dentro do [g]Distrito de Trost[/]!
+30888|[g]Sinal de construção[/] obtido!
+30889|[b]34ª Turma de Cadetes[/] à vista, em combate com os [r][0:PARTY][/]!
+30890|Junte forças com a [b]34ª Turma de Cadetes[/] para eliminar os [r][0:PARTY][/]!
+30891|Volte ao destino: [0:FACILITY_BF]!
+30892|[0:CHARA_G] e [1:CHARA_G] à vista, a caminho do destino: [0:FACILITY_BF]!
+30893|Elimine os [r][0:PARTY][/] nos arredores: [0:FACILITY_BF]!
+30894|Você encontrou [0:CHARA_G]!
+30895|Novo sinal de fumaça avistado no campo de batalha!
+30896|Você eliminou os [r][0:PARTY][/] próximos!
+30897|[0:CHARA_G] tomou posição ao redor: [0:FACILITY_BF]!
+30898|[0:CHARA_G] e [1:CHARA_G] fizeram reparos de emergência no equipamento e deixaram o campo de batalha!
+30899|Ponha o alvo na mira com [$PAD_L3] e faça um ataque surpresa com [$PAD_RU]
+30900|Ao se aproximar do alvo, ataque com as lâminas no momento certo com [$PAD_RU]
+30901|Os [r][0:PARTY][/] invasores estão devorando cada vez mais cidadãos!
+30902|Mais danos causados pelos [r][1:PARTY][/]! Atingidos: [b][0:PARTY][/]!
+30903|[0:CHARA_G] e [1:CHARA_G] à vista, sob ataque dos [r][0:PARTY][/]!
+30904|Reabasteça gás e lâminas para o ataque dos [r][0:PARTY][/]!
+30905|[0:CHARA_G] e [1:CHARA_G] deixaram o campo de batalha para ajudar na linha de frente!
+30906|Combate com os [r][1:PARTY][/] em todas as áreas: [b][0:PARTY][/]!
+30907|[0:CHARA_G] voltou com [1:CHARA_G]!
+30908|Pedido de socorro de [0:CHARA_G] avistado!
+30909|[0:CHARA_G] entregou os [g]suprimentos[/] e deixou o campo de batalha!
+30910|Mantenha a segurança até o fim da evacuação: [0:CHARA_G]!
+30911|Danos extensos: [0:FACILITY_BF]!
+30912|Evacuação concluída: [0:CHARA_G]!
+30913|[r]Anormais[/] próximos eliminados! Evacuação concluída: [0:CHARA_G]!
+30914|Baixa: [0:CHARA_G]! Ainda restam [g]4[/]!
+30915|Baixa: [0:CHARA_G]! Ainda restam [g]3[/]!
+30916|Baixa: [0:CHARA_G]! Ainda restam [g]2[/]!
+30917|Baixa: [0:CHARA_G]! Ainda resta [g]1[/]!
+30918|Danos aumentando: [0:FACILITY_BF]!
+30919|Extermínio total: [0:CHARA_G]! Batalha perdida!
+30920|Vá para a linha de frente com [0:CHARA_G]!
+30921|Elimine os [r][0:PARTY][/] que se aglomeram em volta: [0:FACILITY_BF]!
+30922|Destruição: [0:FACILITY_BF]! Batalha perdida!
+30923|Apoie [0:CHARA_G] em combate com os [r][0:PARTY][/] em outras áreas!
+30924|[0:CHARA_G] e companhia se separaram para apoiar as unidades da guarda central!
+30925|[0:CHARA_G] e companhia iniciaram a ofensiva! Alvo: [0:FACILITY_BF]!
+30926|[0:CHARA_G] e companhia dispararam um [g]sinal de construção[/] e iniciaram a batalha!
+30927|Destruição iminente: [0:FACILITY_BF]!
+30928|Menos [r][0:PARTY][/] aglomerados em volta: [0:FACILITY_BF]!
+30929|Elimine [0:CHARA_G] e invada: [0:FACILITY_BF]!
+30930|[0:CHARA_G] deixou a retaguarda e foi para a linha de frente!
+30931|Elimine [0:CHARA_G]! Ajude [1:CHARA_G]!
+30932|Elimine os [r][0:PARTY][/] próximos: [0:FACILITY_BF]!
+30933|Você eliminou os [r][0:PARTY][/] próximos: [0:FACILITY_BF]!
+30934|Escolte [0:CHARA_G] e [1:CHARA_G] até a [g]área-alvo[/]!
+30935|Elimine o grupo inimigo ([1:CHARA_G]) que se aproxima de [0:CHARA_G] e companhia!
+30936|[0:CHARA_G] e companhia chegaram à [g]área-alvo[/] e deixaram o campo de batalha!
+30937|[0:CHARA_G] deixou o campo de batalha para apoiar os outros [b]novatos[/]!
+30938|[0:CHARA_G] apareceu e se aproxima de [1:CHARA_G]!
+30939|Junte forças com [0:CHARA_G] para avançar a operação!
+30940|[r][0:PARTY][/] apareceram! [0:CHARA_G] e companhia pararam!
+30941|Os [r][0:PARTY][/] próximos foram eliminados! [0:CHARA_G] e companhia partiram de novo!
+30942|Disparos iniciados contra os [r][1:PARTY][/]: [b][0:PARTY][/]!
+30943|Defenda [0:CHARA_G] durante o conserto do [g]DMT[/]!
+30944|[0:CHARA_G] concluiu o conserto de emergência do [g]DMT[/]!
+30945|Elimine os [r][0:PARTY][/] que atacam [0:CHARA_G]!
+30946|[0:CHARA_G] e [1:CHARA_G] à vista, montando uma base!
+30947|Apoie [0:CHARA_G] e companhia na montagem da [g]base[/].
+30948|Você eliminou os [r][0:PARTY][/] que atacavam [0:CHARA_G]!
+30949|[0:CHARA_G] e companhia à vista, sem saída!
+30950|[0:CHARA_G] está causando destruição na área!
+30951|[0:CHARA_G] avistou um sinal de fumaça!
+30952|O ataque dos [r][0:PARTY][/] feriu [0:CHARA_G]!
+30953|O ataque dos [r][0:PARTY][/] feriu [0:CHARA_G] ainda mais!
+30954|[r]Vários [0:PARTY][/] apareceram, como que atraídos por [0:CHARA_G]!
+30955|[r]Mais [0:PARTY][/] entraram no [g]Distrito de Trost[/]!
+30956|Eliminação dos [r][0:PARTY][/] próximos concluída!
+30957|Durante a missão, [0:CHARA_G] avistou [1:CHARA_G] e companhia!
+30958|Elimine os [r][0:PARTY][/] em volta de [0:CHARA_G] e ajude no avanço!
+30959|[1:CHARA_G] partiu de novo com a eliminação de [0:CHARA_G]!
+30960|Junte forças com [0:CHARA_G] e acabe com os [r][0:PARTY][/] sobreviventes!
+30961|[0:CHARA_G] apareceu, trazendo [1:CHARA_G] e companhia!
+30962|Os [r][0:PARTY][/] em [g]Trost[/] foram quase eliminados!
+30963|Elimine os [r][0:PARTY][/] em volta e ajude [0:CHARA_G] a chegar ao buraco na Muralha.
+30964|A [g]artilharia da Muralha[/] entrou em ação! Apoio às tropas da linha de frente: [b][0:PARTY][/]!
+30965|[b]Esquadrão de Elite: [0:PARTY][/] deixa o campo de batalha, escoltando [0:CHARA_G]!
+30966|Construção de [0:CHARA_G] em funcionamento: [0:FACILITY_BF]! Elimine os [r][0:PARTY][/]!
+30967|[0:CHARA_G] conseguiu tapar o buraco na Muralha!
+30968|[0:CHARA_G] e companhia eliminaram os [r][0:PARTY][/]!
+30969|[0:CHARA_G] e [1:CHARA_G] à vista, com os [r][0:PARTY][/] no encalço!
+30970|Elimine os [r][0:PARTY][/] que se aproximam de [0:CHARA_G] e guie [0:CHARA_G] até o buraco na Muralha!
+30971|Fuga durante o transporte: [0:CHARA_G]!
+30972|Elimine os [r][0:PARTY][/] nos arredores da Muralha!
+30973|Você eliminou os [r][0:PARTY][/] nos arredores da Muralha!
+30974|[0:CHARA_G] e companhia partiram para eliminar os [r][0:PARTY][/]!
+30975|Em reconhecimento, [0:CHARA_G] avistou uma horda de Titãs a caminho!
+30976|[r]Vários [0:PARTY][/] se aproximam da Muralha!
+30977|[0:CHARA_G] à vista, enfrentando os [r][0:PARTY][/]!
+30978|Em vários pontos para montar [g]bases[/]: [0:CHARA_G]!
+30979|Elimine os [r][0:PARTY][/] no caminho e ajude [0:CHARA_G] a montar as [g]bases[/].
+30980|Eliminação total: [0:CHARA_G]! Começando a recuar: [b][0:PARTY][/]!
+30981|Elimine [0:CHARA_G] e garanta uma rota de fuga!
+30982|Use uma [g]Arma de Contenção[/] para capturar [0:CHARA_G]!
+30983|Você capturou [0:CHARA_G]!
+30984|[0:CHARA_G] à vista na missão de captura, com os [r][0:PARTY][/] no encalço!
+30985|Você apoiou a montagem da [g]base[/]!
+30986|[0:CHARA_G] recarregou a [g]Arma de Contenção[/]!
+30987|Aproximação de [0:CHARA_G] e companhia detectada: [0:FACILITY_BF]!
+30988|Prossiga com a operação de captura ao lado de [0:CHARA_G]!
+30989|[0:CHARA_G] em combate com os [r][0:PARTY][/] que se aproximam das bases!
+30990|[0:CHARA_G] avistou [1:CHARA_G]!
+30991|Com a construção, vários [r][0:PARTY][/] foram avistados: [0:FACILITY_BF]!
+30992|Vários [r][0:PARTY][/] destroem a [g]base[/] no caminho e se aproximam! Alvo: [b][1:PARTY][/]!
+30993|Você montou uma [g]base[/]! Faltam [g]3[/]!
+30994|Você montou uma [g]base[/]! Faltam [g]2[/]!
+30995|Você montou uma [g]base[/]! Falta [g]1[/]!
+30996|Elimine os [r][0:PARTY][/] que infestam o [g]local da base[/]!
+30997|Você eliminou os [r][0:PARTY][/] em volta do [g]local da base[/]!
+30998|Construção concluída: [0:FACILITY_BF]! Por: [b][0:PARTY][/]!
+30999|[0:CHARA_G] e companhia apareceram e partiram! Destino: [0:FACILITY_BF]!
+31000|Atenção! [r][0:PARTY][/] se aproximam! Derrube os desgarrados e prepare-se para a invasão!
+31001|Elimine o grupo inimigo ([0:CHARA_G]) e garanta uma rota de fuga!
+31002|Chegaram reforços: [b][0:PARTY][/]! O avanço dos [r][1:PARTY][/] foi bloqueado!
+31003|Restam [g]0[/] [g]sinais de construção[/]!
+31004|Pedido de reforço de [0:CHARA_G] no lado leste!
+31005|Pedido de reforço de [0:CHARA_G] no lado sul!
+31006|Pedido de reforço de [0:CHARA_G] no lado oeste!
+31007|Pedido de reforço de [0:CHARA_G] no lado norte!
+31008|Saindo das [g]bases[/] em vários pontos: [0:CHARA_G]! Os [r][0:PARTY][/] começam a se aproximar!
+31009|[0:CHARA_G] em combate com os [r][0:PARTY][/] que se aproximam da [g]área-alvo[/]!
+31010|[r][0:PARTY][/] avistados, aproximando-se da [g]área-alvo[/]!
+31011|[0:CHARA_G] foi eliminado! Por: [b][0:PARTY][/]!
+31012|Encontre [0:CHARA_G] e [1:CHARA_G]!
+31013|[0:CHARA_G] se juntou a [1:CHARA_G] e companhia para a operação de eliminação!
+31014|[r]Vários [0:PARTY][/] apareceram, atraídos pela movimentação: [b][1:PARTY][/]!
+31015|Os [r][0:PARTY][/] se aproximam! Alvo: [0:FACILITY_BF]!
+31016|Restam [g]3[/] locais de construção planejados!
+31017|Restam [g]2[/] locais de construção planejados!
+31018|Resta [g]1[/] local de construção planejado!
+31019|Destruição em um ataque de [r]Titãs[/]: [0:FACILITY_BF]!
+31020|Elimine os [r][0:PARTY][/] que se aproximam de [0:CHARA_G]!
+31021|O [b]Esquadrão Levi[/] foi à linha de frente para interceptar os [r][0:PARTY][/]!
+31022|[0:CHARA_G] recuou temporariamente!
+31023|[0:CHARA_G] resistiu à transformação em Titã!
+31024|[0:CHARA_G] virou Titã e está atacando os [r][0:PARTY][/]!
+31025|[0:CHARA_G] cessou o ataque e parou no lugar!
+31026|Elimine o grupo inimigo: [0:CHARA_G]!
+31027|Elimine os [r][0:PARTY][/] e abra caminho para a chegada do [b]esquadrão seguinte[/]!
+31028|Dê apoio para o [b]esquadrão seguinte[/] chegar à [g]área-alvo[/]!
+31029|Vários [r][0:PARTY][/] avistados na estrada principal até o portão da frente!
+31030|[g]2[/] minutos até a chegada do [b]esquadrão seguinte[/]!
+31031|[g]1[/] minuto até a chegada do [b]esquadrão seguinte[/]!
+31032|Você eliminou os [r][0:PARTY][/] na estrada principal!
+31033|Falha ao eliminar os [r][0:PARTY][/] na estrada principal!
+31034|Junte forças com [0:CHARA_G] e companhia para eliminar os [r][0:PARTY][/] e abrir uma nova rota!
+31035|[0:CHARA_G] abriu uma nova rota para o [b]esquadrão seguinte[/]!
+31036|Mais [b]tropas de reforço[/] apareceram!
+31037|Você ajudou o [b]esquadrão seguinte[/] a chegar à [g]área-alvo[/]!
+31038|Dê apoio ao restante do [b]esquadrão seguinte[/] para que chegue à [g]área-alvo[/]!
+31039|Abra uma nova rota antes da chegada do restante do [b]esquadrão seguinte[/].
+31040|A [b]equipe de apoio[/] escoltou a [b]força principal[/] liderada por [0:CHARA_G]!
+31041|Junte forças com [0:CHARA_G] para chegar à [g]área-alvo[/]!
+31042|Resgate [0:CHARA_G] e [1:CHARA_G]!
+31043|Vá em direção ao [g]sinal de fumaça[/]!
+31044|[0:CHARA_G] avistou [r][0:PARTY][/] no caminho!
+31045|Elimine os [r][0:PARTY][/] no caminho!
+31046|[0:CHARA_G] partiu de novo com a eliminação dos [r][0:PARTY][/b]!
+31047|[0:CHARA_G] parou!
+31048|Os [r][0:PARTY][/] foram eliminados! Chegada à [g]área-alvo[/]!
+31049|[0:CHARA_G] e [1:CHARA_G] à vista, em combate com os [r][0:PARTY][/]!
+31050|Os [r][0:PARTY][/] que vieram com [0:CHARA_G] se aproximam de [1:CHARA_G]!
+31051|[0:CHARA_G] à vista, a caminho da [g]Floresta das Árvores Gigantes[/]!
+31052|Concentre os ataques nas partes do corpo e pare [0:CHARA_G]!
+31053|[r][0:PARTY][/] apareceram de todas as direções!
+31054|Junte forças com [0:CHARA_G] para obter informações sobre [1:CHARA_G]!
+31055|Resgate [0:CHARA_G] do combate com os [r][0:PARTY][/]!
+31056|Escolte [0:CHARA_G] e chegue à [g]área-alvo[/]!
+31057|Um esquadrão à vista, em combate com os [r][0:PARTY][/]!
+31058|[0:CHARA_G] continua a enfrentar os Titãs!
+31059|Você obteve informações sobre [0:CHARA_G]!
+31060|[0:CHARA_G] deixou o campo de batalha para levar uma mensagem!
+31061|Você encontrou o [b]Esquadrão Levi[/]!
+31062|Vá para a [g]área-alvo[/] e obtenha informações sobre [0:CHARA_G]!
+31063|Elimine o [r]Anormal[/] que se aproxima da floresta!
+31064|Elimine os [r][0:PARTY][/] que entram no interior da floresta!
+31065|Entre mais na floresta, de onde veio a voz, para investigar a situação!
+31066|Defenda [0:CHARA_G] da investida dos [r][0:PARTY][/] a todo custo!
+31067|[0:CHARA_G] perdeu vida!
+31068|[0:CHARA_G] perdeu ainda mais vida!
+31069|[0:CHARA_G] se foi! Missão de defesa fracassada!
+31070|Os [r][0:PARTY][/] partiram todos juntos em direção à floresta!
+31071|Elimine os [r][0:PARTY][/] nos arredores da [g]área-alvo[/]!
+31072|Junte forças com [0:CHARA_G] para eliminar os [r][0:PARTY][/] próximos!
+31073|[r][0:PARTY][/] apareceram em volta da [g]área-alvo[/]!
+31074|Siga [0:CHARA_G] e chegue logo ao [b]Esquadrão Levi[/]!
+31075|[0:CHARA_G] está fugindo!
+31076|Elimine [0:CHARA_G] antes que [g]o tempo acabe[/]!
+31077|Elimine [0:CHARA_G] e resgate o [b]Esquadrão Levi[/]!
+31078|Você resgatou o [b]Esquadrão Levi[/]!
+31079|Falha ao resgatar o [b]Esquadrão Levi[/]!
+31080|O [g]tempo[/] está acabando!
+31081|O [g]tempo[/] está quase no fim!
+31082|Encontre logo [0:CHARA_G]!
+31083|Persiga [0:CHARA_G]!
+31084|Destrua partes do corpo e imobilize [0:CHARA_G]!
+31085|Persiga [0:CHARA_G] rapidamente!
+31086|[0:CHARA_G] partiu!
+31087|Junte forças com [0:CHARA_G] para perseguir [1:CHARA_G]!
+31088|Você parou o avanço de [0:CHARA_G]!
+31089|[0:CHARA_G] está de pé de novo e foge para o sul do [g]Distrito de Stohess[/]!
+31090|[0:CHARA_G] está de pé de novo e foge para o oeste do [g]Distrito de Stohess[/]!
+31091|[0:CHARA_G] voltou com tudo!
+31092|[0:CHARA_G] parou devido a um ataque! Por: [b][0:PARTY][/]!
+31093|Ataque e desgaste [0:CHARA_G] o máximo possível antes que volte a se mover!
+31094|Falha ao parar [0:CHARA_G]!
+31095|[0:CHARA_G] à vista, em combate! Oponentes: [b][0:PARTY][/]!
+31096|Ataque [0:CHARA_G] e impeça a fuga do [g]Distrito de Stohess[/]!
+31097|Você conteve [0:CHARA_G]!
+31098|Armadilhas montadas por todo o [g]Distrito de Stohess[/]: [b][0:PARTY][/]!
+31099|[0:CHARA_G] escapou, espalhando ainda mais pânico no [g]Distrito de Stohess[/]!
+31100|[0:CHARA_G] se soltou das amarras!
+31101|Continue a perseguição e desgaste [0:CHARA_G]!
+31102|[0:CHARA_G] deixou o campo de batalha por um tempo para dar a volta e parar [1:CHARA_G]!
+31103|[r][0:PARTY][/] apareceram dentro da Muralha Rose! 
+31104|Escolte a [b]104ª Turma de Cadetes[/] e ajude na retirada!
+31105|Elimine os [r][0:PARTY][/] dentro do tempo limite! 
+31106|A [b]104ª Turma de Cadetes[/] partiu para a [g]área-alvo[/]!
+31107|A [b]104ª Turma de Cadetes[/] partiu de novo para a [g]área-alvo[/]!
+31108|Elimine [0:CHARA_G] e resgate a [b]104ª Turma de Cadetes[/]!
+31109|Você escoltou a [b]104ª Turma de Cadetes[/]!
+31110|Falha ao escoltar a [b]104ª Turma de Cadetes[/] em segurança!
+31111|Encontre [0:CHARA_G]! 
+31112|A [b]104ª Turma de Cadetes[/] deixou o campo de batalha!
+31113|Elimine [0:CHARA_G] dentro do tempo limite! 
+31114|Não deixe a [b]104ª Turma de Cadetes[/] morrer!
+31115|Só restam [g]30[/] segundos!
+31116|Só resta [g]1[/] minuto!
+31117|Monte uma [g]base[/] e avance evitando os [r][0:PARTY][/]. 
+31118|Você evitou uma batalha montando uma [g]base[/]!
+31119|A [b]104ª Turma de Cadetes[/] mudou de rota para evitar os [r][0:PARTY][/]!
+31120|Monte uma [g]base[/] no próximo ponto da rota! 
+31121|A [b]104ª Turma de Cadetes[/] aguarda, em guarda contra os [r][0:PARTY][/]!
+31122|Falha ao avistar [0:CHARA_G] a tempo!
+31123|Com a montagem da [g]base[/], [0:CHARA_G] está à vista!
+31124|[0:CHARA_G] se aproxima da [b]104ª Turma de Cadetes[/]!
+31125|[1:CHARA_G] à vista, ajudando na evacuação: [0:CHARA_G]!
+31126|Os [r][0:PARTY][/] se aproximam da [b]104ª Turma de Cadetes[/]!
+31127|Chegada à vila atacada pelos [r][0:PARTY][/]! 
+31128|Elimine os [r][0:PARTY][/] antes que façam mal aos [b]civis[/]!
+31129|Os [r][0:PARTY][/] se aproximam de [0:CHARA_G]! 
+31130|Chegaram reforços ao local: [b][0:PARTY][/]! 
+31131|Os reforços montaram uma base: [b][0:PARTY][/]! 
+31132|[0:CHARA_G] montou [g]uma base[/]! 
+31133|Elimine os [r][0:PARTY][/] na rota de fuga dentro do tempo limite!
+31134|Elimine os [r][0:PARTY][/] em volta da ponte dentro do tempo limite! 
+31135|Não deixe os [r][0:PARTY][/] se aproximarem de [0:CHARA_G]!
+31136|Elimine [0:CHARA_G] e escolte [1:CHARA_G] até a [g]área-alvo[/]! 
+31137|[0:CHARA_G] aguarda, em guarda contra os [r][0:PARTY][/]!
+31138|[0:CHARA_G] partiu de novo para a [g]área-alvo[/]!
+31139|[g]Sinal de fumaça[/] de socorro avistado!
+31140|Elimine os [r][0:PARTY][/] perto de [0:CHARA_G]!
+31141|Não deixe os [r][0:PARTY][/] se aproximarem de [0:CHARA_G], sem defesa!
+31142|[r][0:PARTY][/] apareceram na rota de [0:CHARA_G]!
+31143|Após o resgate, [0:CHARA_G] e companhia deixaram o campo de batalha!
+31144|Os [r][0:PARTY][/] estão se aproximando de [0:CHARA_G]!
+31145|Você eliminou os [r][0:PARTY][/] que bloqueavam a ponte!
+31146|Chegaram reforços e várias [g]bases[/] foram montadas: [b][0:PARTY][/]!
+31147|Mudança na linha de defesa para bloquear o ataque dos [r][1:PARTY][/]: [b][0:PARTY][/]! 
+31148|Escolte [0:CHARA_G] e companhia em segurança dentro do tempo limite!
+31149|Só restam [g]3[/]: [0:CHARA_G]! 
+31150|Restam [g]2[/]: [0:CHARA_G]!
+31151|Resta [g]1[/]: [0:CHARA_G]!
+31152|Montagem de [g]uma base[/] concluída: [0:CHARA_G]! 
+31153|[0:CHARA_G] e companhia à vista, em missão! 
+31154|Os [r][0:PARTY][/] avançam ainda mais em direção a [0:CHARA_G]! 
+31155|[0:CHARA_G] à vista, em preparativos para uma missão! 
+31156|Monte uma [g]base[/] e avance a linha de frente! 
+31157|Resistência em [g]60[/]% ou menos: [0:FACILITY_BF]!
+31158|Resistência em [g]30[/]% ou menos: [0:FACILITY_BF]!
+31159|Os [r][0:PARTY][/] se aproximam! Alvo: [0:FACILITY_BF]! 
+31160|Os [r][0:PARTY][/] destruíram [g]a base[/] no perímetro de defesa! 
+31161|Não deixe que destruam: [0:FACILITY_BF]!
+31162|Faltam [g]sinais de construção[/]!
+31163|Falha ao montar a [g]base[/]!
+31164|Com a montagem da [g]base[/], a resistência aumentou: [0:FACILITY_BF]!
+31165|[0:CHARA_G] preparou um possível local de [g]base[/] por ordem de [1:CHARA_G]!
+31166|[0:CHARA_G] e companhia começaram a preparar um possível local de [g]base[/]!
+31167|Não deixe os [r][0:PARTY][/] se aproximarem: [0:FACILITY_BF]!
+31168|Muitos [r][0:PARTY][/] apareceram em volta: [g][0:FACILITY_BF][/]!
+31169|Elimine os [r][0:PARTY][/] nos arredores: [g][0:FACILITY_BF][/]!
+31170|Elimine os [r][0:PARTY][/] na parte de trás: [g][0:FACILITY_BF][/]!
+31171|Escombros vêm voando do nada! 
+31172|Monte [g]uma base[/] nos arredores dentro do tempo limite: [g][0:FACILITY_BF][/]! 
+31173|[b][0:CHARA_G][/] impediu a destruição por enquanto: [g][0:FACILITY_BF][/]!
+31174|Falha ao montar as [g]bases[/]! 
+31175|Resistência muito prejudicada: [g][0:FACILITY_BF][/]!
+31176|[0:CHARA_G] e [1:CHARA_G] sumiram temporariamente! 
+31177|[0:CHARA_G] sumiu temporariamente! 
+31178|Todos se espalharam e iniciaram a defesa: [g][0:FACILITY_BF][/]!
+31179|Ajude [0:CHARA_G] e [1:CHARA_G] a achar um [b]cavalo[/]!
+31180|[0:CHARA_G] e [1:CHARA_G] partiram! 
+31181|[0:CHARA_G] e [1:CHARA_G] partiram de novo! 
+31182|Você achou um [b]cavalo[/]!
+31183|Falha ao achar um [b]cavalo[/]!
+31184|Não deixe que destruam: [g][0:FACILITY_BF][/]!
+31185|Resistência em [g]60[/]% ou menos: [g][0:FACILITY_BF][/]!
+31186|Resistência em [g]30[/]% ou menos: [g][0:FACILITY_BF][/]!
+31187|Mais [r][0:PARTY][/] vêm do norte! 
+31188|Os ataques diminuíram! Alvo: [g][0:FACILITY_BF][/]!
+31189|Só restam [g]2[/] minutos!
+31190|Os [r][0:PARTY][/] partiram em direção à [g]base[/] montada.
+31191|Elimine [0:CHARA_G] e monte [g]bases[/] no local do alvo!
+31192|Monte uma [g]base[/] no local do alvo! 
+31193|Falta de [g]sinais de construção[/]! 
+31194|[0:CHARA_G] escapou!
+31195|Junte forças com [0:CHARA_G] para eliminar os [r]Titãs[/] nos arredores: [0:FACILITY_BF]!
+31196|Você eliminou os [r]Titãs[/] nos arredores: [0:FACILITY_BF]!
+31197|Chegada de [b][0:PARTY][/]! Local: [0:FACILITY_BF]!
+31198|Elimine todos os [r]Titãs[/]!
+31199|Você eliminou todos os [r]Titãs[/]!
+31200|Mais [r][0:PARTY][/] apareceram! [0:CHARA_G] caiu!
+31201|[0:CHARA_G] caiu com um ataque dos [r][0:PARTY][/]!
+31202|[0:CHARA_G] soltou vapor para se defender!
+31203|[r]Reiner[/] e [r]Bertholdt[/] viraram Titãs!
+31204|Avance com cuidado com os ataques de [0:CHARA_G]!
+31205|Esconda-se atrás dos [g]escombros[/] para se proteger do vapor!
+31206|Cuidado com os [g]escombros[/] voando!
+31207|Procure brechas nos ataques de [0:CHARA_G] e chegue perto!
+31208|[0:CHARA_G] capturou [b]Ymir[/]! Combate iniciado com [b][0:PARTY][/]!
+31209|[0:CHARA_G] está soltando um vapor poderoso! Esconda-se atrás dos [g]escombros[/]!
+31210|[g]Escombros[/] surgem com o ataque de [0:CHARA_G]!
+31211|[g]Escombros[/] vêm voando com o ataque de [0:CHARA_G]!
+31212|[g]Escombros[/] gerados pelo ataque de [0:CHARA_G] vêm voando!
+31213|Avance enquanto toma cuidado com os [g]escombros[/] voando!
+31214|Avance com cuidado com os [g]escombros[/] voando!
+31215|Elimine os [r][0:PARTY][/] e encontre [0:CHARA_G]!
+31216|Elimine o [r]Anormal[/] dentro do tempo limite!
+31217|A operação de resgate de [0:CHARA_G] e [b]Ymir[/] começou!
+31218|A [b]104ª Turma de Cadetes[/] deixou o campo de batalha por um tempo para perseguir [0:CHARA_G]!
+31219|Elimine logo o [r]Anormal[/]!
+31220|Você eliminou o [r]Anormal[/]!
+31221|Os [r][0:PARTY][/] perto de [0:CHARA_G] partiram! Destino: [0:FACILITY_BF]!
+31222|Falha ao eliminar o [r]Anormal[/]!
+31223|[1:CHARA_G] à vista, perseguindo [0:CHARA_G]!
+31224|[b]104ª Turma de Cadetes[/] à vista, em combate com [0:CHARA_G]!
+31225|[0:CHARA_G] impediu você de se aproximar de [1:CHARA_G]!
+31226|Disperse os [y][0:PARTY][/] próximos e enfrente [0:CHARA_G]!
+31227|[0:CHARA_G] deixou o campo de batalha para perseguir [1:CHARA_G]!
+31228|A [b]104ª Turma de Cadetes[/] não consegue avançar por causa dos [y][0:PARTY][/] perto de [0:CHARA_G]!
+31229|Os [y][0:PARTY][/] não estão mais contendo [0:CHARA_G]!
+31230|Há menos [y][0:PARTY][/] contendo [0:CHARA_G]!
+31231|Derrota devido à fuga de [0:CHARA_G]!
+31232|[b]104ª Turma de Cadetes[/] à vista, em combate com os [y][0:PARTY][/]!
+31233|[0:CHARA_G] apareceu e se juntou a [1:CHARA_G] para executar a operação!
+31234|Coopere com [0:CHARA_G] para eliminar o [r]Anormal[/] dentro do tempo limite!
+31235|[0:CHARA_G] jogou um [r]Titã[/]!
+31236|Vá até o sinal de fumaça e obtenha informações sobre [0:CHARA_G]!
+31237|Resgate [0:CHARA_G] e obtenha informações sobre [1:CHARA_G]!
+31238|Vá até o novo sinal de fumaça e obtenha informações sobre [0:CHARA_G]!
+31239|[1:CHARA_G] e companhia à vista, tentando convencer [0:CHARA_G]!
+31240|Um [y]Titã[/] partiu em direção a [0:CHARA_G]!
+31241|Escolte [0:CHARA_G] em segurança até o tempo acabar!
+31242|[0:CHARA_G] voltou a jogar [y]Titãs[/]!
+31243|Mais [y]Titãs[/] apareceram com os arremessos de [0:CHARA_G]!
+31244|Os [r][0:PARTY][/] se aproximam de [0:CHARA_G]! Elimine-os logo!
+31245|[0:CHARA_G] se livrou de todos os [y]Titãs[/] próximos e partiu em direção a [1:CHARA_G]!
+31246|[0:CHARA_G] começou a jogar escombros!
+31247|Defenda até o tempo acabar: [0:FACILITY_BF]!
+31248|Não permita a destruição total: [0:FACILITY_BF]!
+31249|Restam [g]7[/]: [0:FACILITY_BF]!
+31250|Restam [g]6[/]: [0:FACILITY_BF]!
+31251|Restam [g]5[/]: [0:FACILITY_BF]!
+31252|Restam [g]4[/]: [0:FACILITY_BF]!
+31253|Restam [g]3[/]: [0:FACILITY_BF]!
+31254|Restam [g]2[/]: [0:FACILITY_BF]!
+31255|Resta [g]1[/]: [0:FACILITY_BF]!
+31256|Elimine [0:CHARA_G] enquanto defende: [0:FACILITY_BF]!
+31257|Entre na Muralha por cima do [g]portão externo[/] e elimine [0:CHARA_G]!
+31258|Não deixe [0:CHARA_G] chegar ao [g]portão externo[/]!
+31259|As [b]últimas linhas de defesa[/] foram ampliadas!
+31260|[0:CHARA_G] se aproxima do [g]portão externo[/]!
+31261|[0:CHARA_G] se aproxima do [g]portão externo[/]! Elimine [0:CHARA_G] logo!
+31262|[0:CHARA_G] chegou ao [g]portão externo[/]!
+31263|Não deixe [0:CHARA_G] chegar à [g]área-alvo[/]!
+31264|Destruição total: [0:FACILITY_BF]!
+31265|[0:CHARA_G] e [1:CHARA_G] à vista, sob ataque dos [r]Titãs[/]!
+31266|Elimine os [r]Titãs[/] e resgate [0:CHARA_G] e [1:CHARA_G]!
+31267|Você eliminou os [r]Titãs[/]! As [b]últimas linhas de defesa[/] foram ampliadas!
+31268|Falha ao ampliar as [b]últimas linhas de defesa[/]!
+31269|[0:CHARA_G] reapareceu e está jogando escombros!
+31270|Uma [g]base[/] foi montada para repelir [0:CHARA_G]!
+31271|[0:CHARA_G] se aproxima da [g]área-alvo[/]! Elimine [0:CHARA_G] logo!
+31272|Mais [r]Titãs[/] apareceram e partiram! Destino: [0:FACILITY_BF]!
+31273|[0:CHARA_G] partiu em direção ao [g]portão externo[/]!
+31274|[0:CHARA_G] parou de jogar escombros e deixou o campo de batalha!
+31275|Defesa iniciada: [0:FACILITY_BF]! Por: [b][0:PARTY][/]!
+31276|Restam [g]8[/]: [0:FACILITY_BF]!
+31277|[0:CHARA_G] parou de jogar escombros e deixou o campo de batalha por um tempo!
+31278|Elimine os [r]Titãs[/] e garanta um local para a construção: [0:FACILITY_BF]!
+31279|Os [r]Titãs[/] partiram! Destino: [0:FACILITY_BF]!
+31280|[0:CHARA_G] entrou em combate com [1:CHARA_G], que acaba de recapturar [b]Annie[/]!
+31281|Operação de eliminação de Titãs iniciada: [b][0:PARTY][/]!
+31282|Elimine os [r][0:PARTY][/] para garantir novas rotas de expedição além da Muralha!
+31283|[0:CHARA_G] e companhia apareceram [g]fora da Muralha[/] para levar uma mensagem!
+31284|Escolte os [g]3[/] ([0:CHARA_G]) e vá para a [g]área-alvo[/]!
+31285|[0:CHARA_G] e companhia foram exterminados! A batalha está perdida!
+31286|Evite o extermínio total: [0:CHARA_G]!
+31287|Na volta [g]para dentro da Muralha[/], muitos [r][1:PARTY][/] foram avistados! Por: [b][0:PARTY][/]!
+31288|Elimine os [r][0:PARTY][/] para garantir a volta segura [g]para dentro da Muralha[/]
+31289|Escolte [0:CHARA_G] em segurança dentro do [g]tempo limite[/]!
+31290|[0:CHARA_G] e companhia se feriram na batalha com os [r][0:PARTY][/]!
+31291|Escolte os [g]3[/] ([0:CHARA_G][/]) enquanto elimina os [r][0:PARTY][/]!
+31292|Os [r][0:PARTY][/] entraram na [g]cidade da linha de frente[/]!
+31293|Use bem a [g]base[/] para eliminar os [r][0:PARTY][/]!
+31294|Muitos [r][0:PARTY][/] apareceram na [g]cidade da linha de frente[/]!
+31295|A operação de eliminação de Titãs começou! Com: [b][0:PARTY][/]!
+31296|Muitos [r][0:PARTY][/] apareceram na [g]cidade da linha de frente[/]! Em construção no local: [0:FACILITY_BF]!
+31297|Elimine os [r][0:PARTY][/] enquanto defende: [0:FACILITY_BF]!
+31298|Elimine logo os [r][0:PARTY][/] nos arredores: [0:FACILITY_BF]!
+31299|[0:CHARA_G] e companhia à vista, a caminho da defesa: [0:FACILITY_BF]!
+31300|[0:CHARA_G] se aproxima! Elimine logo a ameaça! Alvo: [0:FACILITY_BF]!
+31301|Os [r][0:PARTY][/] se aproximam! Elimine-os logo! Alvo: [0:FACILITY_BF]!
+31302|Junte forças com [0:CHARA_G] na escolta para eliminar os [r][0:PARTY][/] próximos!
+31303|Muitos [r][0:PARTY][/] entraram na [g]cidade da linha de frente[/]!
+31304|Escolte os [g]2[/] ([0:CHARA_G][/]) enquanto elimina os [r][0:PARTY][/]!
+31305|O fogo de apoio da artilharia da Muralha começou!
+31306|Pedido de socorro durante a missão de evacuação: [0:CHARA_G]!
+31307|[0:CHARA_G] partiu em direção a [1:CHARA_G]!
+31308|Chegada à [g]Floresta das Árvores Gigantes[/] para resgatar [0:CHARA_G] e companhia, sem saída.
+31309|A operação de eliminação de Titãs na [g]Floresta das Árvores Gigantes[/] começou!
+31310|Coopere com [0:CHARA_G] e companhia para eliminar os [r][0:PARTY][/]!
+31311|A operação de fuga da [g]Floresta das Árvores Gigantes[/] começou!
+31312|Escolte os [g]3[/] ([0:CHARA_G][/]) até a [g]entrada da planície[/]!
+31313|Escolta de [0:CHARA_G] e companhia concluída!
+31314|[0:CHARA_G] e companhia foram exterminados! Missão de escolta fracassada!
+31315|Evite [0:CHARA_G] e companhia e escape da zona de combate!
+31316|Muitos [r][1:PARTY][/] avistados [g]no interior da Floresta das Árvores Gigantes[/]! Por: [b][0:PARTY][/]!
+31317|Em pleno funcionamento: [0:FACILITY_BF]!
+31318|[0:CHARA_G] e companhia perderam vida com a explosão: [0:FACILITY_BF]!
+31319|[r][0:PARTY][/] apareceram na [g]cidade dentro das Muralhas[/]!
+31320|Elimine os [r][1:PARTY][/] em conjunto com [b][0:PARTY][/]!
+31321|Elimine os [r][0:PARTY][/] enquanto protege [0:CHARA_G]!
+31322|Coopere com [0:CHARA_G] e companhia para defender os [g]5[/] ([1:CHARA_G]) dos [r][0:PARTY][/]!
+31323|[0:CHARA_G] começou a preparar a artilharia da Muralha!
+31324|[0:CHARA_G] está preparando a artilharia da Muralha!
+31325|Escolte os [g]3[/] ([0:CHARA_G]) enquanto elimina os [r][0:PARTY][/]!
+31326|Muitos [r][0:PARTY][/] vêm da [g]planície[/]!
+31327|[0:CHARA_G] à vista, preparando a artilharia da Muralha!
+31328|Resgate [0:CHARA_G] e prepare a artilharia da Muralha!
+31329|Fogo de apoio da artilharia da Muralha!
+31330|[0:CHARA_G] à vista, em pleno conserto: [0:FACILITY_BF]!
+31331|[0:CHARA_G] consertou uma [b]base de suprimentos principal[/]!
+31332|Muitos [r][0:PARTY][/] se aproximam na [g]cidade velha[/]! Alvo: [0:FACILITY_BF]!
+31333|Defenda as [g]5[/] construções ([0:FACILITY_BF]) dos [r][0:PARTY][/] que se aproximam!
+31334|Tudo destruído: [0:FACILITY_BF]! A batalha está perdida!
+31335|[0:CHARA_G] e companhia foram à área para interceptar os [r][0:PARTY][/]!
+31336|Com a [b]base de suprimentos principal[/] consertada, há reforço: [0:FACILITY_BF]!
+31337|Mais [r][0:PARTY][/] apareceram! Destino: [0:FACILITY_BF]!
+31338|Não deixe que destruam todas as construções: [0:FACILITY_BF]!
+31339|Junte forças com [0:CHARA_G] para resgatar [1:CHARA_G]!
+31340|Muitos [r][0:PARTY][/] se aproximam da [g]cidade velha[/] por todos os lados!
+31341|Elimine os [r][0:PARTY][/] enquanto protege a [g]base[/]!
+31342|[r][0:PARTY][/] à vista na travessia da [g]planície[/]!
+31343|Como há poucos [r][0:PARTY][/], a operação de eliminação de Titãs começou!
+31344|Mais [r][0:PARTY][/] apareceram em volta da [g]planície[/]!
+31345|[r][0:PARTY][/] apareceram durante o reconhecimento da [g]planície[/]!
+31346|Elimine os [r][0:PARTY][/] enquanto apoia os [b]soldados[/] que investigam a [g]base[/]!
+31347|Chegada à área de combate com os [r][0:PARTY][/]!
+31348|Resgate os [b]soldados[/] na [g]planície[/] e prepare o contra-ataque!
+31349|Elimine os [r][0:PARTY][/] e dê cobertura ao avanço de [0:CHARA_G]!
+31350|Elimine os [r][0:PARTY][/] e dê cobertura ao avanço de [0:CHARA_G] e companhia!
+31351|Dê cobertura com [0:CHARA_G] até [1:CHARA_G] chegar à [g]área-alvo[/]! 
+31352|O rugido de [0:CHARA_G] atraiu [r][0:PARTY][/] para a área!
+31353|Elimine [0:CHARA_G] e dê cobertura ao avanço de [1:CHARA_G]!
+31354|Tropas dispersas após o combate com os [r][1:PARTY][/]: [b][0:PARTY][/]!
+31355|Contra-ataque iniciado: [b][0:PARTY][/]!
+31356|[0:CHARA_G] e companhia aguardam para contra-atacar!
+31357|Escolte os [g]3[/] ([0:CHARA_G]) e reúna as tropas no [g]meio da planície[/]: [b][0:PARTY][/]!
+31358|[0:CHARA_G] à vista, em preparativos para ir ao [g]meio da planície[/]!
+31359|Elimine os [r][0:PARTY][/] no [g]meio da planície[/]!
+31360|[0:CHARA_G] partiu com [1:CHARA_G]!
+31361|Os [r][0:PARTY][/] começaram a se mover!
+31362|O combate com os [r][0:PARTY][/] dispersou as tropas: [b][1:PARTY].
+31363|[0:CHARA_G] e companhia entraram em combate com os [r][0:PARTY][/]!
+31364|Elimine [0:CHARA_G] e monte uma [g]base[/] na [g]área-alvo[/]!
+31365|[r][0:PARTY][/] apareceram de repente no [g]campo de treinamento[/]!
+31366|Lembre-se do seu treinamento e elimine os [r][0:PARTY][/]!
+31367|[0:CHARA_G] forneceu [g]sinais de construção[/]!
+31368|[r][0:PARTY][/] apareceram no [g]campo de treinamento[/]!
+31369|[0:CHARA_G] à vista, sob ataque dos [r][0:PARTY][/] durante o reabastecimento!
+31370|Escolte [0:CHARA_G] em segurança até o fim do reabastecimento!
+31371|Os [r][0:PARTY][/] entraram no [g]campo de treinamento[/]!
+31372|A operação conjunta de eliminação começou! Com: [b][0:PARTY][/]!
+31373|Elimine os [r][0:PARTY][/] sem deixar que destruam todas as [g]bases[/]!
+31374|Todas as [g]bases[/] foram destruídas! A batalha está perdida!
+31375|Restam [g]5[/] [g]bases[/]!
+31376|Restam [g]3[/] [g]bases[/]!
+31377|Resta [g]1[/] [g]base[/]!
+31378|Os [r][0:PARTY][/] partiram em direção à [g]base[/]!
+31379|Não deixe que destruam todas as [g]bases[/]!
+31380|No meio do treino, [0:CHARA_G] sofre um ataque dos [r][0:PARTY][/]!
+31381|Elimine os [r][0:PARTY][/] e resgate os [g]10[/]: [0:CHARA_G]!
+31382|Baixa: [0:CHARA_G]! Restam [g]8[/]!
+31383|Baixa: [0:CHARA_G]! Restam [g]5[/]!
+31384|Muitos [r][0:PARTY][/] à vista [g]em volta da vila rural[/]!
+31385|Elimine os [r][0:PARTY][/] para evitar mais danos à [g]vila rural[/]!
+31386|Muitos [r][0:PARTY][/] apareceram na [g]vila rural[/]!
+31387|Elimine os [r][0:PARTY][/] para [0:CHARA_G] e companhia evacuarem em segurança!
+31388|Muitos [r][0:PARTY][/] estão invadindo a [g]vila rural[/]!
+31389|[0:CHARA_G] e companhia começaram a atrair os Titãs para longe!
+31390|Os [r][0:PARTY][/] se aproximam da [g]região das minas[/]!
+31391|Elimine os [r][0:PARTY][/] e escolte os [g]5[/]: [0:CHARA_G]!
+31392|[0:CHARA_G] se aproxima de [1:CHARA_G] e companhia! Elimine [0:CHARA_G] logo!
+31393|[0:CHARA_G] vem voando de longe de repente!
+31394|Os [r][0:PARTY][/] se aproximam de [0:CHARA_G] e companhia! Elimine-os logo!
+31395|Encontro com [r][0:PARTY][/] durante o reconhecimento das ruínas!
+31396|A operação de eliminação de Titãs [g]em volta das ruínas[/] começou!
+31397|Muitos [r][0:PARTY][/] confirmados nos [g]arredores das ruínas[/]!
+31398|[r][0:PARTY][/] apareceram durante o reconhecimento [g]em volta das ruínas[/]!
+31399|Elimine os [r][0:PARTY][/] enquanto defende as [g]bases[/] [g]em volta das ruínas[/].
+31400|Restam [g]4[/] [g]bases[/]!
+31401|Muitos [r][0:PARTY][/] apareceram [g]em volta das ruínas[/]!
+31402|Os [r][0:PARTY][/] se aproximam de quem trabalha na mina: [0:CHARA_G]!
+31403|Elimine os [r][0:PARTY][/] e proteja: [0:CHARA_G]!
+31404|Os [r][0:PARTY][/] se aproximam de uma [g]base[/] aliada!
+31405|Encontro com [r][0:PARTY][/] na [g]cidade abandonada[/]!
+31406|Elimine os [r][0:PARTY][/] para ampliar as rotas de expedição além da Muralha!
+31407|Os [r][0:PARTY][/] escondidos na [g]cidade abandonada[/] foram cercados!
+31408|Elimine os [r][0:PARTY][/] enquanto apoia os [b]soldados[/] que preparam uma operação!
+31409|Estratégia para atrair os [r][0:PARTY][/] para longe iniciada!
+31410|Durante o reconhecimento [g]da cidade abandonada[/], [r][0:PARTY][/] apareceram!
+31411|Elimine os [r][0:PARTY][/] enquanto defende os [g]4[/] em missão: [0:CHARA_G]!
+31412|Extermínio total: [0:CHARA_G]! A batalha está perdida!
+31413|[0:CHARA_G] e companhia à vista, indo montar uma [g]base[/]!
+31414|Use a [g]base[/] para parar o avanço de [0:CHARA_G]!
+31415|Evite o extermínio: [0:CHARA_G]!
+31416|Os [r][0:PARTY][/] que se aproximavam de [0:CHARA_G] foram eliminados!
+31417|Junte forças com [0:CHARA_G] na escolta para eliminar os [r][0:PARTY][/]!
+31418|Os [r][0:PARTY][/] se aproximam da construção para o reconhecimento fora da Muralha: [0:FACILITY_BF]!
+31419|[r][0:PARTY][/] a caminho, confirmados durante a investigação da [g]Muralha externa[/]!
+31420|Elimine os [r][0:PARTY][/] que vêm para que o reconhecimento continue!
+31421|Todas as tropas juntam forças e iniciam a eliminação de Titãs!
+31422|Elimine os [r][0:PARTY][/] enquanto defende os [g]3[/] inexperientes: [0:CHARA_G]!
+31423|Na volta de uma expedição além da Muralha, danos ao [g]portão externo[/] foram confirmados!
+31424|Resgate os [g]10[/] ([0:CHARA_G][/]) [g]dentro da Muralha[/] enquanto elimina os [r][0:PARTY][/]!
+31425|[0:CHARA_G] foi [g]para dentro da Muralha[/]!
+31426|[0:CHARA_G] jogou [r][0:PARTY][/]!
+31427|[0:CHARA_G] começou um ataque com escombros!
+31428|[r][0:PARTY][/] vêm voando de longe com os arremessos de [0:CHARA_G]!
+31429|Use o DMT para ir [g]para dentro da Muralha[/]!
+31430|Resgate os [g]10[/] em evacuação ([0:CHARA_G]) enquanto elimina os [r][0:PARTY][/]!
+31431|Use o DMT para subir no [g]portão externo destruído[/] e elimine os [r][0:PARTY][/] [g]além da Muralha[/]!
+31432|[0:CHARA_G] à vista, em combate com os [r][0:PARTY][/] que vêm!
+31433|[0:CHARA_G] está jogando [r][0:PARTY][/]!
+31434|[0:CHARA_G] está lançando projéteis!
+31435|[0:CHARA_G] chega ainda mais perto do [g]portão interno[/]!
+31436|O [g]portão interno[/] foi rompido!
+31437|Evacuação iniciada devido à emergência [g]além da Muralha[/]: [0:CHARA_G]!
+31438|O [g]portão externo[/] foi destruído por projéteis!
+31439|Eliminação dos [r][0:PARTY][/] que atacavam [0:CHARA_G] concluída!
+31440|Mais [r][0:PARTY][/] caem voando em volta de [0:CHARA_G]!
+31441|[r][0:PARTY][/] vêm voando do alto!
+31442|[0:CHARA_G] partiu em direção ao [g]portão interno[/]!
+31443|[0:CHARA_G] se aproxima do [g]portão interno[/]!
+31444|[0:CHARA_G] chegou ao [g]portão interno[/]!
+31445|Em ação: [b][0:PARTY][/]! Local: [g]além da Muralha/]!
+31446|Impeça [0:CHARA_G] de chegar ao [g]portão interno[/]!
+31447|[0:CHARA_G] entrou em combate e parou de lançar projéteis!
+31448|[0:CHARA_G] voltou a lançar projéteis!
+31449|Mais [r][0:PARTY][/] vêm voando do alto!
+31450|Escolte os [g]10[/] ([0:CHARA_G][/]) enquanto elimina os [r][0:PARTY][/]!
+31451|Elimine os [y][0:PARTY][/]!
+31452|Elimine os [y][0:PARTY][/] e ajude [0:CHARA_G] e companhia!
+31453|Os [y][0:PARTY][/] partiram em direção a [0:CHARA_G]!
+31454|Os [y][0:PARTY][/] estão partindo em direção a [0:CHARA_G]!
+31455|Os [y][0:PARTY][/] partiram! Destino: [0:FACILITY_BF]!
+31456|[0:CHARA_G] começou a ir para a [g]área-alvo[/]!
+31457|Os [y][0:PARTY][/] se aproximam de [0:CHARA_G]!
+31458|Os [y][0:PARTY][/] chegam mais perto de [0:CHARA_G]!
+31459|[0:CHARA_G] à vista, em combate com os [y][0:PARTY][/]!
+31460|[0:CHARA_G] à vista, sob ataque dos [y][0:PARTY][/]!
+31461|[y][0:PARTY][/] apareceram!
+31462|Você eliminou os [y][0:PARTY][/]!
+31463|Falha ao eliminar os [y][0:PARTY][/]!
+31464|Chegada ao destino da missão, o [g]velho castelo[/]: [b][0:PARTY][/]!
+31465|Elimine os [r][0:PARTY][/] próximos para que a investigação do [g]velho castelo[/] continue!
+31466|O [b]esquadrão de reconhecimento[/] confirmou muitos [r][0:PARTY][/] a caminho do [g]velho castelo[/]!
+31467|Elimine os [r][1:PARTY][/] em volta do [g]velho castelo[/]! Aliados: [b][0:PARTY][/]!
+31468|Os [r][1:PARTY][/] se aproximam das tropas em descanso: [b][0:PARTY][/]! Local: [0:FACILITY_BF]!
+31469|Elimine os muitos [r][0:PARTY][/]! Alvo a defender: [0:FACILITY_BF]!
+31470|[0:CHARA_G] lançou escombros! Alvo: [0:FACILITY_BF]!
+31471|[0:CHARA_G] se prepara para lançar projéteis de novo!
+31472|Mais danos: [0:FACILITY_BF]!
+31473|[r][0:PARTY][/] apareceram e partiram! Destino: [0:FACILITY_BF]!
+31474|Mais [r][0:PARTY][/] apareceram e partiram! Destino: [0:FACILITY_BF]!
+31475|[0:CHARA_G] se prepara para lançar projéteis!
+31476|Elimine [0:CHARA_G] e companhia! Alvo a defender: [0:FACILITY_BF]!
+31477|[0:CHARA_G] parou de lançar projéteis por enquanto!
+31478|[0:CHARA_G] vem voando de longe de repente! Alvo: [0:FACILITY_BF]!
+31479|Encontro com [r][1:PARTY][/] durante o treino: [b][0:PARTY][/]!
+31480|Os [r][0:PARTY][/] se aproximam da [g]Muralha[/]!
+31481|A operação de eliminação de Titãs começou: [b][0:PARTY][/]!
+31482|Mais [r][0:PARTY][/] apareceram e partiram em direção à Muralha!
+31483|[0:CHARA_G] e companhia fogem com medo dos [r][0:PARTY][/]!
+31484|Encontre os [g]3[/] ([0:CHARA_G]) enquanto elimina os [r][0:PARTY][/]!
+31485|[r][0:PARTY][/] apareceram perto de [0:CHARA_G]! Elimine-os logo!
+31486|Muitos [r][0:PARTY][/] se aproximam da [g]Muralha[/]!
+31487|Elimine os [r][0:PARTY][/] usando a artilharia da Muralha!
+31488|A chuva de escombros destruiu partes da artilharia da Muralha!
+31489|Escombros misteriosos chovem de longe sobre a artilharia da Muralha!
+31490|O alcance do fogo de apoio da artilharia da Muralha mudou!
+31491|O alcance do fogo de apoio da artilharia da Muralha diminuiu!
+31492|Conserto da artilharia da Muralha concluído! Retomando o fogo de apoio!
+31493|Iniciando o fogo de apoio da artilharia da Muralha!
+31494|A chuva de escombros destruiu mais partes da artilharia da Muralha!
+31495|A caminho da [g]Floresta das Árvores Gigantes[/], encontro com [r][1:PARTY][/]: [b][0:PARTY][/]!
+31496|Elimine os [r][0:PARTY][/] para encontrar a unidade que atua na floresta!
+31497|Muitos [r][0:PARTY][/] à vista na volta do reconhecimento da [g]Floresta das Árvores Gigantes[/]!
+31498|Elimine os [r][0:PARTY][/] para escapar da zona de batalha!
+31499|Muitos [r][0:PARTY][/] surgiram de repente da [g]Floresta das Árvores Gigantes[/]!
+31500|Elimine os [r][0:PARTY][/] enquanto investiga de onde eles vêm!
+31501|Elimine logo [0:CHARA_G] e impeça a enxurrada de [r][0:PARTY][/]!
+31502|Um grito foi ouvido na [g]entrada da floresta[/]!
+31503|Muitos [r][0:PARTY][/] reunidos na [g]Floresta das Árvores Gigantes[/], segundo confirmação!
+31504|Elimine [0:CHARA_G] e companhia no campo de batalha e ajude no envio de reforços!
+31505|Com os Titãs atraídos para longe, todos se espalharam: [0:CHARA_G]!
+31506|Ordens recebidas do comando, preparativos em andamento: [b][0:PARTY][/] e [b][1:PARTY][/]!
+31507|Encontro com [r][1:PARTY][/] durante o treino a cavalo: [b][0:PARTY][/]!
+31508|Elimine os [r][0:PARTY][/]! Alvo do resgate: [b][1:PARTY][/]!
+31509|[0:CHARA_G] e companhia pararam!
+31510|Elimine os [r][0:PARTY][/] enquanto resgata [0:CHARA_G] e companhia!
+31511|Elimine os [r][0:PARTY][/] e monte uma [g]base[/] na [g]área-alvo[/]!
+31512|Você eliminou os [r][0:PARTY][/]! Construção concluída: [0:FACILITY_BF]!
+31513|Monte uma [g]base[/] por perto e disperse os [r][0:PARTY][/]!
+31514|Encontro com [r][0:PARTY][/] durante a montagem de uma [g]base[/] na [g]planície[/]!
+31515|Apareceram reforços: [0:CHARA_G]!
+31516|[0:CHARA_G] à vista, em preparativos para enviar reforços!
+31517|Elimine os [r][0:PARTY][/] e envie reforços!
+31518|Elimine os [r][0:PARTY][/] enquanto defende a [g]base[/]!
+31519|Os rugidos de [0:CHARA_G] atraíram os [r][0:PARTY][/] próximos!
+31520|Muitos [r][0:PARTY][/] confirmados a caminho da [g]vila rural[/]!
+31521|Elimine os [r][0:PARTY][/] para limitar os danos!
+31522|Mais [r][0:PARTY][/]! Elimine-os imediatamente!
+31523|Muitos [r][0:PARTY][/] se aproximam da [g]vila rural[/]!
+31524|Baixa: [0:CHARA_G]! Restam [g]9[/]!
+31525|Baixa: [0:CHARA_G]! Restam [g]7[/]!
+31526|Baixa: [0:CHARA_G]! Restam [g]6[/]!
+31527|[0:CHARA_G] e companhia apareceram e partiram em direção à vila rural!
+31528|[0:CHARA_G] entrou na vila rural! Elimine [0:CHARA_G] logo!
+31529|[0:CHARA_G], a caminho da vila rural, ficou mais rápido!
+31530|Prepare-se para a invasão dos [r][0:PARTY][/]: chame reforços e fortaleça a defesa!
+31531|[r][0:PARTY][/] apareceram, chamados pelo grito de [0:CHARA_G]!
+31532|[0:CHARA_G] e companhia foram interceptar os [r][0:PARTY][/]!
+31533|Outro grito foi ouvido na [g]entrada da floresta[/]!
+31534|Estes são dados de exemplo.
+31535|O tempo acabou!
+31536|Devore mais [r]humanos[/] que os outros [r][0:PARTY][/] dentro do [g]tempo limite[/]!
+31537|Devore: [0:CHARA_G]!
+31538|Você devorou: [0:CHARA_G]!
+31539|Devore o máximo possível dentro do tempo limite: [0:CHARA_G]!
+31540|Falha ao devorar todos: [0:CHARA_G]!
+31541|Zere a barra do adversário e preserve a sua!
+31542|Acabe com o máximo de [r]Titãs[/] e tente conseguir mais eliminações!
+31543|Elimine os [r]Titãs[/]!
+31544|Você eliminou os [r]Titãs[/]!
+31545|Muito bem, [0:HERO_FAMN].
+31546|Você venceu AQUILO? O que é você, [0:HERO_FSTN]?

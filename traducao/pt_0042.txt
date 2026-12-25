@@ -1,0 +1,317 @@
+18009|Seu desempenho até agora superou as minhas expectativas e as de Hange. Ou melhor... superou de longe.
+18010|Espero que continue fazendo tudo o que pode pela Exploração e por toda a humanidade.
+18314|Dizem que você é bem capaz para um novato. Os elogios vêm de todos os lados.
+18315|Dito isso, não deixe subir à cabeça. Continue seguindo ordens, entendeu?
+18316|Você parece cumprir seus deveres com paixão, [0:HERO_FRND]. Heh... Com uma atitude séria assim, não tem erro.
+18317|Agora cabe a você cumprir cada missão com cuidado e precisão.
+18318|Todo soldado que foge diante do inimigo merece a pena de morte!
+18319|Mas você parece do tipo que fica firme. Queria que os outros seguissem seu exemplo.
+18320|Perdi muita gente boa em Trost. Quero acreditar que as mortes não foram em vão, mas...
+18321|Pensando bem, você estava entre os reforços que chegaram. E por isso, [0:HERO_FRND], eu queria agradecer.
+18322|Você não tem medo dos Titãs? Me parece ter tanta coragem quanto nosso Esquadrão de Elite.
+18323|Até alguns dos nossos melhores soldados às vezes congelam diante daqueles monstros. Essa bravura merece reconhecimento.
+18324|Vai ajudar a Estacionária? Mas você é da Exploração. Quer tanto assim que eu encontre o Jaeger?
+18325|Reconheço a paixão com que cumpre seus deveres, mas será que isso merece elogio?
+18326|E-Eu sei...! Eu ia falar com o Jaeger, então não me pressione!
+18327|[0:HERO_FRND], você é de outra tropa, e eu sou um oficial. Então pergunto: por que vive vindo falar comigo?
+18328|Não que seja ruim. Aliás, se eu tivesse mais soldados como você, minha unidade funcionaria como um relógio.
+18329|Não é que eu acredite totalmente no Jaeger, mas, depois de ouvi-lo, sinto que posso confiar um pouco mais nele.
+18330|E, se você não tivesse intervindo, [0:HERO_FRND], provavelmente eu não teria mudado de ideia.
+18331|Você segue as regras e é muito capaz! Pode-se dizer que é o soldado ideal.
+18332|Um dia quis ser um soldado como você, mas... Não me saio bem sob pressão, então isso foi por água abaixo.
+18333|Continue se esforçando e vai servir de modelo para todos os nossos soldados!
+18334|Seu rosto me é familiar. Já nos vimos em algum lugar?
+18335|O senhor estava no tribunal militar especial.
+18336|Você é um dos companheiros de Eren Jaeger.
+18337|Isso mesmo... Você era um dos cadetes na galeria.
+18338|Ah, sim, você também estava no tribunal militar especial.
+18339|A retomada de Trost foi um feito histórico para a humanidade. Agora quero que continue cumprindo seus deveres de soldado.
+18340|Ah, é você. Não precisa disso. Descansar. Assim fica mais fácil conversar.
+18341|Gosto de falar com nossos jovens soldados de vez em quando. Mas, sendo generalíssimo, é difícil ter conversas francas, cara a cara.
+18342|Você já esteve aqui antes. Veio falar comigo?
+18343|Infelizmente, não tenho tempo agora. Mas logo teremos a chance de conversar. Estou ansioso por isso.
+18344|Tem sido difícil arranjar tempo para falar com você. Se bem que imagino que também esteja bem ocupado.
+18345|Nos dias de hoje, poucos podem desfrutar de tempo livre. Bem, menos os nobres da capital.
+18346|Parece que você cumpre seus deveres sem questionar. ...Uma qualidade admirável, devo dizer.
+18347|O esforço de soldados como você é o que mantém uma tropa unida. Quero que continue dando tudo de si para que a humanidade vença um dia.
+18348|...Quem será que Erwin vai recomendar? Vai ser bem interessante.
+18349|[0:HERO_FRND], aquele assunto que lhe confiei vai conforme o planejado?
+18350|Não quero pressioná-lo. Como é um pedido pessoal, faça só o que puder.
+18351|Ah, [0:HERO_FRND], é você. Parece que está se esforçando muito pela sua tropa.
+18352|Também conto com você para aquele meu pedido. Estou ansioso para ver o que vai desenhar.
+18353|Sobre o meu pedido... Quero que me mostre o que já desenhou. Leve ao meu quarto mais tarde.
+18354|[0:HERO_FRND], apesar da diferença de idade, sinto que vamos nos dar bem, ainda mais porque ambos apreciamos arte.
+18355|Vamos conversar com calma um dia. Isto é, se tivermos a chance.
+18356|[0:HERO_FRND], ainda olho de vez em quando para o desenho que você fez.
+18357|Mas é mais que arte. Para mim, é também um alerta. Pois quem manda outros à batalha precisa ver as condições brutais da linha de frente.
+18358|Se desenhar outra coisa, não deixe de me mostrar. Eu gostaria de ver um desenho de soldados comemorando a vitória.
+18359|Miche! Gelgar! Estou aqui!
+18360|Como vai, [0:HERO_FRND]? Está se dando bem com todos?
+18361|Você devia conversar com todo mundo que puder. Afinal, conhecer bem os companheiros nunca é má ideia.
+18362|Tem dormido o bastante, [0:HERO_FRND]? Neste trabalho é preciso acumular resistência.
+18363|Ainda mais porque nunca se sabe quando vão te jogar no meio da luta. Então mantenha-se em plena forma.
+18364|Hum? Ah, [0:HERO_FRND]...
+18365|Soube que tem se saído muito bem. Talvez sejam verdade os boatos sobre seu potencial oculto.
+18366|Mas ainda falta experiência. Então não superestime sua própria capacidade.
+18367|Ei, Gelgar! Achei [0:HERO_FRND]!
+18368|É importante seguir o exemplo dos soldados mais experientes, mas não copie simplesmente tudo o que fazem.
+18369|Você tem seus próprios talentos. Reconheça-os e desenvolva-os. Só assim se aprende e se cresce.
+18370|Parece que o Miche está de olho em você. Sem dúvida espera muito de você.
+18371|Mas não deixe que isso te pressione. Só continue como está.
+18372|Tem um momento, [0:HERO_FRND]? Vou chamar o Gelgar também.
+18373|Você tem progredido bem. Todas essas missões poliram mesmo o soldado que há em você.
+18374|Mas também quero que cresça como pessoa. Não podemos ter mais um crianção como o Gelgar por aqui.
+18375|Você tem mesmo entregado resultados. É difícil acreditar que ainda está começando.
+18376|Se o Gelgar e eu não ficarmos espertos, você nos deixa comendo poeira.
+18377|[0:HERO_FRND], vou contar com você quando sairmos em missão juntos.
+18378|Dói admitir isso para alguém que está começando, mas só prova o quanto você evoluiu.
+18379|Ter soldados novos e promissores como você nas nossas fileiras tira um peso dos ombros.
+18380|Agora não preciso me preocupar o tempo todo em morrer em batalha. ...Não que eu pensasse muito nisso.
+18381|[0:HERO_FRND], você superou minhas expectativas. A esta altura, acho que nem tenho mais conselhos úteis para te dar.
+18382|Você se encontrou de verdade. Espero que, daqui em diante, possamos nos apoiar de igual para igual.
+18383|Mal posso esperar para ver que tipo de soldado você vai se tornar.
+18384|...Ah, aí está você.
+18385|Ei, [0:HERO_FRND]. Já decorou o nome e o rosto de todos os superiores e veteranos da tropa?
+18386|Conhecer todos os companheiros é parte importante de ser novato. Afinal, esquecer o nome das pessoas atrapalha muito em qualquer missão.
+18387|Trabalhando com vontade, [0:HERO_FRND]? Não tem descanso mesmo, hein?
+18388|É só me avisar se não entender alguma coisa. Não me importo de te ensinar, se você não se importar de fazer do meu jeito.
+18389|Ora, se não é [0:HERO_FRND].
+18390|Ei, [0:HERO_FRND]. Está dando conta de tudo?
+18391|Você impressiona bastante para um novato, mas não é tão bom quanto eu. Só continue assim.
+18392|Parece que você tem se destacado, mas não durma sobre os louros. Senão, outro novato te deixa para trás.
+18393|Lembre-se de como se sentia no começo e continue se esforçando todo dia. Mas, conhecendo você, vai dar tudo certo.
+18394|Tenho ouvido coisas boas de você, principalmente que sua habilidade vai muito além da de um novato.
+18395|O comandante Erwin espera muito de você. Se entregar resultados, pode até vir uma promoção antecipada.
+18396|[0:HERO_FRND], eu queria falar com você. Tem um momento?
+18397|Ei, [0:HERO_FRND]! Vamos beber hoje à noite?
+18398|Brincadeira. Nanaba já não falou com você sobre isso? Mas, daqui a uns anos, talvez a gente finalmente possa virar umas juntos.
+18399|Achei que as coisas fossem aliviar um pouco, com tanto que você trabalha, mas acho que não tenho essa sorte.
+18400|Com falta de pessoal assim, todo mundo tem que trabalhar mais. Mas parece que nunca se alcança. Enfim, vamos fazer o possível.
+18401|Você parece mais promissor toda vez que te vejo. Tanto que quase assusta.
+18402|Quer saber? Deve ser exagero meu. Só não deixe subir à cabeça, porque isso é passagem só de ida para a barriga de um Titã.
+18403|Ei, [0:HERO_FRND]. Não está exigindo demais de si? Você nem demonstra, e isso me preocupa.
+18404|Você é um novato, então pode reclamar como um de vez em quando. Não que eu possa fazer algo, mas estou aqui para ouvir.
+18405|[0:HERO_FRND], você é mesmo excepcional, mas ainda não está no meu nível. Sabe por quê?
+18406|Sobrevivi a um monte de batalhas infernais. É esse tipo de garra que fortalece um soldado.
+18407|Quero que você também vire um sobrevivente. Aí um dia vai finalmente me superar, mas até lá já devo estar morto.
+18408|É bom ter você no Corpo de Cadetes, mas acha que consegue acompanhar alguém como eu?
+18409|Mas acho que não importa. Quando se vira soldado, só resta tentar. Boa sorte, [0:HERO_FRND].
+18410|Droga... Não aguento mais isso. Quero ir para casa, para a minha família. Você também se sente assim às vezes, né?
+18411|Ah, d-desculpa... Esqueci do que aconteceu com você. Aquele incidente de cinco anos atrás, sabe? Preciso aprender a calar a boca.
+18412|Dizem que você tem arrebentado ultimamente. Continue assim.
+18413|E daí que não ficou entre os dez primeiros? Você nasceu para ser soldado. Tenho até um pouco de inveja.
+18414|Não entendo como alguém entra para a Exploração. E os que entram depois de se formar entre os dez primeiros?
+18415|Podiam muito bem ter pegado uma vaga na PM. Queria que dessem para mim. Claro que não funciona assim, mas...
+18416|Ah, [0:HERO_FRND]... Q-Quanto tempo!
+18417|Estou cansado de lutar contra Titãs. Enfrentar aqueles monstros enormes é uma forma de loucura.
+18418|Todo mundo deve saber disso depois da batalha em Trost. Então por que alguém entraria para a Exploração?
+18419|Depois de ver como você luta, percebi que não sou nada parecido com você.
+18420|Como você consegue lutar contra aqueles monstros sem medo nenhum? Eu nunca conseguiria.
+18421|[0:HERO_FRND]...
+18422|Não tenho coragem de entrar para a Exploração como você. Mas ainda vou fazer tudo o que posso como soldado da Estacionária.
+18423|Não posso deixar aqueles monstros devorarem minha família. Mas isso não quer dizer que eu não esteja com medo.
+18424|No começo, achei que você fosse forte por ser alguém especial e talentoso. Tinha inveja disso.
+18425|Mas, quando olhei para você de verdade, percebi que sua força vem mais da determinação que do talento.
+18426|[0:HERO_FRND], eu... respeito muito você. Continue fazendo o que faz, e eu também vou.
+18427|Ei, moleque. Não fique se achando, porque isso só atrapalha a gente.
+18428|Veja como a gente mata aqueles Titãs. Talvez aprenda uma coisa ou outra.
+18429|Não sei como você aguenta ficar perto da Hange. Se continuar assim, vai para a cova mais cedo.
+18430|Não que eu vá te impedir. Só não exagere.
+18431|Heh, finalmente decidimos o que dar ao capitão. Mas acho que a Petra não vai entender.
+18432|Já que foi o capitão que nos escolheu, com certeza vamos entrar em ação.
+18433|Entende o que isso quer dizer, novato? Somos do Esquadrão Levi.
+18434|Parece que a Petra foi à cidade. Deve ser porque não sabe o que dar ao capitão.
+18435|O quê? Tem algum problema com o jeito como eu falo, [0:HERO_FRND]?
+18436|E então, que besteira a Petra andou te falando? Tsc, aquela mulher...
+18437|A Petra falou de chá ou algo assim, mas o que será que os outros dois vão dar ao capitão?
+18438|Não espere ser muito útil na primeira missão fora das Muralhas. Vai ser sorte se sobreviver.
+18439|Voltar vivo já merece uma condecoração. Então seja realista ao avaliar sua capacidade.
+18440|Vamos dar um presente ao capitão. Ai, cara, agora fiquei nervoso.
+18441|Tsc... Não acredito que o Eld anda espalhando essa besteira até entre os novatos.
+18442|Você não ouviu nada, ouviu? Tá... Você tem a cabeça no lugar.
+18443|Bom, acho que você teve algo a ver com o capitão ter gostado do presente.
+18444|Eu queria agradecer, mas não deixe subir à cabeça. Falta muito para você chegar aos meus pés.
+18445|[0:HERO_FRND], ainda treinando pesado, pelo visto.
+18446|É importante querer melhorar, mas falta muito para você chegar aos meus pés. Hmph...
+18447|Você tem lutado bastante. Só trate de não deixar subir à cabeça.
+18448|Um moleque como você vai levar pelo menos cinco anos para chegar ao nosso nível. Bom, no seu caso, aposto que vai ser mais rápido.
+18449|Tenho o maior número de abates do esquadrão. Isso só mostra como sou incrível.
+18450|Sei que você também não é nada mau, mas é cedo demais para se comparar comigo.
+18451|Mas você tem potencial, isso eu admito. Continue assim, [0:HERO_FRND].
+18452|Hum, não sei o que fazer.
+18453|Olá, [0:HERO_FRND]. Como você está hoje?
+18454|Se algo te preocupa, pode falar comigo. Espero que minha experiência ajude!
+18455|Também esperamos muito de você. Vamos continuar nos esforçando, lado a lado!
+18456|Ah, e tente ao máximo não imitar gente como o Oruo!
+18457|Parece que o Oruo tem alguma ideia para o presente do capitão, mas...
+18458|Fomos escolhidos pelo capitão. Isso quer dizer que temos que retribuir com bons resultados.
+18459|Certo, hoje é dia de treinar de novo! Afinal, temos que estar à altura do que o capitão espera!
+18460|Talvez eu vá à cidade hoje.
+18461|Acredito em todos do nosso esquadrão. Juntos, não há inimigo que não possamos encarar.
+18462|Não quer dizer que eu não tenha medo. Só espero criar um laço forte com você.
+18463|O Oruo falou de um pano de pó ou algo assim. O que será que os outros dois pensaram em dar?
+18464|Olá, [0:HERO_FRND]. Já se acostumou à Exploração?
+18465|Sei que não é fácil, mas tenho certeza de que você consegue, [0:HERO_FRND].
+18466|Finalmente temos o presente do capitão. Agora só falta entregar!
+18467|Com uma cara boa hoje de novo, [0:HERO_FRND]. Vivo ouvindo falar de como você se esforça.
+18468|Como sua companheira de Exploração, só quero dizer: vamos continuar fazendo o melhor possível!
+18469|[0:HERO_FRND], você está mesmo em alto nível. É melhor eu me esforçar antes que me passe.
+18470|Mas não exagere, tá? Se ficar perigoso, estamos sempre prontos para ajudar.
+18471|[0:HERO_FRND], fico tão feliz que tenha entrado alguém promissor como você.
+18472|Você sempre nos ajuda onde precisamos. E eu te agradeço por isso.
+18473|Já nos conhecemos há um bom tempo. E posso dizer de verdade: você evoluiu muito.
+18474|Posso acreditar em você, tanto pela habilidade quanto por quem você é. E espero que sinta o mesmo por mim.
+18475|Quando soube que a Hange tinha te escolhido a dedo, fiquei imaginando como você seria.
+18476|Mas agora vejo que não havia com que se preocupar. Hoje você é uma rocha para este esquadrão.
+18477|Seu progresso nunca deixa de me surpreender, [0:HERO_FRND]. Mas dá para ver que você ainda vai muito mais longe.
+18478|Bem, o que foi?
+18479|Ah, [0:HERO_FRND]. Precisa de algo?
+18480|Use bem o tempo que tiver. Você vai ver que o treino costuma render frutos além das Muralhas.
+18481|Já se acostumou à vida na tropa? Sei que um ambiente novo é difícil, mas você consegue.
+18482|E, enquanto está começando, aprenda tudo o que puder com os mais experientes.
+18483|O que será que o Oruo e os outros estão pensando em dar?
+18484|Abates e assistências são medidas importantes, claro, mas acho que saber seguir ordens fielmente também é.
+18485|Nesse aspecto, você está indo muito bem, [0:HERO_FRND]. Espero que continue assim.
+18486|A Petra comentou algo sobre ir à cidade.
+18487|[0:HERO_FRND], você tem dado tudo de si. E suas manobras em batalha melhoraram visivelmente.
+18488|É bom saber que temos alguém como você. Vamos contar com você.
+18489|Que enrascada... Não faço ideia de qual era o presente.
+18490|Você já deve ter se acostumado à Exploração. Então, o que acha, [0:HERO_FRND]?
+18491|Pode ser difícil, mas continue. Todos nós esperamos muito de você.
+18492|Agora temos o presente, mas...
+18493|Ouvi falar dos seus feitos e, preciso dizer, tenho orgulho de estar na mesma tropa que você.
+18494|Mas o resto de nós vai ter que se esforçar para te acompanhar. Vamos continuar dando duro, [0:HERO_FRND].
+18495|Toda vez que piso no campo de batalha com você, [0:HERO_FRND], fico impressionado com o quanto evoluiu.
+18496|Você vai ser um ótimo soldado, [0:HERO_FRND]. Agora sei por que a Hange te convidou para a tropa.
+18497|A chegada de alguém tão notável foi um ótimo empurrão para nós.
+18498|Que nossa parceria continue, [0:HERO_FRND]. Vamos continuar subindo cada vez mais.
+18499|Você já está na Exploração há um bom tempo. Nem conseguimos imaginar a vida sem você.
+18500|As batalhas difíceis com certeza vão continuar, então vamos contar com você, [0:HERO_FRND].
+18501|Obedecer às ordens dos superiores é importante, mas há algo igualmente crucial.
+18502|É continuar lutando mesmo diante do mais profundo desespero. Faça isso, e o caminho com certeza vai se abrir.
+18503|...Desculpa. Você já devia saber disso. Bom, só guarde no fundo da memória, [0:HERO_FRND].
+18504|Que situação...
+18505|Oi, [0:HERO_FRND]. Como vão as coisas?
+18506|Seja qual for o problema, é só me dizer. Como seu superior, estou aqui para ajudar.
+18507|Preparando-se para treinar, [0:HERO_FRND]? Lembre-se de treinar pesado todo dia.
+18508|O único jeito de sobreviver fora das Muralhas é continuar treinando dia após dia. Mas acho que a sorte também ajuda.
+18509|Sobre o presente do capitão... O que será que o Oruo e os outros têm em mente?
+18510|Como você já deve saber, há várias formas de cortar a nuca de um Titã.
+18511|Uma delas é se coordenar com os colegas de esquadrão. Então quero que os conheça bem.
+18512|A Petra disse que ia sair. Deve ser por causa do presente.
+18513|Um número surpreendente dos melhores cadetes veio para cá este ano. E só uma pessoa do Corpo de Cadetes do Sul entrou para a PM.
+18514|[0:HERO_FRND], sei que você também é bem capaz. Mal posso esperar para ver do que é capaz.
+18515|O que podíamos dar ao capitão que com certeza o agradaria?
+18516|Eu comando o esquadrão enquanto o capitão não está. Ou seja, a vida de vocês está nas minhas mãos.
+18517|Com certeza você vai estar em uma posição parecida um dia, [0:HERO_FRND]. Então aprenda tudo o que puder agora.
+18518|Certo, finalmente temos um presente.
+18519|Ah, [0:HERO_FRND]. Você está mesmo com tudo ultimamente.
+18520|Como vai o treino diário? De qualquer jeito, não podemos deixar que nos ofusque.
+18521|Ha ha, agora você é um de nós, [0:HERO_FRND]. É ótimo saber que temos um soldado como você.
+18522|Como somos da mesma tropa, com certeza vamos lutar lado a lado de novo. Quando essa hora chegar, vamos cobrir um ao outro.
+18523|Tenho ouvido falar de como você vai bem, [0:HERO_FRND]. Já virou notícia.
+18524|É tudo graças ao treino sério que você tem feito. Só lembre de continuar firme.
+18525|Gunther, Oruo, Petra e o capitão Levi... Nós já enganamos a morte mais de uma vez.
+18526|Você já lutou com a gente várias vezes e, bem... Não sei como dizer, mas sinto que estamos criando um laço.
+18527|Respeito muito como você continua treinando pesado. Por mais elogios que receba, não se acomoda.
+18528|Sempre que te vejo, [0:HERO_FRND], não consigo deixar de pensar...
+18529|Um dia você vai ser um soldado incrível. É só um palpite, mas espero que se realize.
+18530|Oremos às sagradas Muralhas, pois são nossa única salvação!
+18531|...Hum? Você também tem interesse na Ordem das Muralhas? Então há devotos entre os soldados.
+18532|Sou o pastor Nick, líder da Ordem das Muralhas. Venha me ver quando quiser, se tiver interesse em saber mais.
+18533|Estas três Muralhas, erguidas pela mão de Deus, resistirão se continuarmos devotos.
+18534|[0:HERO_FRND], não é? Você também devia orar para que as Muralhas e as deusas continuem fortes. Que nos concedam a paz.
+18535|A devoção inocente a Deus nos salvará dos Titãs. A oração e a fé são nossa única salvação.
+18536|O reforço ou qualquer outra modificação das Muralhas não pode ser tolerado. Essas três Muralhas são uma bênção de Deus.
+18537|Como alguém ousa tentar alterar as Muralhas que Deus nos deu?! É sinal da depravação atual da humanidade.
+18538|[0:HERO_FRND], você não apoia esses atos de depravação, apoia?
+18539|O que foi, [0:HERO_FRND]? Parece que deseja falar.
+18540|Já disse isto antes e repito: é proibido alterar as Muralhas de qualquer forma. É o meu aviso a você e a toda a humanidade.
+18541|[0:HERO_FRND], você é do Distrito de Shiganshina, se bem me lembro. Então, naquele dia fatídico, há cinco anos...
+18542|Como ainda consegue lutar depois de tanto sofrimento? Como se reergueu depois de perder sua terra natal e sua família?
+18543|Soube dos seus feitos, [0:HERO_FRND]. Parece que você é um soldado talentoso.
+18544|Um imprestável como eu não é nada perto de um combatente formidável como você.
+18545|A bebida me custou minha família. Foi então que busquei consolo na Ordem das Muralhas.
+18546|A fé salva até gente como eu. A Ordem das Muralhas foi minha salvação.
+18547|Quando vejo pessoas sofrendo, sempre me comovo. Afinal, sou humano.
+18548|No entanto, não posso revelar os segredos das Muralhas. E creio que os outros fiéis dirão o mesmo.
+18549|Até eu vejo o horror das batalhas que você e a Exploração travam.
+18550|Mas você é a única pessoa com quem falo sobre esses assuntos.
+18551|Pergunte quantas vezes quiser, mas não posso revelar os segredos das Muralhas. É um fardo pesado que carregamos.
+18552|Claro que não é por não confiar em você. No lado pessoal, não há ninguém em quem eu confie mais.
+18553|No entanto... não posso trair a Deus. Espero que consiga entender isso, [0:HERO_FRND].
+18554|Saia! Está no meu caminho! Como ousa me desafiar, um mísero soldado?!
+18555|Não estou desafiando o senhor.
+18556|Como assim, "mísero soldado"?
+18557|Um novato, é? Pois suma, já cansei de olhar para você. Por acaso sabe quem eu sou?
+18558|Só a sua atitude já é um desafio. Por acaso sabe quem eu sou?
+18559|Pare de responder, seu pirralho. Por acaso sabe quem eu sou?
+18560|Sou o chefe da Associação de Mercadores de Trost. É bom se lembrar disso se quiser ser alguém nessa sua vida miserável.
+18561|Hã? Seu rosto não me é estranho... Agora lembrei. É aquele recruta que me desafiou.
+18562|Já disse que sou um homem ocupado. Se o que tem a dizer não vai me deixar mais rico, não quero ouvir.
+18563|Tsc... Você de novo? Está com um aspecto ainda mais encardido que da última vez.
+18564|É preciso cuidar da aparência para ganhar a confiança dos outros. Agora suma.
+18565|Ei, recruta. Tem alguma influência na Estacionária? Devia fazer mais contatos lá.
+18566|Nunca se sabe de onde virá a próxima dica lucrativa. Você quer ajudar a mim e aos meus negócios, não quer?
+18567|Olá, recruta. Desperdiçando o dia de novo?
+18568|Não sei o que você já fez e não me importa. Mas, se isso te incomoda, tente fazer algo digno de chegar aos meus ouvidos.
+18569|Escute aqui, recruta. Quando uma tropa traz resultados, inspira confiança, e isso atrai dinheiro.
+18570|E esse dinheiro permite conseguir resultados ainda melhores. Em resumo, é o dinheiro que move o mundo.
+18571|Ora, ora... Achei que você fosse só mais um recruta, mas virou um soldado bem razoável.
+18572|Então os zés-ninguém como você dão duro onde nós, civis, não vemos. Continue assim.
+18573|Olá, recruta. Ouvi falar de você por um soldado conhecido.
+18574|Parece que está fazendo sucesso para um novato. Tomara que seja promovido, para mandar uns negócios para mim.
+18575|Olha ele aí, o novato! Espero muito de você, [0:HERO_FRND]. Os resultados continuam vindo?
+18576|Você virar peixe grande é a minha mina de ouro. Mal posso esperar por esse dia, ha ha ha!
+18577|É o recruta. Ainda firme e forte, pelo visto.
+18578|Parece que o mundo inteiro está desmoronando. Só trate de não ir para a cova antes da hora.
+18579|[0:HERO_FRND], não sei o que acha de mim, mas tenho orgulho de ser mercador.
+18580|Se você tem orgulho, não importa o que digam. Seja firme e tenha orgulho do que faz.
+18581|Estufe o peito e anuncie ao mundo: "Sou recruta, e com orgulho!" Ha ha ha...
+18582|Não aguento mais esse treino de matar... Hum?
+18583|Ei, está olhando o quê, novato?! Algum problema?
+18584|Vou contar ao comandante Erwin.
+18585|Eu também quero fazer corpo mole.
+18586|Você não devia fazer corpo mole assim.
+18587|Meh, tá. Vou treinar, tá bom?
+18588|Não, novatos como você precisam de todo treino possível!
+18589|Hã? Eu devia dar ouvidos a um novato como você?
+18590|Do que raios está falando, seu idiota? E ainda se diz soldado?
+18591|Ah, oi, novato. Acredita nesse cara? Ele diz que não quer comer! Um soldado sem apetite!
+18592|Eu fico com a parte dele!
+18593|Talvez devesse perguntar por quê.
+18594|A gente come quando tem fome.
+18595|É, assim não se desperdiçaria, então... Espera! Não! Não é essa a questão!
+18596|Bom, é, acho que eu devia. Desculpa, acho que me exaltei um pouco...
+18597|Ah, vá! Todo mundo sabe como nossas missões são exaustivas. A gente come sempre que dá! Só um idiota diria o contrário!
+18598|Vi meu amigo ser devorado por uma daquelas coisas... A-acho que não consigo sair das Muralhas de novo...
+18599|Se dá valor à vida, talvez deva pensar em largar este trabalho.
+18600|Dentro das Muralhas também não é seguro.
+18601|Se eu sair, vou ficar sem emprego.
+18602|Se não lutarmos, todos estaremos em perigo.
+18603|O quê? Nossa, então o que a gente faz?
+18604|Sempre dá para trabalhar no campo, né? Assim, pelo menos, não passaria fome.
+18605|...Tem razão. Não dá para fugir dessas coisas. Não se quiser proteger quem ama.
+18606|É difícil pegar o jeito do DMT, né? Não consigo me mover com ele como os veteranos.
+18607|Desse jeito, acho que vou morrer me esborrachando na Muralha antes de um Titã me devorar!
+18608|Cada um tem seus pontos fortes e fracos.
+18609|É só continuar treinando.
+18610|O segredo é deslocar o peso do corpo direito.
+18611|É, mas de que vou servir como soldado se meu ponto fraco é usar o DMT, hein?
+18612|Estou treinando! O dobro de todo mundo! Mas não faz a menor diferença.
+18613|Ah, tá... Pode me mostrar um dia? Você parece ter jeito para ensinar. Conto com você!
+18614|O que eu faço? Fiz uma besteira enorme. Pus a vírgula no lugar errado naquele pedido!
+18615|Vão notar à tarde, com certeza... Quando chegar dez vezes mais ração do que o normal para os cavalos...
+18616|É melhor avisar alguém agora mesmo.
+18617|Se descobrirem, é só pedir desculpas.
+18618|É só dar dez refeições aos cavalos.
+18619|É, tem razão. Vai pegar melhor se eu confessar antes de a ração chegar, né?
+18620|Ah, com certeza vão me pegar. Cara, vão ficar tão bravos. Acho melhor ir me desculpar agora...
+18621|Nunca pensei nisso! ...Não, quem eu quero enganar? Nunca vai dar certo.
+18622|Hãã... Não lembro de nada do que estudei.
+18623|Como é mesmo o nome da mais externa das três Muralhas?
+18624|Muralha Maria!
+18625|Muralha Rose!
+18626|Muralha Sina!
+18627|Ah, é! Muralha Maria! Obrigado! Estou me sentindo bem melhor!
+18628|Hãã... Acho que não é essa.

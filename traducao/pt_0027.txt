@@ -1,0 +1,313 @@
+12941|Hã? Ah, obrigado, mas, hã... acho que vou deixar vocês à vontade. É que eu só tenho preguiça de me barbear.
+12942|Que pena. É um belo bigode, esse seu. Deixe encorpar um pouco, e você também pode ficar com um ar mais distinto.
+12943|Eu estava pensando o mesmo. Por que não experimenta?
+12944|É, já consigo imaginar. Com certeza ia dar mais força à sua aparência.
+12945|Nossa, vocês gostaram mesmo da ideia, hein? Eu tenho escolha, pelo menos?
+12946|Oi, Keith. Como vão as coisas?
+12947|Ah, Hannes. Não posso reclamar, eu acho. E você?
+12948|É, nada mal, obrigado. ...Faz um tempo, na verdade, não faz?
+12949|Faz. Não está bebendo hoje? Toda vez que eu te via, você estava com uma garrafa na mão.
+12950|Ei, esses dias já se foram! Sou um novo homem. Não dá para ficar bêbado quando há Titãs para enfrentar.
+12951|Entendo... Mas você está preparado para lutar na linha de frente, Hannes?
+12952|Vocês, da Estacionária, não têm a experiência necessária para sobreviver lá fora. Vão voltar em um caixão.
+12953|É, talvez. Mas decidi que não vou fugir. Proteger o que nos é caro é mais importante que a vida de um homem, né?
+12954|Hmph. Um sentimento louvável. Isso eu reconheço.
+12955|E você, afinal? Também faz muito tempo que não luta na linha de frente. Ainda dá conta?
+12956|Boa pergunta.
+12957|Ei, Keith... Não morra lá fora, tá?
+12958|Você também. ...Bem, tenho um compromisso. Até mais.
+12959|Claro. Temos que passar por essa para tomar uma cerveja juntos um dia desses, tá?
+12960|Oi, Daz. Essas rugas na sua testa logo vão ficar permanentes, sabia?
+12961|Não me provoque, Mitabi. Estou preocupado de verdade.
+12962|Desculpa. Que tal eu compensar ouvindo seus problemas, hein?
+12963|Para que foi que eu entrei nesta tropa, afinal...?
+12964|Ah, entendi. Você está com medo de ser mandado em missão além das Muralhas.
+12965|Exatamente! Tentei superar minha fobia de Titãs, mas não adianta.
+12966|Se me mandarem lá para fora, só vou atrapalhar todo mundo. Vou estar andando direto para a cova.
+12967|Ei, calma. Você ainda não morreu.
+12968|Se você se formou no 104º, quer dizer que lutou em Trost, né? No ataque e na libertação.
+12969|É. Foi um inferno.
+12970|Certo, mas você fugiu? Não. Você ficou firme e lutou. Estou errado?
+12971|Bom, é, lutei, mas...
+12972|Então devia acreditar mais em si. Você saiu vivo daquele inferno. É um herói!
+12973|Não precisa lutar contra o medo. Aceite-o. Saber o quanto eles são aterrorizantes pode até te dar uma vantagem, sabe?
+12974|A-acho que você tem razão. Obrigado. Estou me sentindo um pouco melhor. Você é gente boa, Mitabi!
+12975|Ufa! Treinar assim, só nós três, até que vale bastante a pena.
+12976|É, como nos velhos tempos do Corpo de Cadetes, hein?
+12977|Só que todos nós envelhecemos desde então!
+12978|Ha ha. Não dá para negar. Agora somos uns velhos de verdade! ...Com exceção da Rico, claro.
+12979|A aparência pode ter mudado, mas por dentro somos os mesmos, né?
+12980|Com certeza. O Ian sempre foi um líder nato, até na época de cadetes.
+12981|Eu só servia para seguir ordens à risca, mas você sempre pensava lá na frente, Ian.
+12982|É, você nos salvou tantas vezes que perdi a conta!
+12983|Talvez. Mas sempre foi você quem melhor avaliava as situações com a cabeça fria, Rico.
+12984|E, se havia alguém disposto a pôr a vida em risco para a missão seguir, era você, Mitabi.
+12985|Acho que sempre formamos uma equipe muito boa, hein?
+12986|Concordo. Enquanto vocês estiverem comigo, sinto que posso encarar qualquer coisa!
+12987|Então foi sorte termos ficado todos na mesma tropa! Assim podemos continuar lutando juntos pela humanidade!
+12988|É! Certo, vamos comemorar nossa nova determinação com uma ida ao bar!
+12989|Ha ha. São as únicas horas em que o Mitabi assume o comando!
+12990|Comandante Pyxis, tem um minuto?
+12991|Woermann? Claro. Em que posso ajudar?
+12992|É que andei pensando... Será que este bando misturado de soldados de tropas diferentes tem mesmo chance de retomar nosso território, senhor?
+12993|As três tropas sempre tiveram papéis bem definidos. Mudar isso agora certamente só vai levar ao caos.
+12994|Pelo que entendo, tudo está saindo conforme o planejado. E também não há relatos de agitação entre a população.
+12995|No momento, não. Mas tenho certeza de que mais cedo ou mais tarde teremos problemas.
+12996|Na minha opinião, devíamos abandonar este plano e voltar ao sistema antigo o quanto antes.
+12997|...Sempre te achei meio nervoso, Woermann. Você está sendo cauteloso demais desta vez.
+12998|O senhor não concorda comigo?
+12999|Não. Somos mesmo um bando misturado. É verdade. Mas todos temos o mesmo propósito, e é isso que conta.
+13000|Nossa determinação conjunta de recuperar a terra dentro da Muralha Maria nos torna muito mais fortes juntos do que seríamos separados.
+13001|Em outras palavras, pensamos como um só e lutaremos como um só... contra nosso inimigo comum.
+13002|Pensamos como um só...?
+13003|E você faz parte disso, Woermann. Faz parte desse "um só". ...Não é verdade?
+13004|Bem, sim, senhor. Quer dizer, no fim, quero a mesma coisa, então... farei tudo o que puder pela causa, senhor!
+13005|Na minha opinião, precisamos nos concentrar agora em técnicas melhores de treino para combate contra Titãs.
+13006|Está dizendo que nosso treino atual não basta?
+13007|Bem, nosso treino sempre se limita às nossas próprias unidades e equipes. Isso não é bom o suficiente.
+13008|Não, precisamos ampliar as coisas, com várias equipes treinando juntas.
+13009|Não devíamos ir ainda mais longe? Fazer um exercício com toda a tropa, para garantir que todos funcionem bem juntos?
+13010|Ah, capitão Kitz... Boa ideia, mas, em termos de custos, é uma proposta bem diferente.
+13011|Sem falar na preparação enorme que algo assim exigiria.
+13012|Ei, vocês é que tiveram a ideia! Agora estão com medo.
+13013|Só estou sendo realista. Custaria uma fortuna, e precisaríamos da autorização da cúpula.
+13014|Acho que consigo a autorização. É um treino essencial. Vou ser persuasivo.
+13015|Muito bem! Obrigado, capitão Kitz!
+13016|Não há de quê. É para isso que estou aqui. Qualquer questão administrativa, deixem comigo.
+13017|Que ótimo!
+13018|Enquanto isso, vocês montam o plano do exercício. Caprichem. Não queremos dar a ninguém motivo para objeção.
+13019|Vamos fazer acontecer, senhor!
+13020|Ei, o que é que há, hein, Marlo? Algo em mente?
+13021|...Agh! Ah, é você, Hitch. Me assustou.
+13022|Eu estava aqui o tempo todo! Tem algo errado?
+13023|Não exatamente. Estou pensando em um jeito de garantir que a tropa combinada funcione direito.
+13024|Ah, merda! Você é sério demais! O que tem de errado em só cumprir nossas missões normalmente e pronto?
+13025|Não basta. Precisamos levantar o moral. E ser mais duros com a insubordinação.
+13026|Essa ladainha de novo. Nossa, Marlo, relaxa!
+13027|Ah! Comandante Erwin! P-Precisa de mim para algo, senhor?
+13028|Não, eu só estava passando. Mas, na verdade, Marlo, ouvi um boato sobre você.
+13029|Um boato, senhor?
+13030|Sim. Dizem que você não entrou para a PM pelos privilégios, como a maioria, mas porque queria reformar a tropa.
+13031|Ah, entendo. As notícias correm.
+13032|Correm. E, se você é do tipo disposto a tornar algo assim público, isso me diz que deve ter uma determinação de ferro.
+13033|Acredito que você será de grande valor para o exército, Marlo.
+13034|O-O senhor não me acha um esquisito, como todo mundo? ...Então está certo! O senhor renovou minha determinação, comandante!
+13035|Ai, meu Deus! Lá vamos nós de novo! Sério, Marlo. Ninguém vai te dar ouvidos!
+13036|Ah, aí está você, Jean.
+13037|Eu estava te procurando. Queria te perguntar uma coisa.
+13038|Ah, é? O quê, Marlo?
+13039|Soube que você queria entrar para a Polícia Militar quando se formasse. Era porque queria vida fácil?
+13040|É, basicamente. E daí?
+13041|Então por que entrou para a Exploração? A tropa mais perigosa de todas.
+13042|Também tenho dificuldade para entender essa. Mas foi mais ou menos assim...
+13043|A gente tinha acabado de sair da operação de retomada de Trost. Vi MUITOS dos meus companheiros cadetes morrerem naquela batalha.
+13044|Então acho que comecei a pensar no que isso significava para mim. ...E agora estou aqui.
+13045|Mas não me arrependo. É o melhor que posso fazer para honrar o sacrifício dos meus companheiros mortos.
+13046|Uau. Bom, eu não tenho a sua experiência. Nem sei se tenho a determinação necessária para ser um bom soldado.
+13047|Só espero conseguir lutar como vocês quando estiver diante de um Titã.
+13048|Você vai ganhar experiência, como todos nós. E, quanto à determinação... em batalha, não se tem escolha.
+13049|Então, vai com calma. Seja você mesmo. Não saia agindo feito um maníaco suicida, tá?
+13050|Obrigado, Jean. É um conselho muito sensato. Agradeço!
+13051|Aí está você, Annie! Te procurei por toda parte!
+13052|...O que você quer?
+13053|Tenho um favorzinho para te pedir.
+13054|Ei, por que essa conversa em tom de interrogatório? Não dá para ser um pouco menos fria?
+13055|Não digo que precisa ser a melhor amiga de todo mundo, mas relações pessoais são meio que importantes, sabe?
+13056|É o meu jeito. Mas obrigada pela dica. ...Então, que favor é esse?
+13057|*suspiro* Tá... Surgiu uma coisa importante amanhã, então...
+13058|Se me ajudar a matar o serviço, prometo não contar a todo mundo o seu... segredo constrangedor.
+13059|Que segredo constrangedor? Não sei do que está falando.
+13060|Ah, é? Então eu te conto. Quando dorme, você faz barulhos.
+13061|Fica tipo: "Bam! Bam!" Sério, parece que está dando uma surra em alguém no sonho!
+13062|...Ha ha.
+13063|Hã? O que quer dizer essa reação?
+13064|Tá, eu te cubro. Não quero você espalhando boatos estranhos.
+13065|Tá, hã... obrigada. Não te entendo mesmo, Annie.
+13066|*suspiro* Ah, bom. Fazer o quê?
+13067|Hitch! Aí está você!
+13068|Ah, oi, Marlo. O que está fazendo por aqui?
+13069|Eu é que pergunto. Você devia estar em serviço!
+13070|Ah, eu, hã... só tinha uma coisa do trabalho, então... Ei, você pode me ajudar a escolher!
+13071|Hã? Escolher o quê?
+13072|Deixa para lá. Só vem comigo!
+13073|Tenho um presentinho para você, Annie. O Marlo me ajudou a escolher. Toma. É uma presilha.
+13074|Uma presilha? Para mim? ...Por quê?
+13075|Porque sim! Estou cansada de te ver de uniforme até na folga! Usa algo bonito de vez em quando! Põe um acessório!
+13076|Se usar isso, talvez até chame a atenção de uns garotos, sabe?
+13077|Você escolheu isto especialmente para mim? ...Obrigada.
+13078|Uau, gratidão! Preciso escrever para casa e contar para a mamãe! Vai. Por que não experimenta?
+13079|Talvez depois. Se eu estiver a fim.
+13080|*suspiro* Desinteressada como sempre! Mas consegui um sorrisinho. Já é uma vitória!
+13081|Forster!
+13082|Comandante Sadies, senhor!
+13083|Faz tempo que não falo com você. Está se esforçando, soldado?
+13084|O máximo que posso, senhor. Mas não sou do nível dos dez primeiros, claro.
+13085|O que quer dizer com isso?
+13086|Bem, sou só peixe pequeno, senhor. O máximo que nós, soldados comuns, podemos esperar é voltar vivos das missões.
+13087|Para ser sincero, quando saí da Estacionária, achava que eu era especial.
+13088|Muitos companheiros meus morriam por nada, mas, de algum jeito, eu sempre escapava.
+13089|Mas, assim que enfrentou um Titã de verdade, percebeu que não tinha nada de especial?
+13090|Isso mesmo.
+13091|Há pessoas especiais neste mundo. Já as vi. Mas são raríssimas.
+13092|Só que, se o resto de nós se conformar em ser mero espectador, a humanidade está acabada.
+13093|Você jurou oferecer seu coração à causa, então faça exatamente isso. Você tem um papel a cumprir, soldado. Descubra qual é.
+13094|Sim, senhor! Farei o meu melhor, senhor!
+13095|Ótimo. Aconteça o que acontecer, não acabe como eu. Não cometa os erros que cometi.
+13096|Keith... Soube que se ofereceu para voltar ao combate fora das Muralhas. Fiquei impressionado.
+13097|Para ser sincero, nunca esperei que a oportunidade voltasse.
+13098|Bem, você está longe da linha de frente há muito tempo, mas ninguém tem mais experiência de combate.
+13099|Essa experiência, da qual eu tanto me orgulhava, custou a vida de muita gente boa.
+13100|Que forma melhor de honrar o sacrifício deles do que dar tudo de si no campo de batalha outra vez?
+13101|Acredite, se eu puder ser útil, não há nada que eu não esteja disposto a fazer.
+13102|Enfim, soube o mesmo do senhor, generalíssimo Zachary. Que pretende se juntar à tropa comum?
+13103|É a minha intenção. Não que eu esperasse por isso, na minha idade!
+13104|Mas e se algo lhe acontecer? O exército inteiro ficaria sem liderança.
+13105|Sei que deve ter pensado bastante nisso, mas talvez devesse reconsiderar?
+13106|O quê? Acha que perder um velho caduco como eu faria alguma diferença no destino da humanidade? Não.
+13107|Prefiro estar lá fora arriscando a vida ao lado dos meus semelhantes. Quero ver a ação!
+13108|Mesmo assim...
+13109|Não se preocupe, Keith. Não pretendo cair fácil.
+13110|Ainda tenho um assunto pendente para resolver. Até terminá-lo, não aceito a morte.
+13111|Nesse caso, não falo mais nisso. ...Boa sorte lá fora.
+13112|Ah, Hannes. Na hora certa.
+13113|Comandante! Conseguiu alguma bebida boa?
+13114|Não, não. Procuro alguém para jogar xadrez. Tem um tempinho?
+13115|Ah, não sei... Não sou muito de xadrez. Pensar não é o meu forte.
+13116|Hmph. Eu sentia que você ia dizer isso. Bem, paciência. Vou achar outra pessoa.
+13117|Desculpe não poder ajudar, senhor.
+13118|Ah! Armin! Hã, comandante Pyxis, acho que o Armin aqui pode ser a pessoa certa.
+13119|Como? O quê?
+13120|Hum? Arlelt... Está ocupado, filho?
+13121|Não especialmente, senhor.
+13122|O Armin sempre foi muito esperto, comandante. O senhor vai ver que é um ótimo jogador de xadrez.
+13123|Xadrez? Ah, acho que eu não conseguiria enfrentar o comandante Pyxis no xadrez!
+13124|Nunca conheci ninguém mais esperto que você, Armin. É, acho que ele pode lhe dar trabalho, comandante.
+13125|Ah, você acha, é?! Pois bem. Está decidido! Sem piedade, Arlelt!
+13126|Ai, ai, ai...
+13127|O que acha dessa jogada?
+13128|Hum... Ahá! Nesse caso, vou mover... para cá.
+13129|Hmph. Então é essa a sua, é? Nesse caso... Aqui!
+13130|Ha ha. Bem, receio que isso seja xeque-mate, senhor.
+13131|O quê?! Estou encurralado...? *suspiro* Parece que você ganhou. Bem jogado.
+13132|Obrigado. É óbvio que tive sorte.
+13133|Não foi sorte, filho. Você venceu com bom julgamento e um olho atento às próximas jogadas do adversário.
+13134|Eu não sou tão...
+13135|Você tem exatamente o tipo de habilidade de que precisamos em quem está no topo. Em quem comanda.
+13136|Mas vejo que não gosta de ser o centro das atenções, então acho que se sairia melhor como conselheiro. Talvez como oficial de estado-maior.
+13137|Oficial de estado-maior? Eu?
+13138|Sim, acho que seria ideal. Pense nisso.
+13139|...Ha ha! Eu sabia! Eu te dava cinquenta por cento de chance de ganhar.
+13140|Então você não sabia. Só esperava pela metade. E, por favor, não me jogue na fogueira assim de novo, sr. Hannes.
+13141|Ah, vá. Foi uma ótima experiência, não foi? Aposto que o comandante te deu bons conselhos, não deu?
+13142|Bom, deu, sim. Então tenho que te agradecer por isso.
+13143|Ufa, que cansaço... Vamos voltar e comer alguma coisa.
+13144|Mas e o Armin? Ele ainda não chegou.
+13145|Chegou, sim. Está ali. Olha. ...Ei, Armin!
+13146|Opa! Desculpa, Nifa. Achei que você fosse o Armin.
+13147|Heh heh. O Eren acabou de me confundir com você, Armin. Acho que somos mesmo parecidos.
+13148|Nem são tanto. Quer dizer, a cor do cabelo é diferente e... Mas, com essa luz do entardecer, é fácil confundir.
+13149|Acho que vocês têm rostos parecidos.
+13150|É mesmo? Você acha?
+13151|Armin...? Você se incomoda que achem a gente parecido?
+13152|Não! De jeito nenhum! E-eu só estava com pena de você, por nos confundirem.
+13153|Não fique. Quer dizer, eu acho que a gente É parecido.
+13154|Acha? Na verdade, eu também!
+13155|Heh heh. Então está certo. Somos oficialmente farinha do mesmo saco!
+13156|Parabéns, vocês dois! Graças a vocês, nossa nova arma contra Titãs acaba de dar um salto enorme!
+13157|Que ótimo! E ainda bem, porque eu já estava no meu limite.
+13158|Terminei o pedido para a engenharia, então podemos descansar um pouco até o protótipo voltar.
+13159|Exatamente. Então recuperem as forças para estarem prontos! Quando será que vai ser...? Ah, mal posso esperar!
+13160|Desculpe por te envolver nisso, Nifa.
+13161|Por que precisa pedir desculpas?
+13162|Hum? ...Acho que estou tão acostumado a dar trabalho aos outros que me desculpar virou hábito.
+13163|Bem, não precisa mesmo. A pesquisa de Titãs é vital se quisermos vencê-los um dia.
+13164|Que bom que você entende.
+13165|É com a comandante Hange que me preocupo. Às vezes ela se empolga demais.
+13166|Ha ha. É, ela tende a se animar além da conta! E isso PODE deixá-la cega.
+13167|Mais cedo ou mais tarde, ela vai se machucar de verdade. Ou pior!
+13168|Sei exatamente como você se sente. Mas ela não escuta, por mais que eu tente avisar.
+13169|Acho que isso quer dizer que estou destinado a me preocupar com ela enquanto houver Titãs por aí...
+13170|Certo. E é justamente por isso que precisamos nos esforçar ainda mais para eliminá-los o quanto antes!
+13171|Então, missão cumprida, Floch. Conseguimos!
+13172|É, NÓS conseguimos. Mas muitos outros, não. Sem falar em todos os que se feriram.
+13173|É verdade, mas o fato de termos completado a missão significa que esses sacrifícios não foram em vão.
+13174|Eu queria acreditar nisso, mas a maioria de nós não acaba simplesmente morrendo por nada?
+13175|O comandante Erwin nem parece pestanejar ao mandar gente boa para o túmulo se isso ajuda a missão. Aquele cara é frio demais.
+13176|Ninguém pode negar que muita gente morreu sob o comando do comandante Erwin.
+13177|Mas acredito que só quem está disposto a fazer sacrifícios consegue trazer mudança.
+13178|É só porque o comandante está disposto a isso que a Tropa de Exploração consegue seguir em frente.
+13179|...Sei que ele tem as qualidades de que precisamos em um líder, mas isso não quer dizer que eu consiga aceitar as ideias dele.
+13180|Olá, Armin. Floch.
+13181|Queria me dizer alguma coisa, Floch?
+13182|Comandante, o que o faz lutar contra os Titãs, senhor? Como consegue não perder a fé de que está fazendo o certo?
+13183|...Porque eu tenho um sonho.
+13184|Um sonho, senhor? Que tipo de sonho?
+13185|Quando chegar a hora, Floch, eu lhe conto. Mas está tarde, e você devia descansar.
+13186|Ah, Floch... Por que essa cara tão séria?
+13187|Sr. Hannes, o senhor também era da Estacionária, não era? Então não tem muita experiência em combate com Titãs.
+13188|Você é direto, hein? Bom, não posso negar. Comparada à dos Exploradores, minha experiência é bem limitada.
+13189|Então onde encontra coragem para enfrentá-los? Não sente medo diante de uma daquelas feras?
+13190|Quando vejo um Titã enorme na minha frente, meus joelhos começam a tremer. Por favor! Precisa me contar seu segredo!
+13191|Como vencer o medo? Quem me dera saber. Eu praticamente congelo quando vejo um Titã. Sempre foi assim.
+13192|E isso custou a vida de alguém muito querido para mim. E causou a outros uma dor sem tamanho.
+13193|Desculpa, eu... não queria trazer lembranças difíceis.
+13194|Não se preocupe. Se pareço corajoso para você, deve ser porque me preparei para o pior.
+13195|Já cansei de ser vítima da minha própria covardia. Carrego essa culpa desde aquele dia fatídico, sabe.
+13196|Não vou mais viver com arrependimento. Prefiro morrer. E aceitar isso me deu forças.
+13197|Não viver com arrependimento... Hum, acho que entendo. Vou pensar nisso.
+13198|É tão injusto! Escolhi a Polícia Militar justamente para evitar esse tipo de coisa. E agora tenho que lutar contra Titãs do mesmo jeito.
+13199|Está reclamando de novo, Hitch? Sério, você está acabando com o moral.
+13200|Hã? Se eu abrir a boca já basta para acabar com o moral, é porque ninguém quer fazer isto, não é?
+13201|Se é assim que se sente, volte para a droga do interior! Com essa atitude, você só vai morrer em vão mesmo.
+13202|Ei, pega leve!
+13203|Parem com isso, vocês dois.
+13204|Caven!
+13205|Você também é da Polícia Militar, não é? O que acha de lutar contra os Titãs?
+13206|Para mim, não faz diferença.
+13207|Acredito em algo maior. E vou fazer o que for preciso para que aconteça.
+13208|Ah... Bom, eu não tenho nada assim.
+13209|Se odeia mesmo a ideia, vá falar com seus chefes. Chorar para nós não vai adiantar nada.
+13210|Ei, Hitch, eu... não falei aquilo a sério. Você não vai mesmo falar com os oficiais, vai?
+13211|O que foi, Marlo? Ia sentir muita saudade de mim?
+13212|Até parece! Só não ia gostar de pensar que você saiu por minha causa, só isso.
+13213|Ah, tá. Então fico mais um pouquinho... só por você. Então seja bonzinho, tá?
+13214|No que está matutando agora, hein? Já cansou dessa merda toda?
+13215|Quem não cansaria? Até agora, não tínhamos que lutar contra Titãs.
+13216|Perde a vontade de matar se a vítima não é humana?
+13217|Não tem nada a ver. Só estou cansada, só isso.
+13218|Bom, mais um motivo para conseguirmos resultados. Assim damos o fora daqui e voltamos para a Polícia do Interior.
+13219|Que diferença faz onde estamos? Mais cedo ou mais tarde, os Titãs vão romper as Muralhas e destruir todos nós.
+13220|Foi justamente por isso que quis trabalhar para você. Para ter algo em que acreditar.
+13221|Então não vá desistir do seu sonho, Kenny. É tudo o que eu tenho.
+13222|Meu sonho, é?
+13223|Quando seu sonho virar realidade, tudo terá valido a pena. É só por isso que faço qualquer uma dessas coisas.
+13224|É, eu sei. E não vou largar tudo, então pode relaxar.
+13225|Um dia desses, a gente vai sacudir as coisas por aqui... para valer!
+13226|Exatamente!
+13227|Ei, Eren... Seu cabelo está ficando comprido, né?
+13228|É? Nem notei.
+13229|Comparado com antes, com certeza está. Muito.
+13230|É, eu também não tinha reparado até agora. Quando se vê a pessoa todo dia, não dá para notar, né?
+13231|Eu notei. Outro dia mesmo pensei em como você tem deixado crescer ultimamente.
+13232|De onde você saiu, Jean? Enfim, que diferença faz? É só cabelo, né?
+13233|Ah, vá, Eren! Todo mundo sabe que você quer parecer descolado!
+13234|O quê? Ah, dá um tempo, tá, Jean? Você não sabe do que está falando.
+13235|Ei, não fala assim comigo!
+13236|Para de puxar minha roupa! Vai rasgar!
+13237|Cala a boca, seu imbecil!
+13238|*suspiro* Certas coisas nunca mudam.
+13239|O mundo parece diferente a cada amanhecer, mas nunca vamos deixar de ser melhores amigos... né, gente?
+13240|Ha ha. Falou bem, Armin!
+13241|Posso entrar?
+13242|Ah, Erwin. O que tem aí? Papelada?
+13243|Sim. T-tomei a liberdade de escrever algumas ideias para aumentar a taxa de sobrevivência da Exploração em campo.
+13244|Que tipo de ideias?
+13245|Bem, por exemplo, minha equipe tem testado uma nova formação.
+13246|Hmph. E a taxa de sobrevivência de vocês é bem maior que a de todos os outros, isso é certo.
+13247|Isso mesmo, senhor. Então eu esperava que, na próxima missão de exploração externa...
+13248|Não. Não temos condições de ficar brincando com formações de batalha experimentais.
+13249|Ah... Bem, se pudesse ao menos dar uma olhada nos papéis, senhor...
+13250|...Vou conseguir resultados do meu jeito, Erwin.
+13251|Mas esse aumento na taxa de sobrevivência é impressionante. Está claro que o homem é inteligente.
+13252|Talvez ele seja um dos poucos escolhidos... Um dos especiais...
+13253|Ah ha ha! É b-brincadeira!

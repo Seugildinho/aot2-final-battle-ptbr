@@ -1,0 +1,144 @@
+6550|Técnica de deslocamento em alta velocidade usada no combate contra Titãs. Um dispositivo preso ao quadril dispara cabos de aço com âncoras em muralhas, árvores ou outras superfícies e os recolhe com propulsão a gás. O gás também serve para acelerar ou ajustar a posição. A manobra tridimensional exige mudanças precisas do centro de gravidade por meio de um arnês de corpo inteiro. Parece que se voa livremente, mas o esforço sobre todos os músculos do corpo é enorme.
+6551|Dispositivo que permite aos soldados a manobra tridimensional. É formado por uma unidade principal presa ao quadril, lançadores de cabo no cinto, compartimentos de gás e lâminas nas coxas e controles integrados aos punhos das lâminas. A unidade principal abriga os carretéis de cabo, lançados e recolhidos por eixos dos dois lados. Cada um funciona de forma independente, com ventoinhas movidas a gás. O gás fica em cilindros pressurizados.
+6552|Armas antititã. Estas lâminas de um só gume, forjadas em aço ultraduro, passam por um processo especial que cria pontos de quebra. A flexibilidade permite usar duas ao mesmo tempo para cortar com eficácia a nuca de um Titã. As lâminas são substituíveis, e as reservas ficam em compartimentos nas coxas. Os punhos são integrados aos controles do DMT, formando uma só unidade.
+6553|Pequenas pistolas que lançam sinalizadores com pólvora. A cada disparo, troca-se o tubinho que contém o sinalizador. Cada cor indica uma mensagem. Por exemplo, vermelho indica um Titã avistado; verde, que o rumo da formação foi definido; e preto, um Anormal avistado.
+6554|Instalados no alto das Muralhas, estes canhões eram a principal arma antititã da humanidade antes da invenção do DMT. A falta de mobilidade é compensada pela quantidade. Melhorias agora permitem atirar diretamente para baixo e reduzem o recuo. Usam-se principalmente dois tipos de carga: metralha e alto explosivo. A metralha tem efeito fraco, mas detém os Titãs. Já o alto explosivo é potente, mas muito impreciso, o que dificulta acertar o alvo.
+6555|Nova arma da Tropa de Exploração, criada para capturar Titãs específicos. São barris carregados com sete tubos de metal cada. Os tubos contêm cabos helicoidais com pontas nas duas extremidades. No disparo, as pontas saem dos dois lados: uma perfura o Titã, e a outra se crava no tronco de uma árvore. Ao cobrir o alvo de tiros por todos os lados, ele fica imobilizado e pode ser capturado em segurança.
+6556|Teoria criada pelo comandante Erwin. O uso desta formação aumentou muito a taxa de sobrevivência fora das Muralhas, evitando Titãs com uma espécie de radar humano. Com ela, Erwin, posicionado no centro, sabe rapidamente dos Titãs avistados e corrige o rumo antes do contato.
+6557|Os cavalos da Tropa de Exploração são de criação especial, com altura média de 1,60 m na cernelha e peso de 450 a 500 kg. O galope chega a 75 ou 80 km/h, e o meio galope fica em torno de 35 km/h. Têm pernas robustas e mantêm boa velocidade mesmo puxando carroças (cerca de 20 km/h). Os Titãs não os atacam diretamente, e eles são uma das únicas opções viáveis para fugir.
+6558|Tribunal criminal para julgar soldados e militares. Juízes, promotores e advogados de defesa são todos militares. As sessões são bem mais políticas que as dos tribunais militares comuns, e o veredito final cabe a Dhalis Zachary, generalíssimo das três tropas.
+6559|Aço de baixa qualidade, subproduto do refino do bambu de ferro. Esses antigos blocos de metal viram moeda ao receber uma gravação especial. Uma só moeda basta para alimentar uma família comum por um dia.
+6560|Planta que só cresce em áreas específicas das montanhas. Muito mais leve e dura que a maioria dos metais, dela se extraem substâncias usadas em tudo, dos cabos do DMT aos cilindros de gás.
+6873|Há dois anos, o Titã Blindado me tirou a família e o lar. Agora, estou no 104º. Com meus companheiros, suporto uma rotina diária de treino brutal. Tudo por vingança. Até me formar, entrar para a Exploração e matar aquela abominação blindada, pretendo continuar escrevendo aqui.
+6874|Depois de três anos de treino exaustivo, hoje é o dia tão esperado: a formatura. Infelizmente, não fiquei entre os dez primeiros... Ainda assim, o comandante parece ver potencial em mim. Falta algum tempo até entrarmos oficialmente em uma tropa, mas juro me dedicar por inteiro a toda e qualquer missão. Vou dar orgulho ao comandante.
+6875|Foi tudo tão de repente. O Titã Colossal estava sobre nós! A Muralha externa de Trost virou um monte de escombros. Conseguimos abater os Titãs menores que entraram, mas o maldito Colossal sumiu. Com aquele buraco escancarado, a próxima crise é questão de tempo. Aliás, há poucos minutos, um oficial da Estacionária anunciou o começo da verdadeira batalha por Trost. Não vou repetir a tragédia de Shiganshina. EU VOU rechaçá-los!
+6876|Estou em uma missão para limpar Trost dos Titãs. Com meus companheiros de esquadrão, Christa, Conny e Ymir, conseguimos abater um dos monstros no centro da cidade. Foi então que ouvi alguém gritar ao longe... Mas quem era? Parecia o Armin.
+6877|Depois de nos juntarmos à equipe de Reiner, tentamos segurar a linha. Mas, por azar, nosso gás acabou. Esperamos a equipe de suprimentos... Nenhuma notícia. Para piorar, parece que o QG está infestado de Titãs. Só há um jeito de sobreviver: invadir o QG e reabastecer. Por sorte, Mikasa surgiu da retaguarda e fez um discurso inflamado. E assim, sabendo que este pode ser nosso último dia... avançamos, todos nós, soldados.
+6878|Não acreditei nos meus olhos. De dentro do Titã misterioso saiu Eren, o mesmo garoto que julgávamos devorado por um. A Tropa Estacionária logo o tratou como ameaça, mas Armin, sempre leal, insistiu que Eren seria de grande valor para a humanidade. Isso despertou o interesse do comandante Pyxis, que interveio. Eren está a salvo, por ora. Não sei o que nos espera, mas talvez, só talvez... Eren vire a maré desta guerra.
+6879|Armin e eu tínhamos acabado a missão de distração quando vimos o sinal de fumaça do Esquadrão de Elite... Vermelho. Havia um problema. E grave. Corremos até a origem do sinal e encontramos Eren em forma de Titã, destroçado. Ele mesmo se feriu. Tinha perdido o controle. Estava tudo perdido... ou assim pensamos. Foi quando Armin saltou na nuca de Eren e gritou por ele. E então...
+6880|Trost era nossa outra vez. Pela primeira vez na história, a humanidade venceu os Titãs. Porém, Eren, o responsável por essa vitória, foi preso na hora e levado a um tribunal militar. Seguiu-se um debate feroz para decidir sua vida. No fim, foram as palavras de Erwin, comandante da Tropa de Exploração, que selaram o destino de Eren... e garantiram seu futuro como Explorador.
+6881|A próxima missão me esperava. Eu daria apoio a uma operação da Exploração, a pedido pessoal de Hange Zoë, comandante de divisão. Dizem que ela me escolheu por causa do meu desempenho na batalha de Trost. Sob a liderança de Hange, vasculhamos a cidade atrás de Titãs remanescentes... e deu certo. Espero ter impressionado a comandante de divisão mais uma vez.
+6882|O comandante Erwin aprovou o plano de Hange para uma captura com vida. No fim, pegamos dois Titãs. Hange não cabia em si de alegria e logo começou a preparar um cronograma detalhado de experimentos. Foi então que contou a mim e a Eren um episódio curioso. No passado, um dos nossos fez contato com um Titã... dotado de inteligência. Rezo para que nossa pesquisa continue dando resultados.
+6883|Antes da 57ª expedição, recebi ordens de ir com Miche, comandante de divisão, ajudar a construir a base de suprimentos. Fomos atacados durante a missão. Mas meus superiores mostraram que são mais do que capazes e repeliram a ameaça. Missão cumprida, voltamos para casa... e recebemos uma notícia perturbadora. Os Titãs que capturamos vivos, Sawney e Beane, estavam mortos. Não sabemos quem fez isso. Hange está muito abatida.
+6884|A capacidade de transformação de Eren seria testada oficialmente fora das Muralhas. Hange, o Esquadrão Levi e eu estávamos presentes. Infelizmente, o teste falhou: só um braço de Eren se transformou. Para piorar, Titãs nos cercaram de repente. Mas, no instante em que a situação virou catástrofe, Eren conseguiu se transformar por completo e virou o jogo a nosso favor.
+6885|Finalmente, a 57ª expedição começou. Recebi ordens de ajudar a abrir caminho para o batalhão principal. Então, com meus superiores da Exploração, corremos na frente para eliminar os Titãs próximos. Com a ajuda de Miche, cumpri minha missão. Agora só faltava voltar ao batalhão e assumir meu lugar na "formação de detecção de longa distância". Segui para a planície onde meus aliados esperavam.
+6886|Um Titã nos atacou, e era inteligente. Estranhamente, preferiu não nos matar: mudou de rumo e sumiu. Senti um alívio enorme por escapar de mais um encontro com a morte. Armin, porém, estava perdido em pensamentos, com o rosto paralisado e perturbado. Logo entendi por quê. O Titã ia para a retaguarda central da formação: onde Eren deveria estar.
+6887|Perdemos muita gente boa naquele dia. Mas subjugamos a fera. Finalmente, o Titã era nosso prisioneiro. Tive a sensação de que a missão caminhava para isso desde o início. Mas, se era assim, por que não nos contaram? E o que Armin e Jean acham disso?
+6888|A "Titã Fêmea", como passou a ser chamada, soltou um grito arrepiante. Uma horda de Titãs apareceu e devorou quem a invocou. Descobrir sua identidade agora era impossível. O comandante Erwin declarou a missão um fracasso e ordenou a retirada total. Foi então que chamou a mim e ao capitão Levi e mandou que reabastecêssemos. No que o comandante estava pensando?
+6889|Voltamos ao Distrito de Calaneth com o ânimo sombrio. Esta expedição custou a vida de muitos companheiros. São tantos que nem dá para contar. A tropa também perdeu muito apoio político: o comandante Erwin foi convocado à capital e perdeu a custódia de Eren. Enquanto esperava a escolta, o comandante deu uma ordem das mais curiosas a Mikasa, Armin, Jean e a mim...
+6890|Finalmente encurralamos a Titã Fêmea. Mas Annie, sempre teimosa, se cobriu com um cristal impenetrável e frustrou qualquer interrogatório. Também ouvi uma notícia perturbadora. A última batalha destruiu um trecho da Muralha, e lá dentro havia... Titãs. Incontáveis Titãs. Não pude acreditar. Sem conseguir pensar direito, parti para entregar meu relatório. Os membros do 104º estavam detidos em uma área separada, sob a vigilância de Miche.
+6891|Cheguei ao 104º e encontrei a área cercada por Titãs. Com Miche e suas tropas, conseguimos abater o inimigo e dar fuga aos nossos amigos desarmados. Mas como os Titãs chegaram tão para dentro? A Muralha Rose não tinha brechas. Ou tinha?
+6892|Uma cidade perto da vila de Sasha foi devastada por Titãs. Lá, ela resgatou uma menininha que tinha ficado para trás. Mas, sem armas, Sasha estava em apuros. Na última hora, consegui salvar Sasha e a menina. Evitada a tragédia, deixei as duas com os soldados estacionários que tinham acabado de chegar. Ao notarem meu DMT, eles me mandaram para a linha de defesa a leste. Parti às pressas.
+6893|Castelo Utgard, uma construção abandonada não muito longe da Muralha. É aqui que escrevo este registro. Depois de me juntar a Kitz e Rico no campo de batalha a leste, encontrei Exploradores com ordens de localizar a brecha na Muralha. Procuramos noite adentro, mas não achamos buraco nenhum. Exaustos, decidimos descansar neste castelo. A busca recomeça ao amanhecer.
+6894|Contra todas as expectativas, uma horda de Titãs caiu sobre nós. Moviam-se com uma agilidade terrível, como se fosse dia. E mais: um curioso Titã com jeito de fera parecia liderá-los. Sem tempo para pensar, entrei em combate com os outros soldados prontos para a luta. Foi uma batalha desigual... todos os meus superiores foram massacrados. Só eu sobrevivi. Mas, sem gás, o que seria de mim e dos meus companheiros desarmados?
+6895|Ymir se transformou. Ela também era um Titã. Saltando sobre a horda, atraiu os inimigos para longe da torre. Vasculhei os corpos dos meus superiores e repus lâminas e gás. Sim, decidi ajudar Ymir naquela luta. Infelizmente, o desfecho parecia certo. À beira da derrota, uma equipe de Exploradores liderada por Hange chegou por milagre. A ameaça foi eliminada rapidamente. Eren e Mikasa também estavam lá, e foi um alívio vê-los.
+6896|Não pude acreditar. O Titã Blindado, o Titã Colossal... Eram meus amigos de confiança, Reiner e Bertholdt! Eren se transformou e os enfrentou, furioso. Mas, depois de uma luta dura, os traidores conseguiram fugir, levando Eren e Ymir. Apesar da grande perda, logo nos reagrupamos. Nosso destino: a Floresta das Árvores Gigantes, na Muralha Maria. Nossa missão: recuperar Eren e Ymir.
+6897|Nós, Exploradores, lutamos com unhas e dentes. Graças ao raciocínio rápido de Armin e à determinação inabalável do comandante Erwin, resgatamos Eren... mas a um preço. O comandante perdeu um braço, e Mikasa, um dos nossos soldados mais valiosos, ficou fora de combate. Um a um, nossos amigos caíram. Dediquei todos os esforços a proteger Eren de Reiner e Bertholdt. Chegar à Muralha era nossa única esperança.
+6898|Com um grito de Eren, os Titãs saltaram com fúria sobre o colosso blindado, e conseguimos escapar para trás da Muralha. Mas Ymir não estava em lugar nenhum. Parece que, depois de se despedir de Christa, partiu com Reiner e Bertholdt. Uma semana se passou, e uma nova teoria começou a ganhar uma credibilidade horrível. Talvez os Titãs que surgiram misteriosamente na área da Muralha Rose... fossem humanos.
+6899|Inimigos avistados na área da Muralha Rose. Titã após Titã, o ataque forma uma linha reta rumo à Muralha Sina, o baluarte mais central da humanidade. A próxima batalha decidirá o próprio destino da nossa espécie. A derrota não é uma opção. Eu não vou desistir. Nem mesmo diante da morte. E assim, com o futuro da humanidade em jogo, vou agora ao campo de batalha, como os soldados que vieram antes de mim.
+6900|Membro do 104º. E parece que também é de Shiganshina.
+6901|Eren perdeu a paciência depois que Mikasa supostamente o tratou como criança. Os dois são mesmo como uma família.
+6903|Conversei com Eren sobre os sonhos para o futuro. Parece que ele quer explorar o mundo lá fora.
+6905|Terminamos a missão com um ótimo trabalho em equipe. Eren e eu vamos ficar mais fortes. Muito mais fortes.
+6907|Eren bateu de frente com Jean. Acho que ele está se cobrando demais.
+6909|Um soldado chamou Eren de monstro. Eren não é monstro nenhum: é um amigo de verdade.
+6911|Eren falou de sua nova determinação. Que bom que ele voltou aos trilhos.
+6913|Sinto que Eren e eu estamos bem mais próximos. Ele me ensinou muito sobre fazer o que é certo.
+6915|Membro do 104º. Ela e Eren estão sempre juntos.
+6916|Mikasa está sempre com o canto do olho em Eren, até no treino. Levei um tombo feio e agora estou com um ferimento...
+6918|Mikasa parece arrependida. Ela se ofereceu para me contar um pouco sobre si.
+6920|Mikasa contou um episódio do seu passado. Parece que ela raramente faz isso.
+6922|Mikasa se abriu sobre Eren. Ele salvou a vida dela e é sua única família. Ela quer protegê-lo.
+6924|Mikasa parece mais calorosa ultimamente. Pensando bem, talvez seja imaginação minha.
+6926|Sinto que Mikasa passou a ver as coisas de outro jeito. Talvez agora ela consiga viver no próprio ritmo.
+6928|Sinto que Mikasa e eu estamos bem mais próximos. Que bom que podemos confiar um no outro.
+6930|Membro do 104º. Amigo de Eren e Mikasa desde a infância.
+6931|Armin não confia na própria capacidade física como soldado. Eu me ofereci para treinar com ele.
+6933|Armin foi chamado pelo instrutor. Por que será?
+6935|Pediram que Armin preparasse um exercício de treinamento. É melhor eu ajudar.
+6937|Expliquei o exercício para Conny e os outros. Eles deram boas sugestões.
+6939|É a noite anterior ao exercício. Joguei uma partida de xadrez com Armin. Espero que ele esteja pronto para acreditar em si mesmo.
+6941|O exercício foi um sucesso. Armin parece outra pessoa.
+6943|Sinto que Armin e eu estamos bem mais próximos. Também aprendi como é importante acreditar em si.
+6945|Membro do 104º. Todo mundo admira esse cara.
+6946|Treinei com Reiner hoje. Tenho muito a aprender com ele.
+6948|Reiner está em um momento frágil. Acho que até os grandões têm dias assim.
+6950|Reiner e eu trabalhamos juntos e cumprimos nossa missão. Com ele ao meu lado, nenhuma missão me intimida.
+6952|Reiner voltou a ser o de sempre. É bom servir ao lado dele.
+6954|Sinto que Reiner e eu estamos bem mais próximos. Pretendo ser um soldado exemplar, como ele.
+6956|Membro do 104º. Tímido, mas um soldado talentoso.
+6957|Bertholdt queria ser mais corajoso. Não sei bem como ajudá-lo nisso...
+6959|Começamos a treinar com bonecos de Titã. Acho que Bertholdt está começando a se abrir comigo.
+6960|Bertholdt conseguiu acabar com a briga. Quem diria que ele seria tão eficaz tão rápido?
+6962|Bertholdt superou a falta de confiança. Sei que ele vai ficar bem agora.
+6964|Sinto que Bertholdt e eu estamos bem mais próximos. Sei que seguiremos nossos caminhos com confiança.
+6966|Membro do 104º. Não parece muito aberta a conversas.
+6967|Annie parece boa em artes marciais. Ela me arremessou... longe. Impressionante.
+6969|Annie disse que vai me dar umas dicas de luta. Mal posso esperar para aprender golpes novos.
+6971|Vou sair com Sasha e outros cadetes. Annie não parece muito a fim de ir junto.
+6973|Saí com Sasha e companhia. Annie parecia se divertir bastante sozinha.
+6975|Sinto que Annie e eu estamos bem mais próximos. Será que ajudei a aliviar a solidão dela?
+6977|Membro do 104º. Parece viver em pé de guerra com Eren.
+6978|Jean me deu umas dicas de DMT. Ele tem talento, isso é certo.
+6980|Jean reluta em falar da família. O que será que aconteceu?
+6982|Jean recebeu uma carta da mãe. Ele devia responder, para deixá-la tranquila.
+6984|Parece que ele respondeu. Deve ser bom ter mãe...
+6986|Sobreviver é nossa maior prioridade. Jean e eu concordamos nesse ponto.
+6988|Nossa missão deu certo. Jean também mandou aquela carta. As coisas estão melhorando.
+6990|Sinto que Jean e eu estamos bem mais próximos. Espero que a gente sobreviva a esta guerra juntos.
+6992|Membro do 104º. Diz que é um "talento nato" para ser soldado.
+6993|Esse autoproclamado "talento nato", para ser sincero, tem ALGUMA habilidade...
+6994|Conny mentiu para um menino da cidade. Pelo jeito, vou ter que ajudá-lo a cumprir o que prometeu.
+6996|Ajudei Conny a estudar. Não foi bonito de ver.
+6997|As habilidades de Conny com o DMT estão melhorando. Não é todo dia que se vê ele sendo humilde.
+6999|Conny contou a verdade ao menino. A verdade liberta, como dizem.
+7000|Conny jurou se tornar o soldado que sempre disse ser. Vou estar lá para apoiá-lo.
+7002|Sinto que Conny e eu estamos bem mais próximos. Ele se importa com os amigos, algo importante no nosso trabalho.
+7004|Membro do 104º. Fala com uma polidez estranha. Adora comida.
+7005|Fui caçar com Sasha. Parece que levo jeito.
+7006|Conversamos bastante durante a caça. Sasha até deixou escapar seu sotaque do interior.
+7008|Sasha tem vergonha do sotaque. Sinceramente, ela devia ficar à vontade com os colegas.
+7009|Sasha fica nervosa para falar com naturalidade. Se eu pudesse dar mais confiança a ela...
+7011|Sasha usou o sotaque do interior com os outros. Eles gostaram. Caso encerrado, eu acho.
+7012|Sasha voltou a ser polida demais. Talvez ela seja assim mesmo.
+7014|Sinto que Sasha e eu estamos bem mais próximos. Também aprendi o valor de ser honesto consigo mesmo.
+7016|Membro do 104º. Alegre. Simpática. Fofa.
+7017|Vamos fazer uma visita à enfermaria. Espero aprender um pouco de primeiros socorros.
+7019|Christa está preocupada com uma menina que conhecemos na enfermaria. Agora pretende ir lá sempre.
+7021|Ymir não parece feliz com essas idas frequentes à enfermaria. Mas não posso deixar Christa carregar isso sozinha.
+7023|Juntos, conseguimos trazer plantas medicinais de além da Muralha. Tomara que ajudem o pai da menina a melhorar...
+7025|O pai da menina se recuperou. Graças aos céus.
+7027|Parece que Christa encontrou seu sonho. Vou apoiá-la em cada passo.
+7029|Sinto que Christa e eu estamos bem mais próximos. Sempre vamos contar um com o outro.
+7031|Membro do 104º. Ela e Christa são inseparáveis.
+7032|Ymir discutiu com Conny. Para ser sincero, ela tem mesmo a língua solta...
+7033|Estou devendo um favor a Ymir. Isso não vai acabar bem.
+7035|Ymir cobrou o favor e mais um pouco. Obs.: por "um pouco" entenda-se "muito".
+7036|Ymir disse a um soldado para desistir e ir para casa. Talvez seja o jeito dela de motivar as pessoas?
+7038|Ajudei Ymir em um plano dela. O que ela fez com aquele PM?
+7039|Parece que Ymir estava cuidando de umas crianças em dificuldade. Ela tem um lado bom.
+7041|Sinto que Ymir e eu estamos bem mais próximos. Talvez eu ouse viver sendo um pouco mais fiel a mim.
+7043|Capitão da Tropa de Exploração. Chamam-no de soldado mais forte da humanidade.
+7044|Vou receber instrução pessoal do capitão. Mas sobre o quê?
+7045|A primeira "lição" foi limpar o alojamento. Parece que ele sempre foi obcecado por limpeza.
+7047|O treino conjunto dos novos recrutas foi cancelado. O capitão deve estar tão decepcionado conosco...
+7049|Ajudei o capitão a entregar os pertences de soldados mortos. Não é um trabalho fácil, mas alguém precisa fazer.
+7051|Entreguei pertences de novo hoje. Por quanto tempo vou fazer isso?
+7052|Parece que ganhei o respeito do capitão. Mas não vou me acomodar.
+7054|Sinto que o capitão Levi e eu estamos bem mais próximos. Vou ficar ainda mais forte e mostrar do que sou capaz.
+7056|Comandante de divisão na Tropa de Exploração. Fala sem parar de pesquisa sobre Titãs.
+7057|Fui cumprimentar a comandante de divisão. É uma honra servir sob alguém assim.
+7058|Hange me pediu ajuda com uma pesquisa sobre Titãs. E agora, como respondo a isso...?
+7060|Agora faço oficialmente a assistência de Hange. Dá um pouco de nervoso, mas vou fazer o meu melhor.
+7061|A pesquisa está ficando interessante. As missões, perigosas. Mas, seja qual for a tarefa, vou dar 100% de mim.
+7063|A humanidade precisa vencer os Titãs. É por isso que continuamos nossa pesquisa.
+7065|Missão cumprida, e nossa pesquisa deu resultado. Levamos a humanidade um passo adiante.
+7067|Sinto que Hange e eu estamos bem mais próximos. Aprendi que se esforçar ao limite é um passo importante para crescer.
+7069|O comandante da Tropa de Exploração. É como se seus olhos vissem tudo.
+7070|O comandante me chamou. Ele me contou algumas coisas sobre esta tropa. Vou fazer o possível para honrar seus ideais, mesmo diante do perigo.
+7071|Conversamos sobre os problemas da tropa. Espero dar boas sugestões do ponto de vista de um novo recruta.
+7072|Recebi a tarefa de criar um plano para melhorar a eficiência do treino. Espero que meu trabalho salve vidas em campo.
+7074|O comandante aprovou minha proposta. Agora, a próxima tarefa: resolver a falta de soldados da tropa.
+7076|Meu plano ganhou a aprovação do comandante. Acho que o importante é pelo menos tentar, seja qual for o tamanho da tarefa.
+7077|Siga em frente e nunca pare. Essa é a lição que o comandante me ensinou.
+7079|Sinto que o comandante Erwin e eu estamos bem mais próximos. Vou fazer o possível para honrar suas expectativas.

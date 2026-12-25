@@ -1,0 +1,720 @@
+9321|O esquadrão de reconhecimento? Algum dos outros cadetes vai com a gente?
+9322|Não, os outros vão com a unidade principal. O reconhecimento sai antes, então vocês precisam se preparar.
+9323|Isso quer dizer que não vou estar com o Eren...
+9324|Acho que você se preocupa demais.
+9325|Eu sei, mas... O Eren é a única família que me resta.
+9326|Você precisa aprender a confiar que o Eren sabe se cuidar.
+9327|Acho que você tem razão. Mas não consigo deixar de me preocupar.
+9328|Ele vai ter outras pessoas por perto.
+9329|Acho que sim... Mas duvido que ele também queira ficar longe de mim.
+9330|Sei que ele vai ficar bravo se eu tentar trocar de função agora. Vou ter que confiar que ele sabe se cuidar.
+9331|[0:HERO_FRND]... Obrigada por todo o seu esforço naquela missão.
+9332|Foi mais difícil do que eu esperava. Sem você, teria sido bem complicado.
+9333|A unidade principal também já deve ter voltado. Vou ver como estão o Eren e o Armin.
+9334|(Vou voltar direto...)
+9335|O Eren e o Armin foram muito bem naquela missão. Talvez fiquem bem mesmo sem mim cuidando deles o tempo todo.
+9336|Ei, [0:HERO_FRND]! A Mikasa contou tudo sobre a sua atuação naquela missão. Parece que você arrasou!
+9337|É, muito bem. Eu, por mim, tive que contar muito com a ajuda do Eren!
+9338|Ei, você foi bem. Também me ajudou, lembra?
+9339|Parece que vocês dois se apoiaram.
+9340|Bom, vocês dois estão bem. É o principal.
+9341|Sim, é só isso que importa.
+9342|Viu, Mikasa? Eu falei que você estava se preocupando demais.
+9343|É, talvez você tivesse razão...
+9344|Parece que, mesmo quando não estou por perto, você e seus amigos se ajudam e ficam bem. Que alívio.
+9345|Quantas vezes eu já falei? Não sou um irmãozinho que você tem que proteger! Então para com isso, tá?
+9346|Tá, vou tentar confiar mais em você e nos outros de agora em diante. Mesmo quando eu não puder estar lá.
+9347|Acho que você finalmente está vendo o todo, Mikasa. Eu diria que é influência sua, [0:HERO_FRND].
+9348|Ah, disso eu já não sei.
+9349|Não, acho que é, sim. Desde que comecei a conversar com você, passei a ver as coisas de um jeito um pouco diferente.
+9350|Pode até ser.
+9351|Sim, acho que é. Desde que comecei a conversar com você, passei a ver as coisas de um jeito um pouco diferente.
+9352|Bom, então tenho certeza de que, se nós quatro ficarmos juntos, vamos superar tudo isso, né?
+9353|Pode apostar que sim!
+9354|Sim. Tenho certeza de que vamos ficar bem.
+9355|Ei, você está bem, Armin?
+9356|Estou... Aquele treino foi... meio puxado, só isso.
+9357|Não se force demais, Armin. Vou buscar água para você.
+9358|Você está mesmo à altura disto, Armin? Para mim, você combina mais com a sala de operações que com o campo de batalha.
+9359|Se cuida, Armin. A gente não pode perder você. Quem ia ser o bobo da turma, hein?
+9360|Ymir! Não chama ele assim!
+9361|Não, tudo bem, Christa. Ela tem razão.
+9362|Mas vou fazer alguma coisa a respeito. Não vou ser peso morto para ninguém!
+9363|Ei, Armin!
+9364|Ahh... ahh... Pensei em tentar... ganhar resistência... Resolvi... dar uma corrida... antes de dormir...
+9365|Mas... não adiantou nada...
+9366|Não fique assim.
+9367|Mas, se eu continuar desse jeito, mais cedo ou mais tarde vou atrapalhar alguém. Não posso deixar isso acontecer.
+9368|Você é um cara inteligente, Armin.
+9369|Hmph, isso eu não sei. Só sei que preciso diminuir a distância entre mim e os outros de algum jeito.
+9370|Então continue treinando até conseguir.
+9371|É, você tem razão. É isso que eu tenho que fazer... se quiser acompanhar.
+9372|Ei, [0:HERO_FRND]... Pode me fazer um favor? Será que você treinaria comigo enquanto eu ganho força?
+9373|Claro!
+9374|Sério? Que ótimo!
+9375|De jeito nenhum!
+9376|Não o tempo todo, quer dizer. Só quando você quiser. É que, treinando por conta própria, é bem difícil manter a motivação.
+9377|Eu agradeceria muito. Se você treinasse comigo, me ajudaria a não desistir.
+9378|(Ele está mesmo decidido a mudar.)
+9379|Posso deixar isso com você, [0:HERO_FRND]? Vou arrumar estas coisas aqui.
+9380|É tudo graças ao treino extra que a gente tem feito. Agora consigo até levantar coisas assim!
+9381|(Ele parece muito feliz com isso.)
+9382|Ei, o que é isto? Um tabuleiro de xadrez? Quem será que deixou aqui...?
+9383|Xadrez?
+9384|Você nunca jogou? Posso te ensinar, se quiser.
+9385|Quero experimentar.
+9386|Claro, por que não? Quando terminarmos de limpar o alojamento, eu te ensino as regras.
+9387|Não me interesso por xadrez.
+9388|Não fale assim. É bem divertido, se você experimentar. Pode ter uma boa surpresa.
+9389|Vamos! Vamos terminar logo esta limpeza!
+9390|(Não estou nada confiante...)
+9391|Haha, ganhei de novo! ...Ah, desculpa! Eu me empolguei!
+9392|Sempre gostei de usar a cabeça. Costumo ser bom nesse tipo de coisa. Mas...
+9393|Bom, em uma crise, ser bom em xadrez não vai ajudar ninguém, né? Posso ir bem na teoria, mas em batalha...
+9394|Arlelt! O Arlelt está aqui?
+9395|Arlelt, venha comigo!
+9396|Eu guardo o xadrez.
+9397|Ah, é... Obrigado.
+9398|O que você fez?
+9399|Hã? N-Nada! ...Que eu me lembre...
+9400|Você roubou uma batata ou algo assim?
+9401|Não! Só a Sasha é maluca o bastante para fazer uma coisa dessas.
+9402|Vamos, Arlelt, o que está fazendo? Siga-me!
+9403|E você, volte para o dormitório. Há uns boatos estranhos circulando.
+9404|Parece que às vezes ouvem vozes sinistras vindas da floresta. Não sabemos o que é, mas evitem sair à noite.
+9405|Hã, Armin, sobre aquela última aula... Tem uma coisa que não entendi. ...Ei! Armin!
+9406|Hum? ...Ah, desculpa! Eu estava no mundo da lua. A gente pode falar disso amanhã?
+9407|Hã, tá, claro. Tudo bem.
+9408|Você sabe o que deu nele?
+9409|Será que é cansaço?
+9410|É, pode ser. Ultimamente ele fica ocupado com alguma coisa até tarde da noite. Não deve estar dormindo direito.
+9411|Não faço ideia.
+9412|Nem eu. O que será...? Talvez seja cansaço ou algo assim.
+9413|Estou meio preocupado. Vamos nos dividir e procurar por ele.
+9414|Você não serve para nadaaaa! AAAAAARGH!
+9415|Ah! [0:HERO_FRND]! Hã, há quanto tempo você está aí? Você... ouviu isso?
+9416|Aconteceu alguma coisa ruim?
+9417|Não é bem ruim. É que...
+9418|O que você está fazendo?
+9419|Ando com tanta coisa na cabeça... Se eu não ponho para fora assim, não consigo pensar direito.
+9420|Lembra do outro dia, quando o instrutor-chefe Sadies me chamou? Era para pedir minha opinião sobre a posição da artilharia da Muralha.
+9421|Parece que seguiram meu conselho e agora os canhões estão dando mais resultado. O que é ótimo, claro.
+9422|Mas aí Hange ficou sabendo e me pediu para criar um exercício de treinamento para toda a Tropa de Exploração!
+9423|Não sei se estou à altura de uma tarefa tão grande.
+9424|(Parece que ele está estranho por não aguentar a pressão.)
+9425|Hã, posso te pedir um favor? Porque tenho certeza de que você é a pessoa certa. Pode me ajudar a não estragar este exercício que tenho que planejar?
+9426|Claro que sim.
+9427|Sério? Uau, obrigado! Que bom que pedi a você!
+9428|O quê? Tá, que tal isto? Em troca da sua ajuda, eu te ajudo nas aulas. Parece justo, né?
+9429|Então, [0:HERO_FRND], estamos juntos nessa! Desculpa o incômodo, mas estou mesmo contando com você.
+9430|(Ele confia mesmo em mim.)
+9431|Ahh... ahh... Desculpa te arrastar para o meu treino de novo, [0:HERO_FRND].
+9432|Tudo bem. Só não exagera.
+9433|Preciso me esforçar. Senão vou parecer um idiota quando não conseguir completar meu próprio exercício, né?
+9434|Tudo bem, mas como vai o plano do exercício?
+9435|Que bom que perguntou. Já está mais ou menos pronto. Só não sei se eu mesmo tenho fôlego para ele.
+9436|Você ensina bem, Armin. Então pense em um jeito mais eficaz de ganhar força.
+9437|Aí você podia testar com [0:HERO_FRND], né? E, se você também fizesse, melhoraria o condicionamento ao mesmo tempo. 
+9438|Ensinar? Hum... é... Pode ser que eu tente. Obrigado, Jean!
+9439|Hum, em termos de eficiência, isto deve ser quase o ideal. Com o incentivo do Jean e o seu apoio, acho que está praticamente pronto.
+9440|Ei, acabei de saber! O próximo exercício foi você que bolou, Armin! 
+9441|Os chefões pediram para você criar? Uau! Então, como é? Vamos, me adianta alguma coisa!
+9442|Claro, por que não? O que eu pensei foi uma simulação de combate...
+9443|Então vamos usar alvos de madeira? Parece até uma caçada. Vai ser divertido!
+9444|É, mas, para ficar mais parecido com o combate real, a linha de frente vai avançar aos poucos.
+9445|Imagino que quem abater mais ganha, né? Tem prêmio?
+9446|Ah, não... É só treino, então não se trata de ganhar ou perder.
+9447|Será que eles entenderam? Pareciam um pouco animados demais para ouvir.
+9448|Acho que não entenderam.
+9449|Hum... isso me preocupa um pouco. Talvez eu devesse repensar.
+9450|Eles cansam mais que o treino!
+9451|Haha, é, cansam mesmo! Mas, na verdade, conversar com eles me deu umas ideias para melhorar.
+9452|Eu nunca teria tido tanta iniciativa se estivesse fazendo tudo sozinho. Muito obrigado por me ajudar.
+9453|Acabei de lembrar que vem aí uma expedição fora das Muralhas, né? Preciso garantir que meu treino nos prepare para o sucesso.
+9454|(Há muita determinação no olhar dele.)
+9455|Ei! Uau, você foi incrível naquela missão!
+9456|Ver o seu desempenho me deu muita vontade de me esforçar mais.
+9457|Agora estou pensando em melhorias para o exercício e revendo umas coisas com Hange.
+9458|Ainda não estou muito confiante, mas... Bom, estou dando tudo de mim! 
+9459|Ahh... Aposto que não aceitaram...
+9460|(O treino é amanhã. Dá para ver que Armin está muito nervoso.)
+9461|Uma tarefa dessas é demais para mim. Se não der certo, talvez seja o meu fim no exército.
+9462|Vamos, se controla!
+9463|Ah! Hã, desculpa!
+9464|Não é hora de ter pena de si mesmo!
+9465|Não, claro que não. Desculpa.
+9466|Se é tão difícil, por que não desiste?
+9467|Não posso. Não agora que cheguei até aqui.
+9468|Não pretendo desistir. Vou fazer o que puder. Só estou preocupado, só isso.
+9469|(Você põe o tabuleiro de xadrez diante de Armin, cada vez mais sombrio.)
+9470|Xadrez? Não, não estou muito no clima, mas...
+9471|Pois eu estou no clima de ganhar!
+9472|Haha! Então quer provar isso no tabuleiro?
+9473|O desafio está lançado. Um homem de verdade aceitaria.
+9474|Ha! Tá, desafio aceito!
+9475|(A partida de xadrez termina, mais uma vez, com a vitória esmagadora de Armin.)
+9476|Você melhorou muito, [0:HERO_FRND]. Mas parece que eu ainda levo vantagem.
+9477|Acho que ninguém conseguiria te vencer.
+9478|Não sei, não. Mas talvez entre os cadetes do 104º...
+9479|Sinto que estou chegando mais perto do seu nível.
+9480|É, você deu trabalho. Se não fosse aquela jogada ruim no fim, eu podia ter me complicado.
+9481|Obrigado. Isso me deu a dose de confiança de que eu precisava. Estou um pouco mais otimista agora.
+9482|E você está evoluindo a passos largos. Dá para ver que fazemos bem um ao outro. Né?
+9483|Depois de todo o apoio que você me deu, devo a você não desanimar. O treino de amanhã vai ser um sucesso. Eu garanto!
+9484|(A garra voltou aos olhos de Armin.)
+9485|(Com o treino concluído, Armin está visivelmente aliviado.)
+9486|Mandaram muito bem, gente!
+9487|Você também, Armin! Foi com tudo, hein? Eu te vi voando para todo lado!
+9488|Todo aquele treino valeu mesmo a pena, hein?
+9489|É, e foi graças a você treinar comigo que eu não parei. Que bom que consegui aguentar até o fim.
+9490|Você conseguiu orientar todo mundo perfeitamente.
+9491|É, aquele episódio com o Conny e a Sasha me fez pensar. Então cuidei para conseguir explicar tudo com clareza.
+9492|Foi uma ótima ideia de exercício.
+9493|Você acha mesmo? Ouvir isso de você é a cereja do bolo. Acho que valeu a pena refazer a ideia tantas vezes.
+9494|Eu sempre soube que você era especial, Armin. Mas, depois de hoje, te vejo com outros olhos.
+9495|É, você é incrível, Armin! E deve estar cem vezes mais confiável agora!
+9496|Espero que sim...
+9497|[0:HERO_FRND], você me ajudou demais. Nem sei como agradecer.
+9498|Que bom que pude ajudar.
+9499|Tenho muita sorte de ter uma companhia como a sua.
+9500|Acho que nós dois crescemos.
+9501|Quero muito acreditar nisso.
+9502|Ações valem mais que palavras!
+9503|Claro! Vou fazer algo para retribuir, prometo.
+9504|Quando me alistei, eu tinha medo de que alguém tão fraquinho como eu fosse inútil como soldado.
+9505|Mas trabalhar naquele exercício me fez acreditar que, se eu usar meus pontos fortes, talvez possa ser útil.
+9506|Sei que dependi muito de você desta vez, mas, de agora em diante, pretendo ser bem mais confiável. Vou ser um aliado útil, você vai ver.
+9507|Claro, a Mikasa e eu sabemos que vamos poder contar mais com você. Mas eu digo que todo mundo se ajuda, né?
+9508|Por mim, ótimo!
+9509|Na verdade, reparei que você tem melhorado ultimamente. Então vai fazer um treino por conta própria, é?
+9510|Enfim, desculpa, não quis interromper. Continue. Finja que não estou aqui.
+9511|(A âncora não dispara...)
+9512|O que foi? Problema com o DMT? Deixa eu dar uma olhada.
+9513|Obrigado.
+9514|Não foi nada. Deixa comigo.
+9515|Eu me viro.
+9516|Tudo bem, sério. Deixa eu ver o que posso fazer.
+9517|Vou deixar assim mesmo.
+9518|Deixar assim? É pedir para ter um acidente. Vamos, deixa eu ver.
+9519|Certo, achei o problema. Esta peça está totalmente gasta. Você precisa trocá-la.
+9520|Quanto você anda treinando por conta própria, hein? Não acredito no desgaste disto.
+9521|Quer saber?
+9522|Vou treinar com você, [0:HERO_FRND]. Treinando juntos, vai ser mais eficaz para nós dois.
+9523|Seria ótimo!
+9524|Então está decidido.
+9525|Não quero incomodar.
+9526|Não vai. Eu estava mesmo pensando que preciso treinar mais.
+9527|Certo, parceiro! Vai ser ótimo!
+9528|Se queremos ajudar a humanidade como soldados, quanto mais habilidade, melhor. Vamos nessa!
+9529|(Reiner leva mesmo a sério ser soldado.)
+9530|Ah, aí está você. Vamos começar o treino?
+9531|(Ele parece meio abatido.)
+9532|O que foi? Tem alguma coisa na minha cara?
+9533|Você parece para baixo.
+9534|Ah, está tão na cara assim?
+9535|Se não estiver no clima, a gente deixa para lá.
+9536|...! Desculpa, hoje não estou com cabeça. Acho que não estou no estado de espírito certo para treinar.
+9537|É só que tenho muito em que pensar agora.
+9538|Só estava pensando em como você é bonito.
+9539|De onde saiu isso!? Elogios não vão te levar a lugar nenhum, tá?
+9540|Está se preocupando comigo? Desculpa, só estou com umas coisas na cabeça.
+9541|Soldados como nós arriscam a vida o tempo todo. Sei que precisamos estar preparados para o pior, mas...
+9542|Sei lá. É que já vi tantos companheiros gravemente feridos, ou pior. E já estive em apuros mais vezes do que gosto de lembrar.
+9543|Não deve demorar para chegar a minha vez. Nossa, entrar para o exército pesa mais na mente que no corpo...
+9544|Você não é de desanimar, Reiner.
+9545|Não, você tem razão. É meio perturbador, né?
+9546|Você é bom demais para morrer.
+9547|Por mais habilidade que se tenha, os Titãs são adversários muito perigosos. Ainda mais para soldados como nós, que têm que enfrentá-los.
+9548|Talvez, mas ainda temos um trabalho a fazer.
+9549|Eu sei. Todos nós aceitamos dar a vida pelo bem da humanidade.
+9550|Enfim, não vou largar tudo, não se preocupe. Ainda tenho que voltar para casa de algum jeito...
+9551|Já te contei de onde eu venho? De uma vilazinha no sudeste da Muralha Maria. Se eu desistir agora, nunca vou voltar.
+9552|...Desculpa, não era para eu falar tanto. Vamos voltar ao treino, hein?
+9553|Ei, [0:HERO_FRND], estive pensando... Que tal o treino de hoje ser de força mental em vez de física?
+9554|Tipo, se a gente chamasse aquela figura de cara fria, o treino ganharia um ângulo totalmente novo.
+9555|O Bertholdt?
+9556|O Bertholdt, cara fria? Está mais para cara esquisita, né? Não, eu estava falando da Mikasa.
+9557|A Mikasa?
+9558|É, exatamente. A Mikasa.
+9559|Ei, na hora certa! Olha ela ali. Mikasa! Oi!
+9560|...Tá, claro. Treino com vocês, se quiserem. Para mim, o combate corpo a corpo é o melhor para desenvolver a força mental.
+9561|Treino extra por conta própria? Que admirável! Eu também queria participar.
+9562|Certo, então podemos ser nós quatro. A Christa e o Reiner formam uma dupla, e você e eu, a outra.
+9563|O quê? Espera um pouco!
+9564|Bom, não sou nada comparada a você, Reiner, mas vou dar tudo de mim! Vamos lá!
+9565|(Eles não tiveram a menor chance contra Mikasa.)
+9566|Não consegui revidar porque estava preocupado demais em não machucar a Christa. Acho que escolhi a dupla errada.
+9567|Vamos ver o que a comandante Hange acha.
+9568|Não foi ela quem te recomendou para a Exploração? Tá, claro, vamos ver o que ela diz.
+9569|Vamos ver o que o capitão Levi acha.
+9570|Está falando sério? Não seria melhor tentar a Hange primeiro?
+9571|...Consegui a opinião do instrutor-chefe de vocês sobre aquela dúvida. Foi isto que ele disse...
+9572|"Esses dois se formaram no programa de treinamento. Por que estão duvidando de si mesmos? Ora essa! Braun é mais do que capaz."
+9573|"Mas tem a tendência de correr de cabeça para o perigo. Às vezes, é o ponto fraco dele. Devia contar mais com os companheiros."
+9574|"O outro soldado é tão talentoso quanto os dez primeiros e aprende rápido as técnicas dos companheiros."
+9575|"Mas reluta em usar essas habilidades. É o único problema."
+9576|"Nenhum dos dois é sem talento. Mas precisam tomar jeito. A dúvida mata até o soldado mais talentoso."
+9577|Eu não sabia que você ia falar com o instrutor Sadies. Desculpe por todo esse trabalho. Mas obrigado.
+9578|Não acredito que ele disse tudo isso de mim. Certo, de agora em diante, vou dar cento e dez por cento!
+9579|Este treino extra vai mostrar seu valor na próxima missão. Se ela der certo, posso deixar todos esses medos para trás.
+9580|A missão foi um sucesso. Cumpri meu dever de soldado.
+9581|Preciso dizer: seu desempenho lá foi impressionante. De repente, você parece bem à vontade no campo de batalha.
+9582|O sucesso da missão me deu mais confiança. Te devo uma.
+9583|Obrigado, [0:HERO_FRND]. Você é uma ótima amizade.
+9584|Obrigado de novo pela ajuda naquela missão. Finalmente sinto que tenho o que é preciso para este trabalho.
+9585|É graças a todo o treino extra que fizemos juntos, [0:HERO_FRND]. Sei que posso contar com você. Sei que você sempre me dá cobertura.
+9586|É bondade sua.
+9587|Não precisa ficar sem jeito. Só estou dizendo a verdade.
+9588|Então você finalmente percebeu?
+9589|É, nossas notas na formatura não mostram tudo.
+9590|Não espere demais.
+9591|Do que está falando? Você também devia acreditar mais em si.
+9592|Se um dia precisar de ajuda, conte comigo. É só dizer.
+9593|Quero retomar o território da Muralha Maria tanto quanto você. Um dia... Um dia, vamos achar o caminho de volta para casa.
+9594|E isso vale para o Bertholdt também. Afinal, ele é da mesma vila. Né, Bertholdt?
+9595|...É, isso mesmo. Estou dentro.
+9596|Obrigado, vocês dois.
+9597|Não há de quê. Soldados se ajudam, né? É isso que a gente faz. 
+9598|O Bertholdt está mesmo dentro?
+9599|Claro que está! Somos todos soldados com um objetivo em comum.
+9600|O Bertholdt parece com medo.
+9601|É verdade, Bertholdt? Está com medo? Somos soldados. Temos que estar preparados para tudo.
+9602|Você não é um soldado, Reiner. É um guerreiro, certo?
+9603|Tá, agora já estou farto de você! Por que você é tão mala?
+9604|Ah, para de choramingar! O que você tem com isso, afinal?
+9605|(Parece que Bertholdt está no meio de uma briga.)
+9606|Vamos, gente. Parem com isso.
+9607|Deixa eles.
+9608|Não posso fingir que não vi.
+9609|É errado brigar.
+9610|Né? Então parem com isso, vocês dois, tá?
+9611|Briga! Briga! Briga!
+9612|Hã? Você tem coragem, hein, [0:HERO_FRND].
+9613|O que vocês pensam que estão fazendo? Somos soldados, não crianças! Parem de brigar por nada!
+9614|Reiner? Ah... Hã, é... Desculpa.
+9615|Só você mesmo para cortar o mal pela raiz, Reiner! Obrigado. Eu não sabia como lidar com isso.
+9616|Ora, Bertholdt, você é um soldado, e dos bons. E não consegue nem separar uma briguinha dessas?
+9617|Um dia desses, vamos voltar para casa. Como vai ser se você não tomar jeito?
+9618|Eu...! Acho que o Reiner tem razão. Sei que preciso criar coragem.
+9619|Ei, [0:HERO_FRND], posso te pedir um favor? Me ajuda a tentar ser mais firme?
+9620|Claro, sem problema.
+9621|Obrigado, te devo uma.
+9622|Por que não pede ao Reiner?
+9623|Desta vez, quero fazer isso sem a ajuda do Reiner. Preciso muito da sua.
+9624|Desculpa jogar isso em você, mas... Bom, se não for incômodo demais...
+9625|(Vamos testar Bertholdt com este boneco...)
+9626|Certo, boa ideia. Então tenho que imaginar que este boneco é um Titã de verdade e criar coragem para dizer exatamente o que penso dele, né?
+9627|Mas você meio que me pegou desprevenido, [0:HERO_FRND]. O que eu digo?
+9628|Os Titãs invadiram sua terra natal, não foi?
+9629|...! É verdade. Eu...
+9630|Vamos, revide tudo o que te frustra!
+9631|É! O que o Reiner disse me pegou de jeito! Tenho que mostrar que tenho tanta determinação quanto ele!
+9632|Pense no que você quer alcançar como soldado.
+9633|Como soldado? Bom, disso eu não sei, mas, quanto ao que quero alcançar...
+9634|Eu VOU voltar para a minha terra natal um dia! Eu juro!
+9635|...Algo assim? Sabe, dizer isso em voz alta me deixa mesmo um pouco mais confiante.
+9636|Já te contei? A vila de onde o Reiner e eu viemos fica nas montanhas, no sudeste da Muralha Maria. Agora é território dos Titãs.
+9637|Um dia, pretendemos voltar para lá. Mas estou preocupado. Sinto que só vou atrasar o Reiner.
+9638|Você luta bem.
+9639|Obrigado. O Reiner também acha que tenho habilidade. Só que isso me faz sentir ainda mais fraco por dentro.
+9640|Continue criando coragem, e vai dar tudo certo.
+9641|É, você tem razão! Um passo de cada vez, é assim que se faz.
+9642|Acho que o Reiner não pensa assim.
+9643|Não tenho tanta certeza. Queria acreditar que você tem razão, mas...
+9644|Bom, enfim, pelo menos sinto que estou no caminho certo. Graças a você. Se continuar comigo nessa, vai me ajudar muito.
+9645|Então, qual é o próximo passo do meu treino, na sua opinião? Ah, espera, o que está acontecendo com aqueles dois?
+9646|Escuta, Eren... Enquanto estivermos na mesma unidade, posso te manter a salvo. Então fique perto de mim, tá?
+9647|Dá um tempo, Mikasa! Não sou criancinha! Em batalha, nós dois devíamos estar cem por cento focados na missão!
+9648|Parece que estão discutindo. Acho que eu devia tentar ajudar a resolver, mas...
+9649|É melhor deixar os dois.
+9650|Não sei. Não posso deixar que se ataquem assim. Ei, Eren. Mikasa. Escutem...
+9651|É só briga de casal.
+9652|Haha, é, mas não é brincadeira. Eu devia fazer algo. Ei, Eren. Mikasa. Escutem...
+9653|É, então vai lá!
+9654|Tá, lá vai. Ei, Eren. Mikasa. Escutem...
+9655|Sei como você se sente, Mikasa, mas, se você se importa mesmo com o Eren, precisa aprender a confiar nele e não interferir demais.
+9656|E, Eren, sei que isso te irrita, mas você devia ser grato por a Mikasa se importar tanto. Pensem em como podem se ajudar.
+9657|...Você tem razão, Bertholdt. Desculpa, Mikasa. Se for preciso, sim, vou aceitar sua ajuda. Desde que não ponha a missão em risco.
+9658|Desculpa também, Eren. E, Bertholdt, o que deu em você? Você não é de falar assim.
+9659|É, também fiquei surpreso. De repente, você parece bem mais firme, Bertholdt.
+9660|Consegui! Eu acabei mesmo com uma discussão! Isso! Nem acredito que fui eu, [0:HERO_FRND]!
+9661|O Eren e a Mikasa também ficaram impressionados.
+9662|É, eu sei. Isso quer dizer que mudei mesmo!
+9663|Você foi muito bem.
+9664|Ei, assim você me deixa sem jeito!
+9665|E você sabe a quem agradecer, né?
+9666|Ah, é, claro!
+9667|É tudo graças àqueles exercícios especiais que fiz com você. Obrigado. Sinto que agora posso ajudar o Reiner, e não atrapalhar.
+9668|Posso te pedir um último favor? Você faria dupla comigo em uma missão para vermos como me saio em um combate real?
+9669|A missão foi ótima! Que sucesso! Não acredito.
+9670|Eu estava muito mais seguro lá. Até me surpreendi. Isso mostra que tenho muito mais confiança agora.
+9671|Até o Reiner vai ter que admitir que sou outro homem. Voltar para a nossa terra natal pode mesmo virar realidade.
+9672|Desculpa, antes de tudo, eu devia te agradecer. Você fez uma diferença enorme para mim. Obrigado, [0:HERO_FRND].
+9673|(A missão com Bertholdt foi um sucesso...)
+9674|A impressão que todos têm de mim mudou muito em pouco tempo. Estou bem mais confiante agora.
+9675|Acho que é imaginação sua.
+9676|Nossa, que maldade. Mas não ligo. O importante é que, seja lá o que os outros pensem, eu mudei por dentro.
+9677|Você se esforçou de verdade.
+9678|É, isso é verdade. Mas você deve ter se esforçado ainda mais para me ajudar, né?
+9679|Você sempre teve a habilidade.
+9680|É bom ouvir isso de você. Talvez agora eu possa andar de cabeça erguida, como o Reiner.
+9681|Tenho ouvido muita gente te elogiar ultimamente, Bertholdt. Dizem que você está bem mais firme.
+9682|Desculpa pelo que eu disse antes. Ainda estamos bem, parceiro?
+9683|Pode apostar, Reiner! Ainda vamos voltar para casa um dia!
+9684|Se eu mudei, foi tudo graças a você, [0:HERO_FRND]. Quero muito te agradecer de algum jeito...
+9685|O quê? Sério? Não quer nada em troca? Não, não posso deixar assim.
+9686|Só estava ajudando um amigo.
+9687|É, somos amigos, né? Mas não posso deixar assim.
+9688|Me deixa desenhar a cara de bobo que você faz dormindo.
+9689|Hã? O quê!? De jeito nenhum! Já tenho vergonha disso o bastante.
+9690|Se pensar em algo em que eu possa ajudar, é só me dizer a qualquer hora.
+9691|(Dá para sentir o quanto ele é grato.)
+9692|(Durante o treino de combate corpo a corpo...)
+9693|Calma! Que arremesso foi esse!
+9694|Foi mal. Ainda não consigo controlar direito minha força. Tudo bem com você?
+9695|Nunca vi esse golpe antes.
+9696|É, não aprendemos no treino. Eu também não "aprendi" exatamente...
+9697|Está doendo demais!
+9698|Nunca tinha testado esse golpe em ninguém. Desculpa, estou me sentindo péssimo.
+9699|Na verdade, é um dos golpes da Annie. Sabe como às vezes ela usa técnicas que ninguém nunca viu.
+9700|(Dominar essa técnica seria incrível...)
+9701|Também se interessou, [0:HERO_FRND]? Por que não vamos perguntar à Annie agora?
+9702|Oi. A gente queria saber se você pode ensinar umas técnicas suas de combate corpo a corpo.
+9703|Se querem aprender, é só observar e praticar sozinhos.
+9704|Não fala assim. Ensina para a gente.
+9705|Ai, ai... Tá bom.
+9706|Mostra para a gente?
+9707|...Tá.
+9708|Já acabamos aqui?
+9709|[0:HERO_FRND]! Nossa, tudo bem com você?
+9710|O que ela tem na cabeça? Precisa mesmo aprender a jogar em equipe.
+9711|É impossível decifrar a Annie, né? Quase nunca sei o que ela está pensando.
+9712|Tenha cuidado com a Annie. Você também, Eren.
+9713|Você não aprende mesmo, né? Voltou para perguntar das minhas técnicas de novo?
+9714|Qual é a sua? Você sabe que isso não vai ajudar contra os Titãs, né?
+9715|Só sinto que vai ser útil.
+9716|Você acha? Será? Pode até ser.
+9717|Quero ficar melhor que o Eren e dar um susto nele.
+9718|Haha, tá, isso parece interessante.
+9719|Talvez eu consiga arremessar um Titã pequeno.
+9720|Heh, é, talvez. Pode funcionar em um de menos de três metros. Mas não me culpe se não der certo.
+9721|Tá bom, vou mostrar a técnica que usei em você antes. Observe e aprenda.
+9722|Olha só. Você pegou bem rápido. Leva jeito para lutar, [0:HERO_FRND].
+9723|Bom, claro que ainda não seria páreo para alguém como a Mikasa.
+9724|É porque você ensina bem.
+9725|Hmph. Talvez. Talvez não.
+9726|O que será que meu pai diria se soubesse de tanto interesse na técnica que ele criou...?
+9727|(Uma expressão complexa surge no rosto de Annie.)
+9728|Posso te ensinar mais, se quiser. Há jeitos piores de passar o tempo.
+9729|Então você ainda não enjoou? Para ser sincera, achei que não ia continuar voltando.
+9730|Não, é divertido!
+9731|Sério? ...Que gente estranha.
+9732|É porque passo um tempo com você.
+9733|...Você enlouqueceu?
+9734|Quando meu pai me ensinou estas coisas, eu não fui uma aluna de boa vontade!
+9735|Quer dizer, para que serve hoje em dia? Combate corpo a corpo é inútil. Eu não consigo entender gente como você e o Eren.
+9736|Quer dizer, não sei ser amiga de gente como vocês. Gente que gosta de brincar de soldado e coisas idiotas assim.
+9737|Você pensa demais.
+9738|É, demais mesmo!
+9739|Então você QUER mesmo ser amiga de todo mundo?
+9740|Sério? Porque não foi ISSO que eu entendi.
+9741|Conny, Sasha, o que vocês estão fazendo aqui? O treino de hoje já acabou.
+9742|Soubemos que rolava algo interessante depois do treino. Mas esquece isso. É assim mesmo que você vê as coisas, Annie?
+9743|Hã? Não, quer dizer...
+9744|Ah, por que você é sempre tão fria? Ei, já sei! Por que a gente não sai todo mundo junto?
+9745|Tá, se vocês quiserem.
+9746|Vamos!
+9747|Até você?
+9748|Vai ser uma boa chance de mostrar minha gratidão.
+9749|Ah, por favor, me poupe!
+9750|Então está decidido! Na próxima folga, a gente se encontra na frente do alojamento, tá?
+9751|Não vai dar o bolo na gente!
+9752|(Nunca vi Annie tão confusa.)
+9753|Então, o que vocês dois vivem fazendo juntos? O Eren e os outros disseram que estavam praticando combate corpo a corpo.
+9754|Sério, é só isso? Ei, querem ver como a gente treina? Vamos, Sasha, o de sempre... Hyah!
+9755|Haha, hoje tenho uma surpresa para vocês. Carne!
+9756|Onde você arranjou carne, Sasha? Não me diga que...
+9757|Haha, é meu segredinho. Mas olha, vou separar uma porção para você, Annie. E o resto é meu!
+9758|E o Conny e eu?
+9759|Ah... Hã, é, tá bom. Se não tem outro jeito... Aqui, fiquem com metade.
+9760|Metade? Chama isso de metade? É minúsculo!
+9761|Vai, Annie. Pega.
+9762|Bem, tá certo. Obrigada. Tem certeza de que tudo bem?
+9763|Claro, é por minha conta! Praticamente arrisquei tudo para conseguir, então aproveite o sabor intenso e cheio de perigo!
+9764|Eu realmente não quero saber como você conseguiu isto, né?
+9765|Vamos parar de falar e começar a comer, tá?
+9766|(Talvez seja imaginação minha, mas Annie parece menos hostil que o normal...)
+9767|Bom, acho que a gente devia voltar. Mas vamos repetir um dia desses. Da próxima vez, quem sabe no centro!
+9768|Ei, gostei da ideia! Combinado!
+9769|Hã, [0:HERO_FRND]... Obrigada. Eu me diverti hoje.
+9770|Acho que eu andava apegada demais aos meus valores, ao meu jeito de levar a vida, sei lá...
+9771|Mas passar um tempo assim, de vez em quando, não é tão ruim.
+9772|(De algum jeito, ela parece um pouquinho triste...)
+9773|Uau, eu achava que já estava bem acostumado com o DMT, mas esse treino foi puxado!
+9774|Ei, vamos, gente, isso foi horrível! Vocês deviam aprender com o mestre.
+9775|Não chego aos seus pés, Jean.
+9776|Ha, é... Bom, acho que não é tão fácil para todo mundo.
+9777|Não achou o treino de hoje difícil?
+9778|Na verdade, não. Para mim, foi bem comum.
+9779|Me mostra como se faz, por favor.
+9780|Claro, eu mostro. Agora, se você consegue mesmo fazer o que eu mostrar, é outra história.
+9781|Você veio ensinar ou se exibir? Nossa, que cara chato!
+9782|Do que você me chamou? É só inveja porque você não tem talento!
+9783|O que está acontecendo, Eren?
+9784|Ah, Mikasa! Ahem! Então, hã, Eren... Como eu dizia, nesta manobra com o DMT, é só...
+9785|...? Ah, achei que vocês estivessem brigando de novo.
+9786|Não, imagina. Você me conhece, eu gosto de ajudar. Vou garantir que [0:HERO_FRND] e o Eren não fiquem para trás.
+9787|Hã? Olha, não preciso que você me ensine nada, tá?
+9788|Eu agradeceria se você mostrasse.
+9789|Claro, com certeza!
+9790|Por que a Mikasa não vem também?
+9791|Ótima ideia! Quanto mais gente, melhor! Todo mundo pode aprender com os outros.
+9792|Está querendo fazer bonito na frente da Mikasa?
+9793|Hã? Do que está falando? Não!
+9794|O Eren se machucou! Rápido, deixa eu fazer um curativo...
+9795|Isto? É só um arranhão! Me deixa, Mikasa!
+9796|(Ainda quero que Jean me dê umas dicas.)
+9797|Hã? A manobra com o DMT? Ah, é. Hã... Claro. Da próxima vez, tá, [0:HERO_FRND]?
+9798|(De um jeito ou de outro, consegui que Jean aceitasse me ensinar.)
+9799|(Graças às instruções de Jean, melhorei muito.)
+9800|Treino extra? Que bom!
+9801|Aliás, você e o Jean parecem se dar bem ultimamente. Você, hã... Haha. Você sabe da história do Jean?
+9802|Conta, conta, conta!
+9803|Tá, claro.
+9804|Que história?
+9805|Você não sabe? Ah, nossa! Tenho que te contar!
+9806|O que é? Um segredo dos bons?
+9807|Ah, é. Esta você vai adorar!
+9808|Então, um tempo atrás, a gente estava falando das nossas famílias. Tipo, meu pai é caçador, o Conny tem um irmão e uma irmã, essas coisas.
+9809|Aí o Jean... Bom, ninguém disse com todas as letras, mas parece que a mãe dele o trata como um bebê!
+9810|Dá para imaginar? O melhor foi quando o Jean estava no quarto e a mãe dele abriu a porta de repente e...
+9811|Sasha! Do que você está falando? Droga, não sai espalhando boato!
+9812|A gente só está conversando. ...Ah, olha, vou me atrasar para aquela, hã... coisa...
+9813|Aquela cabeça de batata... Ei, [0:HERO_FRND]! Não sei o que ela te contou, mas é tudo mentira!
+9814|Me conta da sua mãe.
+9815|Não tem nada para contar! É só a minha mãe...
+9816|O que você estava fazendo no quarto?
+9817|Cala a boca! Nada!
+9818|Eu adoraria saber mais das famílias de todo mundo.
+9819|Então pergunte à Sasha das histórias de caça dela. São todas inacreditáveis!
+9820|Droga, o que a Sasha anda dizendo de mim? Enfim, só louco acredita no que alguém como ela diz.
+9821|Ah, [0:HERO_FRND], é você. Escuta, você não vai espalhar aquilo por aí, vai? Aquilo que a Sasha te contou de mim.
+9822|Q-quer dizer, não que seja verdade! É, então, hã... Como está indo com o DMT?
+9823|Perfeito.
+9824|Sério? Demais.
+9825|Não muito bem.
+9826|Hum, assim não dá. Será que não te mostrei direito? É melhor me observar de novo e tentar ver onde está errando.
+9827|Meu gás acaba rápido demais.
+9828|O truque é soltar o gás em um único jato, curto mas forte. Depois, tente manter o embalo, e vai gastar menos no total.
+9829|Ei, Jean, você pegou aquela carta que chegou para você, né? De quem era?
+9830|Ah, era da sua mãe, é?
+9831|Cala a boca! Não é da sua conta!
+9832|Sua mãe te chama de Jeanzinho, né? Que fofo... Jeanzinho!
+9833|Não esquece de responder logo para ela! Jeanzinho.
+9834|Já falei para calar a boca! Não me trata como criancinha!
+9835|O que vocês vieram fazer aqui, afinal? Não vou responder à carta idiota da minha mãe mesmo, então sumam!
+9836|Você não gosta da sua mãe?
+9837|Ah, espera, eu tinha esquecido... Quando a Muralha Maria caiu, os seus pais, hã... Deve parecer bem idiota para você eu agir como se não ligasse para a minha mãe.
+9838|Você devia dar valor aos seus pais.
+9839|Ah, é, quando a Muralha Maria caiu, os seus pais, hã... Desculpa, eu devia ter tido mais tato.
+9840|Eu não posso mais escrever para a minha mãe.
+9841|Ah, é, quando a Muralha Maria caiu, os seus pais, hã... Desculpa, você deve achar que sou um babaca.
+9842|Mas é que não preciso responder. Ela nem espera resposta.
+9843|Eu estava pensando: você também escolheu a Exploração, né? Por quê?
+9844|Para ajudar a retomar minha terra natal.
+9845|Certo, faz sentido. É a Exploração que vai entrar no Distrito de Shiganshina para reconquistá-lo.
+9846|Para me vingar.
+9847|Pelos seus pais? Ou pelos amigos que morreram em Trost?
+9848|Por causa do Eren.
+9849|Ah, é, aquele discurso que ele fez no fim do nosso tempo no Corpo de Cadetes. Foi o que te convenceu, é?
+9850|Para mim, foi... Bom, o Marco morreu em Trost. Quando isso aconteceu, achei que era meu dever virar Explorador.
+9851|Sabe o que ele me disse? Que eu não sou uma pessoa forte. Que é por isso que entendo como os fracos se sentem.
+9852|E que, por isso, sou bom em avaliar situações. Que sempre sei exatamente o que precisa ser feito...
+9853|Ele disse que a maioria de nós também é fraca, então consigo me pôr no lugar deles. E que, diante de qualquer coisa, as pessoas vão ouvir minhas ordens.
+9854|Bom, enfim... Seja qual for o motivo, nós dois acabamos na Exploração, né? Acho que todo mundo aqui deve esperar morrer mais cedo ou mais tarde.
+9855|Você devia pensar nos seus pais.
+9856|Hum? Está falando daquela carta da minha mãe?
+9857|Eu não vou morrer.
+9858|Haha, quanta certeza. Eu não sou tão otimista. Só precisa cuidar para não ter arrependimentos. ...Como aquela carta da minha mãe.
+9859|O que você vai fazer com a carta da sua mãe?
+9860|É, aquilo...
+9861|Eu estava com vergonha e não queria responder, mas... Decidi que vou. Se eu morresse sem responder, seria bem ruim, né?
+9862|Eu me sentei para responder à minha mãe, mas... É muito difícil pôr os sentimentos no papel.
+9863|Enfim, estive pensando... Confio bastante na minha habilidade com o DMT, mas o que você acha das minhas outras habilidades?
+9864|Nada mal.
+9865|É, acho que servem para um novo recruta, mas, se eu quiser continuar vivo na Tropa de Exploração, preciso melhorar.
+9866|Excelentes.
+9867|Tá, chega de papo furado. Eu sei como é. Se eu quiser continuar vivo na Tropa de Exploração, preciso me aprimorar.
+9868|Dá para melhorar.
+9869|Certo. Se eu não fizer algo para melhorar, minhas chances de continuar vivo na Tropa de Exploração não são boas.
+9870|De algum jeito, você já juntou bastante experiência de batalha real, né? ...Estou ficando para trás.
+9871|Ei, tudo bem se eu pedir aos chefões para irmos juntos em missões? Quero ter uns abates de Titãs no currículo.
+9872|Eu me sentiria melhor lá com você ao meu lado, com toda a experiência que você já tem. Não se importa, né, [0:HERO_FRND]?
+9873|Certo, ótimo. Obrigado.
+9874|Ajudo no que puder.
+9875|Haha, eu sabia que você ia topar. Então está decidido.
+9876|Bom, você me deu aquelas aulas de DMT.
+9877|Retribuindo, é? Então vamos ficar quites.
+9878|Não se preocupe, não vou atrapalhar, prometo. E obrigado!
+9879|Missão cumprida! Você absorveu todas as minhas lições, hein? Usou o DMT como profissional!
+9880|E te acompanhar em batalha também valeu a pena para mim. Já estou bem acostumado ao combate real.
+9881|O que é bom, porque ainda não posso bater as botas, né? ...Ainda tenho que responder àquela carta da minha mãe.
+9882|Basicamente, estou tentando dizer que agradeço o que você fez por mim, [0:HERO_FRND]. Obrigado.
+9883|A missão foi bem boa, hein? Parece que agora te devo uma.
+9884|Sempre que precisar.
+9885|Quer dizer, não me entenda mal. Eu também fiz a minha parte lá.
+9886|Foi por pouco.
+9887|Ah. Bom, hã... A gente conseguiu. No fim, é o que conta.
+9888|Foi graças à sua habilidade.
+9889|Está me bajulando por quê?
+9890|Eu sempre quis entrar para a PM, mas acabei percebendo que todos nós vamos ter que encarar os Titãs, mais cedo ou mais tarde.
+9891|Só que não sou como o Eren. Ninguém é tão destemido quanto aquele cara.
+9892|Parte de mim se arrepende de ter virado soldado. Lutar contra os Titãs em Trost... Não dá para apagar da mente a imagem de Titãs devorando gente.
+9893|Mas também não dá para fugir da verdade. Então me decidi. Vou para a Exploração.
+9894|O que quer dizer que posso morrer a qualquer momento. Então é melhor tratar bem os meus pais. Mandei a resposta para a minha mãe.
+9895|Bom menino, Jeanzinho.
+9896|Ei, cala a boca! Droga, por que ela tinha que me chamar assim na frente dos outros? Agora até você me chama!
+9897|Que bom!
+9898|Tá, calma. ...Nossa!
+9899|Ela vai ficar muito feliz.
+9900|...É, acho que sim. Cara, é difícil quando a mãe da gente é tão grudenta.
+9901|Eu devia ir vê-la em breve. Sei o que eu disse antes, mas a verdade é que não pretendo morrer tão cedo.
+9902|Conto com a sua ajuda nisso, tá, [0:HERO_FRND]? Vamos cuidar da retaguarda um do outro.
+9903|Todo mundo na vila dizia que um nanico como eu nunca seria soldado. Mas eu mostrei para eles! Sou um gênio com o DMT, né?
+9904|Um gênio? E modesto também. Tá, você é bom com o DMT, mas não é lá essas coisas nas aulas, né?
+9905|E às vezes você erra na hora da estratégia, Conny. Erros assim são perigosos.
+9906|Dá um tempo! Logo, logo eu também vou arrasar nisso!
+9907|Fala para ele, vai. A gente não quer que o Conny fique se achando demais.
+9908|Você é bem ruim na parte teórica.
+9909|Argh! Quando você fala assim na lata, só me deixa mais decidido!
+9910|Você é um gênio.
+9911|Então você também percebeu, é? É, eu sou um gênio!
+9912|Nós dois podíamos nos esforçar mais nas aulas.
+9913|O quê, quer que eu admita que não sou bom nos estudos? Eu sei, tá? Nossa!
+9914|Esperem só, todos vocês! Um dia desses, vão ver o gênio que eu sou!
+9915|Claro, Conny. Claro.
+9916|É bom querer ser o melhor, mas... Bem, o que você acha disso?
+9917|Acho que ele vai mostrar para todo mundo.
+9918|Né? Só você me entende! Valeu pelo apoio, [0:HERO_FRND].
+9919|A prioridade de um soldado deve ser a missão.
+9920|Hah, quanta sabedoria, hein, [0:HERO_FRND]? É claro que eu também sempre ponho a missão em primeiro lugar.
+9921|O Jean e a Mikasa logo vão ter que engolir o riso! Vocês vão ver!
+9922|O treino de hoje foi fácil, né? Queria muito que você visse como sou afiado com as lâminas.
+9923|Hã, com licença... Contam histórias de um soldado baixinho, de cabeça raspada, mas que é incrível. É você?
+9924|Hã? Ah! É, sou eu! Eu sou MUITO incrível!
+9925|(Quem começou esse boato?)
+9926|Uau! Então... você é tão forte quanto o soldado mais forte da humanidade? Tão forte até quanto o capitão Levi?
+9927|Claro que sou! Todo mundo diz que vou ficar no lugar do Levi quando ele se for.
+9928|Você é o próximo "soldado mais forte da humanidade"? Que DEMAIS! DEMAIS MESMO! Vou contar para todos os meus amigos que te conheci!
+9929|Ops... E-eu meio que me empolguei. Isso não é bom, né, [0:HERO_FRND]?
+9930|O menino não percebeu que era mentira.
+9931|Acho que não... Mas espera! Se ele perguntar a mais alguém, vai descobrir a verdade!
+9932|É, você não devia contar mentiras.
+9933|Eu sei! Argh, o que eu faço agora?
+9934|É importante não desiludir as crianças.
+9935|É, isso é verdade. Mas, se ele descobrir a verdade, vai levar um baita choque, né?
+9936|Heh, então é isso. Vou ter que tornar verdade! Antes que o menino descubra. Você ajuda, né?
+9937|Claro, se eu puder ajudar.
+9938|Valeu! Foi uma mentira bem grande. Preciso de alguém como você, que sabe ser discreto.
+9939|Você precisa é da ajuda do capitão Levi!
+9940|Impossível! Imagina se ele descobre o que eu falei! Eu estaria muito encrencado...
+9941|Sinto que consigo com alguém como você me incentivando. Agora estou contando com você, [0:HERO_FRND]!
+9942|O que foi? Precisa de mim para alguma coisa?
+9943|(É melhor eu explicar a situação de Conny para Armin...)
+9944|Ah, tá, entendi. Então agora você quer melhorar o quanto antes, é isso, Conny? Quer que eu te ajude nos estudos, é?
+9945|Sei que é chato, mas...
+9946|Que nada! Se eu puder ajudar, ajudo. Na verdade, acho que ensino bem.
+9947|Só você pode ajudar.
+9948|Bom, é gentileza sua. Claro que vou tentar ajudar. Acho que consigo passar algum conhecimento.
+9949|O Conny só pensa nele mesmo.
+9950|Haha, que maldade! Enfim, se eu puder ser útil, estou mais do que disposto a tentar.
+9951|Então vamos começar agora mesmo? Vou fazer umas perguntas, Conny, e você vê se consegue responder.
+9952|Primeira pergunta: qual é a origem do nome do "Titã Blindado", responsável por abandonarmos a Muralha Maria?
+9953|Hã? Porque ele usa uma armadura, né?
+9954|(Esse Titã não existe!)
+9955|A resposta certa é: porque a pele dele é dura como uma blindagem. Segunda pergunta: cite características que diferenciam os Anormais dos Titãs comuns.
+9956|Ah, essa é fácil. Eles são mais nojentos! E sabem mesmo como irritar a gente!
+9957|(Isso são características ou estereótipos pessoais...?)
+9958|Respostas certas incluiriam ignorar humanos próximos para atacar alvos específicos mais distantes, avançar contra obstáculos...
+9959|Ah. É. Pensando bem, acho que é verdade.
+9960|Mais sorte na próxima, Conny.
+9961|Valeu, [0:HERO_FRND], vou fazer o meu melhor. Não desiste de mim, Armin.
+9962|Boa sorte, Armin.
+9963|Ei! Não fala como se eu fosse um idiota que o coitado do Armin tem que aguentar! ...! F-foi isso mesmo que você quis dizer?
+9964|Talvez você devesse dar umas dicas a ele.
+9965|Ah, é! Dicas! ...Não, não podemos. A ideia é eu melhorar meu conhecimento. Eu consigo! Pode olhar, [0:HERO_FRND]!
+9966|...Que tal tentarmos outra pergunta? Terceira pergunta...
+9967|Ai, caramba!
+9968|Então ouvi direito? Você quer melhorar com o DMT, Conny?
+9969|Então veio às pessoas certas! Eu sou o mestre do DMT, e a Mikasa... Bom, ela é boa em tudo.
+9970|Não, tudo bem. Adoraria ajudar, se puder.
+9971|Só vocês podem ajudar.
+9972|...Bom, já que você fala assim, acho que vamos ter que fazer o possível.
+9973|Não fala assim. Se o Conny quer mesmo melhorar, eu ajudo com prazer.
+9974|Valeu, Mikasa. Valeu, Jean. Quer dizer, eu sou um gênio, então minha habilidade com o DMT já é praticamente perfeita.
+9975|Dá para parar de se gabar, Conny? Nossa! Isso é jeito de agir quando se pede ajuda? 
+9976|Ele disse que você é um idiota!
+9977|...! Você tem razão. O que estou fazendo? A Mikasa e o Jean estão tentando me ajudar, afinal.
+9978|Esqueceu que está pedindo ajuda?
+9979|...Você tem razão. Não posso decepcionar aquele menino. Não é hora de me exibir.
+9980|Você não devia ser um pouco mais humilde?
+9981|Ops. A-acho que você tem razão.
+9982|Desculpa, Jean. E você também, Mikasa. Fui um bobo. Espero que ainda me ajudem.
+9983|Não se preocupe com isso. Vamos começar!
+9984|Tá, tudo bem. Então eu vou primeiro. Quando uso o DMT, uma coisa que sempre tento fazer é...
+9985|Vocês viram isso? Estou muito mais rápido que antes! Jean! Mikasa! E você, [0:HERO_FRND]... Valeu!
+9986|Que bom ver vocês, novos recrutas, fazendo treino extra. Estou impressionado. Faltam tropas para uma missão que vem aí. Querem entrar para a equipe?
+9987|Sim! Vamos, [0:HERO_FRND]! Vai ser a chance perfeita de testar nossas habilidades de verdade!
+9988|Conseguimos! Arrasamos na missão! A gente é demais!
+9989|Viu? O que eu te disse? Sou um gênio. Aprendi tudo o que a Mikasa e o Jean me ensinaram!
+9990|Agora que melhorei tanto, o que eu disse àquele menino já não é bem uma mentira.
+9991|Cara, que bom que resolvi fazer dupla com você naquele treino extra, [0:HERO_FRND]!
+9992|Que bom que a missão foi um sucesso, né? Ah, aquele não é...?
+9993|É você! Eu sabia que era você! Acabei de ouvir! Aquele Explorador me contou como você foi incrível na missão!
+9994|Você é demais! Tão forte até quanto o capitão Levi!
+9995|Claro! Quer dizer, sou o sucessor dele, né?
+9996|Você quer mesmo fazer isso de novo?
+9997|...Tá, você tem razão. Não tem desculpa.
+9998|Sentido para o sucessor do capitão Levi!
+9999|Tá, eu sei, eu sei. Não precisa de sarcasmo.
+10000|Você tem que parar com isso.
+10001|Desculpa. Eu sei. É mais forte que eu.
+10002|Desculpa, garoto. A verdade é que não sou o sucessor do capitão Levi. Não chego nem perto do nível dele. Sou... só um novo recruta.
+10003|Sério? Você é só um novo recruta e fez tudo aquilo na missão? Uau! Tenho que contar para todos os meus amigos! Você deve ser o melhor novato da Exploração!
+10004|...Bom, parece que, de algum jeito, consegui não destruir os sonhos dele. Aliás, já te contei por que virei soldado?
+10005|Contou.
+10006|Ah, tá. Então você sabe que foi para provar a todos na vila que eu podia ser um grande soldado. Só que agora...
+10007|Não contou.
+10008|Não? É que o pessoal da vila zombava de mim. Então foi para provar que eu podia ser um grande soldado. Só que agora...
+10009|Não lembro.
+10010|Então conto de novo. É que o pessoal da vila zombava de mim. Então foi para provar que eu podia ser um grande soldado. Só que agora...
+10011|Bom, depois de me esforçar tanto para não decepcionar aquele menino, comecei a sentir que quero continuar sendo soldado por outros motivos.
+10012|Ah, espera! Ainda não te agradeci direito, né? Agradeço muito por você ter topado ir naquela missão comigo, [0:HERO_FRND].
+10013|Foi graças a todo o treino extra que você fez comigo e ao sucesso daquela missão que consegui não decepcionar o menino.
+10014|Não pensei muito quando te pedi no começo, [0:HERO_FRND], mas agora sinto que não podia ter feito escolha melhor.
+10015|Que bom que pude ajudar.
+10016|Você é uma amizade e tanto, sabia? Te devo muito.
+10017|Você devia agradecer ao Armin e aos outros.
+10018|É, você tem razão. É melhor eu falar com eles. Mas ainda acho que foi você quem mais me ajudou.
+10019|Você... não pensou muito?
+10020|Ah, hã, não liga para isso! Quer dizer, é assim que a gente é, né? Parceria?
+10021|Oi! Sou eu de novo! Hã, decidi que vou começar a treinar! Quero ser forte e legal como você um dia!
+10022|É? Vai nessa! Nem sempre vai ser fácil, mas nunca desista! E... tenta não mentir...
+10023|Preciso ser um exemplo melhor para aquele menino. ...Certo, me decidi! Vou virar um gênio de soldado de verdade!
+10024|Como a Mikasa?
+10025|Melhor que a Mikasa! Quando eu terminar, vou mesmo rivalizar com o capitão Levi!
+10026|Como o capitão Levi?
+10027|É, igualzinho a ele! Quando eu terminar, vou mesmo rivalizar com o Levi! O novo soldado mais forte da humanidade vou ser eu!
+10028|Mas você já é um gênio.
+10029|Bom, é, quer dizer, isso é verdade... Mas vou ficar ainda melhor! Vou mesmo rivalizar com o Levi!
+10030|Você vai me ajudar nisso, né, [0:HERO_FRND]? Preciso do seu apoio!
+10031|Que manobra incrível! Adoro o jeito como você usa o DMT!
+10032|Muitos dos outros são melhores que eu.
+10033|É, isso é verdade, mas... Como posso dizer? É como se você tivesse alma de caçador. Espera a hora certa e aí parte para o abate!
+10034|Obrigado.
+10035|Não, é sério. De algum jeito, você parece mais caçador que soldado. Espera a hora certa e aí parte para o abate!
+10036|Você é melhor que eu, Sasha.
+10037|Sério? Obrigada! Mas você também é bom nisso. É como se tivesse alma de caçador. Espera a hora certa e aí parte para o abate!
+10038|Ei! Acabei de ter uma ótima ideia!
+10039|(O que será desta vez?)
+10040|Quer ir caçar comigo, [0:HERO_FRND]? Aposto que a gente pegaria ótimas presas juntos.

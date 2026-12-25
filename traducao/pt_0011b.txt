@@ -1,0 +1,36 @@
+4179|Lâmina de Primeira Geração
+4180|Lâmina de Primeira Geração Mk II
+4181|Lâmina de Primeira Geração Mk III
+4182|Lâmina de Segunda Geração
+4183|Lâmina de Segunda Geração Mk II
+4184|Lâmina de Segunda Geração Mk III
+4185|Lâmina de Terceira Geração
+4186|Lâmina de Terceira Geração Mk II
+4187|Lâmina de Terceira Geração Mk III
+4188|Lâmina Perfeita
+4189|Lâmina Reforçada Ver.1
+4190|Lâmina Reforçada Ver.2
+4191|Lâmina Reforçada Ver.3
+4192|Lâmina Reforçada Perfeita
+4216|Lâmina Pesada Ver.1
+4217|Lâmina Pesada Ver.2
+4218|Lâmina Pesada Ver.3
+4219|Lâmina Pesada Ver.4
+4414|Bainha de Primeira Geração
+4415|Bainha de Primeira Geração Mk II
+4416|Bainha de Primeira Geração Mk III
+4417|Bainha de Segunda Geração
+4418|Bainha de Segunda Geração Mk II
+4419|Bainha de Segunda Geração Mk III
+4420|Bainha de Terceira Geração
+4421|Bainha de Terceira Geração Mk II
+4422|Bainha de Terceira Geração Mk III
+4423|Bainha Perfeita
+4424|Bainha Reforçada Ver.1
+4425|Bainha Reforçada Ver.2
+4426|Bainha Reforçada Ver.3
+4427|Bainha Reforçada Perfeita
+4447|Bainha Pesada Ver.1
+4448|Bainha Pesada Ver.2
+4449|Bainha Pesada Ver.3
+4450|Bainha Pesada Ver.4

@@ -1,0 +1,540 @@
+21561|Bom, acho que vou voltar ao quarto e dormir.
+21562|Primeiro de tudo, vou pôr uma roupa comum.
+21563|Estou com sono...
+21564|A folga é boa, mas não tenho nada para fazer.
+21565|Treino até nas folgas!
+21566|Vou ficar sentado lendo um livro.
+21567|Queria que todo dia fosse folga.
+21568|Vou treinar.
+21569|Não tenho nada para fazer...
+21570|Não dá para anunciar folga assim, de repente...
+21571|É melhor ir às compras, então.
+21572|Será que tudo bem ficar à toa assim?
+21573|Não dá para perder o foco só porque é folga!
+21574|Hoje vou dormir cedo...
+21575|Hora de treinar por conta própria.
+21576|E se um Titã atacar agora...?
+21577|Vou fazer algo divertido.
+21578|Vou ver meus amigos pela primeira vez em séculos.
+21579|Sou tão grato por esta política.
+21580|Já fico feliz só de comprar algo legal.
+21581|Não consigo decidir qual comprar.
+21582|Espera, é só esta semana?
+21583|Já deu uma olhada nas lojas?
+21584|Vou comprar umas coisas.
+21585|É a chance perfeita de comprar aquela coisa especial...
+21586|É a minha chance de comprar aquilo.
+21587|Este tipo de política é ótimo.
+21588|Comprei tanta coisa!
+21589|Não acredito nestes preços!
+21590|Queria que fossem os preços normais...
+21591|Ufa, comprei TANTA coisa...
+21592|Também veio fazer compras?
+21593|Não acredito que está tão barato.
+21594|Como sou grato à Estacionária agora.
+21595|Está tão barato...
+21596|Melhor fazer estoque.
+21597|É bom para os civis também.
+21598|Já comprei demais.
+21599|Que política incrível.
+21600|Talvez eu devesse comprar um destes...
+21601|Também está fazendo compras?
+21602|A cidade vai bem. Que bom!
+21603|Vou comprar muita coisa hoje!
+21604|Tenho que comprar enquanto dá!
+21605|Ah, você também veio às compras?
+21606|É o livro que eu procurava, e olha o preço!
+21607|Seria um desperdício não comprar agora.
+21608|É tão bom comprar tanto.
+21609|N-Não fale comigo...
+21610|Este treino é uma idiotice...
+21611|Isto serve para alguma coisa...?
+21612|S-Silêncio...
+21613|Não diga aos oficiais onde estou...
+21614|Shh...
+21615|Para que serve este treino?
+21616|AHH! ...Ah, é você.
+21617|Tomara que nenhum Titã me ache...
+21618|Tomara que isto compense...
+21619|Que cena mais estranha...
+21620|É difícil não deixar nenhum rastro.
+21621|É preciso eliminar o cheiro do corpo.
+21622|Agora é parar de respirar...
+21623|Silêncio!
+21624|Pelo menos vale a tentativa.
+21625|Em silêncio... bem em silêncio...
+21626|...Shh.
+21627|Ack! ...Você me achou.
+21628|Cuidado para não fazer barulho ao pisar.
+21629|Agora nem os oficiais me acham...
+21630|Acho que vou matar o serviço de novo.
+21631|Isto é simples.
+21632|Ufa... Que cansaço.
+21633|Tomara que acabe logo.
+21634|É difícil falar baixo.
+21635|Quero falar com voz normal.
+21636|Ei, silêncio!
+21637|Não levante a voz!
+21638|Pesquisar Titãs talvez seja interessante...
+21639|Então é assim que os Titãs vivem...
+21640|Já cansei desta pesquisa.
+21641|Se aproveitarmos a ecologia natural deles...
+21642|Acho que progredi um pouco.
+21643|Isto pode ser útil para fazer armas também.
+21644|Bem interessante...
+21645|Então é isso que chamam de nova perspectiva.
+21646|Quero aprender mais.
+21647|A comandante Hange ia adorar isto.
+21648|Eu nunca soube disto.
+21649|Não fazia ideia de que faziam experimentos assim.
+21650|Pesquisa é bobagem...
+21651|Para mim, pesquisar Titãs é um passatempo bobo.
+21652|São mesmo organismos estranhos.
+21653|Só de ver a cara deles, já tenho medo...
+21654|Tomara que acabe logo.
+21655|Gosto da política e tal, mas...
+21656|Nunca tinha ouvido falar disso!
+21657|É uma política interessante.
+21658|Se a pesquisa avançar só mais um pouco...
+21659|Com certeza vamos vencer os Titãs um dia.
+21660|Aquela palestra enorme da comandante Hange foi um inferno.
+21661|Eles têm características surpreendentes.
+21662|Que política chata.
+21663|Que saco...
+21664|Isto deve ajudar de um jeito ou de outro.
+21665|Tudo isto é novidade para mim.
+21666|Isto, e isto...
+21667|Isto é mesmo necessário?
+21668|Quero levar mais...
+21669|Acho que isto não basta.
+21670|Agora estou totalmente preparado!
+21671|Impecável.
+21672|Se prepararmos isto com antecedência...
+21673|Ter materiais suficientes pode ser a diferença entre a vida e a morte.
+21674|É melhor levar isto também!
+21675|Se levarmos isto...
+21676|Ainda falta um pouco.
+21677|Não consigo decidir se levo isto.
+21678|Isto deve bastar, né?
+21679|Queria poder levar tudo...
+21680|Não sei se vamos usar tudo.
+21681|Granada de luz ou de som...?
+21682|Será que pode levar ração de campo?
+21683|Vamos nos abastecer.
+21684|Não pode faltar nada no campo de batalha.
+21685|Ainda estou inseguro.
+21686|Materiais são nossa tábua de salvação.
+21687|Acho que esta política foi uma ótima ideia.
+21688|Vamos preparar nossas coisas juntos.
+21689|Se nos prepararmos antes da missão...
+21690|A preparação faz parte da missão, sabia?
+21691|Devíamos fazer agora tudo o que der.
+21692|Pronto!
+21693|Ufa... perfeito.
+21694|Será que chega?
+21695|Animais são tão fofos...
+21696|Eles me relaxam.
+21697|Ownn...
+21698|Quero ir cuidar dos cavalos.
+21699|No fim, os cavalos nos ajudam muito.
+21700|Queria poder falar com os animais.
+21701|Estou tão feliz agora...
+21702|Na verdade, não gosto muito de animais...
+21703|Como podem ser tão fofos?
+21704|É a melhor política de todas!
+21705|Será que esta foi a política certa...?
+21706|Sempre adorei cuidar de cavalos.
+21707|Cavalos são os bichos mais fofos.
+21708|Gatos são meus favoritos.
+21709|Cachorros são inteligentes...
+21710|Que animais será que vivem fora das Muralhas?
+21711|Meu cavalo parece estar bem.
+21712|Talvez eu vá brincar com os gatos.
+21713|Confio na minha habilidade de montar!
+21714|Aquele gato é mesmo fofo.
+21715|Também temos um gato em casa.
+21716|Caí do cavalo outro dia...
+21717|Ei, o que foi, bichinho?
+21718|Você também devia tratar bem o seu cavalo.
+21719|No que será que os animais pensam?
+21720|Cavalos de guerra merecem respeito.
+21721|Nunca notei que havia tantos gatos na cidade.
+21722|Deve haver ainda mais animais na floresta.
+21723|Adoro observar pássaros...
+21724|Que paz...
+21725|Meus pais ficam felizes quando sou reconhecido.
+21726|Odeio castigo...
+21727|Vou tentar conseguir alguma coisa.
+21728|O que eu faço se não conseguir nada?
+21729|Quero ser reconhecido na próxima missão.
+21730|O castigo do outro dia foi horrível.
+21731|Tenho que caprichar se vou ser avaliado.
+21732|Vai ter castigo se a gente errar...?
+21733|Vou me esforçar em dobro e ser reconhecido.
+21734|Tenho que fazer algo especial...
+21735|É melhor eu ter resultados na próxima missão.
+21736|Talvez eu não seja reconhecido, mas não quero castigo.
+21737|Então vão nos reconhecer se formos bem?
+21738|Esta política é bem rígida...
+21739|Quero que elogiem o que faço.
+21740|Não quero ser castigado.
+21741|Esta política me motiva.
+21742|Dizem que o castigo é bem ruim.
+21743|Vou me concentrar na missão e provar meu valor.
+21744|A boa e velha política do prêmio e castigo.
+21745|Vou ter que dar duro se quiser reconhecimento.
+21746|Não suporto castigo.
+21747|Vou tentar ter resultados melhores!
+21748|Como será exatamente o castigo...?
+21749|"Reconhecimento" quer dizer que vamos ganhar algo?
+21750|Tenho que levar mais a sério da próxima vez.
+21751|Por que você não tenta ser reconhecido também?
+21752|Tenho que ir melhor que o normal.
+21753|Da próxima vez, vou ser reconhecido...!
+21754|Faço qualquer coisa para evitar castigo.
+21755|Fui bem mal da última vez.
+21756|Relatórios antigos são boas referências.
+21757|Foi aqui que eu podia ter ido melhor na última missão...
+21758|Relatórios de batalha são tão interessantes.
+21759|Preciso ler isto mais uma vez.
+21760|Segundo meu último relatório...
+21761|Dá para melhorar minha estratégia analisando este relatório.
+21762|Fazer estes relatórios é crucial.
+21763|As informações das missões devem ser compartilhadas.
+21764|Esta política pode ser chata, mas é importante.
+21765|Depende de como você usa o relatório.
+21766|Há tantos pontos em que preciso melhorar...
+21767|É melhor eu pensar em como melhorar da próxima vez.
+21768|Não sou bom em análise...
+21769|Analisar relatórios...? Parece difícil.
+21770|Relatórios de batalha? Para quê?
+21771|É importante rever suas ações passadas.
+21772|Não dá para ficar preso ao passado.
+21773|Podemos transformar o fracasso em combustível.
+21774|É questão de refletir, não de se arrepender.
+21775|Está me dando sono...
+21776|Refletir sobre os erros e corrigi-los é o que nos fortalece.
+21777|Quem não reflete sobre os erros nunca melhora.
+21778|Os relatórios provam que os soldados mortos um dia viveram.
+21779|Odeio reler os das vezes em que fracassamos.
+21780|Analisar relatórios é tão interessante...
+21781|Fracasso e reflexão criam soldados mais fortes.
+21782|Dá para aprender com as missões passadas.
+21783|É ruim repetir erros do passado.
+21784|Dá para conseguir mais usando bem estes relatórios.
+21785|Vou construir uma base bem forte, espere só.
+21786|Tenho que construir uma boa base com eficiência.
+21787|Bases resistentes ajudam muito.
+21788|Fico inquieto ao ver uma base caindo aos pedaços.
+21789|É importante construir direito.
+21790|Bases malfeitas levam à morte...
+21791|Não dá para ceder em nada na construção de bases!
+21792|Devíamos pensar em bases sem pontos cegos.
+21793|Relaxar na construção de uma base põe vidas em risco.
+21794|Deixa eu ver a planta de novo.
+21795|Vejamos como dificultar a destruição...
+21796|Não adianta construir uma base fraca.
+21797|Uma base bem firme tranquiliza todo mundo.
+21798|Bases que caem rápido são as piores.
+21799|Bases têm que ser bem construídas.
+21800|Construir base é questão de técnica e amor!
+21801|Sou bom em construir bases, modéstia à parte.
+21802|É importante construir bases conforme a necessidade.
+21803|Quero fazer uma base que dure muito tempo.
+21804|Construir uma base é um processo delicado e ousado...
+21805|Bases são a chave da vitória fora das Muralhas.
+21806|Acho que vamos precisar de vários tipos de base.
+21807|O mais importante é a resistência...
+21808|A técnica é importante para montar uma base.
+21809|Vou fazer bases que nenhum Titã destrua.
+21810|Queria saber fazer uma base forte mais rápido.
+21811|Construir bases é uma missão importante.
+21812|Será que a qualidade do material também importa...?
+21813|Quero que minhas bases sejam mais fortes...
+21814|Vou fazer uma base INCRÍVEL!
+21815|Talvez eu devesse ser aprendiz do chefe da Associação de Mercadores.
+21816|Melhorar a negociação é mais fácil de dizer do que de fazer.
+21817|Negociar ajuda a economizar!
+21818|Preciso ver como o chefe da Associação de Mercadores faz...
+21819|Talvez isto ajude a conseguir mais verba para a tropa.
+21820|Explicar bem as vantagens é a chave da negociação.
+21821|Estou ficando mais confiante para negociar.
+21822|Palavras que tocam as pessoas as levam a agir.
+21823|O chefe da Associação de Mercadores fala bem.
+21824|É difícil convencer alguém.
+21825|Nunca ganhei uma discussão.
+21826|É difícil arrecadar dinheiro quando se fala mal.
+21827|Saber negociar também ajuda a expor sua opinião.
+21828|Isto vai ajudar na minha vida pessoal também.
+21829|Só pensar não convence ninguém...
+21830|Então esta política é para arrecadar fundos?
+21831|Quem fala mal fica em desvantagem...
+21832|O que me falta em talento compenso com técnica!
+21833|Queria falar como o chefe da Associação de Mercadores.
+21834|Eu devia tentar falar com mais orgulho.
+21835|Saber negociar pode trazer mais apoio à Estacionária.
+21836|Que tal imitar o chefe da Associação de Mercadores?
+21837|Temos que convencer as pessoas se quisermos mais ajuda.
+21838|Saber negociar pode salvar você em um aperto.
+21839|Nada acontece se ficar calado.
+21840|Negociar pode até proteger do perigo.
+21841|Quero ganhar uma discussão com alguém arrogante.
+21842|Não é fácil fazer alguém concordar com você.
+21843|Para negociar é preciso sinceridade... eu acho?
+21844|O chefe da Associação de Mercadores é uma boa referência...
+21845|Oremos à Muralha...
+21846|Esta política é meio estranha.
+21847|Se rezar funciona, por que não tentar...?
+21848|É só rezar para a Muralha?
+21849|Ó Muralha, por favor, proteja-nos.
+21850|Rezo para que hoje seja um dia de paz...
+21851|Hora de rezar para a Muralha!
+21852|Não gosto muito da Ordem das Muralhas...
+21853|Quanto mais fé no coração, mais forte a Muralha.
+21854|O que ganhamos rezando para a Muralha?
+21855|É importante crer em Deus com o coração puro...
+21856|Eu rezo, se for OBRIGADO...
+21857|Quem crê escapa até dos Titãs...
+21858|Esta política é séria?
+21859|Ó santas deusas, salvem-nos dos Titãs.
+21860|De quem foi a ideia desta política idiota?
+21861|As Muralhas são obra do nosso Senhor.
+21862|Se é só rezar, para que serve a tropa?
+21863|Rezar com o coração puro me acalma...
+21864|Quem construiu as Muralhas, afinal?
+21865|Pensando bem, a Muralha é mesmo grande.
+21866|As Muralhas não ajudam muito se o Titã Colossal aparecer.
+21867|Dizem que Deus fez as Muralhas.
+21868|Estou ocupado! Tenho que rezar?
+21869|Quer rezar comigo?
+21870|Vou deixar passar esta política...
+21871|Meu Deus... queridas Muralhas... salvem-nos.
+21872|Pelo menos rezar é de graça.
+21873|Acredite no poder das Muralhas...
+21874|O pastor ia adorar esta política.
+21875|Fui designado para o Esquadrão de Coleta de Materiais.
+21876|Vou juntar uma montanha de materiais para a tropa.
+21877|Minha missão é juntar muitos materiais.
+21878|Vou juntar materiais com cuidado.
+21879|Quanto mais materiais em estoque, melhor.
+21880|Vamos pegar um monte de materiais.
+21881|Não há materiais suficientes dentro das Muralhas.
+21882|Esquadrão de Coleta de Materiais...? Parece trabalhoso.
+21883|Vou juntar o máximo de materiais que puder.
+21884|É verdade que formaram um Esquadrão de Coleta?
+21885|Tomara que dê para estocar bastante material.
+21886|Seria bom achar uns bons materiais.
+21887|Materiais de qualidade são importantes.
+21888|Tomara que eu ache materiais raros.
+21889|Na coleta, vale mais a quantidade que a qualidade?
+21890|Vou juntar materiais para meus companheiros.
+21891|Vamos ajudar o Esquadrão de Coleta a juntar mais materiais.
+21892|Coletar materiais...? Parece chato.
+21893|Estou animado para juntar materiais!
+21894|Juntar materiais é uma missão importante.
+21895|Devíamos ter um sistema para juntar materiais.
+21896|Vou pegar tudo o que puder.
+21897|Esta política vai nos dar mais materiais de reserva.
+21898|Vou pôr toda a energia em juntar materiais.
+21899|Então a prioridade agora é coletar materiais.
+21900|Que tipo de material devo juntar?
+21901|Esta política ajuda.
+21902|Sou bom em juntar materiais.
+21903|Pelo orgulho do Esquadrão de Coleta de Materiais!
+21904|Hora de se preparar para juntar materiais!
+21905|Fui designado para o esquadrão de mineração.
+21906|Vou minerar muito material para a tropa.
+21907|Minha missão é minerar materiais.
+21908|Vou minerar com o máximo cuidado.
+21909|Temos que minerar enquanto podemos.
+21910|Vamos minerar bastante e juntar mais recursos.
+21911|Afinal, não dá para minerar muito dentro das Muralhas.
+21912|Minerar...? Parece difícil.
+21913|Vou escavar o máximo de material que puder.
+21914|Formaram um Esquadrão de Mineração?
+21915|Tenho que minerar o máximo possível.
+21916|Tomara que haja um bom lugar para minerar aqui.
+21917|Minerar fora das Muralhas põe a vida em perigo.
+21918|Tomara que eu descubra materiais raros.
+21919|O que mais importa na mineração é força e resistência.
+21920|Vou me dedicar à mineração pelo bem da tropa.
+21921|Devíamos colaborar com o Esquadrão de Mineração.
+21922|Minerar...? Parece exaustivo.
+21923|Vou minerar TODOS os materiais!
+21924|Minerar é um dever importante na tropa.
+21925|Minerar é chato, mas importante.
+21926|Vou minerar com vontade.
+21927|Esta política deve nos render mais materiais.
+21928|Estou me preparando para uma missão de mineração.
+21929|Acho que é melhor que lutar contra Titãs...
+21930|Onde devo minerar?
+21931|Esta política acertou em cheio.
+21932|Minerar é minha especialidade.
+21933|Tenho que cuidar para nenhum Titã me ver minerando.
+21934|Pronto para começar a minerar?
+21935|Me puseram no Esquadrão de Captura de Titãs.
+21936|Temos que capturar Titãs para a tropa.
+21937|Capturar Titãs...? Parece difícil.
+21938|Dá para capturar Titãs com uma armadilha.
+21939|Tentar capturar Titãs pode ser fatal...
+21940|Vamos capturar e trazer um monte deles!
+21941|Quanto mais cobaias, melhor!
+21942|É melhor capturar alguns tipos diferentes de Titã.
+21943|Formaram um Esquadrão de Captura de Titãs?
+21944|Temos que capturar muitos Titãs.
+21945|Tomara que a gente ache Titãs adequados.
+21946|Capturar Titãs tem lá os seus perigos.
+21947|Quero achar um Titã raro.
+21948|É preciso preparar tudo bem para capturar Titãs.
+21949|Isto vai contribuir para a pesquisa de Titãs.
+21950|Vamos cumprir a missão junto com o Esquadrão de Captura.
+21951|Capturar Titãs? Que política idiota.
+21952|Capturar um Titã é ainda mais difícil que matar.
+21953|Disseram que sem cobaias não há experimentos.
+21954|É perigoso, mas a pesquisa é importante.
+21955|Vou fazer o possível para capturar um.
+21956|A comandante Hange deve adorar esta política.
+21957|Estou me preparando para uma missão de captura.
+21958|Parece mais importante do que só matar um...
+21959|Como é que se captura um...?
+21960|É uma política difícil de cumprir...
+21961|Então temos que capturar um sem matar...?
+21962|Faço isto pela Hange.
+21963|Tudo pronto para a missão de captura?
+21964|Vamos fazer tudo o que pudermos.
+21965|Vamos vencer!
+21966|Estamos indo atrás de vocês, Titãs...
+21967|Vou me preparar como der, mas dá mesmo para vencer?
+21968|Acho que não há mais nada que possamos fazer...
+21969|É pelos meus companheiros caídos...
+21970|Deixa eu checar meu equipamento mais uma vez.
+21971|O destino da humanidade depende desta batalha.
+21972|Se perdermos, será o nosso fim...
+21973|Estou pronto para oferecer meu coração à causa.
+21974|Não adianta ficar falando de medo...
+21975|Sinceramente, prefiro fugir para algum lugar...
+21976|Acredito que vamos vencer.
+21977|É preciso ter cuidado com todos os preparativos...
+21978|No fim, a humanidade vai vencer!
+21979|A batalha final... Será que temos chance?
+21980|Pelo menos fizemos tudo o que podíamos para nos preparar...
+21981|Hehe, meu coração está disparado...!
+21982|Já chegou a hora da batalha final.
+21983|Será que vou sobreviver...?
+21984|Vou destruir os Titãs!
+21985|Vamos vencer! É!
+21986|Vou matar cada um deles.
+21987|Vou acabar com eles com toda a força.
+21988|Juntos podemos superar isto!
+21989|Pelo futuro da humanidade...!
+21990|Vou cumprir meu dever de soldado.
+21991|De jeito nenhum vamos perder!
+21992|Política interessante...
+21993|Tenho que voltar vivo da próxima missão também.
+21994|Acho que hoje vou só relaxar.
+21995|Malditos Titãs...
+21996|Tenho que manter o treino em dia.
+21997|Contamos com você!
+21998|Faz séculos que não tenho folga!
+21999|Temos que fazer isto, pela humanidade!
+22000|Até quando esta luta vai durar?
+22001|Vou aguentar até o fim!
+22002|Não quero passar a vida inteira dentro das Muralhas.
+22003|Está me dando fome.
+22004|É tudo pelo futuro da humanidade!
+22005|Na verdade, eu queria ser técnico...
+22006|Quero comer até explodir!
+22007|Ufa. Voltei vivo de novo...
+22008|É um ótimo dia para faxina!
+22009|Não tem nada divertido para fazer...
+22010|Cansei de ter medo!
+22011|Bom trabalho!
+22012|Isto não tem fim...
+22013|O que será que aguarda a Exploração?
+22014|É aprendendo com os erros do passado que crescemos.
+22015|Não posso dizer que me anima, mas é melhor irmos.
+22016|Ah, não, ainda não vou morrer! Tudo isto não vai ser à toa!
+22017|Difícil de acreditar, mas ainda estou vivo...
+22018|Vou fazer do meu jeito e vou ter resultados!
+22019|Este é o primeiro passo para a liberdade!
+22020|Ela reagiu quando eu disse "maníaco suicida"./nSó um dos nossos conheceria essa expressão...
+22021|Espera aí, eu fiz o relatório da última missão? Ah... você fez por mim? Foi mal.
+22022|Não fique aí parado. Primeiro, precisamos achar um lugar seguro.
+22023|Estou vendo um sinal de fumaça. Vamos para lá.
+22024|Ei... o que está fazendo? Vá logo até o sinal de fumaça.
+22025|Seu DMT está funcionando bem? É melhor dar uma checada.
+22026|O que aconteceu com os outros? Espero que não tenham sido devorados...
+22027|Droga, o que os Titãs fazem aqui...?
+22028|Não dá para deixá-los aí. Vamos derrubá-los rápido.
+22029|Qual é o seu problema? Concentre-se nos Titãs!
+22030|...Rápido! Corra!
+22031|Ergh, não temos escolha...
+22032|Você está bem? Lembre-se de como os Titãs se movem.
+22033|Da próxima vez, nós é que vamos atacar. É só achar uma brecha e golpear.
+22034|Os próximos Titãs já chegaram... Mova-se rápido e mire na nuca.
+22035|Nada mau... Agora lembre-se dessa sensação.
+22036|Ergh... Ainda há mais deles! Fique alerta!
+22037|Droga, atrás de você!
+22038|Vai! Nosso trabalho é capturar a Titã Fêmea!
+22039|Estamos contra a parede... É nossa última chance! Temos que capturá-la!
+22040|Vamos, use o DMT para chegar perto da Titã Fêmea!
+22041|Não perca o foco! Vamos!
+22042|O que está fazendo?! A Titã Fêmea vai escapar se não formos rápidos!
+22043|Maldita Titã Fêmea... Não vamos deixar você escapar!
+22044|Ela é inimiga de toda a humanidade! Não podemos deixá-la fugir!
+22045|Você está bem? Então levante-se logo!
+22046|Droga, a Titã Fêmea se soltou!
+22047|Mas ela deve estar exausta... Vamos nos reorganizar e preparar um ataque conjunto!
+22048|Ataque a Titã Fêmea por trás, rápido! É hora de derrubá-la!
+22049|O que está fazendo? Temos que derrubar a Titã Fêmea!
+22050|Isso... Vamos conseguir!
+22051|Não... A Titã Fêmea ainda consegue se mexer!
+22052|Não acredito que não conseguimos derrubá-la...
+22053|A base da manobra tridimensional começa pelo deslocamento!
+22054|Usem o DMT para chegar ao objetivo!
+22055|Parece difícil, mas vamos dar o nosso melhor!
+22056|Certo! Afinal, logo vamos lutar em campo aberto!
+22057|Por que a demora? Chega de enrolar!
+22058|Thomas Wagner! Se não consegue fazer direito, que tal andar a pé?
+22059|Acho que agora peguei o jeito! Só observem!
+22060|Mina Carolina, o que pensa que está fazendo? Com esse desempenho, você não é melhor que gado!
+22061|Vou conseguir! Não se preocupem!
+22062|Até quando pretende enrolar? Mexa-se, [0:HERO_FRND]!
+22063|Chega! Agora, vamos ver como se saíram...
+22064|[0:HERO_FRND], primeiro lugar em deslocamento! Você daria uma ótima isca!
+22065|Thomas ficou em primeiro em deslocamento! Daria uma bela isca!
+22066|Lento demais, [0:HERO_FRND]! Ficou passeando o tempo todo?
+22067|[0:HERO_FRND], pode seguir adiante! Os outros, de volta ao ponto de partida!
+22068|O quê? De novo, não!
+22069|Não acredito!
+22070|O quê? Acharam que só a velocidade importava?
+22071|É preciso cuidar da postura e do equilíbrio também, ou viram comida de Titã rapidinho!
+22072|Ei, [0:HERO_FRND]! Vá logo para o local do próximo treino!
+22073|Agora vão aprender o básico do combate com alvos em forma de Titã!
+22074|Vamos começar com os pequenos!
+22075|Sabem o ponto fraco dos Titãs, não é? Mirem nele e acertem onde dói!
+22076|Não sou muito boa, mas tenho que conseguir de algum jeito...!
+22077|Sei que é só treino, mas ainda estou nervoso... Uf...
+22078|[0:HERO_FRND], ataque logo! Ou quer que eu já te mande lá para fora?
+22079|Uma vez qualquer um consegue! Agora faça de novo!
+22080|Parece que você não é nada mau com inimigos menores.
+22081|[0:HERO_FRND], vá para o próximo treino! Os outros continuem praticando os ataques!
+22082|Estamos ficando para trás...
+22083|Talvez eu não leve jeito para lutar...
+22084|O que está fazendo, [0:HERO_FRND]? Vá logo para o próximo exercício!
+22085|Agora, treino contra Titãs grandes! Dependendo do Titã, pode haver vários pontos para golpear! Acertem com precisão!
+22086|Agora ataquem outro ponto que não a nuca! Isso o deixa mais lento e facilita golpear a nuca depois! Uma estratégia clássica!
+22087|Que tédio... Eu devia faltar a esses treinos.
+22088|Não devia falar assim! [0:HERO_FRND], vou aprender observando você!
+22089|O que está fazendo, [0:HERO_FRND]?! Parece que prefere trabalhar no campo a treinar aqui!
+22090|Isso foi pura sorte! Ataque de novo!
+22091|Certo, já chega! Só lembrem que precisam decidir onde golpear o mais rápido possível!
+22092|O tempo está acabando! Todos para a área do treino final!
+22093|Finalmente acabou... Christa, vamos descansar um pouquinho antes de ir.
+22094|[0:HERO_FRND], só falta você! Mexa esse traseiro até aqui! 
+22095|Agora, o último exercício do dia!
+22096|Desta vez haverá vários alvos na área! Encontrem e destruam todos o mais rápido possível!
+22097|Vão ser avaliados pelas partes atingidas e pela precisão dos golpes! Hora de mostrar do que são capazes!
+22098|Agora, comecem!
+22099|Se eu vir um alvo primeiro, é bom não roubarem de mim!
+22100|Deixa de ser chato, Jean. Não há regra contra roubar abates!

@@ -1,0 +1,72 @@
+1331|Para partir para esta batalha, você precisa equipar [g]munição comum[/] e [g]munição dispersa[/].
+1332|Ao partir para esta batalha, seu equipamento será trocado automaticamente para [g]lâminas[/].
+1333|Não é permitido trocar de equipamento nas bases durante esta batalha.
+1334|A batalha será interrompida e você voltará à tela de Seleção de Episódio. Continuar?
+1335|[h]Expansão[/] ativada!\n\nO Modo Episódios de Personagem foi liberado no Menu Principal.
+1336|[h]Equipamento de duelo[/] e [h]armas de fogo[/] foram adicionados!\nEles podem ser usados desde o início em quase todas as batalhas do [h]Modo História, de Outro Modo e do Modo Recuperação de Território[/].\nNo [h]Modo Episódios de Personagem[/], eles podem ser usados em certos pontos da história.
+1337|Novos equipamentos disponíveis para desenvolvimento!\n\nO desenvolvimento é liberado conforme o [h]Modo História[/] avança.
+1338|Você retomou a Muralha Maria!\nAgora é possível escolher um novo ponto de partida para as expedições.
+1339|Base de suprimentos construída.\nPasse por aqui durante as expedições para reabastecer.
+1340|Agora você pode usar o pedido de socorro "Fornecer Materiais de Base".
+1341|Agora você pode usar o pedido de socorro "Recrutar Voluntários".
+1342|Há um evento de diálogo em andamento. Converse com seus companheiros.
+1343|Você vai trocar Asas da Liberdade por [0:WEAPON]. Continuar?
+1344|Você vai trocar Asas da Liberdade por [0:SCATTER]. Continuar?
+1345|Você vai trocar Asas da Liberdade por [0:ODMGEAR]. Continuar?
+1346|Você vai trocar Asas da Liberdade por [0:GIFT]. Continuar?
+1347|O [h]Modo Episódios de Personagem[/] é uma novidade de Attack on Titan 2: Final Battle. Nele, você vive a história de um jeito totalmente novo, do ponto de vista de vários personagens.
+1348|Impossível selecionar. Restam poucos turnos.
+1349|Importar os dados salvos de Attack on Titan 2?
+1350|Importar os dados salvos de A.O.T. 2?
+1351|Falha ao importar os dados salvos.
+1352|A importação dos dados salvos terminou. Selecione quais dados carregar.
+1353|Você retomou um ponto estratégico! Bônus de Primeira Recuperação: Medidor de Asas da Liberdade +%d
+1354|Você precisa definir os membros do esquadrão que vão acompanhar você. Faça isso em "Organizar Esquadrões Mobilizados".
+1355|Outro jogador está no meio de um evento.
+1356|Importando os dados salvos de Attack on Titan 2. Se quiser começar um jogo novo, selecione [h]Novo Jogo[/] na opção [h]Sistema[/] do Menu Principal.
+1357|Importando os dados salvos de A.O.T. 2. Se quiser começar um jogo novo, selecione [h]Novo Jogo[/] na opção [h]Sistema[/] do Menu Principal.
+1358|Importando os dados salvos de Attack on Titan 2 Demo. Se quiser começar um jogo novo, selecione [h]Novo Jogo[/] na opção [h]Sistema[/] do Menu Principal.
+1359|Importando os dados salvos de A.O.T. 2 Demo. Se quiser começar um jogo novo, selecione [h]Novo Jogo[/] na opção [h]Sistema[/] do Menu Principal.
+1360|Os dados salvos não são compatíveis com Attack on Titan 2: Final Battle e não puderam ser importados.
+1361|Os dados salvos não são compatíveis com A.O.T. 2: Final Battle e não puderam ser importados.
+1362|Importando os dados salvos de Attack on Titan 2. Se prosseguir, todos os seus dados salvos de Attack on Titan 2: Final Battle serão apagados. Continuar?
+1363|Importando os dados salvos de A.O.T. 2. Se prosseguir, todos os seus dados salvos de A.O.T. 2: Final Battle serão apagados. Continuar?
+1364|Importando os dados salvos de Attack on Titan 2 Demo. Se prosseguir, todos os seus dados salvos de Attack on Titan 2: Final Battle serão apagados. Continuar?
+1365|Importando os dados salvos de A.O.T. 2 Demo. Se prosseguir, todos os seus dados salvos de A.O.T. 2: Final Battle serão apagados. Continuar?
+1366|Não há soldados voluntários no momento.
+1367|Defina os membros do esquadrão que vão acompanhar você em "Organizar Esquadrões Mobilizados".
+1368|Selecione quem assumirá o comando.
+1369|O tipo de equipamento usado quando %s for a campo foi definido.
+1370|Você vai receber todas as recompensas. Continuar?
+1371|Você retomou todo o território!
+1372|Você retomou %s dos Titãs!
+1373|Você retomou %s dos Titãs! Agora você pode avançar para uma nova região!
+1374|O Modo Recuperação de Território foi liberado no Menu Principal.
+1375|Você perdeu todos os materiais de base que estava transportando.
+1376|-Os materiais de base transportados são perdidos em caso de derrota.
+1377|-A camaradagem aumenta com mais facilidade.
+1378|Agora você pode usar %s em Outro Modo. Agora você pode selecionar %s no Modo Recuperação de Território.
+1379|Agora você pode usar %s em Outro Modo. %s agora pode aparecer no Modo Recuperação de Território.
+1380|Você aprendeu o novo gesto %s.\nOs gestos podem ser usados no dia a dia do Modo História, de Outro Modo e do Modo Recuperação de Território.
+1381|Parabéns por vencer a batalha!\n\nOs dados de conclusão desta demo rendem um bônus na versão completa de Attack on Titan 2: Final Battle!
+1382|Parabéns por vencer a batalha!\n\nOs dados de conclusão desta demo rendem um bônus na versão completa de A.O.T. 2: Final Battle!
+1383|Você ganhou este bônus por ter dados de conclusão da demo: Asas da Liberdade x %d
+1384|Instalando A.O.T. 2: Final Battle.
+1385|Não há dados salvos de A.O.T. 2: Final Battle. Criar um novo arquivo salvo?
+1386|Não há dados salvos de A.O.T. 2: Final Battle.
+1387|Instalando Attack on Titan 2: Final Battle.
+1388|Não há dados salvos de Attack on Titan 2: Final Battle. Criar um novo arquivo salvo?
+1389|Não há dados salvos de Attack on Titan 2: Final Battle.
+1390|O [h]Modo Episódios de Personagem[/] é uma novidade de A.O.T. 2: Final Battle. Nele, você vive a história de um jeito totalmente novo, do ponto de vista de vários personagens.
+1391|Você recebeu um convite para jogar. Aceitar?
+1392|O convite será aceito quando todos os Resultados da Batalha terminarem.
+1393|Não foi possível entrar na sessão do convite porque não há dados salvos de Attack on Titan 2.
+1394|Tem certeza de que não quer entrar na sessão do convite?
+1395|Não foi possível entrar na sessão do convite porque as condições de jogo não foram cumpridas ou o episódio necessário não foi concluído.
+1396|Não foi possível entrar na sessão do convite.
+1397|Os dados em andamento serão apagados se você entrar na sessão do convite. Continuar?
+1398|%s não pôde entrar na sessão do convite porque não cumpriu as condições de jogo ou não concluiu o episódio necessário.
+1399|Instalação em andamento. Você poderá entrar na sessão do convite quando ela terminar.
+1400|Não foi possível entrar na sessão do convite porque não há dados salvos de A.O.T. 2.
+1401|Não foi possível entrar na sessão porque não há convite disponível para desenvolvimento conjunto.
+1402|Com a assistência de controle [g]ativada[/], você pode atacar inimigos com comandos mais simples.\nAlguns tutoriais de ação também serão concluídos automaticamente.\nQuer [g]ativar[/] a assistência de controle?\n(Você pode mudar isso a qualquer momento em "Configurações do Jogo", nas "Opções".)

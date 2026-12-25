@@ -1,0 +1,11 @@
+__pycache__/
+# nunca publicar: arquivos, textos e imagens originais do jogo
+*.BIN
+*.tex
+*.pkl
+*.indice
+textos_en.json
+linhas.json
+imagens/
+trabalho/
+*.exe

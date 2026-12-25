@@ -1,0 +1,460 @@
+21101|Acho que vai ficar tranquilo por um tempo...?
+21102|Quando será que os Titãs voltam...?
+21103|Conto com você para nos proteger se tudo desandar de novo.
+21104|Vamos nos levantar, não importa quantas vezes nos derrubem.
+21105|Sou tão grato a vocês, soldados.
+21106|Está tudo bem com você?
+21107|Já fico feliz por poder viver uma vida normal.
+21108|Você se tornou mesmo um grande soldado.
+21109|As Muralhas vão nos proteger...
+21110|Só vocês nos protegem.
+21111|Hoje vou suar bastante.
+21112|Então a cidade está segura agora?
+21113|Tenho que procurar trabalho...
+21114|Tem que ganhar dinheiro quando dá!
+21115|Nós também não vamos desistir.
+21116|Vocês parecem ter sempre uma vida dura.
+21117|Por favor, vença os Titãs por nós.
+21118|Vou recorrer a você quando vier o próximo Titã.
+21119|Só trabalho o suficiente para comer.
+21120|...Os soldados não podem fazer corpo mole.
+21121|Quero viver em paz.
+21122|Poderia ser meu guarda pessoal?
+21123|Cansei de ouvir de mais problemas com Titãs.
+21124|Seu desempenho é notável.
+21125|O que um reles soldado quer comigo?
+21126|Enquanto tivermos você, estaremos seguros.
+21127|Não imagino por que alguém iria querer sair das Muralhas.
+21128|Você sempre faz um trabalho maravilhoso.
+21129|Então, quando vão acabar com os Titãs?
+21130|Talvez devesse entrar para a Polícia Militar.
+21131|Rezo para que a tropa tenha sorte.
+21132|Você parece confiável.
+21133|Será que um dia viveremos em paz...?
+21134|Às vezes esqueço que também há soldados como você.
+21135|Se um Titã aparecer de repente...
+21136|Por favor, faça o possível para cumprir seu dever.
+21137|Não quero ouvir mais uma palavra sobre Titãs.
+21138|Também quero treinar com você!
+21139|Ei, soldado, você está bem!
+21140|Dê uma surra naqueles Titãs maus!
+21141|Mate logo todos os Titãs!
+21142|Também quero entrar para a Exploração.
+21143|Quero ser da Exploração um dia.
+21144|Queria poder passear fora das Muralhas...
+21145|Boa sorte hoje!
+21146|O mais importante é seguir em frente.
+21147|Estudar também é importante.
+21148|Quero voltar para o campo...
+21149|Vamos cumprir nosso dever de soldados ao máximo!
+21150|Não quero que me chamem de vadio.
+21151|Será que Deus existe mesmo?
+21152|Do que é feita a Muralha?
+21153|Não quero lutar até a morte.
+21154|O comandante Pyxis... Quero ser como ele um dia.
+21155|Quero logo ser comandante de divisão...
+21156|Queria já ser promovido a comandante de divisão...
+21157|Tudo bem com você?
+21158|Tudo certo com você?
+21159|Preciso de uma boa arma.
+21160|Todo dia é uma luta...
+21161|Treinar todo dia compensa.
+21162|Vou matar aqueles Titãs...
+21163|Vou fazê-los pagar por todos os companheiros que mataram.
+21164|É difícil lutar de barriga vazia.
+21165|Já quero voltar para o alojamento...
+21166|Devemos lutar com o coração cheio de orgulho.
+21167|Paz é a melhor coisa.
+21168|Vou consertar meu equipamento quando voltar.
+21169|Comida gostosa é a verdadeira fonte de força.
+21170|Nada fora do comum por aqui.
+21171|Ai... Se desse para tudo voltar a ser como antes.
+21172|É divertido cuidar dos cavalos.
+21173|Vou provar meu valor e ir morar no interior.
+21174|O que eu compro para a minha namorada?
+21175|Todo esse esforço vai compensar um dia.
+21176|Quero carne...
+21177|Talvez eu devesse ir em uma missão.
+21178|Quem não é forte acaba devorado.
+21179|Treinar? Uau, você é linha-dura.
+21180|Só faço o que tenho que fazer.
+21181|Queria ter nascido na nobreza.
+21182|O que SÃO os Titãs, afinal?
+21183|Titãs são tão nojentos, sabe?
+21184|Só quero viver até ficar velho.
+21185|Pare de enrolar e volte ao treino.
+21186|Tive uma ideia para uma nova arma!
+21187|Nunca vou ser promovido.
+21188|Que tal uma bebida? ...Quem é que diz isso?
+21189|Titãs dão medo, mas temos que lutar.
+21190|Como será que está minha família lá em casa?
+21191|Não tenho confiança nenhuma na minha capacidade.
+21192|Vamos faltar ao treino!
+21193|Ufa, que cansaço...
+21194|Ah, esqueci de escrever no diário!
+21195|Boa tarde!
+21196|Meu namorado me deu um presente.
+21197|Tenho que ir bem no treino hoje.
+21198|Quero logo uma promoção.
+21199|Queria que fosse assim para sempre.
+21200|Devia escrever uma carta para minha família.
+21201|O treino de hoje foi duro.
+21202|O jantar de hoje é por minha conta...
+21203|Vamos dar o nosso melhor!
+21204|Ando curiosa sobre meus companheiros.
+21205|Tenho que comprar umas coisas.
+21206|Talvez eu vá treinar um pouco.
+21207|Cansei de lutar contra Titãs...
+21208|Quer mesmo sair das Muralhas?
+21209|Na verdade, sou bem ruim em manobra tridimensional...
+21210|Pesquisa de Titãs? Parece interessante.
+21211|Tenho que treinar cada vez mais!
+21212|Vou ficar muito forte, espere só!
+21213|Quero ir às compras.
+21214|Nossa tarefa é a mesma, aconteça o que acontecer.
+21215|Limpar o alojamento é a pior coisa.
+21216|Vou começar a me esforçar mais.
+21217|Às vezes só quero uma folga...
+21218|Venha fazer compras comigo um dia desses.
+21219|Sou boa com cavalos.
+21220|Quero que minha família no campo tenha vida boa.
+21221|Se eu tivesse um equipamento melhor...
+21222|Ainda não estou pronto para morrer.
+21223|Você acha que dá para vencer os Titãs?
+21224|Lutar dá tanto medo.
+21225|Espero que o mundo fique mais pacífico.
+21226|Quando é o próximo treino conjunto?
+21227|Hoje acordei com o pé esquerdo.
+21228|Vamos treinar juntos um dia!
+21229|Mais um dia de trabalho chato.
+21230|Queria ter nascido nobre.
+21231|Como será que estão todos lá em casa...?
+21232|Quando vou ter outra folga?
+21233|Ugh, estou tão cansado...
+21234|Só tenho que cumprir meu dever...
+21235|Não estou faltando ao treino, eu não!
+21236|É bem difícil ser promovido, na verdade.
+21237|Preciso de mais experiência.
+21238|O 104º Corpo de Cadetes tem muitos prodígios.
+21239|Vivo lembrando de cinco anos atrás.
+21240|Está quase na hora de comer.
+21241|Hora de mais um dia de trabalho duro!
+21242|Quer comer alguma coisa comigo?
+21243|Está mesmo dando o seu melhor?
+21244|Eu imploro, soldado.
+21245|Dê uma olhada na nossa loja.
+21246|Eu nunca poderia deixar esta cidade.
+21247|Se houvesse um trabalho mais fácil...
+21248|Odeio impostos altos.
+21249|É preciso trabalhar para se sustentar.
+21250|Onde acho um bom emprego...?
+21251|Não quero morrer devorado.
+21252|Como será que está minha namorada?
+21253|Vejamos, o jornal de hoje diz...
+21254|Estou exausto de catar lenha.
+21255|Acho que vou comprar pão e ir para casa.
+21256|Estou com tanta fome...
+21257|Não acho emprego nenhum...
+21258|Espero que vocês nos protejam.
+21259|Deve ser bom ser nobre.
+21260|Quero morar no interior.
+21261|Meu filho é da Exploração.
+21262|Não faria mal que mais gente tivesse um pouco de religião.
+21263|Tomara que reforcem as Muralhas.
+21264|Estamos ferrados se a comida subir de preço.
+21265|Eu queria ser soldado.
+21266|Não precisamos da Tropa de Exploração.
+21267|As vendas andam fracas.
+21268|Como será o tempo hoje?
+21269|Me apaixonei por uma moça no bar...
+21270|Como vai o treino?
+21271|Quero morar em uma cidade mais movimentada.
+21272|Vi um Titã no meu sonho hoje cedo...
+21273|Não dá para contar com os homens.
+21274|Está quase na hora da oração.
+21275|Meu marido só sabe beber...
+21276|Meu namorado é da Polícia Militar.
+21277|Tenho que trabalhar para pagar os impostos.
+21278|Tenho que ir para casa fazer o jantar!
+21279|Como é a capital?
+21280|Pão e batata andam tão caros.
+21281|Está fazendo a ronda?
+21282|O chefe da Associação de Mercadores é muito gentil.
+21283|Fora das Muralhas? Ninguém me convence a ir lá.
+21284|Minha filha já vai voltar.
+21285|Você vai ser um grande soldado.
+21286|Queria que todos os portões ficassem bem fechados.
+21287|As pessoas não são mesmo iguais, né?
+21288|É preciso ser forte nas horas difíceis.
+21289|Conto com vocês.
+21290|Queria ser o soldado mais forte da humanidade...
+21291|Já faz cinco anos que vim para cá?
+21292|Vou torcer por você a cada passo.
+21293|Queria que a vida fosse mais fácil.
+21294|Soldados não valem nada...
+21295|Queria ter carne para dar ao meu filho.
+21296|É hora da distribuição de comida.
+21297|Temos nossa própria luta.
+21298|O filho do chefe da Associação de Mercadores não é muito confiável.
+21299|Que bando de vadios...
+21300|Somos os escolhidos.
+21301|Poderia matar logo os Titãs?
+21302|Infelizmente, nunca vi um Titã.
+21303|É bom me proteger se um Titã aparecer.
+21304|Nem adianta me perguntar. Não sei de nada!
+21305|A Exploração não é confiável!
+21306|Não vê que estou ocupado? Volte depois!
+21307|Os soldados andam muito bem ultimamente.
+21308|Não falo com soldados.
+21309|O comandante da Estacionária é um homem confiável.
+21310|Está pronto para se dedicar de corpo e alma?
+21311|Estou ocupado.
+21312|Você tem cara de alguém confiável.
+21313|Tenho que ir ao culto.
+21314|Você serve à monarquia. Entendeu?
+21315|Que falta de civilidade...
+21316|Boa viagem.
+21317|Cansei de comer carne o tempo todo.
+21318|Não acredito que vocês lutam contra Titãs.
+21319|Leu o jornal de hoje?
+21320|Bem, enquanto estivermos seguros dentro das Muralhas...
+21321|Soldados são tão pouco confiáveis.
+21322|A Ordem das Muralhas me intriga.
+21323|Nem quero pensar no que aconteceria se surgisse outro Titã...
+21324|Por favor, não desperdicem nossos impostos.
+21325|Os Titãs dão TANTO medo assim?
+21326|Nem a Polícia Militar nem a Exploração são confiáveis.
+21327|O que um soldado como você poderia querer comigo?
+21328|Saia da frente.
+21329|Por favor, nos proteja.
+21330|É bom passear pela cidade.
+21331|Que tal ser meu guarda-costas exclusivo?
+21332|Vá trabalhar!
+21333|Tenho que trabalhar para sustentar a família.
+21334|Esperamos que vocês resolvam isso, tá?
+21335|Faço tudo o que posso só para chegar ao fim do dia.
+21336|Nos proteja.
+21337|Deve ser difícil ser soldado.
+21338|Acho que não existe trabalho fácil.
+21339|Vamos nós dois dar duro no trabalho.
+21340|Deve estar cansado de treinar.
+21341|Não quero que os Titãs arruínem meu trabalho.
+21342|Uma bebida cairia bem hoje.
+21343|Só estar vivo já cansa...
+21344|Trabalho, trabalho...
+21345|Os nobres não fazem ideia do quanto trabalhamos.
+21346|Não quero ser soldado.
+21347|Você é soldado, né? Boa sorte.
+21348|Nobres idiotas...
+21349|Se eu tiver trabalho, está bom...
+21350|Tenho que ir trabalhar.
+21351|Tenho que trabalhar para sustentar meus filhos.
+21352|O que vai ser de nós?
+21353|Queria ter um pouco mais de folga.
+21354|Queria poder relaxar às vezes.
+21355|Com tanta ansiedade, não me concentro no trabalho.
+21356|Se eu fosse nobre...
+21357|Queria trabalhar no interior.
+21358|Está fazendo um bom trabalho, soldado?
+21359|Você sempre dá o seu melhor.
+21360|Só quero viver em paz e sossego...
+21361|Um soldado...
+21362|Não pediria mais nada se pudéssemos viver em paz.
+21363|Deve ser bom ser soldado e não se preocupar com comida.
+21364|Tenho que dar o meu melhor no trabalho.
+21365|O que a monarquia faz o dia todo?
+21366|Retome nossa terra, soldado!
+21367|Bom dia!
+21368|E aí, soldado, tudo bem?
+21369|Será que eu podia ser soldado...?
+21370|Soldados são tão legais!
+21371|Lá vem a Tropa Estacionária!
+21372|Quer brincar comigo?
+21373|Quero ir brincar com meus amigos.
+21374|Vou ser soldado quando crescer.
+21375|Tem coisa que é tão difícil de entender.
+21376|Tenho que catar gravetos.
+21377|Tem um montão de Titãs fora das Muralhas?
+21378|Vai embora...
+21379|Estou com fome...
+21380|Você é da mesma tropa que o papai...
+21381|Quero ver como são as outras cidades.
+21382|Estou com sono.
+21383|Como eu faço para virar nobre?
+21384|Vencer os Titãs parece difícil...
+21385|Bom trabalho, soldado!
+21386|Tomara que o papai volte logo.
+21387|Quero entrar para a Exploração.
+21388|Deu fome...
+21389|Vamos brincar de esconde-esconde.
+21390|O que será que tem para o jantar?
+21391|Soldados são tão legais...
+21392|Vou ser soldado, custe o que custar.
+21393|Titãs dão medo...
+21394|Os nobres também trabalham?
+21395|Todo mundo que sai das Muralhas morre.
+21396|Aonde a mamãe foi?
+21397|O que tem para o jantar hoje?
+21398|Estou fazendo um mandado.
+21399|Por favor, nos proteja, soldado.
+21400|Vamos brincar juntos!
+21401|Acho que devia ir para casa logo...
+21402|Hora da faxina? ...Que chato.
+21403|Está mais sujo do que eu pensava...
+21404|Me sinto renovado.
+21405|Me sinto melhor com o alojamento limpo.
+21406|Quanta poeira por toda parte...!
+21407|É bom limpar de vez em quando.
+21408|Pronto, bem melhor!
+21409|É uma ótima política para maníacos por limpeza.
+21410|Isto não vai acabar nunca...
+21411|N-Não estou fugindo do serviço!
+21412|Como a gente vivia aqui antes?
+21413|É bom ficar limpo.
+21414|Agora está tudo limpo.
+21415|Já posso ir embora...?
+21416|Preciso de outro pano.
+21417|Eca, está tudo mofado.
+21418|Isto vai nos ajudar a viver melhor.
+21419|Vou aproveitar para lavar roupa.
+21420|Quando este lixo veio parar aqui?
+21421|Manter a higiene é importante.
+21422|Ficou tão limpinho!
+21423|Ei, pode ajudar um pouco?
+21424|Para o próximo canto...
+21425|Ai! Um bicho!
+21426|Já está na hora de uma pausa.
+21427|Hum, hum-hum...
+21428|Limpar é mais divertido do que eu pensava!
+21429|Acho que já chega?
+21430|Onde jogo isto fora?
+21431|Entrou poeira no meu olho...
+21432|N-Não aguento mais...
+21433|Isto vai demorar mais do que pensei...
+21434|Até que é bem gostoso e divertido.
+21435|O treino foi mais duro que o normal.
+21436|Aquele instrutor era um demônio?
+21437|Isto não basta.
+21438|Droga... Preciso descansar...
+21439|Fico com tanta fome depois de um treino pesado.
+21440|Sinto que já estou melhorando.
+21441|Acho que estou ficando mais forte.
+21442|Sinto mais confiança na minha capacidade.
+21443|Meu corpo todo dói...
+21444|Me lembra de quando virei cadete.
+21445|Agh, vou ter cãibra na perna...!
+21446|Estou exausto... Não aguento mais.
+21447|Isto vai nos ajudar a vencer os Titãs...!
+21448|Tenho que aguentar e continuar tentando...
+21449|Todos parecem tão calmos.
+21450|Não posso deixar isto me cansar.
+21451|Isto deve bastar para me deixar mais forte...
+21452|Haha, que treino demais!
+21453|Dá para fazer isto semana que vem também?
+21454|Mais...? Que saco.
+21455|I-Isto é brutal...
+21456|Se isso não te deixa mais forte, não sei o que deixa.
+21457|Suei bastante.
+21458|Depois disto, é hora de treinar mais por conta própria!
+21459|Ufa... Eu consigo!
+21460|Meu coração vai parar...
+21461|Dá para sentir que estou ficando mais forte.
+21462|É uma política dura para quem não tem tanto talento...
+21463|Pode haver um ataque a qualquer momento.
+21464|Nunca fui bom em técnica...
+21465|Nada de anormal a relatar.
+21466|Manter o equipamento em ordem é o princípio mais básico!
+21467|Vamos inspecionar tudo direitinho.
+21468|Agh, talvez esteja quebrado...
+21469|Os equipamentos de hoje não são muito bons.
+21470|Que bom que percebi que não funcionava direito.
+21471|Acho que agora vai ser mais fácil me mover.
+21472|Que chatice...
+21473|Meu equipamento quebrou na inspeção...
+21474|Este equipamento parece bom.
+21475|Certo, está ótimo.
+21476|Temos que estar prontos para a hora certa.
+21477|Agora, uma manutenção cuidadosa.
+21478|Tomara que esta nova política não dure muito.
+21479|Agora me sinto ótimo.
+21480|Me sinto mais capaz, não sei por quê!
+21481|Não descuide da inspeção, tá?
+21482|É melhor checar meu equipamento.
+21483|Soldados de verdade dominam seu equipamento.
+21484|Quem inventou este equipamento era um gênio.
+21485|Este equipamento parece em ordem.
+21486|É preciso saber cuidar do equipamento.
+21487|Não dá para descuidar da inspeção.
+21488|É uma ótima política.
+21489|Vamos fazer a manutenção juntos.
+21490|Nossa, olhando de perto, estava quebrado!
+21491|Que bom que notei agora e não no meio da batalha.
+21492|Só precisamos de mais um pouco de verba.
+21493|Por favor, não pode dar nada?
+21494|Isto pode melhorar a tropa...
+21495|Administrar a tropa é difícil, sabia...
+21496|Sou muito grato.
+21497|Estas doações vão nos inspirar a lutar mais.
+21498|Só os impostos não bastam.
+21499|Não estou arrecadando muito.
+21500|Me sinto meio mal fazendo isto...
+21501|Por que a gente tem que fazer isto...?
+21502|Isto vai nos ajudar a conseguir verba...
+21503|Parece que a tropa não vai muito bem.
+21504|Se tivéssemos mais dinheiro...
+21505|Temos que mostrar gratidão aos cidadãos.
+21506|Não estou conseguindo nada...
+21507|Sem dinheiro não se faz nada, sabia?
+21508|Agora temos que nos esforçar muito.
+21509|Comida não é de graça, sabia?
+21510|Já posso ir para casa?
+21511|Consegui tantas doações!
+21512|MUITO obrigada!
+21513|Tenho que trabalhar bem por todos os cidadãos.
+21514|Que bom que consegui algumas doações.
+21515|Não estou tendo muito resultado.
+21516|É mais difícil convencê-los do que pensei...
+21517|Precisamos de mais verba...
+21518|Tenho que estar à altura do que esperam.
+21519|Estou conseguindo mais do que pensei.
+21520|É uma política necessária.
+21521|Devíamos achar outra chance de arrecadar.
+21522|Gosto desse cheiro...
+21523|A distribuição de comida faz muita diferença.
+21524|Hmm, isto é TÃO bom!
+21525|Seria demais se tivesse carne também.
+21526|Que felicidade...
+21527|É o meu tipo de política.
+21528|Ainda não é o bastante...
+21529|Quero comer mais.
+21530|Que satisfação!
+21531|Estou cheio.
+21532|Que bom estar vivo agora.
+21533|Estou confiante na próxima missão.
+21534|É bom ter algo assim de vez em quando!
+21535|Amanhã vou estar pronto para tudo!
+21536|Ainda sobrou...?
+21537|A comida da Estacionária é a melhor.
+21538|É assim que se usa dinheiro de imposto.
+21539|Isto é tão bom...
+21540|Que cheiro ótimo.
+21541|Isto deve levantar o moral.
+21542|Sou tão grato.
+21543|Agora sinto que posso lutar.
+21544|Estava com tanta fome que achei que ia morrer.
+21545|Estou tão feliz.
+21546|Posso ajudar na distribuição de comida?
+21547|Comi tanto...
+21548|Estava com tanta fome.
+21549|Quero mais.
+21550|Será que tudo bem fazer uma pausa?
+21551|Não podemos relaxar só porque é folga!
+21552|Faz tanto tempo que não tenho folga.
+21553|Vou ter um dia de preguiça...
+21554|Vou comer em casa.
+21555|A folga é uma chance de passar à frente dos outros.
+21556|Aonde eu vou hoje?
+21557|Quero comer algo gostoso.
+21558|Vou esquecer o trabalho...
+21559|Adoro não ter planos para o dia!
+21560|Descansar e recuperar as forças também é uma missão.

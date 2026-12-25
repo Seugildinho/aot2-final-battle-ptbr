@@ -1,0 +1,490 @@
+28831|Eu não me importaria de ser devorado por uma Titã, se ela fosse uma beldade.
+28832|Se a humanidade puder sobreviver graças aos meus atos, aceito ser chamado de assassino em massa.
+28833|Hum, parece que a Polícia do Interior também luta bem contra Titãs.
+28834|Se quer me agradecer, aprecio uma boa safra, hein?
+28835|Não sou de ir com tudo assim, mas... isso, sim, é talento de verdade.
+28836|Tenho que admitir que talvez tenha subestimado a capacidade da Polícia do Interior.
+28837|Eu tinha minhas dúvidas sobre aquele homem, mas ele não nos deixou na mão.
+28838|Fatiar Titãs é exatamente o que eu ENSINO! Claro que sei fazer!
+28839|Ooh, me sinto jovem de novo!
+28840|Aquele era grande. Foi sorte, talvez.
+28841|Aquele latia mais do que mordia. Passei direto por ele.
+28842|Aquele com certeza não é um Titã normal.
+28843|Temos um Anormal pela frente! Imagino que vocês, vermes, saibam o que fazer?!
+28844|É um pedido de socorro! Resolvam!
+28845|Não estão vendo o sinal de fumaça? Não há um segundo a perder!
+28846|Agradeço a sua ajuda.
+28847|Obrigado pela ajuda.
+28848|Foi você, [0:HERO_FAMN]? Acho que te devo uma.
+28849|Obrigado, [0:HERO_FSTN]. Dá para ver que você melhorou!
+28850|Não vou esquecer isto, [0:HERO_FSTN]. Você vai fazer grandes coisas!
+28851|Você QUER morrer? Acorde para a vida!
+28852|Espero não ter passado dos limites, senhor. Só estou aqui para ajudar.
+28853|Você é um soldado talentoso, Erwin. Tem um dom para enxergar o todo.
+28854|Não esperava ser salvo por você. Obrigado, suponho.
+28855|Verde você já não é mais, com certeza. Bom trabalho.
+28856|Obrigado, Levi. Agora entendo por que o Erwin confia em você.
+28857|Muito bem, novato. Diga, eu me lembro de você. De onde você é mesmo?
+28858|Na verdade, senhor, eu era bem melhor na juventude, quando estava na Exploração.
+28859|Não te fiz comandante para ser morto por um Titã qualquer!
+28860|Excelente julgamento! Não deixe o nível cair!
+28861|É assim que se faz.
+28862|Gosto do fogo nesses olhos, [0:HERO_FAMN]! Dizem que você já viu a sua cota de inferno.
+28863|Impressionante, [0:HERO_FSTN]. Quando aprendeu essa manobra?
+28864|Você é um farol para a humanidade, [0:HERO_FSTN], e vai matar cada um desses Titãs!
+28865|Grisha... Seu filho agora é um soldado orgulhoso.
+28866|Você é um gênio do combate, Ackermann, sem precedentes!
+28867|Nomear você comandante é a minha maior e única façanha militar.
+28868|Quase duvidei dos meus olhos! Você mudou bastante, e em tão pouco tempo.
+28869|Você é o quê, comandante de divisão agora? Faz jus à patente.
+28870|Derrotar um Titã desses... Parece que um talento extraordinário está desabrochando.
+28871|Absolutamente esplêndido! O senhor é um soldado exemplar para os novatos!
+28872|É exatamente assim que se cuida dos grandes! Um belo abate, como manda o manual, [0:HERO_FAMN]!
+28873|Obra sua, [0:HERO_FSTN]? A linha de frente te moldou em um verdadeiro guerreiro!
+28874|Uma bela vitória, [0:HERO_FSTN]! Nenhum Titã consegue te devorar!
+28875|Estou cheio de trabalho! Me deem cobertura!
+28876|Solicito apoio!
+28877|Entendido. Indo até você agora.
+28878|O apoio está a caminho.
+28879|Então é assim que eu vou? Antes de cumprir a missão...?
+28880|Estou em desvantagem. Me ajudem!
+28881|Parece que precisam de mim. Partindo para cima!
+28882|Estou indo! Que não seja tarde demais...!
+28883|Parece que você ainda não virou comida de Titã.
+28884|Então você conseguiu, afinal.
+28885|É, ainda é cedo para morrer.
+28886|Parece que vou viver para ver outro dia.
+28887|Não me morra agora...
+28888|Vocês cuidam do resto.
+28889|Alguém pode me dizer que diabos está acontecendo aqui?!
+28890|Nunca pensei que teria que lutar na linha de frente também...
+28891|Ponham o treinamento em prática! Todas as unidades, atacar!
+28892|Vou mostrar o que meus anos na Exploração me ensinaram!
+28893|Vamos sair dessa vivos!
+28894|Alguma vez ensinei vocês a abandonar um aliado?
+28895|Acabem com eles antes que fujam!
+28896|Formem uma barreira e parem aquele Titã!
+28897|O contra-ataque fica para depois! Agora, recuar!
+28898|Ponham o coração nisto, todos! É a nossa última luta!
+28899|Lá vamos nós! Façam valer cada segundo!
+28900|Também vou ajudar.
+28901|Farei o que puder.
+28902|Cumprimos nossa missão! Vocês devem se orgulhar!
+28903|Foi incrível! Isso é que é uma boa defesa!
+28904|Conseguimos! Não vão mais nos perseguir.
+28905|Foi mesmo uma vitória? Perdemos tantos...
+28906|Já terminaram? Impressionante...!
+28907|Às vezes, quando tudo falha, recuar é a melhor opção...
+28908|Eu sabia... Sou fraco demais para mudar qualquer coisa.
+28909|Com tanta habilidade, talvez a gente fique bem.
+28910|Como isto está acontecendo? Vocês não aprenderam nada comigo...?
+28911|É aqui que todo o esforço no treinamento compensa!
+28912|ATACAR!
+28913|Acho que precisam da minha proteção.
+28914|Estou levando reforço!
+28915|Vejo companheiros ali... Vou precisar de mais gente se quiser sair do lugar.
+28916|Avancem! Não fiquem para trás!
+28917|Assumam posição de defesa!
+28918|Missão cumprida! Muito bem!
+28919|Fracassamos na missão!
+28920|Olhem e aprendam! É assim que se luta contra eles!
+28921|Um homem comum como eu... não consegue realizar nada...
+28922|Nunca farei nada além de assistir de fora. Só as pessoas especiais conseguem mudar algo.
+28923|A Exploração existe porque há quem não confie na política do rei de ficar dentro das Muralhas.
+28924|Quem não é especial nunca pode esperar realizar algo importante...
+28925|Isto me lembra os meus dias na Exploração.
+28926|Treinei vocês o mais duro que pude para que não morressem em vão no campo de batalha.
+28927|Impressionante. E diferente dos soldados que passaram pelo treinamento do Corpo de Cadetes.
+28928|Hum, nada mau. Para alguém tão jovem, tem claramente muita experiência prática.
+28929|Eu, pessoalmente, não o via como nada especial, mas ele vem aprimorando a habilidade.
+28930|Então, Jaeger... Finalmente criou coragem, hein?
+28931|Todos os monstros devem ser destruídos!
+28932|Você nos viu, foi? Inimigos da humanidade!
+28933|Pronto... Eliminei nossos inimigos! De volta aos seus deveres, todos!
+28934|E-Eu consegui... Derrubei aquele monstro com minhas próprias mãos!
+28935|Ugh... Não importa quão fortes sejam os inimigos, não podemos dar as costas a uma luta!
+28936|O quê...? Um Anormal?! Destruam-no imediatamente!
+28937|Por que tanta luta contra esses Titãs insignificantes?
+28938|Aquele sinal de fumaça quer dizer que estão em sérios apuros! Que diabos está acontecendo lá?!
+28939|Obrigado! Mas venha mais rápido da próxima vez.
+28940|Não esperava que você viesse tão longe só para me ajudar...
+28941|Boa jogada, [0:HERO_FAMN].
+28942|Você se tornou bem promissor, [0:HERO_FSTN]
+28943|Você me salvou de novo, [0:HERO_FSTN]. Vou recomendar você para a elite da Estacionária.
+28944|Não precisa agradecer, só continue lutando!
+28945|Só fiz o que se esperava de mim como soldado.
+28946|Os soldados de elite são mesmo talentosos. Obrigado pela ajuda.
+28947|Muito bem... Se por acaso eu morrer, confio minhas tropas a você.
+28948|Comandante Pyxis...! Agradeço a ajuda, mas não precisa arriscar a vida por mim...
+28949|O-O que está fazendo, Jaeger? Tentando cair nas minhas graças, é isso?
+28950|O-Obrigado... Que você continue com o bom trabalho, por toda a humanidade.
+28951|S-Sim, senhor... mas o senhor não devia se arriscar assim.
+28952|Que besteira é essa? Se tem tempo para ficar "comovido", pare de enrolar e volte ao trabalho!
+28953|Agora, à próxima tarefa! Não há tempo para diminuir o ritmo!
+28954|Você nunca deixa de me impressionar.
+28955|Ao próximo inimigo! Você consegue, [0:HERO_FAMN]!
+28956|Muito bem feito, [0:HERO_FSTN]! Vou me lembrar do seu desempenho de hoje!
+28957|Mantenha essa atitude e derrube todos os Titãs! Se alguém consegue, é você, [0:HERO_FSTN]!
+28958|Ian Dietrich! Você é o orgulho da Estacionária, a elite da elite!
+28959|Rico Brzenska! Você é exatamente o tipo de soldado que chamam de "elite"!
+28960|Mitabi Jarnach! É você que faz da elite da Estacionária uma elite!
+28961|Jaeger! Então você está mesmo do lado da humanidade!
+28962|Como alguém consegue matar um Titã assim? Espantoso!
+28963|Se eu tivesse aquela patente, não me veriam arriscando a vida assim.
+28964|[0:HERO_FAMN], um novato como você acabou de vencer aquele Titã...?
+28965|Muito bem, [0:HERO_FSTN]! Não há muitos soldados do seu calibre!
+28966|[0:HERO_FSTN], seu poder é indispensável para o futuro da humanidade!
+28967|Ei, alguém! Venha aqui, rápido!
+28968|L-Lamento dizer isto, mas preciso de reforço!
+28969|Você é uma vergonha! Aguente, estou indo!
+28970|E-Eu...? Vou para lá imediatamente!
+28971|Fiz isto pela humanidade... Não me arrependo...
+28972|Sempre estive pronto... para dar a minha vida...!
+28973|Ei, você não pode morrer assim!
+28974|Aguente firme! Só mais um pouco!
+28975|Pronto, já está melhor.
+28976|Então não se feriu?
+28977|Estou bem, perfeitamente bem! Claro que estou!
+28978|Nenhum problema aqui!
+28979|Estou ferido... Então não há nada de errado em recuar!
+28980|É uma retirada estratégica!
+28981|Não posso dar as costas a uma luta destas...!
+28982|Agora que estou aqui, aqueles monstros vão parar onde estão!
+28983|Sigam o regulamento enquanto lutam, soldados!
+28984|Fogo de artilharia neles!
+28985|Não sejam covardes! Quem fugir será morto como traidor!
+28986|Derrubem os Titãs que puderem no caminho, mas lembrem-se de que a prioridade é o resgate!
+28987|Toda ameaça deve ser eliminada! Não deixem que escapem!
+28988|Reforcem a defesa! Não podemos deixar os Titãs avançarem!
+28989|Recuar! Não deixem que aqueles monstros nos peguem!
+28990|Esta luta decide se a humanidade vence! Atacaaaar!
+28991|Não podemos perder tempo! Rápido!
+28992|Devemos sempre obedecer às regras, seja qual for a situação.
+28993|Missão cumprida... Vencemos!
+28994|Todas as ameaças foram removidas... Cumpri meu dever.
+28995|Retirada bem-sucedida... Bom trabalho, todos.
+28996|Dá mesmo para chamar isto de sucesso?
+28997|A humanidade vence... Cumprimos nossa missão!
+28998|A missão foi um desastre... Como pude falhar tão completamente no meu dever...?
+28999|Então é aqui que... minha vida acaba...
+29000|Estamos em vantagem! Não parem agora!
+29001|O que estão fazendo?! Temos que revidar!
+29002|Vamos começar a missão!
+29003|Em frente... Devo ir em frente!
+29004|Vou oferecer minha proteção!
+29005|Estou indo ao resgate!
+29006|Vou reforçar nossa defesa!
+29007|Vou me juntar a eles!
+29008|Avancem! Não quebrem a formação!
+29009|O que estão fazendo? Deem apoio a eles!
+29010|Salvar os companheiros é a prioridade número um!
+29011|Os Titãs estão vindo! Reforcem a defesa!
+29012|Missão fracassada?! Não pode ser.
+29013|Abortando a missão.
+29014|Toda ameaça à humanidade deve ser eliminada, sem exceção!
+29015|O que eu devo fazer agora...?
+29016|Tudo isto é para manter nosso povo a salvo... para manter a humanidade a salvo...
+29017|Enquanto obedecermos às regras, meu julgamento não vai vacilar...
+29018|Se Titãs podem virar humanos, em quem podemos confiar de verdade...?
+29019|Quem desobedecer às regras será punido. É isso que significa ser soldado. 
+29020|Não baixem a guarda! Ainda não entendemos bem o comportamento dos Titãs!
+29021|A Polícia do Interior é bem formidável. Daria trabalho ao meu Esquadrão de Elite.
+29022|Então aquele se chama Floch, hein? Vou lembrar o nome. O garoto é bom.
+29023|Não sei se devemos confiar nele, mas uma habilidade dessas nos ajudaria muito.
+29024|Sim, isso deve bastar.
+29025|Suponho que eu não seja nada mau.
+29026|Que inesperado... Não achei que eu mesmo pegaria em armas.
+29027|A idade pode ter enferrujado minha habilidade, mas não serei superado por esses jovens.
+29028|Bem... este parece bastante poderoso.
+29029|Ora, ora... um Anormal...
+29030|Aquele sinal de fumaça é um pedido de socorro.
+29031|Não estou otimista com a situação deles.
+29032|Parece que você me salvou. Permita-me agradecer.
+29033|Você me salvou mesmo.
+29034|Muito bem, [0:HERO_FAMN], você conseguiu não morrer.
+29035|Obrigado, [0:HERO_FSTN]. Que bom que foi você, e não outro soldado, que veio em meu auxílio.
+29036|Você é realmente digno de confiança, [0:HERO_FSTN]. Se não fosse você, eu já estaria morto.
+29037|Só aconteceu de eu estar no lugar certo na hora certa.
+29038|Do que está falando? Não foi nada.
+29039|Desculpe o incômodo, Pyxis.
+29040|Desculpe, Erwin, sei que você tem os seus próprios assuntos.
+29041|Muito bem, Nile. Continue com o bom trabalho.
+29042|Você é mais sério do que eu pensava, Levi, vindo me ajudar assim.
+29043|Eu devia saber que a Polícia Militar notaria meu apuro e seria a primeira a agir.
+29044|Penso exatamente o mesmo, Pyxis. Ainda há muito a fazer.
+29045|Sem problema, Erwin. Não podemos te perder agora.
+29046|Não precisa agradecer, Nile. Só quero que faça o seu trabalho.
+29047|Não precisa ser humilde. Afinal, aos olhos de um Titã, somos todos iguais.
+29048|Você é um ótimo soldado. Espero grandes coisas de você.
+29049|Sua habilidade é mesmo excepcional. Não tenho críticas.
+29050|Impressionante... Dá para contar com você, [0:HERO_FAMN].
+29051|É esse o espírito, [0:HERO_FSTN]. Continue assim e siga com seus deveres. 
+29052|[0:HERO_FSTN], você tem a chave desta luta.
+29053|Você está mesmo se esforçando, Pyxis. Mas não vou deixar outro velho me superar!
+29054|Seu desempenho excepcional é digno do título de comandante da Exploração.
+29055|Exatamente o que eu esperava de um comandante da Polícia Militar. Você é único.
+29056|Levi, por onde você passa só ficam corpos de Titãs.
+29057|A Polícia Militar não vê muito combate, e mesmo assim você está fazendo um ótimo trabalho.
+29058|Não achei que você fosse capaz de derrubar um Titã daqueles.
+29059|Como alguém sai ileso de um encontro com um Titã desses?
+29060|É muito impressionante o que você fez, [0:HERO_FAMN].
+29061|[0:HERO_FSTN]... Não há como negar que seu poder é para valer.
+29062|Maravilhoso, [0:HERO_FSTN]! Eu sabia que você conseguiria.
+29063|Alguém poderia me ajudar?
+29064|Um pouco de ajuda cairia bem aqui.
+29065|O quê? Devo ir ao resgate?
+29066|Ofereço minha ajuda, se precisar.
+29067|Ugh... então este é... o fim?
+29068|É tarde demais... para pedir ajuda?
+29069|Espero que não seja tarde demais para ajudar...
+29070|Algum problema?
+29071|Aconteceu alguma coisa?
+29072|Está tudo bem. Continue com seus deveres.
+29073|Não há problema algum.
+29074|Deixo o resto com os outros... Preciso ir.
+29075|É tudo o que posso fazer. Tenho que recuar.
+29076|De volta ao campo de batalha mais uma vez...
+29077|Cheguei. Alguém me informe do andamento!
+29078|Todas as unidades, atacar!
+29079|As regras normais não valem aqui. Esta luta é diferente... Está claro?
+29080|Esta luta vai ser dura, mas não podemos perder. Preparem-se, todos.
+29081|Nossa prioridade é resgatar os companheiros. Precisamos ser rápidos.
+29082|Não podemos deixar que escapem. Devemos continuar a perseguição, por mais longe que vá.
+29083|Devemos lutar até a morte... Não podemos deixar os Titãs romperem nossa defesa.
+29084|Informem todas as tropas... para recuar o mais rápido possível.
+29085|Devemos pôr o coração nisto se quisermos uma vitória de verdade!
+29086|Não há tempo... Devemos nos apressar para cumprir nossos objetivos.
+29087|Parece que vencemos. Parabéns, senhoras e senhores.
+29088|Conseguimos manter esta área segura.
+29089|Nossa retirada foi bem-sucedida.
+29090|Podemos não ter perdido, mas há pouco a comemorar.
+29091|Enfim... A humanidade triunfou sobre os Titãs!
+29092|Nossa missão não deu certo... Esta luta foi em vão.
+29093|Eu não devia ter me esforçado tanto na minha idade...
+29094|A maré está virando a nosso favor.
+29095|Ergh... A situação não parece boa para nós.
+29096|Hora de começar a missão.
+29097|Vou avançar.
+29098|Vou proteger meus companheiros.
+29099|Vou salvar meus companheiros.
+29100|Vou reforçar nossa defesa.
+29101|Vou me juntar aos companheiros.
+29102|Vão para a frente.
+29103|Seus companheiros receberam apoio?
+29104|Salvem os companheiros.
+29105|Reforcem nossa defesa.
+29106|Parece que fracassamos.
+29107|Não temos alternativa a não ser abandonar a missão.
+29108|Estou mais do que pronto para me sacrificar!
+29109|Esta luta é inútil...
+29110|...Vivi minha vida de modo a realizar meus sonhos.
+29111|Tomo minhas decisões com base em uma coisa: se vai ajudar ou prejudicar a humanidade.
+29112|Ignorar a vontade do povo cria novas ameaças, além dos Titãs.
+29113|Até eu já tive vários planos que deram errado.
+29114|Devemos proteger a paz dentro da Muralha.
+29115|Vejo que a Polícia do Interior atendeu ao chamado. É uma força respeitável.
+29116|Eu não me daria ao trabalho de salvar alguém que não achasse digno disso.
+29117|Então vimos um pouco da Polícia do Interior em ação. Claramente não convém mexer com eles.
+29118|Os Exploradores lutam com bravura, sem dúvida. Tomara que isso comece a virar resultado.
+29119|Bem... É totalmente fora do comum, mas a habilidade é inegável.
+29120|Tudo certo aqui... À próxima luta.
+29121|Ainda não podemos descansar. Vamos seguir com cuidado.
+29122|Foi difícil... mas que bom que no fim controlamos tudo.
+29123|Não posso cair aqui. Ainda tenho deveres a cumprir.
+29124|Um inimigo problemático... Vai exigir um esforço extra.
+29125|Confirmei que este é um Anormal. Cuidado.
+29126|Pedido de ajuda confirmado. Deixem comigo.
+29127|Que apuro... Tomara que eu chegue a tempo.
+29128|Agradeço muito. Não vou esquecer isso.
+29129|Peço desculpas por causar tanto trabalho.
+29130|Então foi você que me ajudou, [0:HERO_FAMN]... Agradeço.
+29131|Que bom que você estava lá para me ajudar, [0:HERO_FSTN]. Dá mesmo para confiar em você.
+29132|Agradeço por vir me ajudar, [0:HERO_FSTN]. Você me deu forças para continuar lutando.
+29133|Não podemos baixar a guarda. Ainda não acabou.
+29134|Vamos continuar com nossos deveres.
+29135|Valeu pela ajuda, Miche. Eu sabia que podia contar com você.
+29136|Valeu, Gelgar. Sinceramente, eu estava ficando com um pouco de medo.
+29137|Comandante, desculpe causar trabalho pela minha própria falta de capacidade...
+29138|Agradeço o que você fez, mas, por favor, se cuide. Não é hora de perder a vida.
+29139|Desculpe, eu me meti em um aperto... Sabe, você é mais forte do que parece.
+29140|Agradeço, Miche. Vou cobrar isso.
+29141|Só retribuí um pouco do que você já fez por mim, Gelgar.
+29142|Digo o mesmo. Agora, vamos terminar isto.
+29143|Excelente. Continue assim e não baixe a guarda.
+29144|Maravilhoso. Isso vai animar todo mundo.
+29145|Nada mau, [0:HERO_FAMN]. Continue assim!
+29146|Seu esforço me impressiona, [0:HERO_FSTN]. Espero grandes coisas de você!
+29147|Ótimo trabalho, [0:HERO_FSTN]! Com você do nosso lado, superamos qualquer coisa!
+29148|Você seria só mais um velho esquisito se não fosse a habilidade em combate.
+29149|Você tem uma grande força, Gelgar. Não vou esquecer o que fez.
+29150|Não quero fazer disto uma competição, mas também não gosto de ficar para trás...
+29151|Que criança estranha, mas talento não falta...
+29152|...Então também há soldados talentosos na Estacionária.
+29153|Você derrotou um inimigo tão forte? Luta melhor do que eu pensava.
+29154|Muito bem... Acho que eu não daria conta disso.
+29155|Ótimo desempenho, [0:HERO_FAMN]. Minha opinião sobre você melhorou.
+29156|Eu sabia que você estaria à altura, [0:HERO_FSTN]. Sua habilidade é impecável.
+29157|Que bom que você está aqui para cumprir seu dever, [0:HERO_FSTN]. De verdade.
+29158|Ergh... Alguém me dá uma mão aqui?
+29159|Ergh... Alguém poderia me ajudar?
+29160|Estou indo o mais rápido que posso.
+29161|Entendido. Estou a caminho.
+29162|Droga... Perdi...
+29163|Desculpem... mas só consigo ir até aqui...
+29164|Ei! Soldados não devem desistir até o amargo fim!
+29165|Não! Ainda não podemos te perder!
+29166|Ainda lhe resta força, né?
+29167|Ótimo, parece que você está bem.
+29168|Sem problema... Vamos.
+29169|Sem problema. Estou a caminho.
+29170|Ugh... Odeio dizer isto, mas tenho que recuar.
+29171|Fiz o que se exigia de mim... É hora de eu ir.
+29172|Parece que não cheguei tarde... Como estamos?
+29173|Hora de eu entrar na batalha.
+29174|Começar o combate! Não quero ninguém morrendo!
+29175|O que está acontecendo...? E o que devo fazer?
+29176|Não é fácil ter otimismo, mas farei o que puder.
+29177|Rápido, nossos companheiros estão em perigo.
+29178|Atrás deles! Se escaparem agora, vamos pagar por isso depois!
+29179|Defesa em dobro! Os Titãs não podem passar daqui!
+29180|Recuar! Algumas batalhas é melhor evitar... Só pensem em sair daqui!
+29181|Enfim... Meu coração esperava por este momento!
+29182|Rápido! Tempo é a única coisa que não temos!
+29183|Entendido. Vamos começar.
+29184|Desta vez, a vitória será nossa.
+29185|Conseguimos... Nossa defesa resistiu.
+29186|Fizemos a retirada com sucesso... Muito bem, todos.
+29187|Vamos dizer que foi uma boa luta e seguir em frente...
+29188|Vencemos... Nós os derrotamos.
+29189|Acabou para nós... A missão terminou em fracasso...
+29190|Não acredito... que acabe assim...
+29191|Vencemos... Nesse ritmo, temos uma chance real!
+29192|As chances não são boas... mas não podemos desistir.
+29193|Certo, vamos fazer acontecer.
+29194|Vou avançar.
+29195|Vou oferecer meu apoio.
+29196|Vou ao resgate.
+29197|Vou defender este ponto.
+29198|É melhor me juntar aos outros de novo.
+29199|Em frente, marchem! Não há tempo para hesitar!
+29200|Hora de defender!
+29201|Nossa missão foi um sucesso, como eu esperava.
+29202|A missão fracassou... Não há nada a fazer.
+29203|Abortar... Não adianta mais continuar a missão.
+29204|Não podemos desperdiçar esta chance de lutar!
+29205|É como se brincassem com a gente...
+29206|Primeiro um Titã Colossal, depois um Titã Blindado... Quem ou o que são eles...?
+29207|A humanidade está acabada se os Titãs romperem a Muralha Rose.
+29208|A própria segurança vem em segundo lugar. Faz parte de ser soldado.
+29209|Sei que é muita coisa para um novato, mas é assim em tempos como estes.
+29210|Agir rápido é ainda mais importante em uma emergência.
+29211|Que habilidade impressionante. Não consigo mesmo te convencer a vir para a Exploração?
+29212|Não esperava que viesse ajudar em pessoa, comandante. É uma honra!
+29213|Talvez eu aceite. Mas só depois que a humanidade derrotar os Titãs.
+29214|Com uma sólida experiência de batalha, essa habilidade vai formar um Explorador de primeira.
+29215|Excelentes reflexos. É o sinal de alguém que vai voltar vivo.
+29216|Uau, eles são incríveis. Eu devia ter dado mais crédito à Polícia do Interior.
+29217|Há muitas dúvidas sobre aquele homem, mas a habilidade é óbvia.
+29218|Você nunca vai me pegar, seu idiota grandalhão!
+29219|De jeito nenhum você vai me devorar!
+29220|Nada mau, mas com certeza não é páreo para mim.
+29221|Vai precisar de mais que isso para me parar! É assim que eu luto!
+29222|Aquela coisa parece bem durona...
+29223|Não me diga que é um Anormal!
+29224|Parece que estão em apuros... É melhor eu ir para lá.
+29225|As coisas não parecem muito boas por lá...
+29226|Valeu, foi uma luta difícil...
+29227|Desculpa ter que vir me salvar...
+29228|Não esperava ajuda de um novato como você, [0:HERO_FAMN]...
+29229|Valeu pela ajuda. Te devo uma, [0:HERO_FSTN].
+29230|Desculpa te meter nisto, [0:HERO_FSTN]! Da próxima vez, sou eu que te ajudo!
+29231|Não seja tão descuidado, tá?
+29232|Você não pode morrer, não assim.
+29233|Miche, muito obrigado! Você é talentoso demais!
+29234|Você me salvou, Nanaba! Eu sabia que podia contar com você.
+29235|Foi mal, Conny! Não esperava que você me salvasse!
+29236|Valeu pela ajuda... Você vai ser um ótimo soldado.
+29237|Valeu a pena arriscar a vida para te ajudar, Miche!
+29238|Não esquenta, Nanaba. A gente sempre se ajuda, né?
+29239|Não precisa ser humilde, Estacionário! Você não é nada mau, sabia?
+29240|Belo movimento! É isso aí!
+29241|Demais! Vou seguir o seu exemplo!
+29242|[0:HERO_FAMN]! Gosto do seu estilo!
+29243|[0:HERO_FSTN]! Seus movimentos são ótimos, como sempre!
+29244|[0:HERO_FSTN]! Você melhorou ainda mais, né?
+29245|Boa, Miche! Você é mesmo o segundo mais forte da humanidade, atrás do Levi!
+29246|Boa, Nanaba! Sua habilidade continua a mesma!
+29247|Nossa, Conny! Você é um gênio ou o quê?
+29248|No começo achei você arrogante... mas parece que sabe mesmo o que faz.
+29249|Boa... Deve ser graças ao treino da comandante Hange.
+29250|Uau, você venceu aquela coisa?!
+29251|Você conseguiu! Isso facilita bem as coisas.
+29252|Incrível, [0:HERO_FAMN]! Foi demais!
+29253|[0:HERO_FAMN], nunca pensei que seria superado por um novato como você!
+29254|Belo espetáculo, [0:HERO_FAMN]! Eu sabia que você ia levar a melhor!
+29255|Ugh... Alguém pode me ajudar?
+29256|Aguenta, estou indo!
+29257|Entendi! Estou a caminho!
+29258|Desculpa... mas é só o que tenho...
+29259|Desculpa... Não consigo ir além...
+29260|Aguenta firme! Ainda não desista!
+29261|Isso não é bom... Se não corrermos, estamos ferrados...!
+29262|Está melhor agora?
+29263|Como se sente agora?
+29264|Ainda posso lutar! Olha só!
+29265|Ainda tenho muita força! Vamos!
+29266|Droga... Não consigo continuar...
+29267|Já chega... Vou recuar.
+29268|Sei que comecei atrasado, mas vou compensar com todos os inimigos que derrotar!
+29269|A luta ainda não acabou, né?
+29270|Hora de lutar!
+29271|Tenho que vencer aqui... ou nunca mais vou tomar uma bebida.
+29272|Isto não basta para me assustar...
+29273|Nossos companheiros estão esperando... rápido!
+29274|Paradinhos aí...! A gente não vai deixar vocês fugirem assim!
+29275|Não dá para evitar esta luta. Temos que manter a posição a todo custo!
+29276|Não há mais nada a fazer aqui. Recuar!
+29277|Vamos acabar com isto de uma vez por todas...!
+29278|Temos que cuidar deles antes que seja tarde!
+29279|Entendido! Vou dar tudo de mim!
+29280|Acabou... e nós vencemos.
+29281|Todos se foram... Mantivemos a posição.
+29282|Nós os despistamos... Nada mau.
+29283|O brinde da vitória fica para depois...
+29284|Vencemos... A humanidade vence!
+29285|Temos que recuar...? Acho que a missão fracassou...
+29286|Isto só pode ser... uma piada...
+29287|Acho que a gente sai dessa...
+29288|A coisa não está boa... É melhor pensar em algo rápido...
+29289|Hora de começar.
+29290|Eu vou na frente!
+29291|Vou manter nossos companheiros a salvo!
+29292|Vou resgatar nossos companheiros!
+29293|Vou me concentrar em defender este ponto!
+29294|Eu devia me juntar a outros soldados...
+29295|Certo, atacar!
+29296|Protejam os companheiros!
+29297|Ajudem a resgatá-los!
+29298|Preciso de vocês na defesa!
+29299|Deu certo! Missão cumprida!
+29300|Droga... Fracassamos...
+29301|Isso não é bom... Abortar missão!
+29302|Não estou de brincadeira... Chega de brincadeira!
+29303|Eu faria qualquer coisa por uma bebida...
+29304|Novatos não têm experiência... Acho que vou ter que fazer isto sozinho...
+29305|Sobrevivi na Exploração por anos. De jeito nenhum vou morrer agora...
+29306|Mato Titãs do jeito que eu quiser...
+29307|O DMT nos deixa escolher onde lutar... Então gosto de escolher a posição mais vantajosa possível.
+29308|Comandante Sadies? Veio em pessoa? Desculpe o trabalho, senhor.
+29309|Uau... Nem a maioria dos Exploradores tem esse controle.
+29310|Bom trabalho, Nifa. O esquadrão da Hange é cheio de talento, hein?
+29311|Uau... Aquele barbudo não brinca em serviço, hein?
+29312|E-Eu consegui...! Eu o derrotei!
+29313|Acham que vou morrer em um lugar destes...?!
+29314|Venci aquela coisa...? É um milagre...
+29315|Ulp! ...Hã? Ah, eu venci, haha...
+29316|Parece tão forte... Estou passando mal...
+29317|Um Titã Anormal?! Acho que vou vomitar...
+29318|Parece uma luta apertada... Não posso ficar aqui sem fazer nada...
+29319|Droga, isso parece feio... Não quero me meter nisto...
+29320|O-Obrigado... você me salvou.

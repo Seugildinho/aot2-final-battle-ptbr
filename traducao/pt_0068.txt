@@ -1,0 +1,500 @@
+29321|[0:HERO_FAMN]! Dá para chegar um pouco mais rápido da próxima vez...?
+29322|Então foi você que me salvou, [0:HERO_FSTN]. Desculpa te fazer passar por isso...
+29323|Desculpa, [0:HERO_FSTN]... Vou ficar mais forte para isto não se repetir...!
+29324|Só fico feliz por ter conseguido...
+29325|Ah, não foi nada... haha...
+29326|Obrigado, Sasha... Só não fui devorado por sua causa...
+29327|Se não fosse você, Marco, eu... eu... AGHH!
+29328|Já perdi a conta de quantas vezes você me salvou, Christa...
+29329|Thomas... Me desculpa. Você devia estar apavorado.
+29330|Desculpa, Mina... Você não precisava se arriscar por mim.
+29331|Não foi nada, Thomas. Eu só não queria ver você ser devorado.
+29332|Que bom que ajudei, Marco. Mas eu estava pronto para fugir se ficasse perigoso...
+29333|Sem problema... Agora vamos só acabar com isto e ir para casa...
+29334|Incrível...
+29335|Com alguém assim por perto, talvez eu não seja devorado...
+29336|[0:HERO_FAMN]! Você é incrível!
+29337|Você é mesmo incrível, [0:HERO_FSTN]... Não é como eu.
+29338|Você está indo muito bem, [0:HERO_FSTN]... Eu devia seguir o seu exemplo.
+29339|Aquele é... o Bertholdt! Ele não chama atenção, mas a habilidade dele é inquestionável...
+29340|O Marco atrai o olhar de todos em volta... Eu nunca manteria a calma para ser como ele.
+29341|A Christa é incrível... Está sempre se esforçando ao máximo pelos outros...
+29342|O quê...? Quando foi que o Thomas ficou tão bom nisto?!
+29343|Olha a Mina... Até o Keith ficaria surpreso...
+29344|Como você... fez isso...?
+29345|Incrível... Não acredito que você conseguiu...
+29346|Não acredito no que você acabou de fazer, [0:HERO_FAMN]...
+29347|Você é tão calmo, [0:HERO_FSTN]. Eu sempre entro em pânico e não consigo fazer nada... 
+29348|Respeito muito a sua força, [0:HERO_FSTN]. Também devia me esforçar mais...!
+29349|S-Socorro! Alguém, vem rápido!
+29350|M-Me ajuda, por favor! Não consigo sozinho!
+29351|E-Entendi! Estou indo!
+29352|Ah, não... Vão me devorar...!
+29353|Já era para mim... Vão me devorar...!
+29354|A-Aguenta firme! Droga, o que eu faço...?
+29355|Ah, não! O-O que eu faço...?
+29356|Ainda não virei comida de Titã...
+29357|De algum jeito, ainda estou vivo...
+29358|Melhor correr do que ser devorado...
+29359|Já chega... Vou dar o fora daqui!
+29360|Urgh... Ainda há Titãs...
+29361|Não posso fugir... Eu vou conseguir!
+29362|A-Atacar!
+29363|Até eu gosto de entrar na briga às vezes!
+29364|Nunca vamos conseguir... Não! Não posso desistir!
+29365|Tenho que ajudar... Afinal, são meus companheiros...!
+29366|Se eu não os perseguir agora, vou me encrencar depois, não importa o que eu diga...
+29367|É só manter a posição... Eu consigo!
+29368|Recuar! Saiam logo daqui!
+29369|Tenho que fazer isto... para proteger minha família!
+29370|Não há muito tempo... É melhor eu correr!
+29371|E-Entendi! Deixa comigo!
+29372|C-Certo! Estou a caminho!
+29373|Vencemos... Não fui devorado!
+29374|Nossa defesa resistiu... Vencemos!
+29375|Escapamos...! Não consigo dar mais um passo...
+29376|Bom... pelo menos não perdemos...
+29377|Vencemos... Finalmente vencemos!
+29378|Todas as tropas recuando? Quer dizer que perdemos...?
+29379|Eles vão nos devorar... Desculpem...
+29380|Estamos avançando... Talvez dê para vencer!
+29381|São demais... Nunca vou vencê-los...
+29382|Pronto para começar...
+29383|Estou com medo, mas vou avançar mesmo assim!
+29384|Vou dar um pouco de p-proteção...
+29385|Eles vão ser devorados... Tenho que ajudar!
+29386|N-Ninguém passa por mim!
+29387|Parece que preciso me juntar a alguém...
+29388|A-Atacar com tudo!
+29389|Alguém dê cobertura a eles!
+29390|Nosso companheiro precisa de ajuda!
+29391|Protejam aquele ponto!
+29392|Nossa missão foi um sucesso!
+29393|Não... fracassamos...
+29394|Nossa missão fracassou... Só nos resta abortar.
+29395|Não lutamos até aqui só para sermos devorados!
+29396|Esta luta não tem sentido... Para que tudo isto?
+29397|Queria passar os últimos momentos da humanidade com a minha família...
+29398|Vendo meus amigos serem devorados na minha frente, só pensei em como era bom não ser eu...
+29399|Nosso trabalho não é lutar até sermos devorados?
+29400|Somos mais do que lâminas descartáveis, para usar e jogar fora...
+29401|Passei por um treinamento duro como todo soldado. E estou pronto para lutar pela minha família...
+29402|Obrigado pela ajuda, Floch! A gente consegue... né?
+29403|Hã? Esquece isso! Vamos só terminar aqui e ir para casa.
+29404|Floch?! Uau, ele está indo com tudo!
+29405|Dá para ver que o cara luta muito, mas... não sei se ele viria ajudar se eu estivesse em apuros.
+29406|Uau, onde eu me alisto? Quero lutar ao lado desse cara! Ele é incrível! E ainda parece gentil.
+29407|O que é aquilo?! São Titãs?
+29408|Aquela fumaça... O que significa?!
+29409|O-Obrigado.
+29410|Foi pela vontade de Deus que você me salvou...
+29411|Hum... Muito bem.
+29412|Muito bem... O Senhor também deve estar feliz...
+29413|Não importa quantos Titãs derrote, você ainda é uma barata traiçoeira...
+29414|Inacreditável... Como um humano pode ter tanta força?
+29415|Você venceu aquele Titã...? Inacreditável...
+29416|Devemos proteger a igreja e os fiéis.
+29417|Parece que vencemos... mas...
+29418|Esta é a vontade do Senhor... Nunca se esqueçam disso, todos!
+29419|Nosso Senhor fala! Ele ordena que avancem!
+29420|Eles precisam do seu apoio. Seja a mão do nosso Senhor.
+29421|Não devemos abandonar os que creem no Senhor! Vão salvá-los!
+29422|É nosso Senhor quem protege. Somos apenas Seus ajudantes.
+29423|Nosso Senhor é o arquiteto desta vitória. Deem a Ele sua devoção!
+29424|Vejam, fracassamos na missão! Porque vocês duvidaram do nosso Senhor!
+29425|Não temos fé suficiente, por isso esta missão deve ser abortada...
+29426|Aquela Muralha é obra de Deus, além da compreensão humana.
+29427|Aconteça o que acontecer, sempre cumprirei minhas ordens...
+29428|Ei, o que é aquilo ali?!
+29429|Que fumaça é aquela?! Titãs?!
+29430|Demorou, hein! Venha mais rápido da próxima vez!
+29431|Você pode parecer criança, mas está indo bem.
+29432|Você mais do que mereceu o que ganha!
+29433|Nada mau. Aquele fedelho merece mais atenção.
+29434|Ele não é como os outros homens... É aterrorizante...
+29435|Você mostrou àquele Titã quem manda! Nunca vi nada igual.
+29436|Você derrubou aquele Titã? Só pode ser brincadeira...
+29437|Sigam-me se quiserem ficar vivos!
+29438|Conseguimos! Tomara que meus bens estejam a salvo.
+29439|Vamos logo! Avancem!
+29440|Vamos! Eles precisam de apoio!
+29441|Mexam-se! Ajudem eles!
+29442|Não é trabalho de vocês defender este lugar?!
+29443|Ótimo! Missão cumprida!
+29444|Fracassaram? Não pode ser sério.
+29445|Droga, temos que abortar.
+29446|Não quero ouvir ninguém reclamando à tropa. Quem vocês pensam que eu sou?
+29447|Achei que os soldados deviam dedicar o coração aos virtuosos cidadãos da cidade.
+29448|Certo... Mais um no chão.
+29449|Consegui... Vou viver para ver outro dia.
+29450|É um dos fortes. Não baixem a guarda nem por um segundo.
+29451|É um Anormal! Todos, fiquem alertas!
+29452|Pedido de socorro avistado! Vou dar apoio!
+29453|Não posso deixar meus companheiros morrerem!
+29454|Não foi nada. Não há de quê.
+29455|Só cumpri meu dever.
+29456|Muito bem!
+29457|Nossos superiores nunca deixam de me impressionar.
+29458|Estou sem palavras. Tenho que correr atrás!
+29459|Enfrentar sozinho um Titã tão poderoso... Respeito.
+29460|Uma mãozinha cairia bem.
+29461|Preciso de reforços.
+29462|Você está bem? Já chego aí!
+29463|Entendido. A caminho!
+29464|É... o fim... para mim?
+29465|Por favor... Preciso de ajuda!
+29466|Droga! Não há tempo a perder!
+29467|Aguente firme! A ajuda está a caminho!
+29468|Ei! Você está bem?!
+29469|Obrigado. Que bom que você está a salvo.
+29470|Estou bem, não se preocupe.
+29471|Preciso recuar!
+29472|Não adianta continuar. Recuando.
+29473|Cheguei a tempo? Vou entrar na luta!
+29474|É agora! Que comece a batalha!
+29475|Não vou pegar leve com ninguém! É guerra!
+29476|A vitória será nossa... Não vou desistir!
+29477|Não devemos abandonar nossos companheiros! Vou salvá-los!
+29478|Eles não vão escapar! Vou exterminar cada um deles!
+29479|Vou manter a posição, mesmo que me custe a vida!
+29480|Temos que recuar. Mantenham a calma, todos.
+29481|É a hora da verdade! Temos que vencer!
+29482|O tempo não está a nosso favor! Vamos logo!
+29483|Entendido. Vamos!
+29484|Vou dar tudo de mim!
+29485|Vencemos. Muito bem, todos.
+29486|Conseguimos. Mantive a posição.
+29487|Retirada concluída. Verifiquem as baixas.
+29488|A batalha acabou... Devíamos ser gratos só por isso.
+29489|Vencemos! A humanidade é vitoriosa!
+29490|Fracassamos na missão. Não consigo mais lutar.
+29491|Mesmo que eu caia... ainda há esperança... para a humanidade.
+29492|Meus companheiros são incríveis... Agora pegamos eles!
+29493|Eles estão levando a melhor... Isso não é bom.
+29494|Já está na hora de começar esta missão.
+29495|Vou na frente! Sigam-me!
+29496|Vou ajudar nossos companheiros!
+29497|Nossos companheiros estão em apuros. Vou salvá-los!
+29498|É meu dever defender esta área.
+29499|Atacar!
+29500|Salvem os companheiros! Rápido!
+29501|Defendam aquela área até o último suspiro! Conto com vocês!
+29502|Então fracassamos.
+29503|Não adianta ir além do limite. Abortem a missão.
+29504|Vou eliminar até o último Titã!
+29505|Será este o limite da humanidade?
+29506|Consegui...! Também venci um!
+29507|E-Eu fiz mesmo isso...?
+29508|O-O que é aquilo?! Nunca vi nada igual!
+29509|Mas o quê...? Temos um Anormal pela frente.
+29510|É um pedido de socorro? Não dá para ignorar.
+29511|Isso parece feio... Eu vou!
+29512|O-Obrigado. Por um momento achei que já era para mim.
+29513|Obrigado pela ajuda!
+29514|Não foi nada. Vamos sair dessa vivos.
+29515|Não foi nada. Só fico feliz que você esteja bem.
+29516|Ei, nada mau.
+29517|Uau... Espetacular.
+29518|Q-Quando você ficou tão forte?
+29519|Incrível... Tenho sorte de poder lutar ao seu lado.
+29520|Já era para mim. Me ajuda!
+29521|Estão em cima de mim! Por favor, ajuda!
+29522|Você está bem?! Estou indo!
+29523|Erm... Acho que sobrou para mim.
+29524|E-Eu vou morrer? Por favor... não!
+29525|É o meu fim. Alguém... ajuda...
+29526|Ei! Se recomponha!
+29527|Vamos. Recomponha-se!
+29528|Hã?! É você. Está bem?
+29529|V-Você está bem?
+29530|É... Parece que ainda estou inteiro.
+29531|Não quero morrer! Vou dar o fora daqui!
+29532|Por ora chega. Recuando!
+29533|Hã? Ainda não venceram?
+29534|Acho que não tenho escolha. Vamos acabar logo com isto!
+29535|Todos, rumo à vitória! Eu? Fico feliz em ser o juiz.
+29536|Não é mesmo o tipo de situação em que se quer estar...
+29537|Sei que dá medo... mas não podemos abandonar os companheiros.
+29538|Lá vou eu! Estou indo te pegar!
+29539|Tenho que defender esta posição.
+29540|Fujam! O mais rápido que puderem!
+29541|É a nossa chance de acabar com isto de uma vez, não é?
+29542|Mexam-se! Não temos tempo para enrolar!
+29543|Tá! Vou logo atrás de você!
+29544|Conseguimos! Que legal!
+29545|Hahaha! Viram só? Mantive a posição.
+29546|Escapamos... Para mim, ficar vivo já é vitória!
+29547|Vou esquecer que tudo isto aconteceu!
+29548|Vencemos! Vencemos! Vencemos!
+29549|Continuar a missão seria inútil.
+29550|Não... Não... Não quero... morrer.
+29551|Boa! Vamos acabar com eles!
+29552|Estou com um mau pressentimento.
+29553|Acho que é melhor começar a missão.
+29554|Só nos resta a tarefa à nossa frente! Lá vou eu!
+29555|Vou dar apoio aos companheiros.
+29556|Não dá para simplesmente abandoná-los!
+29557|Acho que cabe a mim defender esta posição.
+29558|Onde acho um companheiro? Preciso me juntar a alguém.
+29559|A... Atacar!
+29560|Preciso que vocês salvem nossos companheiros!
+29561|Protejam aquela área! Entendido?!
+29562|Não, fracassamos...
+29563|Não adianta. Temos que abortar a missão.
+29564|Deixa comigo! Eu consigo!
+29565|Acabou para nós. Não temos chance de vencer.
+29566|Não mexe comigo, seu Titã idiota!
+29567|Isso deve bastar, seu cabeçudo...
+29568|Este parece que vai ser um desafio. Estou doido para pegá-lo!
+29569|Um pedido de socorro?! Aguenta firme!
+29570|Parece feio... É melhor eu correr!
+29571|Valeu. Eu estava precisando!
+29572|Não foi nada. Vamos voltar à luta!
+29573|Hehe, pode deixar o resto comigo!
+29574|Muito bem! Parece que preciso me esforçar mais!
+29575|Demais! Mas nada que eu não consiga!
+29576|Ah! Achei que seria eu a derrubá-lo!
+29577|Incrível... Tomara que um dia eu seja tão forte assim...
+29578|Eu errei! Socorro!
+29579|Foi mal, mas pode me dar uma mão?!
+29580|O que você tinha na cabeça?! Aguenta!
+29581|Entendi. Já chego aí!
+29582|Como fui... me meter... numa dessas?
+29583|Posso mandar um pedido de socorro?
+29584|Ainda não desista! Estou indo ajudar!
+29585|Estou indo! Aguenta firme!
+29586|Ah? Você está bem?
+29587|Vou sobreviver. E você?
+29588|Estou bem! Vamos!
+29589|Eu? Fugindo? Que vergonha!
+29590|Com certeza ninguém vai reclamar se eu recuar logo.
+29591|Desculpa a demora! Deixa o resto comigo!
+29592|Mal posso esperar para entrar na briga!
+29593|Vocês podem contar meus abates para mim!
+29594|As chances estão contra nós. Hehe, empolgante, né?!
+29595|Não vou deixar que morram! Vamos!
+29596|Você não vai escapar tão fácil!
+29597|Uma batalha defensiva? Não é bem o meu forte.
+29598|Calma! Vou tirar todos vocês daqui inteiros!
+29599|É a hora decisiva. Vamos nessa!
+29600|Curto e direto! Do jeito que eu gosto!
+29601|Entendido! Deixa comigo!
+29602|É! Conseguimos!
+29603|Ufa, conseguimos segurá-los.
+29604|Conseguimos. Todos estão bem?
+29605|Droga! Vencemos, mas isso não parece certo!
+29606|Conseguimos! Vencemos os Titãs!
+29607|Como fracassamos? Ainda tenho força para lutar!
+29608|Acabou para mim... Dei tudo o que tinha.
+29609|Estamos embalados! Está no papo!
+29610|Estão nos dominando! Será que dá para virar?!
+29611|É, hora de eu me divertir!
+29612|Iniciando o avanço! Sigam-me!
+29613|Acho melhor eu apoiar nossos companheiros.
+29614|Nossos companheiros precisam de ajuda! Rápido!
+29615|Tomara que eu consiga contê-los.
+29616|Talvez seja hora de juntar forças.
+29617|Não tenham medo! Atacar!
+29618|Vão dar apoio aos companheiros!
+29619|Defendam aquela área! Conto com vocês!
+29620|Viram só?! Missão cumprida!
+29621|Fracassamos? Que vergonha.
+29622|Não gosto de desistir... mas só nos resta abortar.
+29623|Me sinto tão vivo! Podem vir!
+29624|Ugh, por que não consigo me concentrar...?
+29625|A humanidade não vai se acovardar diante de um bando de Titãs!
+29626|Consegui derrotá-lo... Mas foi uma luta difícil.
+29627|É um dos poderosos. Todos, preparem-se.
+29628|É um Anormal? Fiquem alertas!
+29629|Pedido de socorro avistado. Estou indo até eles.
+29630|Aquele sinal de fumaça! Não há tempo a perder!
+29631|Isso não é do seu feitio. Recomponha-se.
+29632|Só fico feliz que você esteja bem.
+29633|Um excelente desempenho contra um Titã tão poderoso. Você é um verdadeiro soldado.
+29634|Deve ser a sua vasta experiência que te dá tanta vantagem.
+29635|Ih... Alguém pode me dar uma mão?
+29636|Odeio pedir, mas preciso de ajuda.
+29637|Estou indo. Só aguente.
+29638|Entendido. Estou a caminho.
+29639|Temo que este seja o meu fim.
+29640|Não cumpri meu dever... Desculpem.
+29641|Não desista! Vou te ajudar, custe o que custar!
+29642|Mantenha a calma!
+29643|Tudo bem com você?
+29644|Estou bem. Vamos.
+29645|Que fim indigno.
+29646|Agora seria um bom momento para sair. Recuando!
+29647|Temos o que é preciso para vencer.
+29648|Vou me mover de forma irregular e confundir o inimigo. Tomara que a tática funcione com Titãs.
+29649|Como vamos sair deste apuro?
+29650|Temos que resgatar os companheiros de qualquer maneira.
+29651|Não podemos deixar que escapem. Continuem atrás deles!
+29652|Vamos defender esta área.
+29653|Não deixem o inimigo alcançar vocês. Tentem manter a calma.
+29654|É tudo ou nada.
+29655|Não há tempo. Vamos logo.
+29656|Entendido. Vamos.
+29657|A vitória é nossa.
+29658|Todos conseguiram escapar?
+29659|Olhando o todo, saímos vitoriosos. Por ora, basta.
+29660|Conseguimos! A humanidade finalmente derrotou os Titãs!
+29661|Fracassamos na missão. Não há mais nada a fazer.
+29662|Que morte... sem sentido...
+29663|Estamos dominando o campo de batalha. Excelente.
+29664|Estão se aproximando... Temos que fazer algo.
+29665|Vamos começar a missão.
+29666|Atacando de frente!
+29667|Vou dar apoio aos companheiros! Certo?!
+29668|Eles precisam de ajuda agora mesmo!
+29669|Defender esta área é a prioridade.
+29670|É melhor eu juntar forças.
+29671|Avancem! Em frente!
+29672|Deem apoio aos companheiros! Rápido!
+29673|Nossos companheiros estão em perigo! Salvem eles!
+29674|Não permitam que aquela área caia em mãos inimigas!
+29675|Missão cumprida... Foi exatamente como pensei.
+29676|Fracassamos. Será que o erro foi no planejamento?
+29677|É importante saber a hora de fugir... Missão abortada.
+29678|Pela vitória da humanidade!
+29679|Todo o nosso esforço foi em vão?
+29680|Acha que vou me deixar devorar...?
+29681|Vencemos... Foi bem difícil...
+29682|Aquele parece formidável.
+29683|Um Anormal...? Isso não vai ser fácil.
+29684|Um pedido de socorro... Eu vou.
+29685|Vai ser duro...
+29686|Ainda não baixe a guarda.
+29687|Tenha cuidado...
+29688|Impressionante.
+29689|Derrotar um inimigo tão poderoso... Espantoso.
+29690|Você é um exemplo que quero seguir.
+29691|Desculpe, pode me dar uma mão?
+29692|Desculpe, eu errei.
+29693|Aguente. Já chego aí.
+29694|Minha vista está embaçada...
+29695|Parece que é o fim para mim.
+29696|Não me morra!
+29697|Vou chegar a tempo!
+29698|Recuando.
+29699|Já é hora. Recuar.
+29700|Iniciando a missão.
+29701|Todos, ataquem à vontade.
+29702|Vamos sair dessa.
+29703|Vou te ajudar!
+29704|Não deixem que escapem!
+29705|Vou defender esta posição!
+29706|A situação é grave... Recuar.
+29707|É hora de acabar com isto de uma vez por todas!
+29708|Não temos tempo. Rápido.
+29709|Vencemos.
+29710|Parece que conseguimos manter a posição.
+29711|Todos nós conseguimos escapar?
+29712|Esta vitória deve nos preparar para o próximo passo...
+29713|É, vitória da humanidade!
+29714|Missão fracassada... Não há como continuar lutando?
+29715|Então vou ser devorado?
+29716|Nossos companheiros estão acabando com eles.
+29717|Vou na frente.
+29718|Vou apoiar os companheiros.
+29719|Vou salvar os companheiros.
+29720|Vou defender a área.
+29721|Deem apoio aos companheiros.
+29722|Salvem os companheiros.
+29723|Defendam aquela área.
+29724|Parece que a operação correu bem.
+29725|Fracassamos na nossa missão.
+29726|Não podemos mais continuar. Abortando a missão.
+29727|Devo cumprir meu dever!
+29728|Não tenho chance, afinal...
+29729|Isso... Vai aumentar a minha contagem.
+29730|Eu o derrubei...! Que bom que não desisti...
+29731|Este vai ser complicado.
+29732|Um Anormal! Todos, cuidado!
+29733|Um pedido de socorro?! Ali!
+29734|Não, vocês não podem morrer!
+29735|Muito obrigada.
+29736|Temos que nos ajudar!
+29737|Um desempenho magistral.
+29738|Não acredito. Você matou mesmo aquela coisa?
+29739|Eu vi mesmo o que acho que vi?
+29740|Ai... Desculpa, preciso de ajuda.
+29741|Você está bem? Estou indo!
+29742|Entendido. Estou a caminho!
+29743|É o meu fim... Como eu saio dessa?
+29744|Parece que... acabou para mim.
+29745|O quê...?! Chego o mais rápido que puder!
+29746|Estou bem. E você?
+29747|Se eu não sair daqui, já era!
+29748|Isso deve bastar. Recuando.
+29749|Desculpem o atraso! Qual é a situação?!
+29750|Somos a última esperança da humanidade! Vamos!
+29751|Vamos ver quem fica em primeiro lugar.
+29752|Eu nunca desisto... não importa o que enfrente!
+29753|Vou salvar meus companheiros, nem que eu morra!
+29754|Vocês não vão escapar! Vamos alcançá-los!
+29755|Vou defender esta posição a todo custo!
+29756|Lutar durante uma retirada... Não vai ser fácil.
+29757|Se vencermos esta batalha, a humanidade tem esperança de futuro!
+29758|Entendi! Estou dentro!
+29759|Estarei lá com você!
+29760|É, vencemos!
+29761|Mantivemos a posição... ufa.
+29762|De algum jeito, conseguimos...
+29763|Não quero pensar que meus companheiros me ignoraram.
+29764|Vencemos o Titã. É um sonho realizado.
+29765|Retirada total?! Fracassamos na missão?
+29766|Não... Não quero... morrer.
+29767|Eles estão recuando. Vamos continuar assim.
+29768|As forças inimigas estão aumentando?
+29769|Já está na hora de começar a missão.
+29770|Avançando! Vou romper a linha deles!
+29771|Indo apoiar os companheiros!
+29772|A defesa desta área é comigo!
+29773|É a nossa chance. Avancem!
+29774|Vão dar apoio aos companheiros.
+29775|Salvar os companheiros é a prioridade! Vamos!
+29776|Preciso que vocês defendam aquela área.
+29777|Missão fracassada?! Não...
+29778|Acho que não há como continuar esta missão.
+29779|Sou um soldado! Vou lutar até o fim!
+29780|A vida humana... É tão frágil.
+29781|Hã...? Venci mais um!
+29782|Uau, venci mesmo aquela coisa... Até que não sou tão ruim...
+29783|Q-Que tipo de Titã é aquele?
+29784|É um Anormal... Não sei o que fazer.
+29785|Um pedido de socorro... Estou com medo, mas não dá para abandoná-los.
+29786|Não! Não podemos deixar que morram!
+29787|O-Obrigada. Que alívio.
+29788|O-O-Obrigada!
+29789|Erm... Que bom que você está bem.
+29790|Não foi nada! Só fico feliz em ser útil.
+29791|Uau... Demais.
+29792|V-Você é incrível.
+29793|Hã? O quê? Você o matou?
+29794|Com inimigos tão fortes, talvez fosse melhor eu ter ficado em casa.
+29795|Não! Alguém, socorro!
+29796|Alguém! Por favor, socorro!
+29797|Hã?! T-Tenho que ir.
+29798|Tá! Estou indo!
+29799|Não consigo me mexer... Não quero me mexer.
+29800|Por favor, não me deixe.
+29801|Não, você tem que ficar vivo.
+29802|V-Vou pedir ajuda.
+29803|Uau?! V-Você está bem?
+29804|Ei?! T-Tudo bem com você?
+29805|Ergh?!! É, estou bem.
+29806|Hã?! É, estou bem.
+29807|Vou dar o fora! Se ficar mais, eu morro!
+29808|Agora é uma hora tão boa quanto qualquer outra. Recuando!
+29809|Desculpa se o seu reforço sou só eu!
+29810|Lá vamos nós! Por favor, cuidem de mim!
+29811|Posso só me esconder para os Titãs não me verem?
+29812|De jeito nenhum vamos sair dessa vivos.
+29813|E-Estou com medo... mas temos que salvar os companheiros.
+29814|Não dá para só deixar eles fugirem?
+29815|Defender? Quer dizer que não posso fugir?
+29816|Corram! O mais rápido que puderem!
+29817|Só não quero mais viver com medo!
+29818|Tá, estou indo!
+29819|Sim, estou a caminho!
+29820|Nós... vencemos?

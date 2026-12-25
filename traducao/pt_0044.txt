@@ -1,0 +1,412 @@
+18629|Quanto media mesmo o Titã Colossal que rompeu a Muralha Maria há cinco anos?
+18630|Uns 20 metros
+18631|Uns 40 metros
+18632|Uns 60 metros
+18633|Sério? Não é pouco? Achei que dava para ver a cabeça dele por cima da Muralha.
+18634|Então, mais baixo que a Muralha? Mas ouvi dizer que dava para ver a cabeça dele por cima dela.
+18635|É, era o que eu pensava! Ahhh, obrigado, estou me sentindo bem melhor!
+18636|Não consigo lembrar o nome das pessoas, é esse o meu problema. Mas a gente tem que saber o nome dos oficiais importantes, né?
+18637|Tipo, quem é o responsável por todo o território sul, inclusive Trost? Sei que dizem que é um homem bem esquisito, mas...
+18638|É Kitz Woermann.
+18639|É Dot Pyxis.
+18640|É Keith Sadies.
+18641|É isso! O comandante Pyxis. Ahhh, eu ia ficar com isso na cabeça se você não dissesse.
+18642|Não, acho que não é esse. Como era mesmo o nome dele...?
+18643|Haaah... Se eu tivesse prestado mais atenção nas aulas, talvez também tivesse entrado para a Polícia Militar.
+18644|Mas tenho quase certeza de que ouvi falar de um jeito de se transferir da Estacionária para a PM. Sabe como funciona?
+18645|É preciso ganhar experiência na Estacionária.
+18646|É preciso ser cadete tudo de novo.
+18647|É preciso participar das operações da Polícia Militar.
+18648|É, é isso! Acho que vou tentar.
+18649|Então não sabe? Pois não vou te contar! Já tem concorrência demais!
+18650|Generalíssimo, comandante, comandante de divisão... Há tantos cargos diferentes no exército. Não consigo guardar todos!
+18651|Tipo, como se chama quem comanda a Polícia Militar?
+18652|Sério, é isso? Achei que fosse outra coisa...
+18653|Sim! É isso! O comandante Dawk, claro! Obrigado. Preciso mesmo tentar me lembrar desse...
+18654|Outro dia pedi a um soldado da cidade que me ajudasse a carregar umas coisas, e ele se recusou na lata.
+18655|Fiquei com muita raiva. Afinal, são os nossos impostos que pagam vocês, né? Acha que estou errado?
+18656|Talvez ele estivesse em uma missão urgente?
+18657|Da próxima vez, eu ajudo o senhor.
+18658|Não é nosso trabalho servir de burro de carga para civis.
+18659|Talvez tenha razão, mas ele podia ter sido mais educado. Fiquei muito magoado.
+18660|Assim é que se fala! Eu sabia que havia soldados decentes! Vou deixar algo bem pesado separado para você!
+18661|O quê, então vocês viram a cara quando veem um civil em dificuldade? Vocês são péssimos!
+18662|Você quer... rezar comigo para as Muralhas?
+18663|Quanto mais fiéis rezarem para as Muralhas, mais fortes elas serão.
+18664|Estou meio ocupado. Talvez da próxima vez.
+18665|Não precisamos de reza. Precisamos de força.
+18666|Já fiz minhas orações de hoje.
+18667|Hmph. Você é o que nós, da Ordem das Muralhas, chamamos de herege!
+18668|Por mais que lutem, nunca vencerão os Titãs. Fariam melhor em rezar para que as Muralhas sejam fortes.
+18669|Que incrível devoção à fé! E-eu também preciso rezar agora mesmo!
+18670|Ahá, alguém da Exploração, se não me engano! Na verdade, estou escrevendo uma matéria sobre a tropa...
+19051|Fiquei tão feliz. Obrigada.
+19052|Posso ficar com isto? Obrigado. Vou usar bem!
+19053|Que coisa boa. Posso mesmo ficar? Agora te devo uma!
+19054|Para mim? Ah, hã... tá...
+19055|É para mim? Valeu.
+19056|Está me dando isso? Ei, valeu.
+19057|Espera, posso mesmo ficar com isto? Ha ha, valeu!
+19058|O que é isto? Ah, hã, valeu.
+19059|Ah, hã... obrigado. Vou tentar usar.
+19060|Hã? Para mim? Uau, obrigado.
+19061|Tem certeza? Posso mesmo ficar? Vou usar bem.
+19062|...É para mim? Ah, tá...
+19063|...Tá, eu aceito.
+19064|...Obrigada.
+19065|É para mim? Vou cuidar bem.
+19066|Para mim? Ah, hã...
+19067|Está me dando isso? Valeu.
+19068|Ei, gostei! Fico com o maior prazer!
+19069|O quê, isto?! Tem certeza?! Valeu!
+19070|Ahn... Não entendi muito bem, mas, se quer que eu fique...
+19071|Ah, posso ficar com isto? Valeu!
+19072|É para mim? Sério? Demais!
+19073|Ei, eu sempre quis um desses! Valeu!
+19074|É para mim? Ah, tá. Eu aceito.
+19075|Hã? Está me dando isto? Obrigada!
+19076|Isto é...! Obrigada! Vou usar muito bem!
+19077|É para mim? Você é meu anjo da guarda?!
+19078|Não sei quando vou poder usar, mas vou guardar para sempre.
+19079|Posso ficar? Obrigada, que felicidade!
+19080|Hã? Tem certeza? Obrigada, vou usar bem.
+19081|Uau! Obrigada. Eu estava de olho em um desses!
+19082|Ei, o que é isto? Ah, tanto faz. Acho que vou ficar.
+19083|Hmph... Se não quer, eu fico.
+19084|É tipo um presente? Até que você não é nada mal.
+19085|Tem certeza? Posso mesmo ficar? Ha ha, valeu.
+19086|...Certo, eu aceito.
+19087|Obrigado por se lembrar de mim.
+19088|Obrigado pela ajuda.
+19089|Ora, ora... nada mau... Obrigado.
+19090|É para mim? Agradeço, mas acho que não ajuda na minha pesquisa.
+19091|Obrigada. Vou usar bem!
+19092|Uau, tem certeza? Tá, aceito com prazer.
+19093|Uau...! Isto é...! P-Posso mesmo ficar?! Iuhuu!
+19094|Hum, o que é isto? Bem, posso ficar com ele.
+19095|Ah, isto pode ser útil nas nossas batalhas.
+19096|Ora, isto pode se mostrar útil nas nossas batalhas.
+19097|Isto é...! Graças a você, a humanidade está um passo mais perto da vitória.
+19098|O-Obrigado... Eu aceito.
+19099|É para mim? Obrigado, [0:HERO_FRND].
+19100|Isto é...! Obrigado! Vou usar bem!
+19101|Isto é mesmo especial. Posso mesmo ficar?
+19102|Hã... O que é isto exatamente, [0:HERO_FRND]?
+19103|Está me dando isto? Obrigado.
+19104|Ha ha, gostei! Obrigado!
+19105|Não... Trouxe isso para mim? Ganhei o dia!
+19106|Ahn... Tá, eu aceito.
+19107|Está me dando isto? Obrigada!
+19108|Posso mesmo ficar com isto? Obrigada, [0:HERO_FRND]!
+19109|Eu queria isto há séculos! Como você adivinhou?
+19110|Para mim? ...Aceito com prazer.
+19111|I-Isto é...! Agradeço muito, [0:HERO_FRND].
+19112|Ei, moleque! Você não pensou muito nisto, né?
+19113|Hmph, já que é assim, eu fico.
+19114|Ora, ora... Nada mau para um moleque.
+19115|Ei, moleque, isso é...?! Hã?! Está me dando?!
+19116|Para mim? Ah, claro, eu fico.
+19117|Obrigada. Vou usar bem.
+19118|O quê? Posso mesmo ficar? Obrigada!
+19119|Espera, posso ficar com isto?! Ganhei o dia!
+19120|Eu aceito, mas... O que é que eu faço com isto?
+19121|Posso mesmo ficar? Fico muito grato, [0:HERO_FRND].
+19122|P-Posso mesmo ficar com isto? Obrigado. Vou usar bem!
+19123|É para mim? Acho que vou aceitar...
+19124|Obrigado... Mas não precisava.
+19125|Ei, gostei. Muito obrigado!
+19126|Ei, posso mesmo ficar com isto? Obrigado, [0:HERO_FRND].
+19127|Ah, hã, obrigado... Mas o que eu faço com isto?
+19128|É para mim? Aceito, obrigado.
+19129|Não me diga...! Obrigado. Eu estava mesmo querendo isso.
+19130|Ah, hã... Acho que vou aceitar.
+19131|Não precisava. Obrigada.
+19132|Isto é...! Agradeço, [0:HERO_FRND].
+19133|Não me diga que...! Aceito com prazer. Obrigada!
+19134|Eu aceito, mas... O que espera que eu faça com isto?
+19135|É para mim? Obrigado, [0:HERO_FRND].
+19136|Posso mesmo ficar com isto? Então, tá, obrigado.
+19137|Bem, posso ficar com ele.
+19138|É para mim? Não precisava.
+19139|Obrigado. Vou fazer bom uso.
+19140|Ei, não me diga que isso é...! Aceito com alegria!
+19141|Nem sei se quero isto...
+19142|Quero agradecer por isto.
+19143|Isto é...! Obrigado! Deve ser útil.
+19144|Ah, tá... Então vou aceitar.
+19145|Claro, eu fico. Obrigada.
+19146|Ora, isto é... Aceito com prazer.
+19147|I-Isto é...! Obrigada! Vou usar bem!
+19148|Hã... Eu aceito, mas...
+19149|Está me dando isto? Tá, eu fico.
+19150|Obrigada! Você tem bom gosto!
+19151|Hã? Posso mesmo ficar com isto? Você é demais!
+19152|O-O que é isto? Acho que vou aceitar, mas...
+19153|Obrigado, mas não precisava.
+19154|Ah, obrigado. Vou usar bem.
+19155|Ora, não me diga que isso é...! Uau, obrigado!
+19156|Suponho que possa me ser útil.
+19157|Aceito com prazer. Obrigado.
+19158|Deseja me dar isso? Fico muito grato, [0:HERO_FRND].
+19159|Ora, isto é...! Você é mesmo uma boa alma!
+19160|O que é isto aqui? Bem, posso ficar com ele.
+19161|Não sei o que está tramando, mas tudo bem. Aceito.
+19162|Vou garantir que seja bem usado.
+19163|Ora, ora... Aceito com prazer.
+19164|Hum? E isso é... o quê, exatamente?
+19165|Desde que não seja suborno, acho que posso aceitar.
+19166|Ora, vejam só! Aceito, [0:HERO_FRND]!
+19167|Para mim? É mesmo? Obrigado, [0:HERO_FRND].
+19168|Vou aceitar, mas não entendo mesmo o que se passa na sua cabeça.
+19169|Para mim? Terei prazer em aceitar.
+19170|Ora, isto parece bem útil. Muito obrigado, [0:HERO_FRND].
+19171|É para mim? Ora, devo dizer: é magnífico.
+19172|Agradeço, mas parece um desperdício em mim.
+19173|Para mim? Não precisava ter tido esse trabalho.
+19174|Vou agradecer usando bem.
+19175|Isto é...! Obrigado, não sabia que dava para conseguir isto por aqui.
+19176|O que exatamente quer que eu faça com isso? Deixa, eu fico.
+19177|Está me dando isso? Obrigado!
+19178|Ei, nada mau! Obrigado, novato!
+19179|Ei, posso mesmo ficar com isto? Valeu, te devo uma!
+19180|Não me importo de ficar, mas será que vou conseguir usar mesmo?
+19181|Obrigado, eu aceito.
+19182|Posso ficar? Então vou usar bem.
+19183|Está mesmo me dando isso?! Agora nada vai me assustar.
+19184|...É para mim? T-Tudo bem...
+19185|...Eu aceito.
+19186|Não sou digno de uma coisa dessas.
+19187|Isso é mesmo...! Fico tão grato, [0:HERO_FRND]!
+19188|Tsc, eu aceito, mas duvido que um dia sirva para algo.
+19189|Sempre pego o que posso. É o que nós, homens de negócios, fazemos.
+19190|Ei, que beleza de... Sabe, você tem um olho bem apurado.
+19191|Ei, está mesmo me dando isso? Se for sério, aceito com prazer.
+19192|Missão secundária concluída
+19193|Você salvou minha pele na última missão. Não vou errar da próxima vez!
+19194|Você se saiu muito bem na última missão. Nada mau mesmo.
+19195|Ah, é você. Obrigado pela ajuda na última missão. É bom ter novatos úteis por perto.
+19196|Missão de exploração? Eu também vou. Pode contar comigo.
+19197|Uma missão de exploração... Vou com você. Com certeza vai precisar de ajuda.
+19198|Vamos em missão de exploração? Vou cuidar para não atrapalhar.
+19199|Vamos em missão de exploração? É só mais um dos deveres de um soldado. Vamos dar tudo de nós.
+19200|Vai em missão de exploração? Estou pronto para dar cem por cento, se me aceitar.
+19201|Ah, uma missão de exploração... Acho que posso ir junto, se quiser.
+19202|Missão de exploração, é? Se é algo que precisa fazer, me deixe ir junto.
+19203|Missão de exploração? Beleza, deixa comigo!
+19204|Missão de exploração? Vamos acabar logo com isso para poder comer!
+19205|Missão de exploração? Tá, entendi. Vou tentar ser útil, [0:HERO_FRND]!
+19206|Missão de exploração? Que saco. Mas trabalho é trabalho, né?
+19207|Missão de exploração? Então o que está esperando?
+19208|Missão de exploração? Claro que vou! Tomara que a gente encontre gente interessante.
+19209|Ora, uma missão de exploração? É um trabalho necessário para o futuro da humanidade.
+19210|Uma missão de exploração... Certo, também vou.
+19211|Missão de exploração? Certo, pode contar comigo!
+19212|Então vamos em missão de exploração? Tá, é a minha hora de brilhar!
+19213|Vai sair em missão de exploração? Eu acompanho você.
+19214|Missão de exploração, é? Tá, vou mostrar como se faz.
+19215|Vamos em missão de exploração? Pode contar com todo o meu apoio.
+19216|Uma missão de exploração. Certo, vou com você.
+19217|Missão de exploração? Tudo bem, conte comigo se a coisa ficar feia.
+19218|Vai em missão de exploração? Certo, também vou.
+19219|Então vai em missão de exploração? Vou lhe dar meu apoio.
+19220|Missão de exploração, hein? Entendido. Vamos.
+19221|Missão de exploração? Pode contar comigo.
+19222|Missão de exploração? ...Tá, vou com você.
+19223|Uma missão de exploração... Acho que vou ser útil.
+19224|Hã? Vamos em missão de exploração? Por mim, tudo bem...
+19225|Ah, vai em missão de exploração? Vou com você.
+19226|Ah, missão de exploração, hein? Talvez desta vez a gente encontre uma bela Titã.
+19227|Missão de exploração? Você trabalha mesmo duro, [0:HERO_FRND].
+19228|Missão de exploração?! Ah, bem, acho que eu devia ir também.
+19229|Missão de exploração, é? Muito bem, irei com você.
+19230|Vai em missão de exploração? Certo, também vou.
+19231|Ah, missão de exploração? Quando acabar, vamos beber... Ah, é. Deixa para lá.
+19232|M-Missão de exploração?! Eu vou, mas nunca saia de perto de mim.
+19233|Bom trabalho. Continue assim.
+19234|Muito bem. Vamos continuar assim.
+19235|Não seja imprudente. Conte comigo quando a coisa apertar.
+19236|Por favor, tome cuidado. Fico sempre feliz em ajudar, se precisar.
+19237|Como vão as coisas? Descanse enquanto pode.
+19238|Como você está? É bom descansar enquanto dá.
+19239|Belo trabalho. Continue assim e a missão está no papo.
+19240|Foi um ótimo trabalho. Continue assim e a missão com certeza será um sucesso.
+19241|Vamos continuar assim.
+19242|Vamos fazer o mesmo da próxima vez.
+19243|Não é hora de se acomodar. A menor distração pode custar a vida.
+19244|Não é hora para comodismo. A menor distração pode significar a morte.
+19245|Estou meio cansado, mas ainda dá para lutar.
+19246|Posso estar um pouco cansado, mas ainda consigo lutar.
+19247|Se você lutar assim de novo, com certeza a gente ganha outra vez.
+19248|Se lutar assim da próxima vez, poderemos comemorar a vitória de novo.
+19249|Parece que vem mais combate mortal por aí. Mas estou pronto para lutar ao seu lado.
+19250|Parece que vem outra batalha mortal. Vamos lutar com todas as forças.
+19251|Vou continuar me esforçando ao máximo para não te atrapalhar.
+19252|Vou continuar me esforçando o máximo que puder para não atrasar você.
+19253|I-Isto é mais difícil do que pensei. Mas não há tempo para reclamar, né?
+19254|Estou bem exausto. Mas não adianta reclamar, não é?
+19255|Você foi incrível na última batalha. Sua ajuda vale muito.
+19256|Você foi incrível na última batalha. Temos sorte de contar com você.
+19257|Tudo bem? Descanse antes que acabe exagerando.
+19258|Você está bem? Por favor, vá com calma para não acabar se machucando.
+19259|Você manda bem demais. Posso contar com você na próxima também?
+19260|Que impressionante. Continue assim.
+19261|Droga... Não sei se aguento continuar. Mas não posso deixar que isso te atrapalhe.
+19262|Droga... Não sei se aguento continuar. Mas não devo deixar que isso atrapalhe você.
+19263|Continue assim e a próxima missão também deve dar certo. Conto com você.
+19264|Continue assim e a próxima missão também deve ser um sucesso. Sei que você consegue.
+19265|Vi você em ação lá fora. Impressionante... Acho que preciso me esforçar mais.
+19266|Vi o que você fez. Foi muito impressionante. É melhor eu me esforçar mais.
+19267|Você parece bem... Que alívio.
+19268|Vejo que ainda está bem. Agora posso ficar tranquilo.
+19269|A próxima batalha promete ser difícil. É melhor se preparar para o pior.
+19270|A próxima batalha promete ser difícil. É melhor nos prepararmos para o pior.
+19271|Você não se feriu, né? Falta pouco, então vamos dar o nosso melhor.
+19272|Você não se machucou, não é? Estamos quase acabando, então vamos dar tudo de nós.
+19273|Foi por pouco, hein. Descanse quando puder.
+19274|Que tal ir com calma por enquanto?
+19275|Tomara que a gente volte logo. Preciso descansar.
+19276|Espero mesmo que possamos ir embora logo. Preciso descansar.
+19277|Não achei que esta missão seria tão difícil. O que será que vem agora?
+19278|E pensar que esta missão seria tão difícil... O que você acha que vem a seguir?
+19279|Nada mau. Estou te vendo com outros olhos.
+19280|Você não é nada mau. Eu te subestimei.
+19281|Ei, vi como você lutou lá. Está tudo bem? Talvez não devesse se arriscar tanto da próxima vez.
+19282|Hã, vi como você estava lutando lá, e... não acha que está exagerando um pouco?
+19283|Estou só o pó... É melhor eu tomar mais cuidado.
+19284|Estou bem exausto... Vou ter que lutar com mais cuidado.
+19285|Isso é duro... Tomara que eu volte para casa inteiro...
+19286|Isso é duro... Espero conseguir voltar sem me machucar...
+19287|Boa! Vou contar com você daqui em diante!
+19288|Muito bem! Conto com sua ajuda da próxima vez também!
+19289|Demais! Me cobre da próxima vez também?
+19290|Foi demais! Vou contar com você da próxima vez também!
+19291|Ah, mandando bem! Que bom ter você aqui!
+19292|Você está indo muito bem! É bom ter você aqui!
+19293|Ainda temos que lutar...? Sinceramente, só quero ir para casa...
+19294|Temos que continuar lutando...? Para falar a verdade, já queria ir para casa...
+19295|Me viu agora há pouco? Esta missão vai ser moleza!
+19296|Viu o que eu acabei de fazer? Nesse ritmo, esta missão vai ser um sucesso!
+19297|A próxima luta vai ser difícil, mas, com você aqui, com certeza vai dar tudo certo.
+19298|Talvez nos deixem comer carne se a missão der certo...
+19299|Ufa... Quero voltar logo e comer com calma uma comida gostosa...
+19300|Ainda não vou morrer. Ainda tem tanta comida que quero provar.
+19301|Bom trabalho. Se machucou?
+19302|Muito bem. Você se feriu?
+19303|Devíamos descansar direito enquanto dá. Nunca se sabe o que vem depois.
+19304|Vamos descansar enquanto temos chance. Quem sabe o que vai acontecer depois?
+19305|Estou ficando meio cansada... Vou cuidar para não atrapalhar.
+19306|Estou me sentindo um pouco cansada... Vou fazer o possível para não atrapalhar.
+19307|O fim está finalmente à vista! Vamos lá!
+19308|Finalmente começo a ver o fim! Vamos nós dois dar o nosso melhor!
+19309|Continue assim. Quanto mais você trabalha, mais eu relaxo.
+19310|Conto com você na próxima luta também... Facilita a minha vida.
+19311|A missão é com você. Só me importa a segurança da Christa.
+19312|Deixo a missão nas suas mãos. Só me importa que a Christa... Deixa, não é nada.
+19313|Hã? O que foi? Não estraga meu descanso.
+19314|Sim? Na verdade, eu estava aproveitando meu descanso...
+19315|É melhor inspecionar o equipamento... Não quero virar comida de Titã.
+19316|É melhor eu verificar o equipamento... para não virar comida de Titã.
+19317|É melhor eu verificar o equipamento para não virar comida de Titã.
+19318|Não vá na frente, a não ser que queira morrer.
+19319|Talvez não devesse sair correndo assim, a não ser que queira morrer.
+19320|Vai... Descansa enquanto pode. Mais tarde vamos enfrentar Titãs.
+19321|É melhor descansar enquanto pode. Afinal, mais tarde vamos enfrentar Titãs.
+19322|Droga... Que missão chata. Vamos acabar logo para poder voltar.
+19323|A missão não acabou. Não baixe a guarda ainda.
+19324|Nossa missão ainda não acabou. É cedo demais para baixar a guarda.
+19325|Você está indo muito bem! Continue assim!
+19326|Você está indo muito bem até agora! Por favor, continue assim!
+19327|Você parece exausto. Está bem? Se cansou, é melhor descansar.
+19328|Você parece muito cansado. Está tudo bem? Se estiver cansado, por favor, descanse.
+19329|Vem uma luta difícil pela frente. Espero que esteja pronto.
+19330|Acho que temos uma luta difícil pela frente. Por favor, prepare-se.
+19331|Iuhuu! Que demais! Também não vou perder para eles!
+19332|Foi incrível! Também farei tudo o que puder para vencermos!
+19333|Parece que ainda tem força de sobra. Continue assim.
+19334|Preciso da sua ajuda mais uma vez. Por favor, continue nos ajudando até o fim.
+19335|A próxima batalha parece difícil. Avance com cuidado.
+19336|A próxima batalha parece que será difícil. Por favor, prossiga com cautela.
+19337|Não se preocupe comigo. Concentre-se no que precisa fazer.
+19338|Não há por que se preocupar comigo. Vamos cada um cuidar da sua tarefa.
+19339|Você foi melhor do que eu esperava. Continue assim.
+19340|Seu desempenho foi melhor do que eu esperava. Espero que continue assim.
+19341|Como está o equipamento? É bom inspecioná-lo enquanto pode.
+19342|Seu equipamento está em ordem? Talvez seja bom inspecioná-lo enquanto pode...
+19343|Parece que ainda não dá para relaxar. Temos que cumprir nosso dever de soldados.
+19344|Infelizmente ainda não podemos relaxar. Devemos cumprir nosso dever como soldados.
+19345|=
+19346|=
+19347|Você está indo muito bem. Dá vontade de lutar com mais garra também.
+19348|Que desempenho maravilhoso. Vou seguir seu exemplo.
+19349|Vai dar tudo certo. A gente sobreviveu ao treinamento, né?
+19350|Acho que seremos úteis. Afinal, passamos por um treinamento muito duro.
+19351|Acho que dá para descansar mais um pouco. Vamos recuperar as forças enquanto podemos.
+19352|Parece que podemos descansar mais um pouco. Vamos tentar recuperar as forças enquanto podemos.
+19353|Já arriscamos a vida incontáveis vezes desde que enfrentamos o inimigo... Ser soldado é isso.
+19354|Pusemos a vida em risco tantas vezes desde que enfrentamos o inimigo... Acho que isso faz parte de ser soldado.
+19355|Você parece ótimo. Já eu estou sofrendo...
+19356|Você parece mesmo estar bem. Já eu mal aguento mais...
+19357|Ei, você está sendo imprudente demais! Tente se controlar.
+19358|Não acha que está sendo um pouco imprudente? Talvez devesse tentar se controlar.
+19359|Boa! Vamos fazer o melhor na próxima luta também!
+19360|Bom trabalho! Vamos continuar fazendo o melhor na próxima luta também!
+19361|Não quero ver mais nenhum Titã... Só quero ir para casa...
+19362|Não quero ter que ver mais nenhum Titã... Só quero ir para casa...
+19363|Estou te atrapalhando...? Estou me esforçando ao máximo...
+19364|Estou atrapalhando...? Estou tentando lutar da melhor forma que consigo...
+19365|Você foi incrível lá! Mas usou toda a sua força?
+19366|Aquela luta foi incrível! Mas ainda tem forças?
+19367|Ahh... Tudo bem, só descanse por enquanto.
+19368|Está tudo bem. Vamos descansar enquanto podemos.
+19369|Se tem tempo para conversar, que tal inspecionar o equipamento?
+19370|...Não seria melhor usar seu tempo inspecionando o equipamento em vez de puxar conversa?
+19371|Esta luta ainda não acabou... Não vá morrer, tá?
+19372|Esta luta ainda não acabou... Vamos tentar não morrer.
+19373|Não se superestime. É preciso estar sempre pronto para o inesperado.
+19374|Não superestime sua capacidade. É preciso estar sempre preparado para o inesperado...
+19375|Ei, não saia correndo por conta própria assim.
+19376|Por favor, não corra na frente. Isso dificulta as coisas para nós...
+19377|O que diabos você estava fazendo? Se cansou, não vá para a linha de frente.
+19378|Está cansado? Então não devia ir para a linha de frente...
+19379|Droga, Titãs estúpidos. Até eu estou penando com eles...
+19380|Bom, você tem a mim do seu lado, então a missão está fadada ao sucesso.
+19381|Bem, você tem a mim ao seu lado, então a missão certamente será um sucesso.
+19382|Não está exigindo demais de si? Se começar a passar mal, avise.
+19383|Acho que talvez esteja exigindo demais de si. Por favor, avise se começar a passar mal.
+19384|A missão ainda não acabou. Não dá para relaxar.
+19385|Esta missão ainda não terminou. Não podemos relaxar por enquanto.
+19386|A próxima batalha vai ser difícil... Vamos nos preparar o melhor possível.
+19387|A próxima batalha provavelmente será muito difícil... É melhor nos prepararmos o máximo possível.
+19388|Incrível! Quero ver mais lutas assim.
+19389|Foi incrível! Vou esperar mais de você da próxima vez.
+19390|Vamos rever a missão e o equipamento para a próxima luta.
+19391|Vamos rever nossa missão e o equipamento em preparação para a próxima luta.
+19392|Ei, a missão ainda não acabou. Não baixe a guarda.
+19393|A missão ainda não acabou. É melhor não baixarmos a guarda.
+19394|De algum jeito, conseguimos... Que bom que está bem.
+19395|De algum jeito, conseguimos... Fico feliz em ver que você parece estar bem.
+19396|Muito bem. Esperamos mais grandes feitos de você.
+19397|Foi ótimo. Estamos ansiosos por mais grandes feitos seus.
+19398|Bem, lá vamos nós. Sei que vai se sair bem.
+19399|Bem, finalmente chegou a hora. Sei que fará um bom trabalho.
+19400|Ei, tudo bem? Não force se estiver se sentindo mal.
+19401|Você está bem? Por favor, não force se não estiver se sentindo bem.
+19402|A luta não acaba nunca... Descanse enquanto pode.
+19403|A luta não acaba nunca... Vamos descansar agora enquanto podemos.
+19404|Que manobras! Mas não vamos deixar que nos supere.
+19405|Que manobras ótimas! Vamos caprichar também.
+19406|Depois desta, virão outras missões difíceis. Então não exagere.
+19407|Com certeza teremos outras missões difíceis no futuro. Não exagere.
+19408|Ainda consegue lutar? Temos que aguentar mais um pouco.
+19409|Consegue continuar? Estamos quase acabando, então não baixe a guarda ainda.
+19410|Precisamos cumprir esta missão e voltar com algum resultado.
+19411|Muito bem. Espero grandes coisas de você.
+19412|Você se saiu muito bem. Vou esperar grandes coisas de você no futuro também.
+19413|A próxima missão vai começar logo, mas sei que você vai se sair bem.
+19414|A próxima missão começará em breve, mas acredito que você ficará bem.
+19415|Ei, não está cansado? Descanse um pouco antes da próxima missão.
+19416|Não está se sentindo um pouco cansado? Por favor, descanse antes do início da próxima missão.
+19417|A próxima luta vai ser difícil, mas podemos ganhar muito com ela.
+19418|A próxima luta parece difícil, mas também podemos ganhar muito com ela.
+19419|Você foi muito bem na última luta. Continue assim.
+19420|Você foi maravilhoso na última luta. Com certeza será crucial na próxima também.

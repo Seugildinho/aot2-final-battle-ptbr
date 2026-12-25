@@ -1,0 +1,630 @@
+16251|Eu queria que você treinasse combate corpo a corpo comigo.
+16252|Não me acha um pouco fraco?
+16253|Prefiro não arriscar me machucar...
+16254|Tá, se você pegar leve...
+16255|Acho que você está na medida certa.
+16256|Não se preocupe, não vou te machucar.
+16257|Pego leve com você, se for preciso.
+16258|Do que tem tanto medo? Sou humana como qualquer um.
+16259|Desculpa por não conversar muito desde que viramos soldados. Às vezes só gosto de ler um livro.
+16260|Deve ser por isso que ainda sou mais fraco que todo mundo. Mas tenho que lutar contra os Titãs mesmo assim.
+16261|Um dia, o Eren e eu vamos explorar o mundo lá fora. Vamos achar coisas com que nunca nem sonhamos!
+16262|Notei que você também não se formou entre os dez primeiros. Mas luta muito bem.
+16263|Você também.
+16264|Sua avaliação está meio errada.
+16265|Você me superestima.
+16266|Haha, obrigado! Acontece que sou bom em estratégia.
+16267|O comandante Sadies foi mais duro com você? Aposto que foi.
+16268|Humildade é ótimo, mas acho que você devia ter um pouco mais de confiança. Pelo menos é o que dizem para mim...
+16269|Só quero ser um bom soldado, seja qual for a patente.
+16270|O comandante sugeriu que eu fosse para a estratégia, mas parecia que eu estaria desistindo. Então entrei para a Exploração.
+16271|E pode ver o Eren e os outros.
+16272|Você devia fazer aquilo em que é bom.
+16273|Você fez a escolha certa.
+16274|Não foi só por isso, mas é um belo bônus.
+16275|O Eren me disse a mesma coisa. Mas deve haver algo que eu possa fazer na Exploração.
+16276|Obrigado. Sem dúvida temos batalhas duras pela frente.
+16277|Só contribuo para a luta da humanidade fazendo o melhor que posso como Explorador.
+16278|Eu estava apavorado antes da batalha do Distrito de Trost. Fui jogado de repente em uma luta de verdade.
+16279|Quase todo mundo estava apavorado.
+16280|Você fez um trabalho incrível.
+16281|Não acredito que mandaram cadetes recém-formados...
+16282|É, eu sei. Mas a Mikasa foi ótima desde o começo.
+16283|Ah, fazer o Eren tapar o buraco com a rocha? Era a solução mais óbvia.
+16284|Não vou reclamar. Só não havia gente suficiente na hora. Não deve ter sido uma decisão fácil.
+16285|Perdi muitos amigos naquela batalha, mas valeu a pena para retomar Trost.
+16286|Jurei que era intervenção divina quando a Christa me trouxe um cavalo na 57ª Expedição.
+16287|A Christa é assim mesmo.
+16288|Ela tem jeito com cavalos.
+16289|Aquela luta com a Titã Fêmea foi demais.
+16290|Então você também percebe? Entendo por que a Ymir se preocupa com ela.
+16291|O Reiner disse a mesma coisa. Ela tem mesmo sintonia com a natureza.
+16292|Talvez, mas teria sido muito pior se não a tivéssemos parado ali.
+16293|É preciso mesmo ter aliados quando se vai além das muralhas. Foi o que aprendi, e é por isso que ainda estou aqui.
+16294|Se quiser usar a cabeça, aposto que podemos criar uma estratégia revolucionária para eu enfrentar um Titã.
+16295|Tá bom, cabeção!
+16296|Vamos ver o que a Hange e o comandante acham.
+16297|Incentivo é sempre bem-vindo. Tenho que continuar tentando.
+16298|Eu estava falando sério.
+16299|Tem razão. Um novato como eu só consegue pensar até certo ponto.
+16300|Não podemos deixar os Titãs nos dominarem. Precisamos de um verdadeiro avanço.
+16301|Precisamos lutar até o fim para cumprir nosso dever de soldados.
+16302|Tenho um único objetivo: voltar para casa. Disso não vou me desviar.
+16303|Case comigo, Christa... Ei, você não ouviu nada disso, ouviu, [0:HERO_FRND]?!
+16304|Fui abençoado com um físico acima da média, então é natural que eu encare missões perigosas.
+16305|Só lembre de sobreviver também.
+16306|Você parece um irmão protetor.
+16307|Conto com você.
+16308|Soldados cuidam muito bem do corpo. E isso inclui não deixar que o façam em pedaços.
+16309|Irmão protetor, é? Ha ha, vou levar como elogio!
+16310|E pode contar mesmo. Também vou contar com você.
+16311|Não pretendo morrer tão cedo, mas estou sempre pronto para um pouco de caos.
+16312|Fiquei sem gás na batalha do Distrito de Trost, então não consegui subir a muralha. Foi duro.
+16313|E daí? Você só ficou sem gás.
+16314|Porque o esquadrão de suprimentos ficou paralisado de medo?
+16315|Você devia ter reabastecido no quartel-general.
+16316|O gás é a tábua de salvação do soldado. Um dia, em apuros, você vai entender.
+16317|Eles me deixaram na mão ao não fazer seu trabalho, mas deviam estar apavorados.
+16318|Nem me diga. Só sobrevivemos graças ao raciocínio rápido da Mikasa e do Jean com aquela explosão.
+16319|Tive sorte de sair vivo do Distrito de Trost. Pretendo continuar tendo essa sorte.
+16320|Então o Eren consegue virar Titã. Como será que ele ganhou essa habilidade?
+16321|O que importa é que ele está do nosso lado.
+16322|Devíamos fazer uns experimentos.
+16323|Dizem que ele é nossa arma humana secreta.
+16324|Nem todos têm tanta certeza, mas temos que confiar nele.
+16325|É sério? O que vamos fazer se ele morrer por alguma bobagem?
+16326|O próprio comandante Pyxis disse: de qualquer ângulo, ele é mais uma ferramenta que podemos usar.
+16327|O poder dele o torna importante para nós, claro. Mas agora a Exploração inteira tem que carregá-lo.
+16328|O Jean me surpreendeu na 57ª Expedição, dizendo de repente que ia parar um Titã sozinho.
+16329|O Jean mudou.
+16330|Eu ia fazer o mesmo que o Jean.
+16331|Será que ele estava com medo?
+16332|Mudou mesmo. Eu achava que ele era um bonitinho egoísta.
+16333|Eh, é melhor não competir com ele. Não importa quem tome a frente.
+16334|Ah, acho que estava apavorado. Mas sentiu que tinha que fazer aquilo.
+16335|Todos nós mudamos também. Não somos mais cadetinhos, [0:HERO_FRND]. Temos que fazer nossa parte.
+16336|Os Titãs têm dois pontos fracos. Um corte na nuca... ou uma lâmina enfiada bem no rabo!
+16337|A bunda dos Titãs é um ponto fraco?
+16338|Ugh, chega de piada suja.
+16339|Sabe que eu tentei isso e não funcionou?
+16340|HAHA! Você cai fácil demais! Era brincadeira!
+16341|Heh, foi mal, foi mal. Só estou tentando descontrair.
+16342|Você tentou mesmo?! Ficou maluco?
+16343|A nuca é o único ponto fraco deles. Não lembra disso do Corpo de Cadetes?
+16344|Não tenho vontade própria. Sei que isso não é bom, mas é verdade.
+16345|Tanto o Reiner quanto eu só queremos voltar para casa.
+16346|Entrei para o Corpo de Cadetes para chegar ao topo da Polícia Militar, e aqui estou na Exploração.
+16347|Fico impressionado com a determinação do Eren e da Mikasa. Sou o oposto.
+16348|Eles têm um passado bem triste.
+16349|Você tem que ficar em forma.
+16350|Só mantenha o foco no seu objetivo.
+16351|É, acho que vem daí. O que não quer dizer que minha vida tenha sido fácil.
+16352|É, disso eu já sei.
+16353|Isso me lembra: seus pais também eram do Distrito de Shiganshina, né? Sinto muito.
+16354|Acho que eu devia me espelhar nas pessoas mais determinadas à minha volta, se quero mudar de atitude.
+16355|O Corpo de Cadetes foi bem duro na época, mas, olhando para trás, eu me diverti.
+16356|Os bons sempre dizem isso.
+16357|Estávamos todos juntos nessa.
+16358|Isso é graças ao jeito durão do comandante.
+16359|Não esperava tanto cinismo da sua parte. Você não gostou?
+16360|Eu ia dizer isso agora. Criamos laços bem fortes no treinamento.
+16361|Dá para chamar aquilo de jeito durão? Eu achava que a gente só aturava os surtos dele...
+16362|Eu também não pensava que o treino nos levaria a lutar pela vida. Isso faz diferença.
+16363|Eu fiquei de fora, mas soube que houve um confronto bem violento na 57ª Expedição.
+16364|Sorte sua.
+16365|Vou acabar com a Titã Fêmea.
+16366|Missões de busca e aviso de inimigos são cruciais.
+16367|É, eu sei. Mas me sinto culpado ao dizer isso.
+16368|Mm... É, ela é uma ameaça.
+16369|Certo, sua missão. Você cumpriu seus deveres?
+16370|Com certeza as expedições além das muralhas vão continuar e, um dia, vamos participar de uma juntos.
+16371|Às vezes me pergunto se a Annie se sente sozinha, já que só ela foi para a PM.
+16372|Ela escolheu o que queria.
+16373|Ela não parecia gostar de trabalho em equipe.
+16374|Com certeza ela fez novos amigos.
+16375|Tem razão. Ela deve estar aguentando firme, mesmo que se sinta sozinha.
+16376|Isso é bem duro de se dizer. Talvez ela não goste de ficar sozinha, [0:HERO_FRND].
+16377|Deve ter razão. Espero que haja alguém lá que a entenda.
+16378|Talvez eu também devesse ter ido para a PM. Mas aqui estou, na Exploração.
+16379|Preciso melhorar minha postura para dormir. Tem alguma dica?
+16380|Se amarre com uma corda e vá dormir.
+16381|Durma em uma caixa do seu tamanho exato.
+16382|Só durma como sempre dorme.
+16383|Me amarrar com uma corda? Alguém teria que me soltar toda manhã...
+16384|Uma caixa? Eu ia ficar batendo nela ao me virar. Parece desconfortável.
+16385|Dormindo normalmente, fico todo torto. É por isso que pedi conselho.
+16386|Acho que corrigir a postura para dormir não é tão fácil, afinal. Não sei o que fazer.
+16387|Escolhi a PM porque quero ser autossuficiente.
+16388|É preciso coragem para nadar contra a corrente. Nem todos conseguem.
+16389|Isto é uma farsa. Todos que sabem lutar contra Titãs entram para a Polícia Militar e são mandados para longe deles, para o interior.
+16390|Não sei se os cadetes que levam o combate corpo a corpo a sério são sinceros demais ou burros. Nem vale nota!
+16391|O certo é faltar.
+16392|Na verdade, é bom saber.
+16393|Soldados não têm que aprender isso?
+16394|Sim, e foi o que fiz. É um bom jeito de peneirar os esquentadinhos que querem o interior.
+16395|Meu pai me ensinou as técnicas especiais dele. Isto só ajuda gente fraca a se defender.
+16396|Soldados de mentira, sim. A única coisa que vale a pena aprender é a manobra tridimensional.
+16397|Sou da Polícia Militar. Quanto antes me livrar desses soldados de faz de conta, melhor.
+16398|Meu pai me disse que tenho que voltar para casa. Que saco.
+16399|Soldados nunca sabem quando vão morrer.
+16400|Você vai achar o caminho de casa.
+16401|Parece que você tem um bom pai.
+16402|Lá vem essa palavra, "soldado". Mas acho que meu caminho é incomum.
+16403|Você disse isso com tanta facilidade. Mas, sinceramente, quem sabe se vamos voltar vivos?
+16404|Meu pai vive com a cabeça nas nuvens, me forçou a aprender as técnicas de luta dele e sempre foi um pé no saco...
+16405|Por que estou te contando tudo isso? Muda de assunto.
+16406|Alguns desses idiotas cometem o grave erro de me tratar como uma garotinha frágil.
+16407|Como o Eren?
+16408|É mesmo.
+16409|Você é bem forte, na verdade.
+16410|É, o maníaco suicida também. Que raiva!
+16411|Você é um dos poucos que admitem isso. Tem um olhar atento.
+16412|Vejo que preciso te dar umas aulas sobre como me tratar.
+16413|Mas você me entende, embora não dê para saber o que vem por aí.
+16414|Você me vê comendo sozinha em silêncio nas refeições? ...E daí?
+16415|Não sabia que você comia doce.
+16416|É mais fácil comer sozinha?
+16417|Por que não come com os outros?
+16418|O que quer dizer com isso? Não tenho cara de quem gosta de doce? Que grosseria.
+16419|Viu, você entende. Desculpa o mau jeito.
+16420|Não é da sua conta, mas não gosto de comer com os outros.
+16421|Tenho meu próprio jeito de fazer as coisas. Posso confiar que vai me deixar em paz?
+16422|Há outro como eu na PM, nadando contra a corrente.
+16423|Você devia seguir o exemplo dos outros.
+16424|Idiotas.
+16425|Quem? O Marlo?
+16426|Seguir a corrente e roubar dos outros... Que humano da sua parte.
+16427|Então concordamos. Estamos cercados de idiotas.
+16428|Você o conhece? Não sabia que tinha tantos contatos.
+16429|Não quero ser como ele, mas desejo sorte.
+16430|O Eren, aquele ratinho... A Mikasa salva a pele dele toda vez!
+16431|Enxergo a realidade melhor que ninguém. Não vai ser tão fácil vencer os Titãs...
+16432|Ugh, minha mãe é superprotetora demais. Já sou homem feito!
+16433|Ainda não acredito na minha nota do Corpo de Cadetes. Como diabos fiquei abaixo do Eren?
+16434|Os dez primeiros ainda são o topo da turma.
+16435|Foi por causa da cooperação?
+16436|Foi o combate corpo a corpo que decidiu?
+16437|Na época eu queria entrar para a PM, então os dez primeiros já bastavam.
+16438|Está de brincadeira? A Annie ficou em quarto e nunca coopera! Não foi isso.
+16439|Isso nem vale nota, vale? Acho que não foi isso.
+16440|Tsc, tanto faz. Não dá mesmo para mudar a nota com que me formei.
+16441|Ei, espera, a Mikasa e a Annie não se pegaram em uma aula de combate corpo a corpo?
+16442|Acho que a Mikasa ganhou.
+16443|Acho que a Annie ganhou.
+16444|Eu me lembro! Apostei todos os meus jantares na Mikasa!
+16445|Do que está falando? Apostei todos os meus jantares que a Mikasa ia ganhar!
+16446|Não lembra? Não lembra do duelo do século?
+16447|Que luta foi aquela. Tenho saudade de quando a turma toda se empolgava junta.
+16448|Mas aí aquele Titã apareceu no Distrito de Trost, junto com o meu azar. Eu ia para o interior no dia seguinte.
+16449|Mas temos sorte de ter você.
+16450|Se ao menos tivesse atacado um dia depois...
+16451|O principal é que você está vivo.
+16452|O quê, porque liderei o avanço até o quartel-general? Só deu certo porque houve quem sacrificasse a vida.
+16453|Bom, dito assim, soa bem egoísta.
+16454|O Eren disse algo parecido. Tipo "só continue vivo que amanhã você vai para o interior".
+16455|Mas os Titãs não ligam para a nossa agenda. Temos que continuar lutando.
+16456|A 57ª Expedição Além das Muralhas foi bem dura. Nem quero pensar na próxima.
+16457|Eu te cubro.
+16458|É só ficarmos atentos.
+16459|Ainda nem foi marcada.
+16460|Cuidado, nem sabemos em que unidades vamos ficar. Não prometa o que não pode cumprir.
+16461|Pensei o mesmo. Por enquanto, só temos que fazer o que dá.
+16462|Tem razão. Acho que por enquanto vão nos dar outras tarefas.
+16463|Enquanto isso, é só manter a cabeça baixa e fazer o que precisa ser feito.
+16464|Ei, deixa eu te perguntar... Todo mundo diz que tenho cara de cavalo. É verdade?
+16465|Odeio te dizer isto, mas... tem.
+16466|Quem liga para o que eles dizem?
+16467|Acho você um homem bonito.
+16468|Só pode ser brincadeira... droga! Bom, valeu pela sinceridade.
+16469|Não está dizendo isso só para eu mudar de assunto, né? Odeio isso...
+16470|Você acha mesmo? Haha, quer saber? Tem razão!
+16471|Talvez eu deixe o cabelo crescer um pouco. Sabe, para valorizar o rosto.
+16472|Vou derrubar todos os Titãs na próxima luta, e você vai se curvar diante do meu talento!
+16473|Então, hã, não entendi nadinha daquela estratégia de antes... Como assim, "todos os outros entenderam"?!
+16474|Todo mundo da minha vila se gaba de alguém ter se formado entre os dez primeiros. Eu... não posso.
+16475|O comandante pegou muito pesado no Corpo de Cadetes. Ele agarrou minha cabeça e me ergueu...
+16476|Bom, você errou a continência.
+16477|É um rito de passagem.
+16478|Alguns não passaram por nada disso.
+16479|E daí! Como é que os outros sabiam o que fazer?!
+16480|Pois ninguém me explicou isso! Foi um choque tão grande que passei o resto do dia imprestável!
+16481|É, como o Eren e a Mikasa. Por que será...?
+16482|AINDA acho o comandante assustador. Não consigo relaxar quando ele vem para cá.
+16483|Lá em casa, todos diziam que eu era baixo demais para ser soldado, mas olha o capitão Levi! Ele é bem baixinho!
+16484|Ele também pensa bem rápido.
+16485|Na verdade, gente baixa dá bons soldados.
+16486|Shh! Ele vai te ouvir!
+16487|Está dizendo que eu não penso?!
+16488|É o que eu acho! Se bem que o comandante Miche é bem alto.
+16489|Ai, droga! Ufa, desta vez dei sorte.
+16490|O que quero dizer é que o capitão Levi é o cara. Será que um dia vou ser tão bom quanto ele?
+16491|Fiquei morrendo de medo quando atacaram o Distrito de Trost, e aí o Eren encarou o Titã Colossal!
+16492|Ele queria vingança.
+16493|É o inimigo de todos nós.
+16494|Você também se saiu bem lá!
+16495|Eu sei. Um pedaço do portão que ele arrebentou impediu a mãe do Eren de fugir, né?
+16496|A gente não teria abandonado a Muralha Maria se aquela coisa não tivesse atacado Shiganshina.
+16497|Como assim "me saí bem"? Com certeza meu talento natural fez mais do que isso!
+16498|Às vezes sinto que o Eren está em outro nível. Me dá vontade de me esforçar mais.
+16499|Aquela 57ª Expedição... Quando vi, você, o Jean e o Eren estavam todos lá, lutando pela vida.
+16500|Foi uma luta muito difícil...
+16501|Tenho inveja de quem não teve que lutar.
+16502|A gente precisava da sua ajuda.
+16503|E perdemos muita gente boa. Que bom que vocês todos saíram vivos.
+16504|Por que diz isso? O resto de nós também estava dando duro!
+16505|Eu sabia! Eu também queria ter ajudado vocês.
+16506|As expedições são muito perigosas, mas alguém tem que ir. É aí que a gente entra.
+16507|Como será que estão o Martin e a Sunny? Espero que estejam bem... Eles não estavam na vila.
+16508|São seus amigos?
+16509|São da família?
+16510|São seus professores?
+16511|Quase, mas não. São meu irmão e minha irmã.
+16512|É, meu irmão e minha irmã. Sou o irmão mais velho!
+16513|Não, eu é que ensino coisas para eles. São meu irmão e minha irmã.
+16514|Espero que eles estejam bem. E meus pais também.
+16515|Estou ficando com fome. Tem comida aí, [0:HERO_FRND]?
+16516|Pensei em caçar um pouco, mas aqui é tipo uma reserva de animais.
+16517|Lutar contra Titãs é aterrorizante, mas, quando penso no pessoal lá de casa, sei que é o que tenho que fazer.
+16518|Perdemos muita gente na batalha do Distrito de Trost. Vi um dos meus companheiros ser devorado...
+16519|Eu também.
+16520|Acho que você não conseguiu salvá-lo.
+16521|Então por que entrou para a Exploração?
+16522|Você também? Vi oficiais e colegas de turma serem devorados.
+16523|Está de brincadeira? Eu estava dura de medo! Nem a mim eu conseguia ajudar.
+16524|Eu meio que segui meus colegas. O Eren entrou, mas, quando o Jean disse que também ia, eu me inscrevi.
+16525|Depois da batalha do Distrito de Trost, acho que finalmente entendo o que é lutar contra Titãs.
+16526|Uma vez, quando cadete, me obrigaram a correr sem comer, e a Christa me trouxe pão.
+16527|O que você fez para merecer esse castigo?
+16528|Correr de barriga vazia é a pior coisa.
+16529|I-Isso importa? Espera, ninguém mais me chama de garota da batata, chama?
+16530|É mesmo! E me levaram até o limite. Foi horrível!
+16531|Pois é, ela é um amor. Eu nunca conseguiria dar minha ração para alguém!
+16532|Eu teria morrido de fome se ela não tivesse me dado o pão dela! É graças a ela que ainda estou viva e comendo.
+16533|Os Titãs vomitam depois as pessoas que comem, né? Como conseguem viver assim?
+16534|Sem falar que os corpos deles evaporam.
+16535|Você tem observado eles de perto, hein?
+16536|Parece que só precisam da luz do sol.
+16537|Isso também! Se não fosse por isso, daria para comê-los!
+16538|Ei, sou bem dedicada quando quero!
+16539|É surpreendente. Parecem mais plantas ou árvores do que animais.
+16540|Não sei todos os detalhes, claro, mas os Titãs são totalmente diferentes dos outros seres vivos.
+16541|Então, de que tipo de carne você gosta? Vai, me conta!
+16542|Bife.
+16543|Carne defumada.
+16544|Não ligo muito para carne.
+16545|Hum, também adoro bife! É um clássico!
+16546|Ah, sim, carne defumada! Eu sempre comia a das provisões de emergência da minha vila. Meu pai gritava comigo.
+16547|Você... Você não gosta de carne?! Tem certeza de que é humano?
+16548|É a coisa mais gostosa do mundo! Dá para preparar do jeito que quiser!
+16549|Eu caçava direto lá em casa, então deixe o arco e flecha comigo!
+16550|Você daria uma ótima companheira.
+16551|Arco e flecha? Para caçar Titãs?!
+16552|Companheira?! Que jeito é esse de falar? Cuidado para não arranjar confusão com essa!
+16553|E faz muito bem!
+16554|Bom, talvez não de verdade, mas, fechando os olhos, dá para imaginar!
+16555|Se um dia precisarmos de arco e flecha, estarei lá! Vou mudar o que pensam de mim.
+16556|Você está com uma cara boa, [0:HERO_FRND]. Sempre fico feliz em ver um rosto amigo.
+16557|Está tudo bem? Pode falar comigo sempre que precisar.
+16558|Escolhi a Exploração, então quero ser a melhor Exploradora que eu puder.
+16559|Mas acho que minha habilidade não bastava para ficar entre os dez primeiros. Com certeza você está acima de mim.
+16560|Talvez sim.
+16561|É gentil da sua parte, mas você é mesmo melhor que eu. E no entanto... Desculpa, esquece.
+16562|Ah, você também acha... Er, desculpa...
+16563|Não quis dizer nada com isso. Só ando com isso na cabeça há um tempo.
+16564|Mesmo assim, entre os dez primeiros ou não, você escolheu a Exploração.
+16565|Estou pensando em ir ao estábulo mais tarde. Quero ver como estão os cavalos.
+16566|Tem algo errado com eles?
+16567|Você gosta mesmo de cavalos, né?
+16568|Por que não descansa um pouco?
+16569|Não, nada de especial. Só quero ver o que andam fazendo.
+16570|Gosto. E eles são muito importantes para a Exploração!
+16571|Pareço cansada? Porque estou me sentindo bem.
+16572|Além disso, cuidar dos cavalos me relaxa. Você devia tentar conhecê-los melhor.
+16573|[0:HERO_FRND], posso perguntar o que você acha da Ymir?
+16574|Ela é meio babaca.
+16575|Nunca sei o que ela está pensando.
+16576|Parece difícil se dar bem com ela.
+16577|Não é verdade. Ela é bem legal, só que... nunca demonstra...
+16578|É, nem eu sei o que ela pensa. Mas, no fundo, ela é muito legal.
+16579|Entendo... Bom, não posso te culpar, pelo jeito como ela age. Mas no fundo ela é um doce.
+16580|Quero poder confiar nela, não importa o que os outros pensem.
+16581|Espero estar fazendo minha parte. Não estou atrapalhando, estou?
+16582|Você nos ajuda o tempo todo.
+16583|Você traz calma para a tropa.
+16584|Só continue como está.
+16585|Você acha? Ufa!
+16586|Fico feliz em ouvir isso, mas também quero ser útil.
+16587|Certo, então... O que você quer dizer com isso?
+16588|Por favor, me avise assim que eu começar a dar trabalho, tá?
+16589|Quer treinar comigo um dia, [0:HERO_FRND]? Preciso continuar melhorando.
+16590|Quando quiser!
+16591|Claro, quando eu tiver tempo.
+16592|Você já está indo bem.
+16593|Mas não se sinta na obrigação! Só quando tiver tempo.
+16594|Tudo bem! Não quero tomar muito do seu tempo.
+16595|É mentira! Acho que não estou contribuindo o bastante.
+16596|Quero lutar de verdade. Estou cansada de ser protegida.
+16597|Ei, [0:HERO_FRND], vem cá. Vamos matar o serviço.
+16598|Aonde você vai? Não deve ser ver a Christa, né?
+16599|Ugh, essas tarefas que nos dão são as piores. Talvez eu vá ver a Christa, afinal.
+16600|Ei, você não está atrás dela, está?
+16601|O quê? De jeito nenhum.
+16602|Não entendi.
+16603|Não, mas gosto muito dela mesmo assim.
+16604|Tem certeza? Você está agindo estranho.
+16605|O que tem para não entender? Está se fazendo de bobo?
+16606|Se gosta dela, uma hora vai acabar indo atrás, né? Hein?
+16607|Experimente encostar um dedo na minha Christa. Vai ver o que acontece.
+16608|Me diz uma coisa. Por quem você arrisca a vida?
+16609|Só por mim.
+16610|Pelos meus amigos.
+16611|Pela humanidade.
+16612|Há respostas piores. Pelo menos é sincero.
+16613|Pelos amigos? Hah! Vai fazer eles chorarem.
+16614|Pela humanidade! Heh. Essa é uma boa resposta.
+16615|Mas morrer por alguém é bobagem. Em vez disso, viva por você.
+16616|Está olhando o quê?
+16617|Está faltando ao treino?
+16618|Está com raiva de mim?
+16619|Não estou faltando a nada. Só tirando o descanso de que preciso.
+16620|Não, minha cara é assim mesmo. Melhor que ficar sorrindo feito idiota o tempo todo, né?
+16621|Entendeu? Agora some daqui.
+16622|Ahhh, nunca acontece nada divertido por aqui?
+16623|Não é bem a hora...
+16624|Ninguém está muito no clima...
+16625|Vamos dar uma festa!
+16626|O quê? Sempre é a hora! O que tem de errado em viver por um pouco de diversão?
+16627|O quê? Tira essa cara de preocupação. Vai me deixar para baixo também.
+16628|Haha, foi a melhor coisa que você disse hoje! Mas os oficiais vão nos dar bronca se pegarem a gente.
+16629|Só quero viver a vida ao máximo. Ninguém me diz o que fazer, nem deixo que reclamem do que faço.
+16630|Estou cercada de idiotas. Isso cansa.
+16631|Deixa eu adivinhar... O Conny?
+16632|Deixa eu adivinhar... A Sasha?
+16633|Quem é desta vez?
+16634|Burro E teimoso. Mas pelo menos ele sabe que é burro.
+16635|Heh, sempre escondendo as origens com aquela pose educada. Ela devia deixar sair o sotaque que tem.
+16636|Sei lá. Mas não é você.
+16637|Talvez eu vá bater um papo com a minha querida Christa.
+16638|O que foi, [0:HERO_FRND]? Se tem tempo para falar comigo, tem tempo para limpar o alojamento.
+16639|Se tem dúvidas sobre seus deveres, fale com o Erwin ou a Hange. Não cuido de tática.
+16640|Aprendi sozinho. Ninguém me mostrou como lutar.
+16641|Talvez eu já tenha perguntado, mas por que você entrou para a Exploração?
+16642|Nem eu sei ao certo.
+16643|Vingar seus pais... Entendo.
+16644|Boa resposta.
+16645|Não sabe ao certo? Mas vai estar pronto quando chegar a hora?
+16646|Para mim, não faz diferença por que você está aqui. Isso cabe a você decidir. Só não se arrependa.
+16647|É melhor achar um jeito de se dar bem com a Hange, [0:HERO_FRND].
+16648|Quero ajudar como puder.
+16649|O senhor não gosta da Hange?
+16650|Que obediência. Aprendeu a lição?
+16651|Pode ajudar como quiser. Só não exagere.
+16652|Hmph. Não é nada disso, mas vou parar enquanto estou ganhando.
+16653|Aquela quatro-olhos maluca se perde mesmo na pesquisa de Titãs.
+16654|O que foi, [0:HERO_FRND]? Está segurando para não se borrar?
+16655|Não! Por quê?
+16656|Tudo sob controle nesse setor!
+16657|Isso é de mau gosto, senhor!
+16658|É o que a sua cara está me dizendo. Relaxe.
+16659|Ótimo. Descansar.
+16660|Existe algum prêmio por ter bom gosto?
+16661|Não que importe, mas relaxe os ombros. Fico cansado só de olhar.
+16662|Ninguém amadurece até voltar vivo. Por essa lógica, você já amadureceu por completo.
+16663|Obrigado, senhor!
+16664|Ainda estou na metade do caminho, senhor!
+16665|Isso faz do senhor um velho enrugado?
+16666|Eu não estava te elogiando. Todos na Exploração fizeram o mesmo.
+16667|Pensar assim vai te ajudar a ficar mais forte. Soldados pela metade morrem em vão.
+16668|Continue sobrevivendo até chegar ao topo. Não morra na próxima missão!
+16669|Você acha que consegue destruir os Titãs?
+16670|Isso depende do Eren, senhor.
+16671|Não sei, senhor.
+16672|Espero que o senhor consiga. Mas não sabemos o que vem pela frente.
+16673|O Eren é nosso trunfo. Ele só vale tanto quanto a base que construirmos para ele.
+16674|Justo. Não sabemos o que o futuro reserva.
+16675|De qualquer jeito, o caminho é longo. Temos que fazer o possível para mudar o mundo enquanto vivemos.
+16676|Ah, mais um ótimo dia para a pesquisa! Que tipo de experimento vou fazer hoje?
+16677|Não se chega a lugar nenhum só com ódio dos Titãs. Eu tento vê-los por outro ângulo.
+16678|Cada avanço na pesquisa de Titãs exige que a humanidade também dê um passo à frente.
+16679|Ainda há muito que não sabemos sobre eles. É preciso conhecer o inimigo para derrotá-lo.
+16680|Preciso capturar um novo espécime logo. De que tipo devo capturar, [0:HERO_FRND]?
+16681|Um Anormal
+16682|Um Titã grande
+16683|Um Titã fofo.
+16684|Sim, os Anormais são cheios de mistérios! Mas capturar um pode ser difícil.
+16685|Ah, sim, o modo de vida deles pode variar com o tamanho! Boa ideia, vou estudar isso!
+16686|Claro! Fofura é sempre prioridade na captura de Titãs! Mas isso não me ajuda a decidir...
+16687|Obrigada! Vou levar suas sugestões em conta e fazer uns planos de captura!
+16688|Preciso falar com alguém sobre um teste de armas, mas todo mundo para de ouvir na metade...
+16689|Mas você vai me ouvir, né, [0:HERO_FRND]? Não vai?
+16690|Eh, vou passar.
+16691|Vou, mas só um pouquinho.
+16692|Se acha que posso ajudar, com certeza.
+16693|O quêêêê! Este experimento vai ajudar a salvar a humanidade, com certeza! Quer dizer, demora um pouco para explicar, mas...!
+16694|Sério?! Tá, então, você deve ter visto isto em aula, mas vamos rever a história do armamento contra Titãs...
+16695|(Você acaba ouvindo Hange por várias horas.)
+16696|Sério?! Oba! Obrigada! Agora, vamos ver a história do armamento contra Titãs...
+16697|O 104º é uma turma tão interessante! O que você lembra do Corpo de Cadetes?
+16698|A Sasha comendo batata na cerimônia de abertura.
+16699|A briga do Eren com o Jean
+16700|Nada em especial.
+16701|Ah, a Sasha sempre foi assim. Só ela para comer uma batata na frente do comandante!
+16702|Será que eles sempre brigaram assim? A Mikasa não tentou separar?
+16703|Ah... Bom, não dá para lembrar de tudo!
+16704|Mal posso esperar para ver aonde todos nós vamos chegar!
+16705|Então, [0:HERO_FRND], como foi sua primeira expedição além das muralhas?
+16706|Aterrorizante.
+16707|Como foi a sua primeira expedição?
+16708|Não acredito que sobrevivi.
+16709|Eu acredito. Também fiquei apavorada na primeira vez.
+16710|Minha primeira expedição? Foi bem assustadora.
+16711|Sei como é. Mas, se sobreviveu a isso, você vai ser um ótimo soldado.
+16712|Com certeza você vai sair em muitas outras expedições, mas quero que se lembre do que sentiu nesta.
+16713|Tenho muitos bons soldados entre meus subordinados, mas o Moblit é o mais confiável.
+16714|Se eu tivesse que achar um defeito nele... Hum, vejamos. Ele sempre me interrompe na parte mais emocionante do experimento.
+16715|Não é a função dele cuidar da superior?
+16716|Fazer o quê, né?
+16717|Nossa, o Moblit...
+16718|Ah, eu sei! Ele me mantém a salvo enquanto faço o que faço!
+16719|Não, não, não! Passo muito tempo montando esses experimentos! O mínimo é ele me deixar assistir!
+16720|Não é tão ruim. Eu com certeza estaria morta se não fosse ele. Devo muito a ele!
+16721|Certo, chega de conversa por agora. Preciso planejar o próximo experimento! E achar o Moblit também.
+16722|Ótimo trabalho lá fora, [0:HERO_FRND]. Espero mais do mesmo na próxima missão.
+16723|Desculpe por exigir tanto de um novato, mas estamos com falta de pessoal no momento.
+16724|Você ainda é bem jovem e tem potencial. Não vá morrer lá fora.
+16725|Foi a Hange que viu algo em você?
+16726|Sim, senhor. Devo muito a ela.
+16727|Sim, senhor. Para o bem ou para o mal.
+16728|Eu escolhi meu próprio caminho.
+16729|A Hange vai gostar de ouvir isso.
+16730|Não foi você quem, no fim, decidiu entrar para a Exploração?
+16731|Justo. Talvez você tivesse escolhido a Exploração com ou sem a intervenção dela.
+16732|Para mim, você é muito valioso para a equipe. Continue com o bom trabalho.
+16733|Você está além da muralha, sem cavalo nem equipamento, com um Titã vindo na sua direção. O que faz?
+16734|Peço ajuda.
+16735|Subo em uma árvore.
+16736|Primeira prioridade? Fugir.
+16737|É verdade, eu não disse que você estava só. Bem observado. Sim, peça ajuda se houver chance de chegar a tempo.
+16738|Bem pensado. No chão, com certeza não dá para correr mais que eles.
+16739|A chance de conseguir isso sem cavalo é pequena. É melhor pensar em outra coisa.
+16740|Situações assim são bem prováveis agora que você está na Exploração. Tenha isso em mente e continue se planejando para elas.
+16741|Conheço o Levi, o Miche e a Hange há um bom tempo.
+16742|Como era o capitão?
+16743|Como era o Miche?
+16744|A Hange sempre foi esquisita?
+16745|Ele vivia no subterrâneo da capital. Devia perguntar a ele sobre isso.
+16746|O Miche está aqui há mais tempo que o Levi, mas não tenho a impressão de que tenha mudado muito.
+16747|Não a acho tão esquisita, mas isso foi antes de ela ter curiosidade sobre como os Titãs são feitos.
+16748|Ninguém sabia que havia humanos capazes de virar Titã até o Eren descobrir seu poder.
+16749|Ele é nossa única esperança.
+16750|Tenho orgulho dele.
+16751|O Eren está bem?
+16752|De fato, ele é um raio de esperança para nós. Temos que protegê-lo a todo custo.
+16753|Como colega ou como amigo? De todo modo, você também deve se esforçar e conquistar o respeito dele.
+16754|Ele também é sua responsabilidade. Temos que protegê-lo a todo custo.
+16755|Farei o que for preciso para garantir a continuidade da Exploração.
+16756|Qualquer coisa?
+16757|Estou com o senhor.
+16758|Sim. Não há futuro sem a Exploração. É a única razão de que preciso.
+16759|Sim. Não há futuro sem a Exploração. E, portanto, nenhuma esperança de você se vingar.
+16760|Espero que continue nos emprestando sua força. Contamos com você, [0:HERO_FRND].
+16761|Oi, [0:HERO_FRND]. Como vão as coisas?
+16762|Parece que você tem dado duro, [0:HERO_FRND].
+16763|Será que o Jean e o Eren vão brigar hoje de novo?
+16764|Toda a humanidade gira em torno do rei, por isso quero entrar para a Polícia Militar e servi-lo.
+16765|Que tipo de pessoa você acha que o rei é?
+16766|Você não quer combater os Titãs?
+16767|Para que serve a Polícia Militar, afinal?
+16768|Não posso dizer por experiência, mas com certeza é um grande homem.
+16769|Se for preciso, claro que vou lutar. Afinal, defender a humanidade é dever de todos nós.
+16770|É preciso manter a paz também dentro das muralhas, e acho que a Polícia Militar tem um papel importante nisso.
+16771|Não quero só fugir e me esconder atrás das muralhas. Quero mesmo servir como soldado.
+16772|[0:HERO_FRND], quem de nós você acha que seria o melhor líder?
+16773|Espera, sério...? Acho que o Jean seria um líder melhor.
+16774|Você também? O Jean tem o dom de entender a situação e agir de acordo.
+16775|O Reiner com certeza tem potencial de líder. Mas eu não descartaria o Jean tão rápido.
+16776|Um líder precisa saber avaliar com precisão o que deve ser feito a cada momento.
+16777|Desde que virei soldado, soube que teria que encarar a morte. Só não quero que ela seja sem sentido...
+16778|Então você aceitaria uma morte com sentido?
+16779|Existe morte sem sentido?
+16780|Também não vou morrer em vão.
+16781|Bom, se eu for morrer de qualquer jeito. Se dar minha vida salvasse a de outra pessoa, talvez, sim.
+16782|Imagina morrer sozinho, sem ninguém notar... Só de pensar já me arrepio.
+16783|É... Chegamos tão longe e treinamos tanto para desperdiçar tudo.
+16784|Mas acho que nenhum de nós decide como vai morrer. Essa escolha não é nossa...
+16785|O que você acha do Jean, [0:HERO_FRND]?
+16786|Dá para confiar nele.
+16787|Ele fala demais.
+16788|Ele é um amigo de verdade.
+16789|Com certeza é o tipo de cara com quem se pode contar quando a coisa piora.
+16790|Não discordo... Mas ele melhorou. Já foi ainda pior.
+16791|Sinto o mesmo. É o tipo de amigo que você quer ao lado quando há vidas em jogo.
+16792|Ele não é o cara mais forte, mas acho que é por isso que é mais fácil confiar nele.
+16793|Por que o instrutor Keith tem que ser tão assustador?
+16794|Ele não é mais tão assustador.
+16795|É só a cara dele.
+16796|Por que um dos melhores como você tem medo dele?
+16797|Você acha? Só de lembrar da nossa cerimônia de entrada já me arrepio.
+16798|Você acha? Não sei se é só o olhar severo que o torna tão intimidador.
+16799|Eu não estava no topo. Só me metia em menos encrenca que o Conny ou a Sasha.
+16800|Sei que ele só é duro para o nosso bem, mas isso não o deixa menos assustador.
+16801|Oi, [0:HERO_FRND]. Espero que esteja pronto para mais um dia!
+16802|Como você acha que seria a vida se não houvesse Titãs?
+16803|Se eu dominar meu DMT, devo conseguir derrubar Titãs também... né?
+16804|Sou do Distrito de Trost, então volto para casa quando dá.
+16805|Que bom para você.
+16806|Tem que cuidar dos seus pais.
+16807|Será que o Jean também vai para casa?
+16808|Ah, é. Você é de Shiganshina, né? Quando salvarmos o mundo, você vai voltar para casa!
+16809|É, é... Temos que cuidar da família enquanto podemos, né.
+16810|Provavelmente não. Tenho quase certeza de que ele disse que não liga para isso.
+16811|Hoje em dia não dá para achar que a casa vai estar sempre lá. Sou grato pela minha.
+16812|Como a Mikasa é tão boa com o DMT?
+16813|É mais um talento natural.
+16814|Treino sem descanso!
+16815|Um dia você chega lá.
+16816|Então o resto de nós nem devia tentar?
+16817|É, acho que é o único jeito. Mas eu estou tentando.
+16818|Verdade. Acho que é questão de se acostumar. Mesmo assim, vai exigir treino.
+16819|Talvez eu nunca chegue ao nível dela, mas espero ficar bom o bastante para lutar...
+16820|O que raios são os Titãs, afinal?
+16821|Os Titãs são humanos.
+16822|Precisamos pesquisar mais.
+16823|Ah, claro. Como você saberia, hein?
+16824|Ah, vá, não são, não. Não têm inteligência, evaporam quando morrem...
+16825|Verdade. Nunca vamos levar vantagem contra um inimigo que nem entendemos.
+16826|Mas acho que não cabe a mim me preocupar com isso.
+16827|Sempre que vejo o Eren em ação, sinto que preciso me esforçar mais.
+16828|Vamos nós dois fazer o melhor possível.
+16829|Não se acomode.
+16830|O Eren está em outro nível.
+16831|É, não podemos deixar o Eren nos ofuscar!
+16832|É... Mas não precisa ser tão direto. Estou tentando, sabe?
+16833|Eu sei, nem devíamos nos comparar a ele. Mas ele acaba contagiando a gente assim.
+16834|Posso não ser um ás nato, mas escolhi ser soldado, então quero pelo menos ser útil.
+16835|Nós, do 104º, passamos por muita coisa juntos. Espero que a gente sempre se apoie.
+16836|Vamos todos sobreviver a isto juntos.
+16837|"Sempre" é difícil de desejar.
+16838|Isso inclui você também. Conto com você, sabia?
+16839|Sobreviver, é. Dá um pouco de medo pensar nisso em termos de vida ou morte...
+16840|Com certeza alguns de nós vão seguir caminhos diferentes, mas isso não quer dizer que não estejamos juntos, né?
+16841|Só sinto que o laço que temos como colegas é algo especial. Algo por que lutar.
+16842|Ufa... É difícil continuar com o instrutor sempre pegando no pé, né?
+16843|Depois de ouvir o Eren, sei o que tenho que fazer. Preciso entrar para a Exploração e lutar contra aqueles Titãs.
+16844|A Sasha tem razão. Se retomarmos nossas terras dos Titãs, todos nós vamos finalmente comer carne boa e suculenta de novo.
+16845|A Sasha roubou carne da ração dos oficiais de novo. Todo mundo tem fome, mas queria que ela parasse...
+16846|Precisamos retomar nossas terras dos Titãs.
+16847|Por que não divide sua ração com ela?
+16848|Não há quem a segure...
+16849|É. Se conseguirmos, todo mundo vai poder comer à vontade.
+16850|Ah, vá, por que eu? Mas acho que, se fosse só um pouquinho...
+16851|Sério...? Bom, se pensar em alguma coisa, me avise, [0:HERO_FRND]!
+16852|Ei, o Jean com certeza gosta da Mikasa, né? É tão óbvio!
+16853|Mas já a Mikasa...
+16854|Quem se importa?
+16855|Né? Ele vive espiando ela. Mas a Mikasa só tem olhos para o Eren. Coitado.
+16856|É, ela só pensa no Eren. Coitado do Jean...
+16857|O quê! Todo mundo se importa! Nossa, [0:HERO_FRND]...
+16858|Ei, por que não pergunta para ele um dia? Talvez ele se abra com você.
+16859|A Annie sempre come sozinha, né. Eu queria conversar mais com ela, mas...
+16860|Ei, [0:HERO_FRND], que tal a gente chamar a Annie para jantar com nós dois hoje?
+16861|Sobre o que a gente conversaria...?
+16862|Tá, pode ser.
+16863|Ótimo! Então vamos sentar com ela no jantar de hoje!
+16864|Tudo bem, eu falo para preencher o silêncio! Com certeza ela também vai ter muito a dizer.
+16865|Não fale como se fosse um sacrifício. É uma boa chance de conhecê-la.
+16866|Eu também queria conversar mais com você. Então vamos ter uma boa conversa no jantar!
+16867|[0:HERO_FRND], as missões da Exploração são difíceis, mas não podemos deixar o Eren e os outros nos passarem para trás!
+16868|Acho mesmo que não dá para ganhar deles.
+16869|Vamos buscar uma promoção rápida!
+16870|Vou tentar...
+16871|Tá, talvez eles tenham ganhado da gente no treinamento, mas até o instrutor disse que nota não é tudo!
+16872|Isso aí! E também não vou perder para você!
+16873|Ei, você pode não ter ficado entre os dez primeiros, mas para mim ainda está no topo! Tenha confiança!
+16874|Eu sempre levava bronca no treinamento, mas ainda consigo fazer isto!
+16875|Foram três anos longos e difíceis, mas que bom que aguentei até o fim.
+16876|Como foram os últimos três anos para você, [0:HERO_FRND]?
+16877|Péssimos...
+16878|Moleza.
+16879|É... Tantos de nós foram mandados embora. E ainda tinha o instrutor...
+16880|Sério?! Uau, [0:HERO_FRND], que impressionante. Mesmo depois de tudo aquilo...

@@ -1,0 +1,303 @@
+18011|Espero um dia ver a vitória da humanidade ao seu lado.
+18012|Está todo mundo aqui? Eu queria perguntar uma coisa.
+18013|[0:HERO_FRND], com você eu consigo mesmo trabalhar. Não sei explicar, mas sei que é verdade.
+18014|Talvez seja porque nossos estilos de luta combinam. Mas deve ser só coisa da minha cabeça.
+18015|Que bom que trabalhamos tão bem juntos! Será que os outros viram?
+18016|[0:HERO_FRND], você está mesmo se esforçando! Mas não posso deixar que me passe.
+18017|Dito isso, devíamos cooperar sempre que der. Afinal, ainda somos amigos.
+18018|Você sempre vê as coisas de cabeça fria. Aconteça o que acontecer, nunca entra em pânico.
+18019|É uma qualidade crucial em batalha. Eu faria bem em imitá-la.
+18020|Quando treino perto de você, [0:HERO_FRND], me saio muito melhor.
+18021|Saber como o outro vai agir sem dizer uma palavra... Não seria ótimo chegarmos a isso um dia?
+18022|[0:HERO_FRND], o Jean está com medo de que você se saia melhor que ele.
+18023|Só os dez primeiros entram na Polícia Militar. Que vença o melhor cadete.
+18024|Ei, [0:HERO_FRND]. Parece que você progride muito a cada vez que te vejo.
+18025|Você deve acabar entre os dez primeiros. Por que não tenta a Polícia Militar como eu?
+18026|Às vezes me pergunto o que eu teria feito no seu lugar.
+18027|Mas não dá para mudar quem somos. Enfim, vamos passar por este treinamento juntos!
+18028|[0:HERO_FRND], não temos muito mais tempo juntos, então quero conversar com você enquanto posso.
+18029|Já aceitei que vou lutar contra Titãs pelo bem da humanidade. É para isso que existem soldados, e é para isso que treinamos.
+18030|Mas você tenta encarar as dificuldades por conta própria. É por isso que tenho orgulho da nossa amizade.
+18031|O instrutor Sadies me chamou, mas não quero ir de jeito nenhum.
+18032|[0:HERO_FRND], você é mesmo fora de série! Passa pelos treinos mais duros como se não fossem nada.
+18033|Queria ser forte como você. Ei, você se importaria de vir junto da próxima vez que eu for treinar por conta própria?
+18034|Está conhecendo os outros cadetes, [0:HERO_FRND]?
+18035|A hora de conhecer todo tipo de gente é agora, porque, quando os caminhos se separarem, quase não vão mais se ver.
+18036|Ei, eu estava te esperando! Vamos chamar a Mina para fazer aquilo de que falamos.
+18037|Você tem mesmo energia, como sempre, [0:HERO_FRND]. Qual é o segredo?
+18038|Da próxima vez, me conta tudo. Quero aprender o máximo que puder com você.
+18039|Ei, [0:HERO_FRND]. Quer jogar conversa fora tomando alguma coisa mais tarde?
+18040|É exaustivo viver no limite o tempo todo. Não aguento se não tiver uma folga de vez em quando.
+18041|Algum problema com a inspeção do equipamento e tal? É só me avisar se tiver dificuldade com alguma coisa.
+18042|Companheiros se ajudam. É assim que é, então não tenha vergonha. Eu não vou ter.
+18043|[0:HERO_FRND], você é do Distrito de Shiganshina, né? Então já viu um Titã de verdade de perto.
+18044|Aposto que as pessoas admiram sua coragem por ter sobrevivido para contar.
+18045|[0:HERO_FRND], você leva jeito para soldado. Mas não sei explicar por que acho isso.
+18046|Enfim, vou dar tudo de mim no treino para você não me deixar para trás.
+18047|O treinamento é duro, e o instrutor Sadies é aterrorizante. Às vezes só quero fugir de tudo isso.
+18048|Mas ainda estou aqui por causa dos outros cadetes, principalmente você, [0:HERO_FRND]. Te devo muito.
+18049|Vi você treinando, [0:HERO_FRND], e preciso dizer: você é tão incrível quanto eu pensava.
+18050|A Mikasa e o Reiner também impressionam muito, mas você está em outro nível. Sei que posso mesmo contar com você.
+18051|Não sei se a humanidade vai vencer os Titãs, mas, quando vejo você e o Eren, sinto que não devo desistir.
+18052|Então, mesmo que os Titãs ataquem, vou ficar firme e lutar. Afinal, foi para isso que aprendi a usar o DMT.
+18053|Podemos fazer qualquer coisa se trabalharmos juntos! Então vamos continuar nos ajudando, [0:HERO_FRND]!
+18054|O instrutor Sadies me chamou. O que será que ele quer?
+18055|Está aguentando firme, [0:HERO_FRND]? O treinamento é bem pior do que pensei. Estou quase desistindo.
+18056|Mas não vou desertar. Se eu fizesse isso, seria como se o instrutor Sadies vencesse, e eu não aguentaria viver com isso!
+18057|Já conhece todo mundo, [0:HERO_FRND]?
+18058|Seus companheiros são especiais, cada um do seu jeito. Todos merecem ser valorizados.
+18059|Ah, [0:HERO_FRND]! O Thomas está te procurando. Acho que é sobre aquilo, então vamos atrás dele.
+18060|Não está cansado, [0:HERO_FRND]? Você parece bem, mas achei bom perguntar.
+18061|Tenho inveja da sua força e energia. Para falar a verdade, estou só o pó.
+18062|[0:HERO_FRND], que tal a gente ter uma boa conversa mais tarde?
+18063|Falar de coisas do dia a dia com você é a distração perfeita!
+18064|[0:HERO_FRND], tem dormido o bastante? E comido bem?
+18065|Pode falar comigo se algo te preocupar. Até eu posso ser útil às vezes.
+18066|Você quer vingar seus pais, não quer, [0:HERO_FRND]? Esse propósito tão claro é a sua força.
+18067|Eu ainda não me comprometi por completo a ser soldado. Aposto que é por isso que o instrutor Sadies pega tanto no meu pé.
+18068|Quando te vejo se esforçando tanto, [0:HERO_FRND], sinto que eu podia fazer melhor.
+18069|Não posso desistir agora. Vou continuar tentando com todas as forças!
+18070|Acho que nunca vou ser tão boa quanto você, [0:HERO_FRND], mas ainda quero ser soldado. Aí talvez eu possa ser útil.
+18071|Vai torcer por mim? Eu também vou torcer por você!
+18072|[0:HERO_FRND], obrigada por sempre pensar em mim.
+18073|Eu teria desertado há muito tempo se não fosse você. Mas, graças a você, consegui chegar até aqui.
+18074|De todos os nossos colegas, sinto que me aproximei mais de você. Você também sente isso?
+18075|Não importa o que nos espera, quero guardar nossa relação para sempre.
+18076|Então, mesmo sendo meio constrangedor dizer isto agora, espero que a gente sempre possa contar um com o outro, [0:HERO_FRND].
+18077|Soube que só os dez primeiros podiam escolher, mas acredito que você tem o que é preciso.
+18078|Por enquanto, só faça tudo o que puder para não morrer.
+18079|(Snif...) Achei mesmo que tinha sentido seu cheiro.
+18080|Como eu disse antes, o treino para farejar sua habilidade especial... não é para os fracos.
+18081|(Snif...) Seu rosto não mostra medo nenhum. Gosto desse olhar.
+18082|Ah, veio para o treino de sempre de novo? Desculpe, mas não tenho tempo agora.
+18083|Volte outra hora. Vou tentar arranjar um tempo.
+18084|Vamos ao treino de sempre de novo. Venha comigo.
+18085|Ainda não sei qual é a sua habilidade especial, mas já vi como você é bom.
+18086|Não foi bonito, mas você conseguiu acompanhar Nanaba e Gelgar. Devia ter orgulho de si.
+18087|Veio treinar? Desculpe, mas fiquei ocupado de novo. Volte outra hora.
+18088|Pensei um pouco em qual pode ser sua habilidade especial. Da próxima vez, devo conseguir descobrir.
+18089|Vamos continuar com o treino de sempre. Me encontre no refeitório mais tarde.
+18090|Está usando sua audição sobre-humana? Pode ser difícil usá-la em missão logo de cara, mas...
+18091|Não dominei meu olfato da noite para o dia. O truque é descobrir o que funciona para você.
+18092|Você tem impressionado muito. Parece que ficou bem hábil com essa audição sobre-humana.
+18093|Eu tenho um supernariz, e você tem superouvidos. Heh heh, com habilidades assim, sinto uma espécie de parentesco com você.
+18094|[0:HERO_FRND], você precisa afiar essa sua habilidade especial. Com meu nariz e seus ouvidos, vamos levar a Exploração à vitória.
+18095|Ah, [0:HERO_FRND]. Desculpe por estar sempre ocupado com a comandante.
+18096|Ufa... Estou exausto.
+18097|Você tem impressionado muito. A comandante está muito satisfeita.
+18098|Esta será a hora da verdade para a nossa pesquisa de Titãs. Espero poder contar com você.
+18099|Devemos muito a você, [0:HERO_FRND]. É por sua causa que nossa pesquisa avança.
+18100|Mas não dê um passo maior que a perna, tá? Às vezes a comandante exige o impossível.
+18101|Ufa... Ah, é você, [0:HERO_FRND].
+18102|O que foi, [0:HERO_FRND]? A comandante fez mais algum pedido maluco?
+18103|Se houver algo que eu possa fazer, dou uma mão quando quiser.
+18104|Ah, é você, [0:HERO_FRND]. Já nos conhecemos há um bom tempo, hein?
+18105|Vamos continuar a pesquisa pelo futuro da humanidade. Ainda há muito a fazer.
+18106|Odeio ver a comandante tão para baixo.
+18107|Obrigado pelo esforço incansável, [0:HERO_FRND]. É por sua causa que chegamos até aqui.
+18108|Nos esperam batalhas ainda mais duras que as de antes, mas sei que você está à altura.
+18109|Agora dependemos completamente de você.
+18110|Nem a comandante nem eu teríamos chegado tão longe sem você, [0:HERO_FRND].
+18111|Espero que continue nos ajudando, pela tropa e por toda a humanidade. Contamos com você, [0:HERO_FRND].
+18112|Você pode ser só um cadete, mas gosto desse olhar. Esperamos coisas boas de você.
+18113|Antes disso, vai precisar de muita experiência, então continue se esforçando.
+18114|Mesmo estando entre a elite agora, não pense que pode relaxar no treino diário.
+18115|Você leva as coisas a sério, como eu. Acho que vamos nos dar muito bem.
+18116|[0:HERO_FRND], soube que às vezes te nomeavam líder no treinamento do Corpo de Cadetes.
+18117|Um líder pode matar um companheiro com uma única decisão ruim. Mas sinto que você vai aguentar esse peso.
+18118|Dizem que só os dez primeiros cadetes contam, mas, para mim, você tem o que é preciso.
+18119|Acho que não era para ser. Mas não se preocupe, sua sorte com certeza vai melhorar depois da formatura.
+18120|Desde que virei soldado, sei que um dia posso acabar devorado por um Titã. Mas não pretendo cair sem lutar.
+18121|Quer dizer, para o inferno com essa história de aceitar a morte com bravura, né, [0:HERO_FRND]?
+18122|Você sempre troca o gás e as lâminas como manda o manual. Mas é tempo bem gasto, pode ser a diferença entre a vida e a morte.
+18123|Não se pode descuidar do menor detalhe se quiser sobreviver. E vejo que você sabe bem disso.
+18124|Você não tem mesmo vergonha de falar comigo, apesar de eu ser de outra tropa.
+18125|Não que eu esteja reclamando. Não me incomodo de conversar com soldados jovens.
+18126|Você impressiona bastante para quem não tem uma habilidade especial como a do Jaeger.
+18127|Se alguém vai derrotar aqueles Titãs com jeito de gente, provavelmente será você, embora eu nunca tivesse imaginado.
+18128|Tenho ouvido falar dos seus feitos, [0:HERO_FRND]. Parece que sua reputação anda crescendo.
+18129|Você é um talento raro, isso é certo, mas de um jeito diferente da Ackermann.
+18130|Rico e Mitabi, do Esquadrão de Elite, assim como meus superiores e subordinados na Estacionária, são todos companheiros queridos.
+18131|Mas, ultimamente, eu incluiria você na lista de pessoas importantes para mim.
+18132|É meio constrangedor admitir, mas, como soldado, eu tinha que dizer.
+18133|Você parece muito capaz. Bem impressionante para um cadete.
+18134|Como soldado, é preciso estar pronto para morrer a qualquer momento, mas, se for morrer, faça valer a pena.
+18135|Você devia conhecer bem os outros cadetes. A maioria ainda está viva, mas...
+18136|Onde há soldados e batalhas, há baixas inevitáveis. Mas acho que não preciso te dizer isso.
+18137|Tenho conversado muito com você ultimamente. Não que eu esteja reclamando.
+18138|É importante estreitar laços com outras tropas. Afinal, Exploração e Estacionária muitas vezes lutam lado a lado na linha de frente.
+18139|Parece que você ficou ainda mais forte, [0:HERO_FRND]. Afinal, novatos precisam de experiência em batalha para crescer.
+18140|Você é a nata da nata. Queria ter alguém como você sob meu comando.
+18141|Ian, Mitabi...
+18142|Eles te devem muito pelo que fez na missão de retomada de Trost. Seu esforço na operação de limpeza foi especialmente impressionante.
+18143|Não foram só o Jaeger e a Ackermann. Você também contribuiu muito para o sucesso da operação.
+18144|O capitão Kitz não queria encontrar o Jaeger, mas acho que foi melhor conversarem cara a cara.
+18145|Graças a você, houve algum progresso. E sou grata por isso, [0:HERO_FRND].
+18146|Parece que o Jaeger está no Esquadrão de Operações Especiais, mas soube também que vocês muitas vezes entram em ação juntos.
+18147|O poder dele ainda é instável, o que torna sua missão perigosa. Mas quero que faça o melhor que puder, [0:HERO_FRND].
+18148|Vamos encontrar o Jaeger agora, conforme a agenda do capitão.
+18149|Devo agradecer mais uma vez, [0:HERO_FRND]. Seu ótimo conselho me ajudou a entender como o Jaeger se sente.
+18150|É como se você tivesse o estranho poder de guiar as coisas na direção certa.
+18151|Soube que tem feito grandes coisas na Exploração. Muito impressionante para quem acabou de se formar.
+18152|E pensar que um simples novato conseguiria tanto. É melhor eu me esforçar mais.
+18153|Mesmo sendo de tropas diferentes, conversar com você assim ficou perfeitamente natural.
+18154|Antigos companheiros com quem eu comia quando era cadete... Companheiros atuais da Estacionária... Rezo para que muitos deles sobrevivam.
+18155|Você está entre eles. Afinal, para mim você é mais que um colega soldado.
+18156|Escuta, não faça nenhuma burrice quando sairmos em missão. Já basta lutar contra Titãs. Não quero bancar a babá.
+18157|Lembre-se: não esperamos muito de vocês, novatos. Aliás, garantir que voltem vivos é a prioridade número um.
+18158|Parece que os novos recrutas impressionam bastante. Quanto a você, sinto que vai ser útil.
+18159|Mesmo assim, novato é novato. Então recorra aos superiores e veteranos se a coisa desandar, entendeu?
+18160|Então você é do Distrito de Shiganshina? Acho que é por isso que tem tanta calma para um novato.
+18161|Não sei pelo que você passou, mas, faça o que fizer, tente não morrer.
+18162|Ah, [0:HERO_FRND]... Ainda firme e forte, pelo visto.
+18163|Começo a achar que você é mais que um simples novato. Se bem que eu não confiaria muito na minha intuição.
+18164|Você não ficou entre os dez primeiros da turma? Então há pelo menos outros 10 ainda mais impressionantes.
+18165|Soube que tivemos bons recrutas, mas é uma notícia empolgante mesmo. Claro, não adianta nada se todos forem para a PM.
+18166|Parece que você está fazendo fama, [0:HERO_FRND]. Aonde quer que eu vá, falam de você.
+18167|Mas é importante ampliar o círculo social. Continue fazendo amigos e contatos por onde passar.
+18168|Você de novo. Tem mesmo tempo para ficar aparecendo aqui?
+18169|Espera, será que se afeiçoou a mim? Agora entendi. Acho que você não é tão ruim, afinal.
+18170|Aqui mais uma vez? Deve mesmo me admirar. Infelizmente, não tenho tempo agora.
+18171|Mas vou arranjar tempo para conversarmos quando nos virmos de novo. Só espero que nenhum de nós morra até lá.
+18172|Acho que eu tinha razão, para variar. Você é mesmo mais que um simples novato.
+18173|Mas, por mais incrível que seja, você não é imortal. Então mantenha o foco nas missões, entendeu?
+18174|[0:HERO_FRND], não dá mais para te chamar de novato. Para mim, já é um amigo e um igual.
+18175|Aposto que você vai virar um daqueles soldados lendários com o destino da humanidade nas mãos.
+18176|Se vou acertar de novo é outra questão. Mas vou ficar de olho. Não me decepcione.
+18177|Hum? Ah, você é um dos novos recrutas. Então, já me reconheceu?
+18178|Espere, quem é o senhor mesmo?
+18179|Sinto que já nos vimos antes, mas...
+18180|Claro que sei...
+18181|Ah, então não me reconheceu? Bem, tanto faz. Afinal, é a primeira vez que falamos cara a cara.
+18182|Pelo menos tenho quase certeza de que é a primeira vez que falamos cara a cara.
+18183|Mesmo assim, noto certa dúvida na sua voz. Bem, tanto faz. Afinal, é a primeira vez que falamos cara a cara.
+18184|Sou Nile Dawk, comandante da Polícia Militar. Tente se lembrar disso.
+18185|Você... Já nos vimos antes. Agora parece um pouco mais um soldado.
+18186|Continue cumprindo seus deveres. Mas não exagere a ponto de desabar.
+18187|Ah, é você. ...Hum? Aquele ali não é o Erwin?
+18188|Ora, se não é [0:HERO_FRND]. Está aqui em alguma tarefa?
+18189|Até a menor tarefa é importante. Nunca faça nada de qualquer jeito e sempre dê tudo de si.
+18190|[0:HERO_FRND], ouço seu nome de vez em quando. Parece que tem se esforçado muito.
+18191|Não devia se pressionar tanto enquanto ainda é novato. Só precisa de experiência para virar um ótimo soldado.
+18192|Precisa de algo de mim? ...Muito bem, em que posso ajudar?
+18193|Não se preocupe, não esqueci aquele assunto da ronda da PM. As formalidades estão sendo resolvidas neste momento.
+18194|Quanta disposição. Os novos recrutas da PM podiam aprender uma coisa ou outra com você.
+18195|[0:HERO_FRND], sobre sua tarefa com a PM... Não vai demorar para resolvermos todas as formalidades.
+18196|A propósito, como vai Erwin? Diga a ele para dar as caras por aqui de vez em quando.
+18197|Os novos recrutas da PM já vão sair em ronda. As formalidades foram resolvidas, então pode ir com eles.
+18198|Ah, [0:HERO_FRND]. Que coincidência encontrá-lo aqui.
+18199|Trabalhando duro como sempre, pelo visto. Só não exagere, certo? Afinal, se morrer, não vai proteger ninguém.
+18200|Erwin espera muito de você, [0:HERO_FRND]. Mas não deixe que isso o leve a correr riscos tolos.
+18201|Lembre-se: cabe a você decidir até onde vai para atender às exigências dele.
+18202|Sem dúvida você tem suas convicções. Seja sempre fiel a si. Afinal, só se vive uma vez.
+18203|Hum? É um dos novos recrutas da Exploração? Acabei de entrar para a Polícia Militar. Meu nome é Marlo Freudenberg.
+18204|A Exploração arrisca a vida pela humanidade. Por isso, tiro o chapéu para vocês.
+18205|Se não se importa, eu queria ouvir sobre a Exploração de vez em quando. Pode ajudar a acabar com a corrupção que assola a Polícia Militar.
+18206|Espero te ver de novo.
+18207|Não imagino que haja nada desonesto ou ilegal na Exploração. Já na Polícia Militar, a corrupção é coisa de todo dia.
+18208|Isso não pode continuar. Você concorda, né? Qualquer pessoa sensata sentiria o mesmo.
+18209|Quando vejo qualquer tipo de corrupção, não consigo ficar calado!
+18210|Sonegação e outras falcatruas são como apunhalar pelas costas o povo trabalhador desta cidade!
+18211|É natural que eu fique com raiva. Você entende como me sinto, né, [0:HERO_FRND]?
+18212|Soube que você já entrou em combate várias vezes. Estou muito impressionado.
+18213|Em termos de pura habilidade de soldado, você me deixou comendo poeira.
+18214|Ajuda muito quando você me fala da Exploração. Vou usar o que aprendi para reformar a Polícia Militar um dia.
+18215|Você observa mesmo sua tropa com atenção. É muito impressionante.
+18216|Desculpa, mas tenho que falar com meu superior agora. Estou com um mau pressentimento.
+18217|Vi você em ação naquela batalha no Distrito de Stohess. Você é mesmo incrível.
+18218|O jeito heroico como lutou contra aqueles Titãs, sem sinal de medo... Me fez respeitar a Exploração ainda mais.
+18219|Quem ousa enfrentar a corrupção leva bronca, em vez de quem a pratica. A PM é mesmo um antro de corrupção.
+18220|Quero conseguir encarar Titãs... er, quer dizer, PMs corruptos, com a mesma coragem inabalável que você.
+18221|A Polícia Militar está cheia de gente que só escolheu nossa tropa para mamar.
+18222|Conversar com alguém tão inspirador como você lava a alma.
+18223|Hoje é o dia em que pego em flagrante aquele PM que não presta!
+18224|Aquela Hitch... Achei que fosse só preguiçosa, mas tem a cabeça bem no lugar... do jeito dela.
+18225|Mas só sei disso porque você interveio. Sou muito grato, [0:HERO_FRND].
+18226|Parece que você também tem ouvido muita gente. Está mesmo um degrau acima dos outros.
+18227|Habilidade em batalha e no trato com as pessoas... Você é o tipo de pessoa que merece ser líder.
+18228|[0:HERO_FRND], parece que você está ficando bem conhecido entre os novatos da Exploração.
+18229|Não tenho dúvida de que um dia vai chegar ao topo da sua tropa. Mas vou fazer o mesmo na minha.
+18230|Um dia você vai liderar a Exploração, e eu, a PM. Aí finalmente vamos livrar o mundo da corrupção.
+18231|Você é daqueles novatos da Exploração que vieram do Corpo de Cadetes do Sul?
+18232|Então deve ter sido da turma da Annie Leonhart. Se souber de algo constrangedor sobre ela, me conta.
+18233|Eu? Ah, sou uma das novas recrutas da PM... Meu nome é Hitch Dreyse. Não esquece.
+18234|O Marlo, que entrou comigo, é certinho demais. Vive arranjando problema com nossos superiores.
+18235|Você parece do tipo que resolve as coisas. Se bem que é isso que nós, soldados, fazemos.
+18236|Ugh, aquele Marlo...
+18237|Desculpa por ter entrado naquela confusão. Queria que ele calasse a boca sobre a corrupção na PM.
+18238|Espero que não tenha ficado de mal. Só deixa passar, se puder.
+18239|Dizem que você é bem hábil para um novato. Que impressionante.
+18240|Se um dia lutarmos lado a lado, espero que me dê cobertura.
+18241|Achei que todo mundo da Exploração odiasse soldados como eu.
+18242|Mas você não é assim, né? Talvez fosse só um tipo de preconceito.
+18243|Cadê aquela Annie agora?
+18244|Vi como você lutou no Distrito de Stohess. Sinceramente, fiquei chocada.
+18245|Quer dizer, você é só um novato como eu, mas lutava como um Explorador de verdade. Mal te reconheci.
+18246|Dando duro de novo? Bom, pelo menos alguém está, porque eu com certeza não.
+18247|Admiro como você e o Marlo são tão motivados.
+18248|Soube que a Exploração só te elogia. Acho que você está se esforçando mesmo.
+18249|Você está mesmo fazendo fama na linha de frente. Eu nunca conseguiria algo assim.
+18250|O que raios o Marlo está fazendo?
+18251|Parece que o Marlo finalmente vai relaxar graças àquela conversa que você teve com ele.
+18252|Você sempre ajuda. ...Obrigada.
+18253|Dei muito duro no Corpo de Cadetes, mas agora não tenho a menor vontade de te acompanhar.
+18254|Você se esforçou muito mesmo, até depois de se formar. É de dar orgulho.
+18255|Meus colegas da PM são todos meio estranhos de um jeito ou de outro. Vai ser difícil fazer amigos.
+18256|Mas a gente é amigo, né? Você não se importa?
+18257|Espero poder contar com você, [0:HERO_FRND].
+18258|Dizem que você fez amizade com o Eren, a Mikasa e o Armin no Corpo de Cadetes.
+18259|Fique perto deles. Conto com você.
+18260|Olá!
+18261|Lembra do que eu disse sobre tentar ser um bom mentor para o Eren e companhia? Bom, não conte a eles que eu disse isso.
+18262|Porque, se descobrirem, vão jogar meu sentimentalismo de bêbado na minha cara, ha ha.
+18263|Temos muito em comum, já que nós dois moramos em Shiganshina.
+18264|Espero que um dia a gente retome a Muralha Maria, para todos voltarmos a morar lá.
+18265|Desculpa, tenho que falar com o comandante Pyxis agora. Mas sinto que não é coisa de trabalho.
+18266|Outro dia ele fez um pedido estranho. É meio constrangedor, então não comente com o Eren e os outros, tá?
+18267|Velhos como eu dão duro para não decepcionar vocês, jovens, mas nem sempre dá para notar.
+18268|[0:HERO_FRND], o Armin e os outros só tinham elogios para você. Disseram que é alguém com quem podem mesmo contar.
+18269|Fico muito impressionado que já tenha lutado em tantas batalhas tão jovem.
+18270|Oi. Você parece inteiro.
+18271|Vi de perto como você luta outro dia. Você é mesmo fora de série.
+18272|Achei que a Mikasa fosse o destaque do 104º, mas talvez você dê trabalho a ela.
+18273|O Eren, a Mikasa e o Armin são muito especiais para mim. A vida não será a mesma sem os três.
+18274|Mas você também ficou igualmente importante para mim.
+18275|Quero que saiba que estou aqui por vocês quatro, aconteça o que acontecer.
+18276|Hum? Você é um dos cadetes que treinaram com Eren Jaeger, se bem me lembro.
+18277|A turma deste ano parece ter muitos novatos promissores, inclusive você. Espero que um dia possamos brindar juntos à vitória.
+18278|Não vou a lugar nenhum sem uma bebida.
+18279|...Mas não pense que vivo andando por aí bebendo. Isso é um engano.
+18280|Levo meu dever muito a sério. Você também deveria.
+18281|[0:HERO_FRND], como anda o seu xadrez?
+18282|Continue praticando xadrez, desde que não atrapalhe seus deveres. Afinal, com um bom adversário o jogo é mais divertido.
+18283|Tem uns minutos? Estou procurando uma pessoa.
+18284|[0:HERO_FRND], você com certeza é promissor. Talvez seja o que chamam de talento natural.
+18285|É a única explicação para um novato como você me vencer! Mas, no xadrez, há sempre algo novo a aprender.
+18286|Então, [0:HERO_FRND], alguma notícia daquela Titã?
+18287|Se a avistar, me avise imediatamente. Venho correndo feito um raio.
+18288|[0:HERO_FRND], pode passar para me ver mais tarde? Vou esperar.
+18289|Ouvi falar dos seus feitos, [0:HERO_FRND]. Conhecendo você, não deve estar longe o dia em que vai topar com uma Titã de beleza estonteante.
+18290|Dito isso, não faça nada muito arriscado. E, faça o que fizer, não vá morrer.
+18291|[0:HERO_FRND], fico pensando... Quando foi que você se tornou um soldado tão bom?
+18292|Nossa batalha contra os Titãs só vai piorar. Mas, enquanto tivermos jovens confiáveis como você, a humanidade ainda tem esperança.
+18293|Estou ansioso para ver o que vai fazer a seguir, [0:HERO_FRND]. E também espero com paciência um relatório sobre uma Titã de beleza estonteante.
+18294|Então você é do Distrito de Shiganshina... Aposto que é feito de material mais resistente que aqueles tolos que só se alistaram porque era o esperado.
+18295|Mas enfrentar Titãs é muito mais difícil do que você imagina. É bom se lembrar disso.
+18296|Seja pela mais nobre das intenções ou por simples sede de vingança, se for fraco, vai acabar na barriga de um Titã.
+18297|Do jeito que está, você vai acabar morto. Então, se tem um objetivo específico em mente, precisa treinar mais.
+18298|[0:HERO_FRND], o que está fazendo? Não me diga que está vadiando só porque terminou o serviço do dia?
+18299|Você não tem tempo para isso! Logo vai entrar em território de Titãs. Ou seja, devia fazer todo o treino individual que puder!
+18300|É... Ah, são aqueles encrenqueiros de novo.
+18301|[0:HERO_FRND], como vão as coisas no 104º? Nenhum dos líderes ficou gagá, espero?
+18302|A linha entre a vida e a morte é tênue. Então nunca, jamais, descuide do treino diário.
+18303|Hum, eles me parecem familiares...
+18304|Ah, [0:HERO_FRND]. Espero que esteja aproveitando ao máximo cada dia.
+18305|Mas acho que não preciso me preocupar com você. Quem tem um propósito claro sempre se mantém no rumo.
+18306|...Preciso ter uma conversinha com eles.
+18307|O quê? Você não precisa mais de mim. Agora é um soldado de verdade, testado e aprovado.
+18308|Mesmo assim, se um dia se sentir perdido e não souber o que fazer, pode vir me ver.
+18309|Esse olhar, [0:HERO_FRND]... Não se parece em nada com o de quando você entrou. Aquela dura experiência em Shiganshina deve ter mudado você.
+18310|Agora que é um soldado completo, não tenho mais nada a lhe dizer.
+18311|Mas deixo isto com você: seja fiel às suas convicções e viva sem arrependimentos.
+18312|Você parece do tipo que segue o regulamento, e isso é bom.
+18313|Porque não tolero soldados que quebram as regras. Não comigo de olho!

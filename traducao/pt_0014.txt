@@ -1,0 +1,270 @@
+6155|Ataque Comum
+6158|Provocação
+6159|Modo de Batalha
+6160|Movimento
+6161|Balançar
+6162|Pulo Aéreo
+6163|Destruição de Parte do Corpo
+6164|Abate de Titã
+6165|Crítico
+6166|Virada
+6167|Dano Leve
+6168|Dano Grave
+6169|Preso
+6170|Pedido de Resgate
+6171|Morte
+6174|Reposição de Itens
+6175|Uso de Item
+6176|Construção de Base
+6177|Pedido para Liderar
+6178|Ordem para Liderar
+6179|Pedido com Bajulação
+6180|Ordem com Bajulação
+6181|Pedido Geral
+6182|Ordem Geral
+6201|Partida
+6255|Encontro com Inimigo Forte
+6256|Resposta ao Sinal de Fumaça: Batalha Difícil
+6257|Resposta ao Sinal de Fumaça: Estado Crítico
+6265|Agradecimento de Relação Especial %s
+6266|Resposta ao Agradecimento de Relação Especial %s
+6272|Elogio de Relação Especial %s
+6290|Recuo (Debandada)
+6291|Recuo (Planejado)
+6294|Início de Batalha Geral
+6305|Vitória
+6306|Vitória (Defesa Concluída)
+6307|Vitória (Recuo Concluído)
+6308|Vitória (Inconclusiva)
+6309|Vitória (Conclusiva)
+6310|Fim de Jogo (Falha Tática)
+6311|Fim de Jogo (Debandada)
+6312|Vantagem Tática
+6313|Desvantagem Tática
+6314|Estratégia em Ação
+6315|Iniciando o Avanço
+6316|Iniciando o Apoio
+6317|Iniciando o Resgate
+6318|Iniciando a Defesa
+6319|Iniciando o Encontro
+6320|Ordem de Avançar
+6321|Ordem de Apoiar
+6322|Ordem de Resgatar
+6323|Ordem de Defender
+6324|Estratégia Bem-sucedida
+6325|Estratégia Fracassada
+6326|Estratégia Interrompida
+6327|Animando os Ânimos
+6328|Perdendo a Motivação
+6334|Encontro com Alvo de Convite
+6335|Encontro com Alvo de Convite (Superior)
+6338|Felicidade
+6339|Esperança
+6340|Raiva
+6341|Tristeza
+6342|Surpresa
+6343|Choque / Desespero
+6344|Elogio / Apreço
+6345|Agradecimento
+6355|Ordem
+6356|Aceitando Convites
+6357|Saudação Pós-batalha
+6358|Assumindo o Comando
+6359|Renúncia Temporária
+6360|O Titã Colossal
+6361|O Titã Blindado
+6367|Titã Rod Reiss
+6373|Titã Colossal (Armin)
+6379|Titã Colossal (Implacável)
+6380|Thomas e Mina
+6381|Oruo, Petra, Eld e Gunther
+6382|Rico e Kitz
+6383|Marlo e Hitch
+6384|Nanaba e Gelgar
+6385|Eren (Cabelo Comprido)
+6386|Sadies (Jovem)
+6387|O Jeito do Mundo
+6388|Depois Disso
+6389|Três Anos de Treinamento
+6390|O Distrito de Trost
+6391|O Interior Treme
+6392|Expedição Além das Muralhas
+6393|Os Derrotados
+6394|Um Presságio
+6395|Antes da Tempestade
+6396|A Batalha de um Soldado
+6397|Rumo à Liberdade
+6398|Sobreviventes que Retornam
+6399|O Novo Esquadrão Levi
+6400|Receptáculo
+6401|Governante das Muralhas
+6402|Início da Campanha de Retomada
+6403|Em Tempos Passados
+6404|Aventura além das Muralhas
+6405|Rumo ao Distrito de Stohess
+6406|Nova Tropa
+6407|Recuperação de Território
+6408|Sequestro
+6409|Escondidos
+6410|Ackermann
+6411|Escolhas
+6412|Poder Supremo
+6413|O Passado de Kenny
+6414|A Resposta Está no Porão
+6415|Requisitos da Missão
+6416|Uma Visita
+6417|A Escolha de Levi
+6418|Demônio
+6419|O Porão
+6420|Esquadrão de Controle Antipessoal
+6421|Um Novo Eu
+6422|Encontro ao Acaso
+6423|Destino
+6424|Comandante Keith Sadies
+6425|Engano
+6426|Rumo ao Distrito de Shiganshina
+6427|Tremor
+6428|Minha Estratégia
+6429|Conversa Particular
+6430|Fuga
+6431|Nada Mal
+6432|Prioridades
+6433|Negociações
+6461|Pastor Nick
+6464|Muralhas
+6465|Esquadrão Levi
+6466|Associação de Mercadores
+6467|Ordem das Muralhas
+6468|Manobra Tridimensional
+6469|Dispositivo de Manobra Tridimensional (DMT)
+6470|Sinais de Fumaça
+6471|Artilharia da Muralha
+6472|Arma Especial de Contenção de Alvos
+6473|Cavalos da Tropa de Exploração
+6474|Tribunal Militar Especial
+6475|Moedas de Aço
+6476|Bambu de Ferro
+6477|Pedra Explosiva de Gelo
+6478|Aço Ultraduro
+6479|Metais Raros
+6480|Muralha Sina
+6481|Muralha Rose
+6482|Muralha Maria
+6483|Distrito de Shiganshina
+6484|Floresta das Árvores Gigantes
+6485|Bases de Suprimentos
+6486|Tribunais
+6487|Antigo Quartel-General da Tropa de Exploração
+6488|Os Povoados
+6489|A Terra Natal de Sasha
+6491|104º Corpo de Cadetes
+6492|O Caderno de Ilse
+6493|Elevador
+6494|Titã Eren
+6495|Titã Ymir
+6498|"A Coordenada"
+6499|Endurecimento
+6502|Nascido no Distrito de Shiganshina, Eren sempre teve um forte desejo de saber mais sobre o mundo além das Muralhas. Depois da morte da mãe na invasão dos Titãs em 845, decidiu eliminar os Titãs e entrou para o 104º Corpo de Cadetes. Após três anos de treino duro, formou-se em quinto lugar. Movido pelo desejo ardente de ir além das Muralhas e exterminar todos os Titãs, estava decidido a entrar para a Tropa de Exploração desde o primeiro momento. Tem grande força de vontade e age depressa, mas há sempre o risco de sucumbir à fúria e perder de vista o quadro geral.
+6503|Mikasa tem uma origem rara: seus laços remontam a um misterioso clã do Extremo Oriente. Na infância, foi salva por Eren depois que seus pais foram brutalmente assassinados por bandidos. Desde então, recusou-se a sair do lado dele e entrou com ele no 104º Corpo de Cadetes, onde usou ao máximo seus talentos ocultos e se formou em primeiro lugar. Eren é a única família que lhe resta, e tudo o que ela faz é para protegê-lo. Em geral, Mikasa não demonstra emoções e quase sempre mantém a calma, mesmo em situações perigosas. Mas, quando se trata de Eren, já perdeu o controle e chegou a ficar furiosa.
+6504|Nascido no Distrito de Shiganshina, Armin é amigo de Eren e Mikasa desde criança. Sonha em saber mais sobre o que há além das Muralhas. No 104º Corpo de Cadetes, sobreviveu a três anos de treino difícil, compensando as limitações físicas com pura determinação. Não se formou com uma colocação alta, mas teve as melhores notas nas matérias teóricas. É introvertido e passivo, e tende a se achar patético por Eren e Mikasa viverem protegendo-o. No entanto, tem uma capacidade de análise impressionante e um julgamento quase infalível, que o revelam um soldado de raciocínio rápido.
+6505|Formado no 104º Corpo de Cadetes em sexto lugar, logo atrás de Eren. Nascido no Distrito de Trost. Queria entrar para a Polícia Militar e ter uma vida privilegiada no interior, pois acreditava que a humanidade jamais venceria os Titãs. Por isso, vivia em conflito com quem queria eliminá-los: Eren. No 104º, é muito próximo de Marco, que também queria entrar para a PM. No início convencido e egoísta, certos acontecimentos fizeram florescer seu potencial de líder.
+6506|Formado no 104º Corpo de Cadetes em oitavo lugar, depois de Marco. Nascido na vila de Ragako, no distrito sul da Muralha Rose. Queria entrar para a Polícia Militar, mas ficou em dúvida sobre que caminho seguir ao ver a vontade fascinante de Eren de aniquilar todos os Titãs. Conny é o palhaço da turma e se diz um "talento nato"; aproveita o corpo pequeno para se especializar em manobras rápidas. Por outro lado, às vezes demora a entender as coisas, o que o leva a más decisões.
+6507|Formada no 104º Corpo de Cadetes em nono lugar, depois de Conny. Nascida na vila de Dauper, no distrito sul da Muralha Rose, Sasha cresceu caçando na floresta. Essa origem lhe deu uma intuição animal, mas ela trabalha mal em grupo. Também fala com uma polidez estranha, até com os colegas cadetes. Além disso, parece ter um apego incomum à comida e não deixa nada se colocar entre as duas, nem mesmo as regras.
+6508|Talentosa formanda do 104º Corpo de Cadetes, em quarto lugar. Annie também é especialista em combate corpo a corpo, famosa pela técnica de chutes. Usou o privilégio das melhores colocações para entrar na Polícia Militar, mas nunca disse o motivo exato. É quase totalmente avessa a cooperar com os outros. Além disso, vive calada e raramente fala de si, mesmo com os colegas cadetes. Parece que aprendeu a lutar com o pai, mas os detalhes são vagos.
+6509|Formado no 104º Corpo de Cadetes em segundo lugar, atrás apenas de Mikasa. Um dos poucos sobreviventes de um ataque de Titãs à sua vila, no sudeste da Muralha Maria, Reiner acredita que um dia voltará à terra natal com Bertholdt, outro sobrevivente. É excelente com o DMT e ainda tem uma força física impressionante. Também tem um forte senso de responsabilidade como soldado e goza de grande confiança entre os membros do 104º.
+6510|Formado no 104º Corpo de Cadetes em terceiro lugar, depois de Reiner. Um dos poucos sobreviventes de um ataque de Titãs à sua vila, no sudeste da Muralha Maria, Bertholdt acredita que um dia voltará à terra natal com Reiner, outro sobrevivente. Não é tão determinado quanto Reiner, mas todos sabem por que se alistou: para entrar na privilegiada Polícia Militar. É talentoso, mas toma pouca iniciativa e raramente se impõe entre os colegas.
+6511|Formada no 104º Corpo de Cadetes em décimo lugar. Christa tem uma bondade incomum; até os cavalos se sentem atraídos por ela. Por sua enorme popularidade no 104º, é carinhosamente chamada de "Deusa". Entre seus admiradores, Reiner se destaca pelo fervor. Também é grande amiga de Ymir e, embora vivam juntas, Christa costuma ter muito trabalho com as confusões da companheira desbocada.
+6512|Formada no 104º Corpo de Cadetes. Não ficou entre os dez primeiros, mas é uma soldada talentosa. Mantém a frieza em qualquer situação, embora sua fala sem filtro costume causar problemas. Essa língua afiada vale para todos os membros do 104º, com exceção de Christa, que está sempre em seus pensamentos.
+6513|Formado no 104º Corpo de Cadetes em sétimo lugar, depois de Jean. Nascido na cidade de Jinae, no distrito sul da Muralha Rose, Marco quer entrar para a Polícia Militar e servir ao rei. Por pensar mais na estratégia geral que nas próprias conquistas, é um líder nato.
+6514|Comandante da Tropa de Exploração, Erwin está pronto para tomar qualquer decisão, por mais impiedosa que seja, se ela aproximar a humanidade da vitória. Soma-se a isso uma forte liderança, que inspira lealdade absoluta nos excêntricos membros da Exploração. Sua principal função é planejar expedições que preparem a retomada da Muralha Maria. Também criou a "formação de detecção de longa distância", que aumentou muito a taxa de sobrevivência nas expedições.
+6515|Capitão da Tropa de Exploração, lidera o Esquadrão de Operações Especiais (apelidado de "Esquadrão Levi"), formado por soldados de elite escolhidos a dedo. Sua incrível habilidade em combate lhe rendeu o título de "Soldado Mais Forte da Humanidade", e muitos dizem que ele vale por uma brigada inteira. Fala sem rodeios e tem fama de intransigente. Podem lhe faltar modos, mas seu senso de dever é enorme, e Erwin confia muito nele. Levi também é obcecado por limpeza e sente necessidade de varrer cada canto dos postos em que se instala.
+6516|Comandante de divisão da Tropa de Exploração, excelente em combate e muito inteligente, Hange é uma das mentes em que Erwin mais confia. Ao mesmo tempo, sua obsessão por capturar e pesquisar Titãs costuma gerar desacordos com ele. Normalmente é uma comandante talentosa, mas às vezes seu interesse científico pelos Titãs foge ao controle, para eterna preocupação de Moblit, seu braço direito.
+6517|Comandante de divisão da Tropa de Exploração. Em combate, só é superado por Levi, o que lhe vale grande confiança de Erwin. Tem um olfato apurado e detecta a aproximação de Titãs só pelo nariz. Geralmente calado, tem o hábito curioso de cheirar os soldados que conhece e depois soltar um risinho sarcástico.
+6518|Soldado da Tropa de Exploração, do Esquadrão de Operações Especiais de Levi, no qual detém o recorde de abates confirmados. Admira Levi a ponto de imitar seu jeito de falar, embora viva tropeçando nas próprias palavras.
+6519|Soldado da Tropa de Exploração, do Esquadrão de Operações Especiais de Levi. É o segundo no comando e lidera o esquadrão quando Levi está ausente. Não se prende a recordes individuais, pois acredita que o valor de um soldado não se mede só por abates.
+6520|Soldado da Tropa de Exploração, do Esquadrão de Operações Especiais de Levi. Tem fé absoluta em Levi e Erwin e segue todas as suas ordens sem hesitar. É um soldado sério, que não gosta de conversa fiada.
+6521|Soldada da Tropa de Exploração e única mulher do Esquadrão de Operações Especiais de Levi. Apesar de pequena, detém o recorde de assistências em abates do esquadrão. Parece conhecer Oruo há bastante tempo, pois os dois falam um com o outro sem cerimônia.
+6522|Soldado da Tropa de Exploração, da divisão de Hange. Moblit é assistente dela e também quem tenta conter suas empreitadas mais imprudentes.
+6523|Soldado veterano que se destaca até na Tropa de Exploração, uma força formada só pela elite. Nanaba mantém a cabeça fria e dá instruções claras mesmo em emergências. Também mostra uma sintonia impressionante com Miche e Gelgar, outros dois membros da Exploração, nas muitas vezes em que servem no mesmo esquadrão.
+6524|Soldado veterano que se destaca até na Tropa de Exploração, uma força formada só pela elite. Gelgar usa toda a sua vasta experiência para enfrentar os Titãs com ousadia e coragem. Também mostra uma sintonia impressionante com Miche e Nanaba, outros dois membros da Exploração, nas muitas vezes em que servem no mesmo esquadrão.
+6525|Soldado da Tropa Estacionária e líder do Esquadrão de Elite. Ian é forte em combate e capaz de decidir com a cabeça fria, o que lhe vale grande confiança do comandante Pyxis.
+6526|Soldado da Tropa Estacionária e membro do Esquadrão de Elite. Rico pensa de forma racional e é capaz de tomar decisões frias se a situação exigir.
+6527|Soldado da Tropa Estacionária, membro do Esquadrão de Elite com Ian e Rico. É desbocado, mas tem um forte senso de responsabilidade.
+6528|Comandante da Polícia Militar. Por causa do cargo, valoriza acima de tudo a ordem dentro das Muralhas. Por isso, defende a execução imediata de Eren no tribunal militar especial convocado para decidir o destino do rapaz.
+6529|Novo recruta da Polícia Militar, da filial do Distrito de Stohess com Annie e Hitch. Marlo planeja um dia reformar a PM, hoje indisciplinada e corrupta, e transformá-la em uma organização de justiça.
+6530|Nova recruta da Polícia Militar, da filial do Distrito de Stohess com Annie e Marlo. Hitch entrou para a PM esperando uma vida fácil, mas o novo posto está longe de agradar: vive atolada no trabalho empurrado pelos superiores.
+6531|Formado no 104º Corpo de Cadetes. O desempenho de Thomas não bastou para colocá-lo entre os dez primeiros. Pediu para entrar na Tropa de Exploração depois de se comover com o desejo de Eren de erradicar os Titãs. Serviu no mesmo esquadrão de Eren no ataque a Trost.
+6532|Formada no 104º Corpo de Cadetes. Não ficou entre os dez primeiros. Mina pediu para entrar na Tropa de Exploração depois de se comover com a vontade intensa de Eren de vencer os Titãs. Serviu no mesmo esquadrão de Eren no ataque a Trost.
+6533|Formado no 104º Corpo de Cadetes. Daz é servil, covarde e, acima de tudo, pessimista... mas, no fundo, é um soldado bondoso que ama a família. Embora tenha se alistado por vontade própria, ainda morre de medo de lutar contra Titãs.
+6534|Soldado da Tropa Estacionária com queda pela bebida. Salvou Eren e Mikasa quando crianças, no ataque do Titã Colossal a Shiganshina. Infelizmente, cedeu ao medo dos Titãs e não conseguiu salvar Carla, mãe de Eren. Depois do ataque, recebeu o comando de uma unidade de engenharia em Trost.
+6535|Mãe de Eren. Vivia com Eren, Mikasa e o marido, Grisha, no Distrito de Shiganshina. Ao saber do desejo de Eren de entrar para a Tropa de Exploração, foi totalmente contra, preocupada com o futuro do filho. Devorada por um Titã na invasão de 845.
+6536|Instrutor do Corpo de Cadetes. Treinou Eren e o restante do 104º sem piedade. Keith tem olho clínico para talentos e analisa com precisão a capacidade de todos que treina.
+6537|Capitão da Tropa Estacionária em Trost. É um soldado dedicado, mas apreensivo e medroso. Quando a capacidade de Eren de virar Titã veio à tona, Kitz o declarou uma ameaça à humanidade e tentou executá-lo na hora, mas, felizmente, foi impedido por Pyxis.
+6538|Líder da Ordem das Muralhas. Nick venera as Muralhas como obras divinas e aumentou sua congregação com uma pregação fervorosa. Viu Eren como ameaça quando sua capacidade de virar Titã despertou e defendeu no tribunal que o rapaz fosse executado imediatamente.
+6539|Chefe da Associação de Mercadores, que faz comércio em Trost. Graças à posição privilegiada, trata com arrogância não só os cidadãos comuns, mas também os soldados.
+6540|Comandante da Tropa Estacionária e responsável pelos territórios do sul. O generalíssimo Zachary lhe confiou autoridade total sobre a defesa das terras mais vitais da humanidade. Pyxis tem uma adaptação notável e uma forte liderança, mas sua jovialidade, que beira o extremo, lhe rendeu a fama de "excêntrico nato". Também tem um amor sem igual pela bebida e leva o cantil para todo lado, até quando dá ordens na linha de frente.
+6541|Generalíssimo, com o comando supremo das três tropas: Polícia Militar, Estacionária e Exploração. No tribunal militar especial realizado após o despertar da capacidade de Eren de virar Titã, Zachary ouviu a opinião de cada tropa antes do veredito e acabou entregando Eren aos Exploradores.
+6542|Com nomes de deusas, estas três barreiras imensas cercam o último domínio da humanidade. De fora para dentro, são a "Muralha Maria", a "Muralha Rose" e a "Muralha Sina". A capital, lar da aristocracia, fica na região mais central. Cada Muralha tem saliências nos quatro pontos cardeais, onde foram construídas cidades. As Muralhas têm cerca de 50 metros de altura e artilharia pesada, operada pela Tropa Estacionária.
+6543|Tropa que treina os aspirantes a soldado das três tropas principais. Os cadetes vivem juntos em um dos campos de treinamento regionais e aprendem manobra tridimensional, combate corpo a corpo, logística, equitação e mais. Também há aulas de mecânica e tática de guerra. Quem é considerado inapto ou desiste é mandado de volta aos povoados. Só os dez primeiros da turma podem pedir para entrar na Polícia Militar.
+6544|Com soldados em todas as cidades, a Tropa Estacionária é a maior força militar em números, e seu principal dever é proteger as cidades dos Titãs. Também cuida do reforço das Muralhas. Antes da queda da Muralha Maria, também fazia reparos e fornecia sentinelas para os portões. Membros com serviços notáveis às vezes conseguem transferência para a Polícia Militar. A insígnia da tropa é um par de rosas.
+6545|Esta tropa existe principalmente para explorar as terras além das Muralhas. Com a queda da Muralha Maria, porém, seu objetivo passou a ser preparar a retomada dela. Hoje, cuida sobretudo de abrir rotas militares e bases de suprimentos. Isso significa criar caminhos até o Distrito de Shiganshina, hoje tomado, por onde grandes forças possam entrar, e deixar suprimentos nas cidades devastadas pelo caminho. A insígnia da tropa é um par de asas cruzadas, conhecido como "Asas da Liberdade".
+6546|Tropa em que só os dez primeiros de cada turma do Corpo de Cadetes podem entrar. Tem cerca de 2.000 membros, mas a força real chega a 5.000 contando os estacionários sob controle da PM. Tem influência invisível sobre quase todos os assuntos internos. Há cerca de 200 PMs em cada cidade das Muralhas. Seus principais deveres são supervisionar o Corpo de Cadetes, fiscalizar a Tropa Estacionária e comandar os bombeiros. Também prende criminosos políticos e outros infratores graves. A insígnia da tropa é um unicórnio.
+6547|Apelido do Esquadrão de Operações Especiais da Tropa de Exploração, em homenagem ao líder, o capitão Levi. É formado por Eld Gin, Gunther Schultz, Petra Ral e Oruo Bozad, todos escolhidos a dedo pelo próprio Levi. Representa o auge do talento da Exploração, com números excepcionais de abates de Titãs e assistências.
+6548|Organização de mercadores que faz comércio nas cidades. Alguns membros usam a posição privilegiada para tratar cidadãos e soldados com arrogância.
+6549|Organização religiosa que prega dentro das Muralhas. Venera as Muralhas como entidades divinas e se opõe a qualquer alteração física nelas, mesmo para defesa. O número de fiéis e a influência cresceram depois da queda da Muralha Maria.
+6561|Tipo de pedra encontrado apenas sob uma certa cidade. Usada para produzir o gás do DMT. Parece gelo, mas é, na verdade, um gás solidificado no frio do subsolo. Em temperatura normal, seu volume aumenta até duzentas vezes.
+6562|Forte e flexível, é a única substância conhecida capaz de cortar a carne dos Titãs. As lâminas de um só gume forjadas com ele são uma arma antititã muito conhecida. Passam por um processo especial que deixa sulcos ao longo do corpo, por onde se quebram. O aço ultraduro só pode ser refinado em uma cidade com altos-fornos. Na forja, misturam-se pequenas quantidades de metais raros, mas só um punhado de pessoas sabe quais são e em que proporção.
+6563|Termo geral para os metais usados em pequenas quantidades na fundição do aço ultraduro, necessário para produzir as lâminas que matam Titãs. As proporções exatas são altamente sigilosas.
+6564|A mais interna das três Muralhas. O termo também designa a área que ela cerca. Como as terras em geral são destinadas à família real e à aristocracia, é preciso um direito especial para morar ali. Cerca de 200.000 pessoas vivem atrás da Muralha Sina. A cidadania pode ser conquistada com serviços notáveis na Tropa Estacionária ou na de Exploração, o único caminho viável para os pobres que buscam uma vida tranquila.
+6565|A segunda das três Muralhas. Também designa o território entre ela e a Muralha Sina. Com a queda da Muralha Maria, esta área virou a fronteira mais externa da humanidade. Suas saliências abrigam várias cidades, como o Distrito de Trost.
+6566|A mais externa das três Muralhas. Também designa a região entre ela e a Muralha Rose. Dela se projeta o Distrito de Shiganshina, tomado após o ataque dos Titãs Colossal e Blindado em 845. Desde então, a humanidade abandonou a Muralha Maria e recuou para dentro da Muralha Rose.
+6567|Cidade que se projeta do lado sul da Muralha Maria. Eren Jaeger, Mikasa Ackermann e Armin Arlelt viveram lá. Shiganshina foi sitiada pelos Titãs depois que o Titã Colossal destruiu a Muralha externa em 845. A interna também foi destruída, pelo Titã Blindado, e a humanidade teve de abandonar por completo a Muralha Maria. A Tropa de Exploração tem a missão de abrir caminho para que os batalhões entrem em Shiganshina e retomem a Muralha.
+6568|Cidade que se projeta do lado sul da Muralha Rose. É considerada a mais vulnerável a um ataque de Titãs após a perda da Muralha Maria. O comandante da Tropa Estacionária, Dot Pyxis, tem autoridade total sobre a defesa. O comércio é animado, graças à Companhia Reeves.
+6569|Cidade que se projeta do lado leste da Muralha Sina. Tem terreno complexo. Sob ela está o esqueleto de uma cidade subterrânea inacabada.
+6570|Conjunto de árvores gigantescas. Elas existem dentro e fora das Muralhas e crescem em grupos além de um certo distrito. Em geral, passam de 80 metros de altura. Não se sabe por que são tão grandes, mas alguns acreditam que tenha a ver com a geologia local. Antes da queda da Muralha Maria, essas florestas eram destinos turísticos. Hoje, crescem sem controle. Nas expedições, a Tropa de Exploração as usa como refúgio contra os Titãs.
+6571|Locais de treino do Corpo de Cadetes. São terrenos planos para praticar controle postural (o primeiro passo para dominar a manobra tridimensional), combate corpo a corpo e mais. Também abrigam o alojamento onde vivem os aspirantes a soldado.
+6572|Postos na região da Muralha Maria. Montados pela Tropa de Exploração, que leva suprimentos a cidades e vilas abandonadas, ajudam a criar rotas militares para grandes batalhões, à espera da segunda tentativa de retomar a Muralha Maria.
+6573|Ficam em cidades como o Distrito de Trost. Usados para tribunais militares e outros julgamentos criminais. Abaixo deles há prisões subterrâneas.
+6574|O antigo quartel-general da Tropa de Exploração era um velho castelo reformado. A estrutura é excelente, mas a localização ruim levou a tropa a se mudar, e ele caiu em desuso. Mais tarde, porém, a Exploração decidiu usá-lo de novo para observar Eren Jaeger, que corria sempre o risco de virar Titã.
+6575|Linha de defesa formada principalmente por esquadrões de elite da Tropa Estacionária do capitão Kitz Woermann. Quando Titãs foram avistados dentro da Muralha Rose, a Linha Leste foi enviada ao sudoeste da Muralha, onde se acreditava haver uma brecha, e lá deteve a invasão.
+6576|Ao completar doze anos, os moradores das Muralhas precisam decidir se serão soldados ou se trabalharão na produção de alimentos. As áreas de criação de animais e plantio costumam ser chamadas de "povoados" ou "interior".
+6577|Velho castelo construído dentro da Muralha Rose, perto do sudoeste. O prédio e o muro externo estão quase destruídos, mas ainda há comida e materiais lá dentro. Devem ser produtos roubados pelos bandidos que fizeram do castelo seu covil nos últimos anos.
+6578|Vila na área sul da Muralha Rose. Seu nome oficial é Dauper, e é a terra natal de Sasha Braus, do 104º Corpo de Cadetes. É formada por algumas comunidades de caçadores que vivem perto da floresta.
+6579|Pequena vila muito próxima da Muralha, no sudoeste da Muralha Rose. Era a terra natal de Conny Springer, do 104º Corpo de Cadetes, até o dia em que os moradores sumiram sem deixar rastro.
+6580|A 104ª turma do Corpo de Cadetes. O instrutor foi o ex-comandante da Tropa de Exploração Keith Sadies. O treinamento terminou no ano 850, com a formatura da turma. A primeira colocada é Mikasa Ackermann.
+6581|Caderno deixado por Ilse Langnar, soldada da Tropa de Exploração morta na 34ª expedição além das Muralhas. Contém anotações detalhadas de seu encontro com um Titã, até o momento da morte. Segundo elas, os dois conseguiram se comunicar, mas a autenticidade é incerta.
+6582|Experimento de transformação em Titã feito com Eren Jaeger sob a orientação de Hange Zoë, comandante de divisão da Tropa de Exploração. Após a operação para retomar Trost, um programa detalhado foi preparado para determinar se Eren conseguia virar Titã. Porém, ele não conseguiu se transformar durante o experimento.
+6583|A 57ª expedição da Tropa de Exploração além das Muralhas. Feita sob o comando de Erwin Smith, usando a "formação de detecção de longa distância" que ele mesmo criou. Foi planejada para ser curtíssima, partindo do Distrito de Calaneth.
+6584|Uma espécie de elevador de carga gigante que usa roldanas e cabos para içar uma plataforma por cima da Muralha. É usado sobretudo para levar mercadorias, pessoal e cavalos de dentro para fora da Muralha.
+6585|Seres humanoides gigantes que devoram humanos. Variam em altura e traços, mas a maioria tem corpo semelhante ao de um homem. Não têm órgãos reprodutores, e não se sabe como se multiplicam. Também não se interessam por outras criaturas. Mesmo que partes do corpo sejam destruídas, elas se regeneram em um ou dois minutos. Porém, se a área abaixo da cabeça, a nuca, sofrer um dano grave, não há regeneração, e o Titã morre. Depois disso, o corpo evapora e some por completo.
+6586|Termo para todos os Titãs cujos movimentos fogem do normal. Enquanto os comuns se concentram em devorar os humanos próximos, os Anormais podem ignorar presas por perto e focar em indivíduos específicos e distantes, por exemplo. Como suas ações são imprevisíveis, são considerados mais perigosos. Matá-los não é tarefa fácil.
+6587|Titã avistado em 845. Surgiu de repente na Muralha externa de Shiganshina e logo a destruiu. Muito maior que qualquer Titã já visto, sua cabeça aparecia por cima da Muralha. Mas, apesar do tamanho, se move mais devagar que um Titã comum. Com a brecha aberta pelo Titã Blindado na Muralha interna, a humanidade teve de abandonar por completo a Muralha Maria.
+6588|Titã avistado em 845, com o Titã Colossal, em Shiganshina. Sua investida destruiu a Muralha interna de Shiganshina e forçou a humanidade a abandonar a Muralha Maria.
+6589|Titã de corpo feminino, encontrada pela Tropa de Exploração na 57ª expedição. Corre mais rápido que os outros Titãs e consegue endurecer partes específicas do corpo para se defender das lâminas.
+6590|Titã grande que surgiu de repente dentro da Muralha Rose. A maior parte do corpo é coberta por um pelo de animal. Parecia liderar os outros Titãs ao seu lado, mas sua identidade e natureza são desconhecidas.
+6591|Titã que surgiu de repente em Trost durante a defesa de 850. Como atacava Titãs, e não humanos, pensou-se que fosse um Anormal. Na verdade, era Eren Jaeger, transformado em Titã por uma habilidade especial. Por ser inteligente, ao contrário dos outros, conhece os pontos fracos dos Titãs e usa ataques muito eficazes. Também é hábil no combate corpo a corpo.
+6592|Titã inteligente que pareceu proteger os Exploradores no Castelo Utgard quando ele foi cercado por Titãs. Era, na verdade, Ymir, do 104º Corpo de Cadetes, em forma de Titã. É relativamente pequena, mas hábil em movimentos rápidos e ataques com garras e presas afiadas. Não tem igual em ambientes de movimento restrito, como a floresta.
+6593|Titã pequeno, um dos dois capturados pela Tropa de Exploração. Recebeu de Hange Zoë, comandante de divisão, o nome de um assassino em massa histórico. Como outros Titãs, parecia incapaz de se comunicar com humanos. Nos experimentos de privação de luz, mostrou cansaço após uma hora no escuro. Nos de dor, não teve reação alguma, exceto uma tentativa de arrancar a cabeça de Hange com uma mordida. Talvez isso se deva à sua personalidade retraída.
+6594|Titã médio, um dos dois capturados pela Tropa de Exploração. Recebeu de Hange Zoë, comandante de divisão, o nome de um assassino em massa histórico. Como outros Titãs, parecia incapaz de se comunicar com humanos. Nos experimentos de privação de luz, continuou enérgico mesmo após três horas no escuro. Nos de dor, teve várias reações, como gritar.
+6595|Capacidade de Eren Jaeger. Quando ele gritou e golpeou um Titã que tentava agarrá-lo, outros Titãs da área avançaram sobre aquele, como se respondessem ao seu chamado. Ou seja, Eren conseguiu controlar os Titãs com o grito. Porém, não se sabe que condições são necessárias para usá-la.
+6596|Capacidade da Titã Fêmea e do Titã Blindado de endurecer a pele por um tempo. A Titã Fêmea a usa em partes específicas do corpo; o Titã Blindado, no corpo todo. A pele fica dura como cristal, imune até a balas e lâminas de aço ultraduro.
+6597|Soldada da Tropa de Exploração, do esquadrão de Hange. Trabalha muito com Moblit, braço direito de Hange. No golpe de Estado, atua como mensageira, levando informações cruciais, e apoia os Exploradores nas operações táticas.
+6598|Homem misterioso visto saindo da nuca do Titã Bestial, sobre quem pouco se sabe. Reiner e Bertholdt o chamam de comandante. Parece um tanto distante, mas, fora isso, é insondável. Para recuperar o Titã Fundador, ele, Reiner e seus compatriotas lutam contra os humanos das Muralhas.
+6599|Membro do Primeiro Esquadrão do Interior da Polícia Militar e capitão do Esquadrão de Controle Antipessoal. Já foi conhecido como "Kenny, o Estripador", assassino em massa temido pelos moradores da capital. Parece que viveu com Levi, e os dois têm algum tipo de ligação íntima.
+6600|Membro do Primeiro Esquadrão do Interior da Polícia Militar, designada ao Esquadrão de Controle Antipessoal. Calma e controlada, raramente mostra emoções. Não tem medo de dizer o que pensa ao capitão Kenny, mas é devotada à causa dele e está disposta a tudo para que o plano dê certo.
+6601|Formado no 104º Corpo de Cadetes. Não ficou entre os dez primeiros e acabou na Tropa Estacionária. Porém, depois do golpe militar bem-sucedido e do esforço para recuperar o território, foi transferido para a Tropa de Exploração. Por isso, embora tenha se formado com Eren e os outros, tem muito menos experiência real de batalha.
+6602|O 12º comandante da Exploração. À frente de Erwin Smith e outros, estava decidido a obter resultados nas expedições além das Muralhas. Parece que era grande amigo de Grisha e Carla, os pais de Eren.
+6603|Depois de uma luta brutal até a morte com Reiner e Bertholdt na campanha final para retomar a Muralha Maria, Eren finalmente volta à sua terra natal, Shiganshina. Enfrentar os antigos companheiros parece ter mexido profundamente com ele.
+6604|Soldado do 104º Corpo de Cadetes, formado em segundo lugar, atrás de Mikasa. Além de mestre no DMT, mostrou uma convicção excepcional como soldado e ganhou a confiança de todos. Na verdade, com Bertholdt e Annie, é um dos "Guerreiros", grupo enviado de além das Muralhas para recuperar o chamado Titã Fundador. Querendo tomar de Eren a "Coordenada", o cobiçado poder do Titã Fundador, enfrenta os Exploradores como o Titã Blindado.
+6605|Soldado do 104º Corpo de Cadetes, formado em terceiro lugar, atrás de Reiner. Tem capacidade física extraordinária, mas sofre de indecisão e falta de iniciativa. Na verdade, com Reiner e Annie, é um dos "Guerreiros", grupo enviado de além das Muralhas para recuperar o chamado Titã Fundador. Querendo tomar de Eren a "Coordenada", o cobiçado poder do Titã Fundador, enfrenta os Exploradores como o Titã Colossal.
+6606|Soldada do 104º Corpo de Cadetes, formada em décimo lugar. Alegre, radiante e gentil com todos, os colegas desconfiam que seja algum tipo de anjo. Na realidade, é da linhagem real dos Reiss e adotou o nome Christa Lenz para esconder quem era. Depois do golpe militar, quando a falsa família real é deposta, revela sua identidade e se declara a verdadeira governante das Muralhas.
+6607|Novo recruta da Polícia Militar, que entrou com Annie e Hitch. Marlo planeja um dia reformar a tropa, hoje indisciplinada e corrupta, e transformá-la em uma organização de justiça. Durante o golpe de Estado, ele e Hitch acabam colaborando com os Exploradores. Depois da queda do velho governo, entra para a Exploração na campanha para retomar o território. Por isso, embora tenha se formado com Eren e os outros, tem muito menos experiência real de batalha.
+6608|Soldada muito competente do 104º Corpo de Cadetes, formada em quarto lugar, embora quase não falasse com os colegas. Usou o privilégio das dez melhores colocações para entrar na Polícia Militar. Na verdade, com Reiner e Bertholdt, é uma dos "Guerreiros", grupo enviado de além das Muralhas para recuperar o chamado Titã Fundador. Como Titã Fêmea, enfrenta a Tropa de Exploração em uma batalha que custa muitas vidas dentro das Muralhas.
+6609|Nascido em Shiganshina, Eren perdeu a mãe na invasão dos Titãs de 845. O forte desejo de erradicá-los o levou ao 104º Corpo de Cadetes e à Tropa de Exploração. Formou-se em quinto lugar. Quando os Titãs atacaram o Distrito de Trost, descobriu que tinha a capacidade latente de virar Titã. De início, foi julgado como ameaça à humanidade, mas acabou entregue aos cuidados da Exploração. Vive emoções complexas ao descobrir quem são de verdade seus antigos companheiros Reiner e Bertholdt, mas jura vingança.
+6610|Mikasa vem de uma rara linhagem asiática. Na infância, presenciou o assassinato dos pais e foi salva da morte por Eren. Tem habilidades extraordinárias e se formou em primeiro lugar no 104º Corpo de Cadetes. Seguindo Eren, decidiu entrar para a Exploração. Mesmo depois de descobrir que ele era um Titã, nunca vacilou na decisão de ficar ao seu lado e protegê-lo. Parece saber muito pouco sobre a história da família Ackermann.
+6611|Nascido no Distrito de Shiganshina, Armin é amigo de Eren e Mikasa desde criança. Sonha em ver o oceano, que descobriu existir além das Muralhas. Não se formou no 104º Corpo de Cadetes com uma colocação alta, mas teve as melhores notas nas matérias teóricas. Depois da formatura, entrou para a Tropa de Exploração com Eren e Mikasa. É introvertido e passivo, mas tem uma capacidade de análise impressionante e um julgamento excepcional, que fazem dele um soldado talentoso e de raciocínio rápido.
+6612|Formado no 104º Corpo de Cadetes em sexto lugar, logo atrás de Eren. Queria entrar para a Polícia Militar e ter uma vida privilegiada no interior, pois acreditava que a humanidade jamais venceria os Titãs. Porém, após a morte do melhor amigo na operação para retomar Trost, sua vontade de lutar cresceu, e ele decidiu entrar para a Exploração. Traído por Reiner e Bertholdt, resolve se vingar.
+6613|Formado no 104º Corpo de Cadetes em oitavo lugar. Nascido em Ragako, no distrito sul da Muralha Rose. Queria entrar para a Polícia Militar, mas ficou em dúvida ao ver a vontade de ferro de Eren de aniquilar todos os Titãs. Conny se diz um "gênio" e aproveita o corpo pequeno para se especializar em manobras rápidas. Quando o Titã Bestial destrói sua terra natal e transforma sua mãe em Titã, é consumido pela raiva contra Reiner e os outros, que se revelam inimigos da humanidade.
+6614|Formada no 104º Corpo de Cadetes em nono lugar, depois de Conny. Nascida na vila de Dauper, no distrito sul da Muralha Rose, Sasha cresceu caçando na floresta. Essa origem lhe deu uma intuição primitiva e uma pontaria incrível com o arco, mas ela trabalha mal em grupo. Tem um apego incomum à comida e não deixa nada se colocar entre as duas, nem mesmo as regras. Depois da formatura, entrou para a Tropa de Exploração.
+6615|Comandante da Tropa de Exploração, Erwin está pronto para tomar qualquer decisão, por mais impiedosa que seja, se ela aproximar a humanidade da vitória. Soma-se a isso uma forte liderança, que inspira lealdade absoluta nos excêntricos membros da Exploração. Também criou a "formação de detecção de longa distância", que aumentou muito a taxa de sobrevivência nas expedições. Para retomar a Muralha Maria dos Titãs, enfrenta a batalha final contra o Titã Bestial e outros.
+6616|Capitão da Tropa de Exploração. Depois de recuperar Eren de Reiner e dos outros, lidera o novo Esquadrão Levi, formado por membros do 104º Corpo de Cadetes. Sua incrível habilidade em combate lhe rendeu o título de "soldado mais forte da humanidade", e muitos dizem que ele vale por uma brigada inteira. Levi também é obcecado por limpeza e sente necessidade de varrer cada canto dos postos em que se instala.

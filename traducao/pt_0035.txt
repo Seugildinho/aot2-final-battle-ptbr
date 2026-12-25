@@ -1,0 +1,350 @@
+15801|Não se preocupe. Mesmo que eu conseguisse mexer o braço, não tinha equipamento para matar aquela coisa.
+15802|Aquela torre parece prestes a desabar...
+15803|O Reiner se feriu por minha culpa. Espero poder compensar um dia.
+15804|Nanaba... Gelgar...
+15805|Impasse, hein? Que deprimente.
+15806|É melhor desistir logo.
+15807|É, pode ser o fim para você.
+15808|Droga! Eu queria pelo menos ganhar da Christa.
+15809|Urgh... Tem que haver uma saída.
+15810|(Sobrevivemos à luta no Castelo Utgard graças à transformação de Ymir e aos reforços da Exploração.)
+15811|Eu não sabia que a Ymir também podia se transformar. Por que ela não disse nada?
+15812|Não sabemos o que a Ymir estava pensando. Talvez nem ela achasse que podia se transformar.
+15813|Por que a Ymir manteve em segredo que podia se transformar? Ela podia ter dado informações, como o Eren fez...
+15814|Será que tinha vergonha? Ou ela sabe algo dos Titãs que nós não sabemos?
+15815|Eu não desconfiei de nada. Como a Ymir pode ser um Titã?
+15816|Que bom que a Exploração apareceu. Se não viesse, a gente teria sido devorado.
+15817|Eu sabia que dava para contar com a Exploração. Acabaram com os Titãs rapidinho!
+15818|Ungh...
+15819|Quem diria que havia outros como o Eren por aí? Tenho muitas perguntas para a Ymir.
+15820|Mas primeiro tenho que levar os feridos para um lugar seguro. Vamos terminar os preparativos e subir na muralha mais próxima.
+15821|Espera, não. Primeiro eu devia informar nossa situação ao Erwin.
+15822|[0:HERO_FRND], se for sem companhia, pode ir a cavalo, depressa, para dentro da muralha. Volte a falar comigo depois de informar o Erwin.
+15823|Ainda vamos precisar de ajuda para levar os feridos, então cuide disso quando voltar. Seja rápido!
+15824|Aquilo foi... impressionante. Nunca vi uma torre desabar daquele jeito.
+15825|E vimos com que garra ela luta na forma de Titã.
+15826|Vamos começar a levar os feridos. Pronto?
+15827|Quando estivermos em cima da muralha, temos que achar e consertar qualquer dano. Pronto para pôr a mão na massa?
+15828|Preciso de um minuto.
+15829|Então vamos tirar os feridos daqui. Ajude aquele esquadrão ali.
+15830|Então esperamos. Me avise quando estiver pronto.
+15831|[0:HERO_FRND]! O que está fazendo aqui?! Todos estão bem?!
+15832|Nanaba e Gelgar... estão...
+15833|Todos do 104º estão a salvo...
+15834|A Ymir está gravemente ferida...
+15835|Não... Não pode ser, é brincadeira, né...? Eram alguns dos nossos melhores...
+15836|Que bom, mas e os outros? O que é que você não quer dizer?
+15837|Mas ela está viva, né? Gravemente ferida, mas viva?
+15838|Bom, fico muito feliz que você esteja com vida. Com certeza tem muito a fazer. Não vou tomar seu tempo.
+15839|Ah, [0:HERO_FRND]! Obrigada por toda a ajuda. Foi graças a você que voltei para dentro da muralha.
+15840|Quanto a como eu queria retribuir o favor...
+15841|Diga!
+15842|Ah, eu só estava brincando.
+15843|Que favor?
+15844|Er, certo, tá... Para começar, pode ficar com metade da batata que acabei de ganhar.
+15845|A-Ah, estava! Hah! Bom, eu devia agradecer de algum jeito. Toma, fica com metade desta batata!
+15846|Não acabei de dizer que você ajudou a me salvar? Então, que tal um pouco de batata?
+15847|Você estava no Castelo Utgard, não estava, [0:HERO_FRND]? Qual é a situação lá?
+15848|O combate cessou por enquanto, senhor.
+15849|Há um Titã entre os membros do 104º, senhor.
+15850|Conseguimos, senhor.
+15851|A Hange não saiu há tanto tempo... Acabou rápido.
+15852|Entendo... Um cúmplice da Titã Fêmea, suponho? Ou algo completamente diferente?
+15853|Hmph, que resposta vaga e frustrante. Mas parece que o combate cessou. Encontraram o cúmplice da Titã Fêmea?
+15854|Deixe para lá, vejo os detalhes depois. Você cumpriu seu dever, [0:HERO_FRND].
+15855|Soube que os do 104º da Exploração ficaram ilhados fora da muralha. Eles estão bem lá fora?
+15856|O esquadrão de vanguarda do Hannes está investigando o buraco na muralha. Devem voltar logo...
+15857|Como parece que os Titãs pararam de aparecer na linha de frente, eles devem voltar em segurança.
+15858|Agora me diga, [0:HERO_FRND]. O que você acha?
+15859|Será que há um buraco na muralha?
+15860|Será que os Titãs estão nos evitando?
+15861|Que pode haver um Titã dentro da própria muralha.
+15862|É, também pensei nisso. Mas isso não explica de onde eles vêm.
+15863|Nunca pensei que conseguissem perceber nossas táticas. Talvez haja mesmo um buraco na muralha.
+15864|Hum. Tive a sensação de que podia ser isso, mas eu mesmo não investiguei.
+15865|Obrigado por trazer as notícias, [0:HERO_FRND]. Preciso que fiquem mais um pouco. Me deixem orgulhoso.
+15866|Quer me perguntar dos segredos da muralha, não é? Sugiro que desista.
+15867|Não cabe a mim revelá-los. Nenhum dos outros membros vai falar também.
+15868|Não passo de um homem que perdeu tudo para a bebida e se agarrou a Deus na hora da necessidade.
+15869|E até eu sei ficar calado. Os outros fiéis também continuam guardando os segredos da muralha.
+15870|É em circunstâncias extraordinárias como esta que a PM é mais necessária. Vamos verificar as áreas de evacuação.
+15871|Romperam mesmo a Muralha Rose? Você acha que vão mandar a PM para lá também?
+15872|É possível.
+15873|Quem sabe.
+15874|Por que você não se esconde atrás do Marlo?
+15875|Ah, não... Para de brincar comigo! Por que a gente tem que continuar lutando assim?
+15876|Você é da Exploração e não tem certeza? Se controla!
+15877|O que foi que você disse? Eu fiz uma pergunta séria!
+15878|É o pior cenário possível... Como chegamos a isto? E onde diabos está a Annie?
+15879|A evacuação está quase completa, mas as provisões de emergência vão acabar rapidinho.
+15880|Temos que garantir a segurança dentro da muralha. Tropas de Exploração e Estacionária, tapem o buraco imediatamente!
+15881|A Polícia Militar também deve ajudar!
+15882|Deixe conosco, senhor!
+15883|O que a Polícia Militar vai fazer?
+15884|O Erwin também pediu isso. Vamos enviar nossos soldados também.
+15885|É isso que gosto de ouvir. A Polícia Militar também enviará soldados. Vamos conter esta situação juntos!
+15886|Ainda estamos cuidando dos evacuados, mas vamos mandar os reforços que pudermos.
+15887|Romperam a Muralha Rose?! Inacreditável... Ainda não taparam o buraco?!
+15888|Droga, nem a Muralha Rose é segura? O que a gente faz agora?
+15889|O esquadrão de vanguarda enviado para investigar o buraco não voltou...
+15890|Será que deu errado? Ou pior... Ugh, não gosto nada disso.
+15891|Passaram pela Muralha Rose? Merda, e aposto que aqueles parasitas não fizeram droga nenhuma.
+15892|Não aprendemos nada com a batalha do Distrito de Trost, não é?
+15893|Não sei o que dizer.
+15894|Não é verdade.
+15895|O senhor não devia sair daqui também?
+15896|Hmph. Então pare de falar e vá trabalhar!
+15897|Não sei como é para vocês, soldados, mas é o que parece para quem mora aqui.
+15898|Esta é a minha cidade, e nem morto vou abandoná-la em uma hora destas.
+15899|O que está acontecendo? Como assim não acham a maioria dos Titãs?
+15900|O que o grupo de busca está fazendo lá fora? Os Titãs não estariam entrando aos montes se houvesse mesmo um buraco na muralha?
+15901|Por que está aqui, [0:HERO_FRND]? Recebeu ordens da Hange quando ela foi para o Castelo Utgard?
+15902|Qual é a situação atual?
+15903|(Contei a ele sobre a luta no Castelo Utgard e a transformação da Ymir.)
+15904|Entendo. Muito bem, então vamos para lá.
+15905|Ah, preferia pão em vez de batata? Que pena. Mas é só metade!
+15906|Só nos resta esperar o Hannes voltar.
+15907|Você não devia terminar o que tem a fazer aqui e voltar ao seu posto?
+15908|Então, como vamos fazer? Se tentarem invadir de novo, eu mesmo mato todos.
+15909|(Tenho que chegar à Floresta das Árvores Gigantes antes do anoitecer...)
+15910|O Eren vai ficar bem. Eu mesma vou garantir isso.
+15911|Vamos, [0:HERO_FRND]. Se sairmos agora, ainda dá para alcançar o Reiner!
+15912|O que será que o Reiner e o Bertholdt estão tramando?
+15913|Achei que estivessem do nosso lado...
+15914|Nada disso importa agora.
+15915|Eles são lixo!
+15916|Eu também. Eles não pareciam do tipo que nos trairia.
+15917|Sei que tem a ver com os seus pais, mas para mim não é tão simples assim.
+15918|É, eles mentiram na nossa cara esse tempo todo e, de algum jeito, conseguiam dormir à noite.
+15919|Só quero ouvi-los dizer a verdade. Vamos.
+15920|Temos que alcançar o Reiner. Ele tem muito a explicar!
+15921|Me recuso a acreditar que eram nossos inimigos esse tempo todo até ouvir da boca deles!
+15922|Estou tão perdido. Primeiro a Annie, agora o Reiner e o Bertholdt?
+15923|A Ymir ainda está viva! Temos que alcançar o Reiner, e rápido!
+15924|Não podemos perder o Eren. Se o inimigo o capturar, tudo estará perdido.
+15925|É por isso que vamos trazê-lo de volta.
+15926|Vamos matar aqueles traidores antes disso.
+15927|Temos que trazer a Ymir de volta!
+15928|É isso mesmo. Contamos com você.
+15929|Não, precisamos nos concentrar em tirar o Eren de lá. O Titã Blindado e o Colossal são poderosos demais.
+15930|Concordo. Pelo que sei, ela também tem o poder de se transformar. Não podemos deixar que a levem.
+15931|A comandante está bem? Como ela consegue ficar em pé com ferimentos tão graves?
+15932|Temos que resgatar o Eren e os outros. Sem os três, não temos a menor chance.
+15933|Como expliquei antes, é bem provável que Reiner esteja descansando no fundo da Floresta das Árvores Gigantes, logo à frente.
+15934|Se chegarmos ao anoitecer, temos chance de tirar o Eren de lá sem sermos vistos.
+15935|Já fez os preparativos finais, [0:HERO_FRND]?
+15936|Então vamos! O destino da humanidade está em suas mãos!
+15937|Apresse-se! Não temos muito tempo. Se não chegarmos à floresta até a noite, perdemos.
+15938|A humanidade como a conhecemos está por um fio. Vamos estragar uma fuga.
+15939|Eren... Naquele dia, há cinco anos... eu...
+15940|Não vou fugir desta vez. Não posso passar por tudo aquilo de novo.
+15941|Temos que chegar à Floresta das Árvores Gigantes o quanto antes. Não há muito tempo. Vamos nos preparar logo!
+15942|(Conseguimos resgatar o Eren!)
+15943|Fugir é nossa única opção... Perdemos companheiros porque me capturaram.
+15944|O Reiner e os outros com certeza vão nos perseguir. Protejam o Eren a todo custo!
+15945|Não podemos continuar lutando neste estado! Temos que recuar!
+15946|O Reiner não está para brincadeira! É hora de dar o fora daqui!
+15947|Sentir fome em uma hora dessas é reconfortante e horrível ao mesmo tempo!
+15948|O Reiner tentou me sequestrar também. Se eu tivesse ido, talvez pudesse ajudar a Ymir!
+15949|Fico muito feliz por termos a Ymir de volta, mas para onde vamos agora?
+15950|Só temos que sair vivos daqui!
+15951|O Eren é a prioridade número um! Tragam-no vivo a todo custo!
+15952|Cada um é de um jeito, mas todos têm o que é preciso.
+15953|A Mikasa é incrivelmente boa em combate, o Armin é incrivelmente inteligente, e o Eren simplesmente nunca desiste.
+15954|E são todos incrivelmente maduros. Eles seguiriam em frente sem mim, se fosse o caso.
+15955|Vou tirar o Eren vivo daqui! Nem que me custe a vida!
+15956|Vamos começar a retirada! A coisa vai ficar feia. Pronto?
+15957|Pode apostar.
+15958|Preciso de mais um segundo!
+15959|Certo, vamos!
+15960|Não temos muito tempo. Seja o mais rápido que puder.
+15961|(O Eren se salvou, mas sofremos pesadas baixas...)
+15962|A culpa é toda minha. Custei a vida do Hannes e dos outros...
+15963|Faça com que ele não tenha morrido em vão.
+15964|Ele não se arrepende.
+15965|Só fico feliz que ele tenha ajudado a te salvar.
+15966|Claro que vou. Mas o que eu posso fazer?
+15967|Hannes, seu filho da...! Por quê? Por que você fez isso?
+15968|Eu sou mesmo tão valioso? Como posso valer a vida de outra pessoa?
+15969|Eles não terão morrido em vão. Vou aprender a controlar meu poder e esmagar nossos inimigos!
+15970|Vou garantir que eles tenham morrido para que a gente vivesse! É assim que vou honrar o sacrifício deles.
+15971|Eu estava falando dos nossos próximos planos. Venha também, [0:HERO_FRND].
+15972|Eles não param de vir! Não podemos deixar um único sobreviver!
+15973|Que bom que o Eren está bem. Não quero perder mais ninguém da família.
+15974|Acho que ninguém quer.
+15975|Ele vai ficar bem enquanto tiver você.
+15976|Também vou proteger o Eren.
+15977|Ah, não! Sua família estava no Distrito de Shiganshina... Desculpa, eu não pensei.
+15978|Não, desta vez eu falhei. Assim como falhei quando a Titã Fêmea apareceu.
+15979|Obrigada. Isso significa muito.
+15980|Não consegui salvar o Eren sozinha. Perdemos o Hannes e tantos outros...
+15981|Não posso deixar o Eren morrer... Você também tem que sobreviver, [0:HERO_FRND].
+15982|O Hannes deu a vida para salvar o Eren. Ainda não caiu a ficha de que ele se foi.
+15983|Eu queria ter falado com ele uma última vez.
+15984|Se ao menos o Eren tivesse conseguido se transformar...
+15985|Não quero acreditar nisso...
+15986|Eu também. Sinto que a dele não será a última morte que vamos lamentar.
+15987|O poder dele é instável, e isso o teria esgotado. Ele estava de mãos atadas.
+15988|Nem eu. Com certeza a Mikasa e o Eren sentem o mesmo.
+15989|Temos que restaurar a paz que o próprio Hannes queria restaurar.
+15990|Eles atacaram do nada! O que estão tentando conseguir?
+15991|Voltei para dentro da muralha e me lembrei dos nossos verdadeiros inimigos... Reiner e Bertholdt.
+15992|Não vamos tolerar isso.
+15993|Com certeza tiveram seus motivos.
+15994|Você não desconfiou deles nem um pouco?
+15995|Não vamos mesmo. Não consigo engolir as mentiras que contaram na nossa cara. Na cara das vítimas deles!
+15996|Seja qual for o motivo deles, não basta! Eles atacaram Trost, e agora o Marco está morto...!
+15997|Por que eu desconfiaria? O Reiner e o Bertholdt sempre nos deram apoio.
+15998|Agora só consigo vê-los como inimigos. Nenhuma justificativa deles me faria mudar de ideia.
+15999|Foi o Reiner que começou tudo isso, né? Foi ele que levou a Exploração e a PM à ruína!
+16000|Todos os conselhos do Reiner e do Bertholdt sobre como sobreviver... Era tudo mentira...?
+16001|E todo aquele papo de envelhecermos juntos e contar histórias tomando uma?
+16002|Era tudo fachada.
+16003|Não podemos deixar que isso nos separe.
+16004|É... Eles nos fizeram de bobos, igualzinho à Annie.
+16005|Concordo com você. Mas a Mikasa diria que estamos pegando leve com eles.
+16006|Acha que não sei disso? Da próxima vez que os vir, vou cortá-los ali mesmo!
+16007|Vi com meus próprios olhos quando nos atacaram, mas parte de mim ainda quer acreditar que eu estava vendo coisas...
+16008|O Titã Bestial apareceu?! Deixa ele comigo, droga!
+16009|Por que a Ymir foi para lá? Ela não estava com o Reiner esse tempo todo, estava?
+16010|Talvez porque ela também seja um Titã?
+16011|Com certeza ela teve um motivo.
+16012|Deve estar preocupada com a Christa.
+16013|Não, acho que não é isso. Por essa lógica, o Eren também teria ido.
+16014|Não sabemos o objetivo final do Reiner nem o dos Titãs. Deve ser algo pessoal.
+16015|É verdade, ela fica imprudente quando a Christa está envolvida, mas desta vez pareceu diferente, não sei por quê.
+16016|Espero que ela volte... Desde que não seja nossa inimiga, claro.
+16017|A área dentro da Muralha Rose está em perigo de novo? Temos que fazer alguma coisa!
+16018|Como você pôde me trair assim, Ymir? Escolher eles em vez de mim... Me abandonar! Isso é imperdoável!
+16019|Por favor, tente se acalmar.
+16020|Isso não é do seu feitio, Christa.
+16021|Sei exatamente como você se sente.
+16022|Não consigo! Talvez eu devesse ter ido com ela!
+16023|Christa? Quem é Christa? Ha! Ha ha ha!
+16024|Você não sabe nada sobre nós, então pare de falar como se soubesse!
+16025|Se eu tivesse sido um pouquinho mais rápida, a gente não teria se separado assim...
+16026|Vou sobreviver a isto, [0:HERO_FRND]. Vou ver a Ymir de novo.
+16027|Então Eren e mais quatro do 104º eram Titãs. Não é pouca coisa.
+16028|Garanto que é pura coincidência.
+16029|Se ao menos tivéssemos notado no treinamento.
+16030|Ninguém está mais chocado que nós, senhor.
+16031|Essa sua cabecinha oca é só enfeite? Deve haver cúmplices também.
+16032|Não perca tempo lamentando o que não pode mudar. Eles se esconderam muito bem.
+16033|Imagino. Eu não estava no Corpo de Cadetes, então não posso me pôr no seu lugar.
+16034|Não tenha pena deles só porque eram da mesma turma. Da próxima vez que atacarem, mate-os.
+16035|Temos uma bela bagunça para arrumar. Faça sua parte, [0:HERO_FRND].
+16036|O Erwin está gravemente ferido. Faz cara de forte, mas não vai poder ir às missões como antes.
+16037|Vou dar um passo à frente.
+16038|O senhor devia assumir o lugar dele.
+16039|É por causa dele que o Eren ainda está conosco.
+16040|Agradeço muito. Eu também vou fazer minha parte.
+16041|Não se empolgue. A Exploração é do Erwin.
+16042|É isso mesmo. Ele não se arrepende de nada.
+16043|Temos que apoiar o Erwin. É só isso.
+16044|Esta será nossa maior luta até agora. Pronto para ir?
+16045|Preciso de mais tempo.
+16046|Gosto da sua determinação. Vamos!
+16047|Ande logo!
+16048|Que horror... São tantos mortos e feridos.
+16049|Foi uma estratégia insana.
+16050|Está tudo bem, Moblit?
+16051|Pelo menos nós sobrevivemos.
+16052|Era o único jeito de ajudar o Eren. Nossos comandantes tomaram a decisão certa.
+16053|Sim, estou bem. A Exploração me preparou para isto.
+16054|Nisso você tem razão. E parece que a Hange também está bem.
+16055|Mas daqui em diante só vai piorar. A Exploração sofreu pesadas baixas.
+16056|Com certeza vamos encontrar uma onda de Titãs. Prepare-se.
+16057|A Exploração sofreu pesadas baixas na última luta. Conseguimos algo com isso?
+16058|Vamos lutar até conseguir resultados.
+16059|Encontramos os traidores.
+16060|Protegemos o Eren.
+16061|Isso só nos torna soldados incompetentes. Nada de bom virá disso.
+16062|É mesmo? Eu sabia que o Erwin os encontraria.
+16063|O Jaeger é nosso bem mais valioso. É um homem especial, assim como o pai.
+16064|Só o escolhido pode achar os inimigos escondidos entre nós e nos ajudar a recuperar o que nos tiraram.
+16065|Volte com vida, [0:HERO_FRND]. Aí vou saber que você é para valer.
+16066|Fiquei chocada quando a Exploração voltou. Pareciam ter passado pelo inferno.
+16067|Eles lutaram com tudo o que tinham.
+16068|Eles queriam a ajuda do Esquadrão de Elite.
+16069|Obrigado por recebê-los de volta.
+16070|E lutaram bem. Mas as batalhas além das muralhas parecem muito mais intensas.
+16071|Já foi difícil afastar os Titãs que apareceram no interior.
+16072|Havia soldados feridos e incapacitados por toda parte. Mal conseguimos trazê-los de volta.
+16073|Descobriram o que estava por trás das aparições frequentes de Titãs dentro da Muralha Rose?
+16074|Vamos conter esses Titãs juntos. Eu monto a linha de frente!
+16075|Parece que os ataques de Titãs dentro da Muralha Rose pararam. É um alívio, por enquanto.
+16076|Do que o senhor está falando?
+16077|É, graças à Tropa Estacionária.
+16078|Não quer saber mais?
+16079|Não se lembra?! Foi o incidente que pôs nossa existência em risco!
+16080|Exatamente. Comandei o Esquadrão de Elite naquela luta.
+16081|Claro que quero! Tenha a muralha sido destruída ou não, quero saber por que atacaram.
+16082|Nada mais deu certo desde a batalha do Distrito de Trost. Não podemos baixar a guarda.
+16083|Não podemos deixá-los passar! Vamos lutar até o fim!
+16084|A Muralha Rose parece intacta. O que significa...
+16085|Deve ter sido uma transformação em Titã?
+16086|Alguém queria nos enganar.
+16087|Os Titãs devem ter cavado para entrar.
+16088|Creio que sim. A chance de terem vindo de fora é pequena.
+16089|Não. Você viu com seus próprios olhos, não viu?
+16090|Também investigamos isso. Não havia sinais de escavação.
+16091|O Titã Bestial que vocês encontraram é particularmente suspeito.
+16092|Eu mesmo nunca estive em uma luta assim. Espero que os mais jovens, como [0:HERO_FRND], estejam à altura.
+16093|A Exploração informa que mais quatro membros do 104º são Titãs.
+16094|Estamos mais perto de resolver esse mistério.
+16095|Deve haver algum engano.
+16096|O senhor deve estar chocado.
+16097|Heh, está tentando destacar seus feitos, é? Não tema, sei o que você fez.
+16098|Você viu uma transformação em Titã com seus próprios olhos, não viu? É melhor parar de pensar nesses cadetes como aliados.
+16099|Meu cargo exige que eu demonstre confiança, mas, para ser sincero, estou chocado.
+16100|De qualquer forma, mais inimigos entre nós se revelaram. Isso é progresso.
+16101|Todas as tropas devem cooperar entre si. [0:HERO_FRND], espero que você assuma um papel maior.
+16102|A igreja do Distrito de Stohess foi destruída. Não podemos mais ficar lá.
+16103|O senhor devia fazer algo a respeito.
+16104|Não pode ir para a igreja de outro distrito?
+16105|Não preciso. Sua superiora, Hange, não é?, está cuidando disso. Obrigado pela preocupação.
+16106|Você fala como se isso não lhe dissesse respeito. Fazia parte do plano da Exploração, não fazia?
+16107|Era o que pretendíamos, mas sua superiora, Hange, creio, está nos hospedando em uma instalação da tropa.
+16108|Parece que a Exploração ainda quer que eu confesse. Não vou voltar à igreja tão cedo.
+16109|Se a humanidade cair, tudo estará perdido! Por favor, [0:HERO_FRND], faça alguma coisa!
+16110|Soube que vários oficiais da PM que estavam com vocês morreram. O que aconteceu?
+16111|Foram devorados pelos Titãs.
+16112|Não posso falar sobre isso.
+16113|Morreram lutando para salvar a humanidade.
+16114|E pensar que devem ter entrado para a PM para não ter que lutar contra Titãs. Que ironia.
+16115|Entendo que seus superiores possam ter te mandado ficar calado, mas achei que confiasse em mim.
+16116|É mesmo? Eu achava que eram uns covardes, mas no fim cumpriram o dever.
+16117|Eu odiava os oficiais superiores. Mas agora...
+16118|Mais Titãs dentro das muralhas? O que diabos está acontecendo?
+16119|Espera aí! Soube que foi a jogadinha da Exploração no Distrito de Stohess que causou toda essa confusão! O que vocês tinham na cabeça?!
+16120|Desculpa!
+16121|Fizemos o que tínhamos que fazer!
+16122|Foi decisão do meu superior!
+16123|Sei que você é só um novato, mas foi por causa da Exploração que as pessoas passaram por um inferno!
+16124|Conversa fiada! Sabe quantos cadáveres a gente teve que carregar?
+16125|Não acredito. Vocês todos acharam que estavam certos?
+16126|E os cidadãos não foram as únicas vítimas. Ainda não sabemos onde está a Annie.
+16127|Um Titã indo para a Muralha Sina? Está de brincadeira? É este que vai acabar com a gente!
+16128|Um subordinado me contou da batalha em que você esteve. Bom trabalho.
+16129|Não foi fácil.
+16130|Encontramos pouca resistência.
+16131|A PM também teve baixas...
+16132|Com certeza não foi. Parece que o Erwin também se feriu. Pelo menos não morreu.
+16133|Sei que você se garante, mas houve baixas demais para dizer isso.
+16134|É verdade... Inclusive vários subordinados meus.
+16135|Sei que vocês, da Exploração, lutam com garra. Espero que tenhamos conseguido ajudar desta vez.
+16136|Temos que acabar com aqueles desgraçados, por quem está no interior e pelo bem da monarquia!
+16137|Vocês estão em frangalhos! O que aconteceu?
+16138|Lutamos até cumprir nosso dever!
+16139|Lutamos pela vitória da humanidade!
+16140|O Eren não é o único Titã...
+16141|Você fala como o Reiner. Aliás, não estou vendo o Reiner...
+16142|Eu nunca teria força de vontade para lutar assim! A não ser que fosse pela minha família.
+16143|Você não me assusta com uma coisa impossível dessas! Hah!
+16144|Vocês da Exploração são um bando de malucos. Eu nunca conseguiria acompanhar!
+16145|O que a gente faz?!/nÉ-É agora? É aqui que vão nos devorar? Ai, meu Deus, não!
+16146|Pelo visto, vocês ainda não aprenderam a ficar dentro das muralhas. Pelo menos me diga que acharam algo com o dinheiro dos nossos impostos.
+16147|Mantivemos a situação como estava.
+16148|Não perdemos a esperança.
+16149|Sim, claro.
+16150|Mas que diabos? Lembre-se de quem paga a comida que você come e bota para fora!

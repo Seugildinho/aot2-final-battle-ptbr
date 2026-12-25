@@ -1,0 +1,344 @@
+10761|Muito bem. Sua participação ajudou a fazer daquela missão um grande sucesso.
+10762|Então... imagino que você tenha algumas reflexões sobre o que viveu lá fora, atuando ao meu lado em campo.
+10763|Espero que me conte em outro momento. Por ora, é só. Está dispensado.
+10764|Ah, [0:HERO_FRND]. Seu desempenho naquela missão foi excelente.
+10765|Eu tinha ouvido rumores sobre sua capacidade e agora vi por mim mesmo que você é claramente digno da Exploração.
+10766|Será...?
+10767|Ah, creio que sim. Quando começar a acumular experiência real de batalha, você vai se firmar como soldado.
+10768|Ainda sou muito inexperiente.
+10769|Não posso discordar, mas você promete muito. Com mais experiência de combate real, pode ser uma sensação.
+10770|Enquanto o observava na missão, fiquei especialmente impressionado com o modo como você identifica problemas e acha soluções.
+10771|O que me leva àquele favor que pedi. Eu queria sua opinião sobre como garantir o futuro da Tropa de Exploração. Lembra?
+10772|Como novato, você ainda não está preso aos costumes da instituição. Não aceita simplesmente as coisas como são. Por isso valorizo muito sua opinião.
+10773|Enfrentamos vários problemas no momento, mas um deles é a alta taxa de mortalidade das nossas missões fora das Muralhas.
+10774|A formação de detecção de longa distância ajudou, mas ainda há muitos soldados jovens que nunca voltam.
+10775|Conseguimos manter nossa força de combate com as tropas que restam, mas o fato é que, na tropa como um todo, temos dificuldade em melhorar os resultados.
+10776|Então... Quero ver se você consegue pensar em algumas soluções para nós.
+10777|Para reduzir a taxa de mortalidade?
+10778|Não. Para começar, quero que pense em como tornar nosso treinamento mais eficaz.
+10779|Para tornar o treinamento mais eficaz?
+10780|Exatamente. Você entende rápido. Gosto disso.
+10781|Se aumentarmos a eficácia do treinamento em toda a tropa, a taxa de mortalidade nas missões deve cair naturalmente.
+10782|Pense nisso até nosso próximo encontro. Espero opiniões novas, do seu ponto de vista de novato.
+10783|[0:HERO_FRND], teve alguma ideia? Sobre como tornar nosso treinamento mais eficaz.
+10784|(Você explica ao comandante Erwin as ideias que teve.)
+10785|Ah, está claro que você pensou bastante nisso. Interessante.
+10786|Então me diga: de todas as suas ideias, qual acha a melhor?
+10787|Treino conjunto de todos os esquadrões.
+10788|Ah, sim, imaginei que diria isso.
+10789|Compartilhar informações de missões passadas.
+10790|Hum, entendo. Se compartilharmos o que sabemos, podemos focar melhor o treino, é isso? O problema é que é difícil pôr em prática. Muitas dessas informações são sigilosas.
+10791|Pessoalmente, acho que sua ideia de treino conjunto é o caminho.
+10792|Desenvolver novas armas e técnicas.
+10793|Hum, entendo. Você acha que podemos compensar as falhas do treino com novas armas, é isso? O problema é que leva tempo e dinheiro. Não é uma solução imediata.
+10794|Vejo que, ao derrubar as barreiras tradicionais entre os esquadrões e treinar todas as tropas juntas, poderíamos melhorar muito os resultados.
+10795|Muito bem, quero que discuta a ideia com as pessoas certas e monte um plano concreto.
+10796|(Você explica a ideia do treino conjunto aos oficiais.)
+10797|Certo, entendi. É, claro que eu topo. Quero dar aos nossos jovens recrutas a melhor chance de evoluir.
+10798|Também não tenho nenhuma objeção.
+10799|Já que vamos fazer isso, podemos também combinar aulas teóricas e práticas.
+10800|Parece que os planos do treino conjunto estão indo bem. Fico feliz por ter falado disso com você, [0:HERO_FRND].
+10801|A Exploração enfrenta outros problemas também. O mais urgente é nossa falta crônica de tropas.
+10802|Acha que poderia pensar nisso também? Espero que tenha boas ideias.
+10803|Então, [0:HERO_FRND], sobre a falta de pessoal. Teve alguma boa ideia?
+10804|Hum, entendo. E qual dessas ideias você acha a melhor?
+10805|Tirar soldados de outras tropas.
+10806|Mas quantos soldados das outras tropas você acha que estariam dispostos a mudar? Isso não vai fazer uma diferença significativa.
+10807|Pessoalmente, me interessa mais sua ideia de poucos recrutas, mas de grande talento.
+10808|Reduzir nossas ambições.
+10809|Quanto menos atividades realizamos, mais longe ficamos da vitória da humanidade sobre os Titãs. Isso não é uma opção.
+10810|Poucos recrutas, mas de grande talento.
+10811|Ou seja, em vez de buscar aumentar o número, usamos todo o potencial das tropas que já temos, certo?
+10812|Bem, talento certamente não falta na Exploração. Há muita gente com habilidades excepcionais.
+10813|Colocar essas pessoas em posições de liderança, para elevar as habilidades em todas as áreas, talvez melhore o potencial de combate da tropa como um todo.
+10814|Por que não conversa com quem você acha que tem as qualidades certas e formula um plano concreto?
+10815|(Você explica a Armin e Christa a ideia de poucos recrutas, mas de grande talento.)
+10816|Então eu treinaria os outros? Em estratégia e procedimentos? N-não sei se estou à altura, mas... se você acha uma boa ideia...
+10817|Bem, eu ajudaria com prazer, claro. Sei que levo jeito com cavalos e tenho certeza de que poderia ensinar uma coisa ou outra a todos.
+10818|Ótimo, parece que a ideia de poucos recrutas de grande talento está indo bem.
+10819|Se pusermos isso em prática e tivermos resultados confiáveis, mais gente deve se candidatar.
+10820|É só o primeiro passo, mas é um grande passo! E aprendi que os primeiros passos são mesmo muito importantes.
+10821|É um conselho que sugiro que você guarde.
+10822|Ah, [0:HERO_FRND], obrigado por vir.
+10823|Já pedi que pensasse em soluções para vários dos problemas mais sérios da tropa. Diga-me, foi difícil?
+10824|Sim, quebrei a cabeça.
+10825|Foi o que imaginei. Mas você não me decepcionou. Quero agradecer por suas excelentes ideias.
+10826|Eu me saio bem em tarefas difíceis.
+10827|Entendo. Bem, é exatamente disso que precisamos na Exploração.
+10828|É claro que, como tropa, enfrentamos muitas questões difíceis. Algumas são muito sérias e põem em dúvida nossa capacidade de continuar.
+10829|Mas temos que encarar os desafios sem desistir. Porque não podemos permitir que nossas missões além das Muralhas cheguem ao fim.
+10830|Então espero que, como membro da tropa, você continue nos ajudando a encontrar soluções.
+10831|Bem, é só. Alguma pergunta, soldado?
+10832|Qual é o futuro da Exploração?
+10833|Não é cor-de-rosa, isso é certo. Estamos em uma corda bamba. É a melhor forma de ver as coisas.
+10834|Por que as expedições fora das Muralhas são necessárias?
+10835|Isso mal merece resposta, não é? São vitais para nosso objetivo de longo prazo: retomar o território dos Titãs.
+10836|Qual é o nosso objetivo?
+10837|Por enquanto, obviamente, é retomar a Muralha Maria.
+10838|Acredito que o futuro da humanidade está inteiramente nas mãos da Tropa de Exploração.
+10839|Então temos que persistir. Não importa quanto sangue seja derramado, temos que continuar avançando.
+10840|Conto com você como peça-chave da equipe, [0:HERO_FRND]. Não me decepcione!
+10841|Ei, pessoal, têm um minuto? Queria perguntar a vocês sobre a simulação de combate...
+10842|Perguntar o quê? Tem algo no treino te incomodando?
+10843|É que... não digo que seja bem um problema, mas, do jeito que é hoje, todo mundo compete para ter mais abates. Será que é uma boa ideia?
+10844|Não vejo nenhum problema nisso.
+10845|Não? E você, Jean?
+10846|É, eu acho que funciona. Competir é o jeito mais rápido de ter resultados.
+10847|Isso me anima muito!
+10848|Ah, tá. E você, Conny?
+10849|É, na verdade eu gosto.
+10850|Não dá para avaliar a habilidade das pessoas só pelo número de abates.
+10851|Exatamente. Em uma batalha real, a história é bem diferente.
+10852|Ah, isso é desculpa de perdedor! Estou dizendo: competir é o jeito mais rápido de todo mundo melhorar.
+10853|É, eu entendo. Mas não consigo deixar de me preocupar com a diferença entre o treino e a batalha real.
+10854|Tipo, às vezes é preciso cortar os tendões do Titã para imobilizá-lo, né? Esse tipo de tática exige trabalho em equipe.
+10855|É disso que se trata? Trabalho em equipe? Foi por isso que você me entregou aquele Titã de bandeja?
+10856|Então é isso! Você só fez tantos pontos porque o Marco preparou tudo, hein, Jean?
+10857|Não, n-não foi bem assim. Eu não preparei nada. Só pensei que, em um combate real, eu naturalmente recuaria um pouco ali.
+10858|Escuta, Marco, se você quer mesmo entrar para a PM, é melhor parar de dar pontos de graça, amigo.
+10859|Parece que o deixei bravo. Não posso culpá-lo. Foi meio descuidado da minha parte.
+10860|Mas, sério, isso não vai acabar bem. Odeio pedir, [0:HERO_FRND], mas será que você pode me dar uma mão?
+10861|Quero muito que o Jean veja a importância do trabalho em equipe. Pode me ajudar a mostrar isso a ele no próximo treino?
+10862|Claro, sem problema!
+10863|Obrigado, ajuda muito.
+10864|Acho que sim...
+10865|Desculpa ter que pedir.
+10866|Por que você não fala com ele?
+10867|Tenho certeza de que ele aceitaria bem melhor se visse na prática, em vez de ouvir um sermão meu.
+10868|Com a sua ajuda, com certeza vai dar tudo certo. Os outros também devem aprender alguma coisa.
+10869|Estou contando com você, [0:HERO_FRND]!
+10870|(O trabalho em equipe com Marco vai perfeitamente, e o treino termina em sucesso.)
+10871|Ei, eu vi vocês lá! Foi incrível! Parecia que estavam em uma batalha de verdade contra um Titã.
+10872|O Marco é bom em comandar.
+10873|Não sei, não.
+10874|Eu sabia! É isso aí, Marco!
+10875|A gente tratou como se fosse uma batalha real.
+10876|É, tentamos imaginar como um Titã reagiria de verdade no combate.
+10877|Certo... É, quando você sabe que é só um boneco de Titã, parte direto para cima, né?
+10878|Sei que talvez não fosse a ideia do exercício, mas eu queria muito ver o que o trabalho em equipe podia fazer na batalha.
+10879|Haha, você é um comandante nato, Marco. Eu entraria em um esquadrão seu em qualquer dia da semana!
+10880|É, eu também. Com certeza ficaria no esquadrão do Marco. Sinto que assim eu voltaria vivo.
+10881|...Eu também obedeceria ao Marco com prazer. Aquela demonstração de vocês me fez pensar.
+10882|Jean! Você estava assistindo, é?
+10883|É, um dia você vai ser um ótimo líder.
+10884|Na verdade, acho que, de nós dois, você seria o melhor líder.
+10885|Não fique bravo com o que vou dizer, mas...
+10886|Você... não é muito forte, então sabe o que é ser fraco.
+10887|E isso te faz bom em avaliar situações. Você sempre sabe exatamente o que precisa ser feito, né?
+10888|A maioria de nós é fraca, e você consegue entender isso. Então, diante de qualquer coisa, as pessoas vão ouvir suas ordens.
+10889|Ei, obrigado. Acho que vou continuar tentando ficar entre os dez primeiros. E você? Já decidiu em que tropa quer entrar?
+10890|Ainda estou pensando.
+10891|Certo. É uma decisão importante. Melhor não ter pressa.
+10892|A Exploração!
+10893|O quê? Sério? Uau, que coragem.
+10894|Não sei. O que você acha?
+10895|A decisão tem que ser sua, e de mais ninguém.
+10896|Acho que talvez nossos caminhos se separem de agora em diante, [0:HERO_FRND]. Mas vamos os dois ser soldados que fazem a diferença!
+10897|(Dá para ouvir a determinação na voz dele.)
+10898|Muito bem, seus vermes! Se não estão aqui para vencer, podem fazer as malas e ir para o interior agora mesmo!
+10899|Thomas Wagner! Até um inútil como você serviria no interior! Está faltando gente por lá, filho.
+10900|E você! Mina Carolina! Nasceu em um chiqueiro, não foi? Então volte a viver com os porcos! Titãs não comem carne de porco!
+10901|...Se bem que nem sei se os porcos aceitariam uma nanica como você!
+10902|Ele não precisava ser tão duro. Estou fazendo o meu melhor.
+10903|Não sei quanto mais aguento... Talvez a vida de porco seja melhor.
+10904|Não deixe isso te abalar!
+10905|Não deixar me abalar? Como, exatamente?
+10906|Não sei se vamos conseguir desse jeito.
+10907|Se esforce e faça ele engolir as palavras!
+10908|Eu ESTOU me esforçando!
+10909|Não sei se vamos aguentar o treinamento assim.
+10910|Vocês vão desistir?
+10911|Não, isso eu não quero.
+10912|Nem eu.
+10913|Mas, para ser sincero, não vejo como vou melhorar meus resultados no treino.
+10914|Pois é! Eu já estou me esforçando ao máximo, e olha no que deu. O que você acha que a gente devia fazer, [0:HERO_FRND]?
+10915|Pedir conselho a várias pessoas?
+10916|Conselho, é?
+10917|Observar e aprender com os melhores?
+10918|Observar e aprender...?
+10919|Bom, com certeza tem muita gente talentosa entre nossos colegas. Se estudássemos os pontos fortes deles, isso poderia nos ajudar.
+10920|Estudar os pontos fortes deles, é? É, se a gente se esforçasse para isso, podia fazer mesmo diferença.
+10921|Tá, por que cada um de nós não faz isso e depois a gente se reúne para comparar os resultados? Você também pode participar, [0:HERO_FRND]. Afinal, a ideia foi sua, né?
+10922|Então, acho que todos nós tivemos tempo para aprender algo com os outros. Hora de apresentar as descobertas?
+10923|Por mim, tudo bem. E você, [0:HERO_FRND]?
+10924|Ah, parece que alguém está confiante!
+10925|Não sei se estou pronto.
+10926|Sei como é. Sinto que também preciso de mais tempo. Vamos tratar isto só como um balanço parcial.
+10927|Então você primeiro, Thomas.
+10928|Claro. Consegui passar bastante tempo com o Eren e o Armin.
+10929|O Eren é inacreditavelmente corajoso, né? O cara tem um espírito de luta sem limites.
+10930|O Armin é... inteligente. Inteligente e decidido a não ser vencido. Trabalha muito nos bastidores para compensar a falta de força física.
+10931|Então, coragem e determinação, é? Acho que os dois têm uma atitude muito boa no treino.
+10932|É, e isso a gente devia conseguir aproveitar, não acha? E você, Mina, como foi?
+10933|Bom, acho que dá para dizer que fiquei bem próxima da Mikasa e da Christa.
+10934|A Mikasa tem o dom de controlar as emoções diante de qualquer coisa. A não ser que tenha a ver com o Eren, claro.
+10935|E a Christa é muito boa em perceber o que acontece ao redor. Está sempre atenta ao que os companheiros fazem. É incrível, na verdade.
+10936|Bom, acho que nunca vou alcançar a habilidade da Mikasa. Mas dá para aprender com a Christa, eu acho. Certo, e você, [0:HERO_FRND]?
+10937|(Você explica o que aprendeu com as duas pessoas com quem passou tempo.)
+10938|Então é isso, acho que terminamos. Foi muito interessante.
+10939|É, acho que ajudou muito conhecer melhor alguns dos outros. Aprendi tanta coisa.
+10940|Vocês dois vão se dar bem.
+10941|Sim, fique olhando! A gente vai ser incrível!
+10942|Vocês dois parecem bem motivados agora.
+10943|Sim, a gente ainda não vai desistir!
+10944|Vocês vão fazer o careca engolir as palavras!
+10945|É, foi a última vez que ele me mandou viver em um chiqueiro!
+10946|Vamos ter que passar tempo com outras pessoas e ver o que mais dá para aprender.
+10947|Boa ideia. Com a ajuda de todos e muito esforço, com certeza podemos virar grandes soldados!
+10948|(Snif, snif...) Hum...
+10949|(Comandante Miche, o que está...!?)
+10950|...É, seu cheiro continua o mesmo. Você tem algo de diferente dos outros, [0:HERO_FRND]...
+10951|Você... Você tem algum tipo de habilidade especial, não tem?
+10952|Um talento oculto, quer dizer?
+10953|Algo assim. Mas parece que nem você sabe disso.
+10954|Dá para saber isso pelo meu cheiro?
+10955|Dá. É o que meu nariz está dizendo.
+10956|Hmph. Nem você sabe disso ainda, é?
+10957|Bom, seja o que for, pode ser útil contra os Titãs. Como o meu olfato.
+10958|Quero descobrir do que você é capaz. Vamos passar um tempo juntos, você e eu.
+10959|Se não for incômodo, comandante.
+10960|Tudo bem. Sou um homem ocupado, mas quero tirar isso a limpo.
+10961|Se vai fazer carreira como soldado, precisa descobrir seus pontos fortes.
+10962|Não me interessa muito.
+10963|...Para mim, você devia pensar em cada coisinha que possa te fazer sobreviver a uma batalha com um Titã.
+10964|Então vou descobrir qual é seu talento especial, de um jeito ou de outro. Vai ser duro, mas não quero ouvir um pio, certo?
+10965|Certo, vamos começar. No treino especial de hoje...
+10966|O que você está fazendo com o novato, Miche? O que é isso, treino individual?
+10967|É. Descobri um talento oculto aqui.
+10968|Você sentiu pelo cheiro, é? Nesse caso, a gente dá uma mão.
+10969|Tudo bem para você, [0:HERO_FRND]?
+10970|Não, não quero dar trabalho a ninguém.
+10971|Não é trabalho nenhum. Seja qual for sua habilidade, pode ser útil para a tropa toda.
+10972|Com certeza vou aprender muito com vocês.
+10973|Vai mesmo. Nanaba e Gelgar são soldados de enorme talento.
+10974|Só me perdoem se não for nada.
+10975|Não se preocupe, Nanaba e Gelgar são gente boa. Não vão ligar.
+10976|Certo, Nanaba, Gelgar, vamos trocar.
+10977|Isso não é demais para um novo recruta, Miche?
+10978|É, [0:HERO_FRND] já está só o pó.
+10979|Só estamos fazendo o básico. Mas ainda não vi nenhum sinal de habilidade especial...
+10980|Não tenho nenhuma habilidade especial.
+10981|Acha que meu nariz mente para mim? Nada disso, você tem alguma coisa. Tenho certeza.
+10982|Por favor, já chega!
+10983|É, tá bom, talvez eu tenha exagerado.
+10984|Pode exigir mais de mim!
+10985|Topa tudo, hein? Certo, foi você quem pediu...
+10986|Então é o seguinte. Você vai com a gente na próxima missão. Talvez seja uma habilidade que só aparece em combate real.
+10987|Se nem isso a despertar, vamos ter que tentar por outro ângulo.
+10988|(Que outro ângulo?)
+10989|Bom trabalho, [0:HERO_FRND]. A missão foi um sucesso.
+10990|Você é bem afiado para um novato. Ainda dá para notar a falta de experiência, mas a base está toda aí.
+10991|Só que nenhum sinal da sua habilidade especial, nem em combate real. Vamos ter que continuar os treinos para descobrir.
+10992|Espero muito de você, [0:HERO_FRND]!
+10993|(Conversas no refeitório: "Ufa, finalmente o jantar!", "Nossa, você nunca está sem fome?", "Cara, preciso de uma folga!", "Não vamos ter folga para visitar a família, né?" etc.)
+10994|Aí está você, [0:HERO_FRND]. Certo, vamos direto ao ponto. Hoje vamos tentar algo diferente.
+10995|Quero que escute o barulho aqui dentro e me diga o que estão falando.
+10996|É uma piada?
+10997|Não é piada.
+10998|Na verdade, sou bom nisso.
+10999|Haha. Bom saber.
+11000|Quer que eu escute a conversa dos outros?
+11001|Isto é um treino, soldado. Estou avaliando sua habilidade.
+11002|Nanaba, Gelgar, quero que façam o mesmo. Escutem e me digam o que todos estão falando.
+11003|Hã? Por que a gente também tem que fazer?
+11004|Deve haver um método nessa loucura. Vamos só entrar na onda.
+11005|Argh! Minha cabeça! Ter que me concentrar tanto está me matando! Já conseguiu o que queria, Miche?
+11006|Já. Com vocês como comparação, ficou claro. Agora sei qual é a habilidade especial de [0:HERO_FRND]...
+11007|Audição sobre-humana! A capacidade de ouvir sons minúsculos.
+11008|Mesmo que você tenha razão, Miche, isso não é muito útil contra Titãs, é?
+11009|Eu não teria tanta certeza. É uma habilidade que certamente podemos usar.
+11010|Eu poderia repassar relatórios de soldados distantes.
+11011|Exatamente. Melhoraria muito nossa comunicação.
+11012|Mas a gente pode usar sinais de fumaça, né? Se bem que, em certas situações, uma mensagem de voz seria mais útil.
+11013|Não é como o seu olfato.
+11014|Não, tem razão. Em comparação com o meu, é diferente. Vamos ter que ser espertos para usar isso.
+11015|Não vejo como isso seria útil.
+11016|Detectar o inimigo, repassar informações... Tem vários usos. Ser soldado não é só lutar contra Titãs, sabia?
+11017|Enfim, pelo menos descobrimos. Agora você precisa pensar na melhor forma de usar. Boa sorte!
+11018|Nada... Não me vem nada... O que a gente vai fazer?
+11019|(Quatro soldados do Esquadrão Levi estão conversando.)
+11020|Ah, na hora certa! Tem tempo para conversar?
+11021|Estamos tentando achar um jeito de mostrar ao capitão Levi o quanto somos gratos por tudo o que ele faz por nós.
+11022|Mas, quando a gente se reúne para ter uma ideia concreta, nunca chega a lugar nenhum.
+11023|Para mim, melhorar o histórico de combate do esquadrão é o melhor jeito de retribuir ao capitão.
+11024|Bom, eu ainda acho que pôr todo mundo para limpar seria melhor. Mas limpar para valer.
+11025|É, mas, mesmo que nós quatro nos esforcemos muito, não vai ficar nem perto do que o capitão faria sozinho.
+11026|Eu estava pensando em um presente.
+11027|Sei lá... Presente é meio...
+11028|Bom, enfim, deu para entender. Basicamente, a gente não consegue decidir. O que você sugere, [0:HERO_FRND]?
+11029|Acho que ele ficaria feliz com qualquer coisa.
+11030|Talvez... Acho que ficaria... Mas a gente tem a chance de fazer algo melhor que uma lembrancinha qualquer.
+11031|Conquista militar, limpeza ou presente... Dessa lista, eu acho que o presente é a melhor opção.
+11032|O resultado em batalha é importante.
+11033|Você também acha, é? É isso que nos define como soldados. ...Mas, de algum jeito, não parece que vai transmitir nossa gratidão ao capitão.
+11034|Acho que, em situações assim, o melhor é mostrar o que se sente de um jeito claro. Então a ideia do Oruo deve ser a certa.
+11035|Acho o presente uma boa ideia.
+11036|Exatamente. Você é inteligente para um novato. Vai longe.
+11037|Bem, é, não dá para negar que um presente passa a mensagem certa. Mas, Oruo, faz um favor a todos nós e para de falar desse jeito, tá?
+11038|É, mas pensem bem. Se gastarmos tempo procurando o presente perfeito para o Levi, ele vai dizer que temos tempo demais e perguntar por que não treinamos, né?
+11039|É verdade. E, além disso, é fácil dizer que vamos dar um presente, mas O QUE a gente daria?
+11040|Vamos pedir ideias diferentes às pessoas.
+11041|Boa ideia. Vamos deixar todo mundo pensar nisso por um tempo.
+11042|A ideia foi do Oruo. Ele que decida.
+11043|Agora sim, [0:HERO_FRND]. Achei que você não batesse bem, mas é bem inteligente.
+11044|Não! Não podemos deixar isso com o Oruo. Precisamos da opinião de todos.
+11045|Então está certo, parece um plano. Obrigado por ajudar a gente com isso, [0:HERO_FRND].
+11046|(Que tipo de presente será que eles vão inventar...?)
+11047|Hã? É uma sugestão séria, Oruo? Está brincando, né? Você não é tão idiota assim.
+11048|Cala a boca, Petra. É sério, sim. Vamos, admita que nada seria mais útil para o capitão, né?
+11049|(Oruo e Petra estão em plena discussão...)
+11050|Ah, oi. Tem um minuto? Escuta só. O Oruo acha que nosso presente para o capitão Levi devia ser algo para limpar!
+11051|Parece bom.
+11052|Viu? É uma boa ideia. É algo que ele acharia muito útil. E não estamos falando de um pano qualquer. Este pano é superabsorvente!
+11053|Sei que é bem prático, e que o capitão poderia usar, mas é sério? Não dá para dar um pano de chão de presente!
+11054|(Material de limpeza é uma coisa, mas um pano...?)
+11055|Ele já não tem isso?
+11056|Tsc, você não entende mesmo, né, [0:HERO_FRND]? Não é tão preto no branco assim.
+11057|Parece que é um pano incrível, superabsorvente. Com certeza seria útil, mas como presente?
+11058|Nossa, você também não entende, né, Petra? Como vai ser uma boa esposa se não entende de panos, hein?
+11059|Bom, o que você acha, [0:HERO_FRND]? Dá para dar um pano de presente ou não?
+11060|De jeito nenhum.
+11061|Né? Vamos guardar o superpano para outra ocasião, tá, Oruo?
+11062|Tá bom, vocês têm uma ideia melhor? Se vão recusar a minha, precisam arranjar uma alternativa.
+11063|Hum... Eu nunca devia ter pedido sua opinião, Oruo. Esquece, tá? Vou pensar em algo sozinha.
+11064|Vai em frente. Fique à vontade. Mas você não vai ter uma ideia melhor que a minha. Haha, vai ser divertido ouvir o que você inventa!
+11065|(O que será que Petra vai inventar...?)
+11066|Hum, também não estou vendo nada que me chame a atenção aqui. Talvez aquela primeira loja fosse mesmo a melhor opção...
+11067|Ah, oi. Também veio fazer compras?
+11068|Ah, tá. Estou rodando faz séculos. Não consigo achar o presente perfeito para o capitão.
+11069|Que tipo de coisa você está procurando?
+11070|Talvez um bom chá, ou algo assim? O capitão Levi gosta muito de chá. ...Desde que seja de primeira.
+11071|Qualquer coisa é melhor que um pano de chão.
+11072|É, graças ao Oruo, sobrou tudo para mim! Tenho que pensar em algo de que o capitão Levi goste. Achei que chá seria uma boa opção, então estou olhando umas lojas chiques.
+11073|Nossa, é o melhor que você consegue, Petra? Chá? Você tem tanta imaginação quanto o meu pé!
+11074|Ei! O que você está fazendo aqui, Oruo? E está de brincadeira? Chá é um milhão de vezes melhor que a sua ideia de pano!
+11075|Olha, só acho que o Levi é o tipo de cara que prefere algo útil a qualquer outra coisa.
+11076|Alguém como você não entenderia, mas eu entendo, tá? Sabe por quê, né? Ou nem isso você saca? Tsc!
+11077|Ai, ai... Oruo, sério, para com isso. Você nunca falou assim, falou?
+11078|Certo, calma, vocês dois.
+11079|Desculpa, eu não devia ter perdido a calma. Mas acho mesmo que não adianta nada se não concordarmos todos com o presente.
+11080|Hmph. É a primeira coisa que você diz com que eu concordo. Talvez seja hora de pedir a opinião dos outros dois.
+11081|Vocês dois estão passando vergonha, brigando assim!
+11082|Tsc. Bom, acho que todo mundo precisa concordar. Senão o presente não vai mostrar a gratidão de todos, né?
+11083|É verdade. Talvez a gente devesse perguntar ao Eld e ao Gunther. Eles podem ter opiniões úteis.
+11084|Você sabe que eles vão adorar a minha ideia, né? Vamos acabar ficando com ela, estou dizendo.
+11085|DE JEITO... NENHUM!
+11086|(Os dois continuam discutindo até o sol se pôr.)
+11087|Pensou mais naquela ideia do presente para o capitão? Você é bom com presentes, né, Eld?
+11088|Não, desculpa, estou sem ideias. Pensei em algumas opções, mas nenhuma parecia certa.
+11089|(Eld e Gunther estão conversando...)
+11090|Ah, oi. Escuta, você falou com a Petra e o Oruo sobre o que eles pensaram para o presente do capitão Levi?
+11091|Sério? Um pano de chão milagroso ou o chá favorito do capitão, é?
+11092|Não dá para dar um pano ao homem, dá? Qual você acha que a gente devia escolher? A opção prática, um pano, ou algo de que ele gosta, um chá?
+11093|A opção prática.
+11094|É, eu também acho que o Oruo teve a ideia certa. Algo que o capitão vai usar bastante.
+11095|Hum, se é para ser algo que ele use bastante, que tal uma xícara de chá? Atende aos dois critérios, né? É prática, e ele vai gostar.
+11096|Algo de que ele goste.
+11097|É, deve ser a melhor ideia. Mas mesmo assim... É uma pena não dar algo que ele possa ter para sempre.
+11098|Hum, algo que dure para sempre e que tenha a ver com o que ele gosta... Já sei! Que tal uma xícara de chá?
+11099|Uma xícara de chá! É uma ótima ideia!
+11100|Se é isso que vamos fazer, conheço uma ótima loja para comprar. Por que não vamos todos juntos?
+11101|Certo, vamos contar à Petra e ao Oruo. Devemos conseguir entregar ao capitão logo depois da próxima missão.
+11102|Ei, você também vai participar da próxima missão, né? Então devia entrar no presente do capitão.
+11103|Concordo. Sem a sua ajuda, a gente nunca teria decidido nada.
+11104|Ótimo. Agora só cuide para não ser devorado por um Titã lá fora!
